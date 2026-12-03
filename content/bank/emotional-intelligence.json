@@ -1,0 +1,767 @@
+{
+  "category": "emotional-intelligence",
+  "title": "Emotional intelligence: read, regulate, respond",
+  "group": "Skills",
+  "about": "Recognising emotions from situations, regulation strategies (reappraisal, suppression, labelling), empathy, managing other people's emotions, and what the research really says about EI, including its limits and dark side. Tested in EQ/situational assessments, people-role interviews and counselling training.",
+  "tips": [
+    "Read the situation, not just the face: what happened, what the person wanted, and what it meant to them predict the emotion better than a single expression.",
+    "Acknowledge the feeling first, then solve the problem. 'Calm down', 'at least...' and quick advice are the usual wrong answers.",
+    "Reappraisal, labelling feelings, exercise and good social support have the best evidence; suppression, rumination, venting and avoidance tend to backfire.",
+    "Be sceptical of big claims: EI matters, but its effects on performance are modest and overlap with personality and cognitive ability.",
+    "EI is a tool. The same skills that build rapport can be used to manipulate, which is why social engineers target empathy and helpfulness.",
+    "If someone's distress includes signs of suicide or self-harm, the emotionally intelligent move is to ask directly, stay with them and connect them to professional help."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "eiq-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "Tunde has prepared for weeks for a promotion interview. The morning after, he learns the job went to someone else. Which emotion is he most likely to feel first?",
+      "options": [
+        "Contempt",
+        "Relief",
+        "Guilt",
+        "Disappointment"
+      ],
+      "answer": 3,
+      "why": "Disappointment follows when an important, hoped-for goal is blocked. Recognising the likely emotion from the situation (an **appraisal**: what happened, how much it mattered) is the first branch of the Mayer-Salovey ability model of EI.",
+      "day": 7
+    },
+    {
+      "id": "eiq-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "A colleague's voice gets louder, her jaw is tight and she keeps saying 'that's not fair'. Which emotion is most likely?",
+      "options": [
+        "Sadness",
+        "Anger",
+        "Fear",
+        "Surprise"
+      ],
+      "answer": 1,
+      "why": "Anger typically arises when we feel wronged or blocked unfairly ('not fair'), with tension and raised voice. Fear centres on threat; sadness on loss. Context and words matter more than a single facial cue.",
+      "day": 7
+    },
+    {
+      "id": "eiq-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is the best definition of emotional intelligence (ability model)?",
+      "options": [
+        "Perceiving, using, understanding and managing emotions in yourself and others",
+        "Being highly sensitive and crying easily",
+        "Being cheerful and positive most of the time",
+        "Suppressing your emotions completely so they never affect any decision you make"
+      ],
+      "answer": 0,
+      "why": "Mayer & Salovey (1997) defined EI as four abilities: **perceiving, using, understanding and managing** emotions. It is not the same as being nice, optimistic or unemotional.",
+      "day": 7
+    },
+    {
+      "id": "eiq-004",
+      "type": "mcq",
+      "level": 1,
+      "q": "After a stressful exam, Amaka goes for a run and then talks to a friend. Which regulation strategies is she using?",
+      "options": [
+        "Avoidance and denial",
+        "Suppression and endless rumination about it",
+        "Physical activity and social support",
+        "Venting anger at others"
+      ],
+      "answer": 2,
+      "why": "Exercise and **social support** are healthy, well-supported ways to bring stress down. Suppression and rumination tend to keep distress going.",
+      "day": 7
+    },
+    {
+      "id": "eiq-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "Before a big presentation your heart races. A friend says 'tell yourself you're excited, not anxious'. What is this strategy called?",
+      "options": [
+        "Suppression",
+        "Reappraisal",
+        "Catastrophising",
+        "Distraction"
+      ],
+      "answer": 1,
+      "why": "**Reappraisal** changes how you interpret a situation. Reframing arousal as excitement improved performance in Brooks (2014). Suppression hides the feeling; catastrophising makes it worse.",
+      "day": 7
+    },
+    {
+      "id": "eiq-006",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which response shows empathy to a friend who failed an exam?",
+      "options": [
+        "\"Exams don't matter anyway.\"",
+        "\"I failed one once too, and honestly mine was a lot worse than yours was.\"",
+        "\"That's really disappointing after all your effort. How are you feeling?\"",
+        "\"You should have studied harder.\""
+      ],
+      "answer": 2,
+      "why": "Empathy **names the other person's experience** and invites them to share. Minimising, blaming and one-upping move away from their feelings.",
+      "day": 7
+    },
+    {
+      "id": "eiq-007",
+      "type": "mcq",
+      "level": 1,
+      "q": "A child's tower of blocks falls down and he screams. Which is the most emotionally intelligent first response from the parent?",
+      "options": [
+        "\"Stop screaming or no TV.\"",
+        "\"It's just blocks, don't be silly.\"",
+        "Build the tower back for him straight away, without saying anything to him",
+        "Get down to his level: \"You're so frustrated - you worked hard on that!\""
+      ],
+      "answer": 3,
+      "why": "**Naming emotions** ('emotion coaching', Gottman) helps children learn to understand and regulate feelings. Threats and dismissal teach that feelings are bad; fixing it skips the learning.",
+      "day": 7
+    },
+    {
+      "id": "eiq-008",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is 'emotional contagion'?",
+      "options": [
+        "Catching others' emotions, often automatically, through faces, voice and posture",
+        "A mental illness that spreads through families and is passed on between relatives",
+        "Being unable to feel any emotion",
+        "Faking emotions to manipulate others"
+      ],
+      "answer": 0,
+      "why": "Hatfield and colleagues (1993) described how we unconsciously mimic and 'catch' emotions. It is why a calm leader can steady a team and a panicking one can spread panic.",
+      "day": 7
+    },
+    {
+      "id": "eiq-009",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about the idea 'EQ matters twice as much as IQ' is most accurate?",
+      "options": [
+        "IQ has no real effect on job performance, so employers should hire purely on emotional skills and personality traits",
+        "A popular exaggeration: research finds modest links to performance, with cognitive ability and personality explaining much",
+        "EI has no effect on anything",
+        "It's a proven scientific law"
+      ],
+      "answer": 1,
+      "why": "Goleman's 1995 bestseller popularised big claims. Meta-analyses (e.g. Joseph & Newman, 2010) show **modest** effects, partly overlapping with personality and cognitive ability. Both extremes are wrong.",
+      "day": 7
+    },
+    {
+      "id": "eiq-010",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is a sign of good self-awareness?",
+      "options": [
+        "Noticing \"I'm irritated because I'm tired and hungry\" before snapping at someone",
+        "Always expressing every feeling immediately",
+        "Never feeling negative emotions",
+        "Believing your first emotional reaction is always right and acting on it at once"
+      ],
+      "answer": 0,
+      "why": "Self-awareness means **noticing and labelling** your emotions and their causes in the moment, which creates space to choose a response.",
+      "day": 7
+    },
+    {
+      "id": "eiq-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "A friend has just had a miscarriage. What is the most emotionally intelligent thing to say?",
+      "options": [
+        "\"You'll have another baby soon.\"",
+        "\"Everything happens for a reason, and one day you will understand it.\"",
+        "\"At least you know you can get pregnant.\"",
+        "\"I'm so sorry. I'm here for you - would you like company or space?\""
+      ],
+      "answer": 3,
+      "why": "Acknowledge the loss and **offer choice**. 'At least' statements and clichés minimise grief, even when well-meant.",
+      "day": 7
+    },
+    {
+      "id": "eiq-012",
+      "type": "mcq",
+      "level": 1,
+      "q": "When you're angry, which action is LEAST helpful according to evidence?",
+      "options": [
+        "Taking slow breaths and a short break",
+        "Writing down what happened and how you feel",
+        "Hitting a punching bag while picturing the person who angered you",
+        "Reframing the situation from the other person's point of view and intent"
+      ],
+      "answer": 2,
+      "why": "Bushman (2002) found that **venting** by hitting a bag while thinking about the provoker increased later anger and aggression. Breathing, writing and reappraisal help.",
+      "day": 7
+    },
+    {
+      "id": "eiq-013",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which best describes 'affect labelling'?",
+      "options": [
+        "Labelling people by personality type to predict how they will react",
+        "Pretending to feel an emotion",
+        "Diagnosing others' disorders",
+        "Putting feelings into words, which can lower their intensity"
+      ],
+      "answer": 3,
+      "why": "Lieberman et al. (2007) found that **naming a feeling** ('I'm anxious') reduced amygdala activity. 'Name it to tame it' is a simple regulation skill.",
+      "day": 7
+    },
+    {
+      "id": "eiq-014",
+      "type": "mcq",
+      "level": 1,
+      "q": "Your teammate looks upset after a meeting. What is the best first step?",
+      "options": [
+        "Assume they're angry at you and apologise before they say anything",
+        "Ignore it to respect their privacy",
+        "Privately check in: \"You seemed upset in there - are you okay?\"",
+        "Tell the team so everyone can help"
+      ],
+      "answer": 2,
+      "why": "A **private, open check-in** shows care without assumption. Broadcasting it embarrasses them; assuming it's about you is mind-reading.",
+      "day": 7
+    },
+    {
+      "id": "eiq-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which of these is an example of emotional suppression?",
+      "options": [
+        "Keeping a straight face and hiding feelings while feeling furious inside",
+        "Talking a problem through with a friend",
+        "Going for a walk to calm down",
+        "Telling yourself the situation is a challenge to meet, not a threat to avoid"
+      ],
+      "answer": 0,
+      "why": "**Suppression** is hiding the outward expression of emotion. Gross & John (2003) linked habitual suppression with worse wellbeing and relationships than reappraisal.",
+      "day": 7
+    },
+    {
+      "id": "eiq-016",
+      "type": "mcq",
+      "level": 2,
+      "q": "Ngozi gets a curt one-line email from her manager and immediately thinks, 'She's angry with me - I'm going to be fired.' Which EI skill would help most?",
+      "options": [
+        "Telling colleagues that the manager is rude and unfair to everyone",
+        "Checking her interpretation against evidence before reacting",
+        "Suppressing all worry about it",
+        "Replying immediately to defend herself"
+      ],
+      "answer": 1,
+      "why": "Jumping to conclusions is a **cognitive distortion** (mind-reading, catastrophising). Pausing to consider other explanations (the manager is busy) is reappraisal, a core managing-emotion skill.",
+      "day": 7
+    },
+    {
+      "id": "eiq-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "According to Gross's process model, which strategy acts EARLIEST in the emotion process?",
+      "options": [
+        "Attentional deployment (distraction or shifting your focus elsewhere)",
+        "Cognitive change (reappraisal)",
+        "Situation selection (choosing to avoid or approach a situation)",
+        "Response modulation (e.g. suppression)"
+      ],
+      "answer": 2,
+      "why": "Gross (1998, 2015) ordered strategies by when they act: **situation selection**, situation modification, attentional deployment, cognitive change, then response modulation. Earlier strategies tend to be less costly.",
+      "day": 7
+    },
+    {
+      "id": "eiq-018",
+      "type": "mcq",
+      "level": 2,
+      "q": "Habitual use of which strategy is most consistently linked to better wellbeing and relationships?",
+      "options": [
+        "Reappraisal",
+        "Avoidance",
+        "Suppression",
+        "Rumination"
+      ],
+      "answer": 0,
+      "why": "Gross & John (2003) found habitual **reappraisal** linked to more positive emotion and better relationships, while suppression was linked to worse outcomes. Rumination and avoidance maintain anxiety and depression.",
+      "day": 7
+    },
+    {
+      "id": "eiq-019",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two friends spend hours every day going over and over each other's problems and feel worse afterwards. What is this called?",
+      "options": [
+        "Emotional contagion",
+        "Co-rumination",
+        "Social support",
+        "Reappraisal"
+      ],
+      "answer": 1,
+      "why": "Rose (2002) described **co-rumination**: excessive, repetitive discussion of problems. It can increase closeness but also anxiety and depression. Healthy support includes some problem-solving and perspective.",
+      "day": 7
+    },
+    {
+      "id": "eiq-020",
+      "type": "mcq",
+      "level": 2,
+      "q": "An angry customer shouts at you about a delayed refund. What should you do FIRST?",
+      "options": [
+        "Explain the refund policy in full detail, clause by clause, before they say anything else",
+        "Tell them to calm down",
+        "Transfer them to another department immediately",
+        "Stay calm, listen and acknowledge their frustration before explaining your options"
+      ],
+      "answer": 3,
+      "why": "People can't process information well when highly aroused. **Acknowledge the emotion first** ('I understand this is frustrating'), then move to solutions. 'Calm down' usually escalates.",
+      "day": 7
+    },
+    {
+      "id": "eiq-021",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which is the strongest criticism of most 'EQ' self-report tests?",
+      "options": [
+        "They are too difficult for most adults to complete without any help",
+        "They cannot be completed online",
+        "They overlap heavily with personality traits and are easy to fake",
+        "They measure IQ instead"
+      ],
+      "answer": 2,
+      "why": "Self-report 'trait EI' scales correlate strongly with the **Big Five** and are prone to social desirability. Ability tests (e.g. MSCEIT) are harder to fake but have their own validity debates.",
+      "day": 7
+    },
+    {
+      "id": "eiq-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which is an example of the 'using emotions' branch of the ability model?",
+      "options": [
+        "Recognising sadness in a friend's face",
+        "Knowing that unresolved frustration can slowly build up and turn into anger",
+        "Calming down before a difficult meeting",
+        "Brainstorming when in a good mood because positive mood broadens thinking"
+      ],
+      "answer": 3,
+      "why": "**Using emotions** means harnessing moods to help thinking. Recognising = perceiving; knowing how emotions change = understanding; calming = managing.",
+      "day": 7
+    },
+    {
+      "id": "eiq-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which situation best shows 'understanding emotions' (the third branch)?",
+      "options": [
+        "Knowing that unresolved irritation can build into resentment over time",
+        "Using a positive mood to brainstorm and write a creative essay for class",
+        "Using a positive mood to write a creative essay",
+        "Taking a deep breath when stressed"
+      ],
+      "answer": 0,
+      "why": "**Understanding emotions** involves knowing how emotions combine and change over time (e.g. irritation → resentment), and their causes.",
+      "day": 7
+    },
+    {
+      "id": "eiq-024",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your team just missed an important deadline and everyone is deflated. As team lead, what is most effective?",
+      "options": [
+        "Identify and criticise the person most responsible in front of the whole team",
+        "Acknowledge the disappointment, then focus on what was learned and next steps",
+        "Say nothing and let people get over it",
+        "Pretend it doesn't matter to keep spirits up"
+      ],
+      "answer": 1,
+      "why": "Leaders **name the emotion** honestly and then channel energy into constructive action. Pretending, blaming publicly or silence all damage trust and motivation.",
+      "day": 7
+    },
+    {
+      "id": "eiq-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about recognising emotions from facial expressions is most accurate?",
+      "options": [
+        "Six basic expressions are read identically in every culture with near-perfect accuracy by everyone",
+        "Faces give clues, but context and culture shape interpretation; one face can mean many things",
+        "Faces carry no information about emotion",
+        "Microexpressions reliably reveal lies"
+      ],
+      "answer": 1,
+      "why": "Ekman argued for universal basic expressions; Barrett and others (e.g. Barrett et al., 2019 review) showed **context and culture** matter a lot. Microexpression lie detection is not well supported.",
+      "day": 7
+    },
+    {
+      "id": "eiq-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague says: \"I'm fine\" in a flat voice, avoiding eye contact, after a difficult client call. What is the most emotionally intelligent response?",
+      "options": [
+        "\"You're obviously not fine, so stop pretending and just tell me what happened on that call.\"",
+        "\"Great, then let's get back to work.\"",
+        "Tell your manager they're struggling",
+        "\"That sounded like a tough call. Coffee and a chat, or would you rather have space?\""
+      ],
+      "answer": 3,
+      "why": "Notice the gap between words and non-verbals, **gently invite** without forcing, and offer choice. Confrontation or ignoring it are both less helpful.",
+      "day": 7
+    },
+    {
+      "id": "eiq-027",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which approach to calming a panicking person is most effective?",
+      "options": [
+        "Leave them alone until it passes",
+        "Raise your voice so they listen",
+        "Speak slowly and calmly, help them slow their breathing and give simple steps",
+        "Tell them firmly there is nothing to be scared of and that they are overreacting"
+      ],
+      "answer": 2,
+      "why": "Calm voice and paced breathing use **co-regulation** and emotional contagion. Telling someone not to be scared rarely works; shouting increases arousal.",
+      "day": 7
+    },
+    {
+      "id": "eiq-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which pattern best describes emotional 'hijacking' (a popular term from Goleman)?",
+      "options": [
+        "A strong emotion overwhelms thinking, leading to a response you later regret",
+        "Someone steals your ideas at work",
+        "You feel nothing in an emotional situation",
+        "You deliberately manipulate other people's feelings to get what you want from them"
+      ],
+      "answer": 0,
+      "why": "Goleman's 'amygdala hijack' metaphor describes **overwhelming emotion** cutting short careful thinking. The neuroscience is simplified, but the practical idea (pause before acting) is useful.",
+      "day": 7
+    },
+    {
+      "id": "eiq-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about EI and leadership is best supported?",
+      "options": [
+        "EI alone determines who becomes a great leader, and it outweighs personality, intelligence and experience combined",
+        "Only women leaders benefit from EI",
+        "EI is unrelated to leadership",
+        "EI is linked to leadership effectiveness, but modestly, and partly overlaps with personality and ability"
+      ],
+      "answer": 3,
+      "why": "Research finds **positive but modest** links. Claims that EI is '90% of leadership' are not supported by careful research. Gender claims are not supported.",
+      "day": 7
+    },
+    {
+      "id": "eiq-030",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which situation is the best example of 'situation modification' in regulating emotion?",
+      "options": [
+        "Asking a noisy neighbour to turn the music down so you can concentrate",
+        "Choosing not to go to a party you dread",
+        "Thinking about something else entirely while you wait in the dentist's chair",
+        "Hiding your anger during an argument"
+      ],
+      "answer": 0,
+      "why": "**Situation modification** changes the situation itself. Not going = situation selection; thinking about something else = attentional deployment; hiding anger = suppression.",
+      "day": 7
+    },
+    {
+      "id": "eiq-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "A friend repeatedly tells you about her abusive relationship but refuses to leave. What is the most emotionally intelligent support?",
+      "options": [
+        "Confront her partner yourself",
+        "Stop talking to her for now, because she keeps ignoring your advice and it is draining you",
+        "Stay non-judgemental, listen, remind her you're there and share specialist abuse services",
+        "Give her an ultimatum: leave him or lose me"
+      ],
+      "answer": 2,
+      "why": "People leave abusive relationships when **safe and ready**; ultimatums and isolation can increase risk. Specialist services help with safety planning. Confronting the partner can escalate danger.",
+      "day": 7
+    },
+    {
+      "id": "eiq-032",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about EI training is most accurate?",
+      "options": [
+        "EI training always harms people",
+        "Some studies show modest gains from training, but quality varies and long-term effects are unclear",
+        "EI is fixed at birth and cannot change",
+        "A one-hour workshop reliably doubles a person's EI, and the effect lasts for the rest of their career"
+      ],
+      "answer": 1,
+      "why": "Meta-analyses (e.g. Mattingly & Kraiger, 2019) find **moderate** gains, mostly on self-reports, with questions about durability and transfer. Neither 'fixed' nor 'instant transformation'.",
+      "day": 7
+    },
+    {
+      "id": "eiq-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "A team member always jokes when others discuss serious problems. What is the most likely function of this behaviour?",
+      "options": [
+        "He's trying to get fired",
+        "Humour may be how he manages his own discomfort with hard emotions",
+        "He doesn't care about anyone's problems and enjoys making fun of them",
+        "He has no emotions"
+      ],
+      "answer": 1,
+      "why": "Humour can be a **defence** against uncomfortable feelings. An emotionally intelligent colleague is curious about function before judging; a private conversation can help.",
+      "day": 7
+    },
+    {
+      "id": "eiq-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which evidence-based strategy is most useful for someone who can't stop worrying at night?",
+      "options": [
+        "Staying up until the worries are solved",
+        "Trying very hard not to think about the worries at all until morning comes",
+        "Scheduling short 'worry time' earlier in the day and writing worries down",
+        "Drinking alcohol to relax"
+      ],
+      "answer": 2,
+      "why": "**Scheduled worry time** and writing worries down are CBT techniques. Thought suppression backfires (Wegner's 'white bear' studies, 1987); alcohol disrupts sleep.",
+      "day": 7
+    },
+    {
+      "id": "eiq-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "During a disagreement, your partner says: \"You never listen to me!\" Which response is most emotionally intelligent?",
+      "options": [
+        "\"It sounds like you feel unheard. Tell me what I'm missing.\"",
+        "\"Here we go again.\"",
+        "\"You never listen to me either!\"",
+        "\"That's not true, I listened to you for an hour just last week.\""
+      ],
+      "answer": 0,
+      "why": "Respond to the **feeling behind the exaggeration**. Defending, counter-attacking or sarcasm are 'four horsemen'-style patterns (Gottman) that predict relationship trouble.",
+      "day": 7
+    },
+    {
+      "id": "eiq-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "A new manager notices team members don't speak up in meetings. Which action best builds psychological safety?",
+      "options": [
+        "Make all decisions herself to avoid conflict",
+        "Only listen to the most experienced members",
+        "Tell the team they must speak up in meetings or face consequences for staying silent",
+        "Openly invite input, admit her own mistakes and respond to ideas with curiosity"
+      ],
+      "answer": 3,
+      "why": "Edmondson (1999) showed **psychological safety** grows when leaders model fallibility, invite input and respond constructively. Threats or exclusion reduce speaking up.",
+      "day": 7
+    },
+    {
+      "id": "eiq-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which is the most accurate statement about the 'universality' of emotions?",
+      "options": [
+        "All cultures feel and show emotions in exactly the same way",
+        "Some signals show cross-cultural similarity, but cultures differ in emotion words, display rules and interpretation",
+        "Only Western cultures experience complex emotions",
+        "Emotions are entirely invented by each culture, so there are no common features or shared biology between peoples"
+      ],
+      "answer": 1,
+      "why": "The debate between Ekman (universal basic emotions) and constructionists like Barrett suggests **both commonality and cultural variation**. Display rules (e.g. hiding anger before elders in many Nigerian families) shape expression.",
+      "day": 7
+    },
+    {
+      "id": "eiq-038",
+      "type": "mcq",
+      "level": 3,
+      "q": "Research by Côté and colleagues (2011) on the 'dark side' of EI suggests what?",
+      "options": [
+        "EI has no link to interpersonal behaviour",
+        "High EI always leads to moral behaviour",
+        "EI makes people more vulnerable to being manipulated by others, and has no other dark effects",
+        "Emotion-regulation knowledge plus Machiavellianism can be used to harm or manipulate others"
+      ],
+      "answer": 3,
+      "why": "Côté et al. (2011) found that emotion-regulation knowledge was linked to more **interpersonal deviance** in people high in Machiavellianism and more prosocial behaviour in those low in it. EI is a tool; ethics determine its use - relevant to social engineering.",
+      "day": 7
+    },
+    {
+      "id": "eiq-039",
+      "type": "mcq",
+      "level": 3,
+      "q": "Joseph & Newman's (2010) 'cascading model' of EI suggests that:",
+      "options": [
+        "EI predicts performance equally in all jobs",
+        "IQ is caused by emotional intelligence",
+        "Perceiving emotions leads to understanding, then regulating them, which predicts job performance",
+        "EI is a single general trait that cannot be broken down into separate abilities, skills or stages"
+      ],
+      "answer": 2,
+      "why": "Their meta-analytic model proposed a **cascade**: perception → understanding → regulation → performance, with stronger effects in jobs high in emotional labour (e.g. customer service).",
+      "day": 7
+    },
+    {
+      "id": "eiq-040",
+      "type": "mcq",
+      "level": 3,
+      "q": "A social engineer on an authorised test calls a help desk pretending to be a distressed manager. Which EI skill is the attacker exploiting in the employee?",
+      "options": [
+        "Empathy: the employee's wish to help someone upset can override verification",
+        "Self-awareness - the employee notices their own anxiety and decides to slow down",
+        "Situation selection - the employee avoids the call",
+        "Reappraisal - the employee reframes the call"
+      ],
+      "answer": 0,
+      "why": "Attackers turn **empathy and helpfulness** into levers (e.g. the 2023 MGM help-desk vishing incident). Defence: verification procedures that apply no matter how sympathetic the caller sounds, so staff can be kind and still safe.",
+      "day": 7
+    },
+    {
+      "id": "eiq-041",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which finding about expressive suppression is best supported?",
+      "options": [
+        "Suppression has no effect on social relationships",
+        "Suppression reduces inner feelings just as effectively as reappraisal does, with no physiological or memory costs",
+        "Suppression is the best long-term strategy for everyone",
+        "Suppression can impair memory and raise physiological stress, while reappraisal does not carry the same costs"
+      ],
+      "answer": 3,
+      "why": "Gross (2002) and colleagues found suppression reduces outward expression but **not inner experience**, increases physiological arousal, impairs memory and can harm rapport. Culture moderates some costs (e.g. less harmful in some Asian contexts).",
+      "day": 7
+    },
+    {
+      "id": "eiq-042",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which is the most accurate statement about 'emotional labour' in jobs like nursing or customer service?",
+      "options": [
+        "'Surface acting' (faking emotions) is linked to burnout more than 'deep acting' is",
+        "Emotional labour has no effect on wellbeing",
+        "Deep acting is always more harmful than surface acting, and leads directly to burnout",
+        "Only managers perform emotional labour"
+      ],
+      "answer": 0,
+      "why": "Hochschild (1983) introduced **emotional labour**. Research (e.g. Hülsheger & Schewe, 2011 meta-analysis) links surface acting to exhaustion; deep acting has weaker or mixed effects.",
+      "day": 7
+    },
+    {
+      "id": "eiq-043",
+      "type": "mcq",
+      "level": 3,
+      "q": "During a crisis negotiation, which approach best follows the FBI Behavioral Change Stairway Model?",
+      "options": [
+        "Demand compliance first, then listen only if the subject still refuses to cooperate",
+        "Active listening first, then empathy, rapport, influence and behavioural change",
+        "Offer a solution immediately to save time",
+        "Use threats to show authority"
+      ],
+      "answer": 1,
+      "why": "The **Behavioral Change Stairway Model** (Vecchi et al., 2005) puts listening and empathy first because influence is only possible once rapport exists.",
+      "day": 7
+    },
+    {
+      "id": "eiq-044",
+      "type": "mcq",
+      "level": 3,
+      "q": "A therapist feels intense anger towards a client who reminds her of an abusive ex. What is the emotionally intelligent, professional response?",
+      "options": [
+        "Tell the client they remind her of her ex",
+        "Ignore the anger completely",
+        "Recognise it as countertransference, avoid acting it out and take it to supervision",
+        "End therapy immediately without any explanation, in order to avoid harming the client"
+      ],
+      "answer": 2,
+      "why": "**Countertransference** is normal; acting on it or ignoring it both cause problems. Self-awareness plus supervision protects the client.",
+      "day": 7
+    },
+    {
+      "id": "eiq-045",
+      "type": "mcq",
+      "level": 3,
+      "q": "A teammate's anxiety before presentations is high. Which strategy has the strongest evidence for reducing performance anxiety long-term?",
+      "options": [
+        "Taking alcohol before speaking",
+        "Being told repeatedly by friends and colleagues that there is nothing to worry about and it will go fine",
+        "Always avoiding presentations",
+        "Gradual exposure to increasingly challenging speaking situations, combined with cognitive techniques"
+      ],
+      "answer": 3,
+      "why": "**Exposure plus cognitive work** (as in CBT for social anxiety) has strong evidence. Avoidance maintains fear; reassurance gives only short-term relief.",
+      "day": 7
+    },
+    {
+      "id": "eiq-046",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about ability EI tests like the MSCEIT is most accurate?",
+      "options": [
+        "They are identical to personality questionnaires",
+        "They are harder to fake than self-reports, but consensus and expert scoring raises questions about what a 'correct' answer is",
+        "They cannot predict anything",
+        "They are perfectly valid and universally accepted by researchers, and no one has criticised how their answers are scored"
+      ],
+      "answer": 1,
+      "why": "MSCEIT tasks have 'right answers' based on **consensus or expert scoring**, which critics argue may reflect cultural norms. Still, ability measures overlap less with personality than self-report scales.",
+      "day": 7
+    },
+    {
+      "id": "eiq-047",
+      "type": "mcq",
+      "level": 3,
+      "q": "A senior colleague frequently tears up during feedback conversations, and junior staff now avoid giving her any feedback. As her peer, what is most emotionally intelligent?",
+      "options": [
+        "Tell her crying is unprofessional",
+        "Report her to HR immediately",
+        "Privately and kindly share what you've noticed and how it affects the team, and ask what she'd prefer",
+        "Tell junior staff to stop giving her any feedback face to face and pass concerns to her manager instead"
+      ],
+      "answer": 2,
+      "why": "Respectful **direct feedback** with curiosity helps her understand the impact and gives her control. Avoidance, judgement or immediate escalation don't.",
+      "day": 7
+    },
+    {
+      "id": "eiq-048",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which claim about 'mirror neurons' and empathy is most accurate?",
+      "options": [
+        "Mirror neurons were found in monkeys; their role in human empathy is debated and often overstated",
+        "People with low empathy have no mirror neurons",
+        "Mirror neurons prove empathy is entirely innate",
+        "Mirror neurons were first discovered in human patients in the 1800s by early neurologists and anatomists"
+      ],
+      "answer": 0,
+      "why": "Mirror neurons were discovered in macaques (Rizzolatti and colleagues, 1990s). Claims that they explain empathy or autism are **contested** (e.g. Hickok, 2014).",
+      "day": 7
+    },
+    {
+      "id": "eiq-049",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a team after a traumatic incident (e.g. a colleague's death), what does evidence suggest about mandatory one-off psychological debriefing?",
+      "options": [
+        "It's only harmful for managers",
+        "It's required by law in all countries",
+        "It prevents PTSD in almost everyone who attends, so it should be compulsory for every team after any critical incident",
+        "Single-session compulsory debriefing does not prevent PTSD and may harm some; offering support and treatment is better"
+      ],
+      "answer": 3,
+      "why": "Cochrane reviews (Rose et al., 2002) found **single-session debriefing** doesn't prevent PTSD and may increase it for some. NICE recommends active monitoring and trauma-focused treatment when needed.",
+      "day": 7
+    },
+    {
+      "id": "eiq-050",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about the relationship between empathy and burnout in helping professions is most accurate?",
+      "options": [
+        "Empathy has no relationship to burnout",
+        "More empathy always prevents burnout",
+        "Distress-based empathy may increase burnout, while compassion (warm concern with motivation to help) may protect",
+        "Helpers should avoid feeling anything at all for their clients, since emotional detachment is the only real protection"
+      ],
+      "answer": 2,
+      "why": "Singer & Klimecki (2014) distinguished **empathic distress** from compassion, finding compassion training increased positive affect. Detachment is not the answer either.",
+      "day": 7
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "day": 28,
+  "week": 4,
+  "title": "Research methods & statistics",
+  "theme": "Research methods",
+  "minutes": 55,
+  "mindset": "A finding is not a fact because it was published - it is a claim with a size, an uncertainty and a track record, and your job is to ask for all three.",
+  "cards": [
+    {
+      "title": "Why a psychology pro must read research",
+      "body": "Therapists choose treatments, HR teams buy tests, and security leaders buy awareness training, all based on claims of \"research shows\". Some of those claims are solid; others are pop-psychology dressed in a lab coat. Reading research is like reading a used-car report: you do not need to be a mechanic, but you must know where to look for rust. Today you learn the handful of questions that expose most weak claims: How was it measured? Who was studied? How big is the effect? How sure are we? Has anyone repeated it?"
+    },
+    {
+      "title": "Experiments vs correlations",
+      "body": "A **correlation** means two things move together: people who sleep more report better mood. It does not tell you which causes which, or whether a third factor (say, less stress) drives both. Ice-cream sales and drownings rise together because of summer, not because ice cream drowns people. An **experiment** randomly assigns people to conditions (for example, therapy vs waiting list), so the groups are alike on average except for the treatment. **Random assignment** is what earns the right to say \"causes\". Observational studies are still valuable, but their causal claims need extra caution."
+    },
+    {
+      "title": "Sampling: who did they study?",
+      "body": "A **sample** is the group actually studied; the **population** is who you want to generalise to. If a study used 60 American psychology undergraduates, conclusions about Nigerian nurses or Japanese engineers are a leap. This is the **WEIRD** problem (Western, Educated, Industrialised, Rich, Democratic), named by Henrich, Heine and Norenzayan in 2010. Sample size matters too: tiny samples produce wild, unstable results, like judging a football team's season from one match. Always ask: how many, who, and how were they recruited?"
+    },
+    {
+      "title": "Validity: are we measuring the real thing?",
+      "body": "**Internal validity** asks: did the cause really produce the effect, or could something else explain it? **External validity** asks: does it apply beyond this study's people and setting? **Construct validity** asks: does the measure capture what it claims? A \"resilience\" questionnaire that mostly measures mood has weak construct validity. A lab study where participants unscramble words is not the same as real-world pressure. Pros check all three before they trust a headline. Think of a bathroom scale: it must be accurate, measure weight (not height), and work in every bathroom."
+    },
+    {
+      "title": "P-values, effect sizes and confidence intervals",
+      "body": "A **p-value** answers a narrow question: if there were truly no effect, how surprising would data like these be? A p below 0.05 is conventionally called \"significant\", but it does **not** mean the effect is big, important, or 95% likely to be true. The **effect size** tells you how big the difference is (for example, Cohen's d, where 0.2 is small, 0.5 medium, 0.8 large, by Cohen's rough rule of thumb). The **confidence interval** gives a range of plausible values. Pros read effect size and interval first, p-value last."
+    },
+    {
+      "title": "The replication crisis and open science",
+      "body": "In 2015 the **Open Science Collaboration** tried to repeat 100 psychology studies. About 97% of the originals had significant results; only about 36% of the replications did, and effects were on average about half as large. Causes included small samples, flexible analysis (**p-hacking**), and journals favouring exciting results. Famous casualties include ego depletion and power posing. The fix is **open science**: preregistration, larger samples, shared data and Registered Reports. Psychology is healthier for confronting this; many other fields have similar problems."
+    },
+    {
+      "title": "Spotting pop-psychology nonsense",
+      "body": "Red flags: a single small study turned into a life rule; \"brain scans prove\" with no behaviour measured; percentages with no base rate; \"up to\" claims; no comparison group; a sales pitch attached; findings never replicated. Classic myths that survive this way: learning styles, the 10% brain, left- vs right-brained people, MBTI as a hiring tool. A good habit: when you hear \"studies show\", ask \"which study, how many people, how big an effect, and has it replicated?\" Most nonsense collapses by the second question."
+    }
+  ],
+  "dives": [
+    {
+      "name": "How to read a paper in 15 minutes",
+      "analogy": "Reading a paper is like inspecting a house before buying: skip the glossy brochure, check the foundations, the wiring and the survey report.",
+      "how": [
+        "Read the abstract for the claim, then jump straight to the Method: who was studied, how many, how they were assigned, and what exactly was measured.",
+        "Check whether it was preregistered and whether data and materials are shared (often in a footnote or 'Open practices' section).",
+        "In the Results, find the effect size and confidence interval for the main outcome, not just the p-value.",
+        "Read the Limitations section in the Discussion; honest papers tell you their weaknesses.",
+        "Search for replications or meta-analyses (studies combining many studies) before trusting a single result."
+      ],
+      "thinking": "An expert reader starts sceptical but fair. Their first question is \"What would I expect to see if this effect were not real?\" Their rule of thumb: extraordinary claims from small, unreplicated studies are more likely false than true, as John Ioannidis argued in his 2005 paper 'Why most published research findings are false'.",
+      "risks": "Trusting press releases over the paper, confusing statistical significance with practical importance, treating one study as settled science, and cynicism in the other direction ('all psychology is fake'), which is just as lazy. Meta-analyses can also mislead if they pool biased studies.",
+      "best": "Weigh evidence by quality and quantity: systematic reviews and meta-analyses of preregistered, well-powered trials sit near the top. Say how confident you are, in plain words, every time you cite research."
+    },
+    {
+      "name": "Statistical power and p-hacking",
+      "analogy": "Low statistical power is like searching for a lost ring in a dark room with a weak torch: you will often miss it, and when you think you see it, it is often a reflection.",
+      "how": [
+        "Power is the probability a study detects an effect that really exists. Conventionally, researchers aim for 80% or higher.",
+        "Small samples have low power for typical psychology effects, so true effects are often missed, and the 'significant' ones that get through tend to be exaggerated.",
+        "P-hacking means trying many analyses (dropping outliers, adding variables, stopping data collection when p dips below 0.05) and reporting the one that 'works'. Simmons, Nelson and Simonsohn (2011) showed such flexibility can make false positives very likely.",
+        "Running many tests without correction also inflates false alarms: with 20 independent tests of true-null effects at p < 0.05, there is about a 64% chance of at least one false positive.",
+        "Preregistration (publicly stating hypotheses and analysis plan before collecting data) limits these hidden choices."
+      ],
+      "thinking": "An expert notices suspicious patterns: many p-values just under 0.05, small samples with big effects, outcomes that differ from the registered plan, and HARKing (Hypothesising After the Results are Known, named by Kerr in 1998).",
+      "risks": "Accusing honest researchers of fraud: most p-hacking is unconscious, driven by incentives. Also, preregistration is not a guarantee; studies can deviate from plans, so check the deviations.",
+      "best": "Favour preregistered, well-powered studies; look for correction for multiple tests; and in your own work (people analytics, phishing metrics, therapy outcome data) decide your measures and analysis before you look at the results."
+    }
+  ],
+  "story": {
+    "title": "The Open Science Collaboration replication project (2015)",
+    "body": "Led by Brian Nosek and coordinated through the Center for Open Science, about 270 researchers repeated 100 studies published in 2008 in three leading psychology journals, using the original materials where possible and contacting original authors. Results, published in Science in 2015: about 36% of replications produced significant results, against about 97% of originals, and the average effect size roughly halved. Social psychology fared worse than cognitive psychology. Critics argued some replications differed from originals, and debate continues about exact rates. But the lesson stuck: one significant result is a starting point, not a conclusion, and the field changed its habits, with more preregistration, larger samples and shared data."
+  },
+  "hunt": "A security-awareness vendor's brochure: \"Our gamified training cuts phishing clicks by 70%! At one client, the click rate fell from 20% to 6% after six months (p < 0.05). Proven by science.\" What is the problem?\n\nAnswer: No control group, so the drop could come from a new email filter, staff turnover, easier lures, or regression to the mean (the client may have bought training after a bad month). Lure difficulty was not held constant, so 20% and 6% may not be comparable. It is one client, run by the vendor, not independent or preregistered. And 'p < 0.05' says nothing about size or cause. A fair claim needs randomisation, consistent difficulty (e.g. NIST Phish Scale) and independent replication.",
+  "lab": {
+    "title": "Four calculations that protect you from bad claims",
+    "goal": "Use base rates, effect sizes, confidence intervals and multiple-testing logic to judge psychology claims like a professional.",
+    "steps": [
+      "Screening test: in a clinic population, assume 5% have major depression. A screening questionnaire has sensitivity 88% (catches 88% of true cases) and specificity 88% (correctly clears 88% of people without depression). These are illustrative values close to those reported for the PHQ-9 at a cut-off of 10 (Kroenke et al., 2001). If someone screens positive, what is the chance they truly have depression?",
+      "Effect size: after 12 weeks, a therapy group averages 14 on a depression scale and a waiting-list group averages 18, with a pooled standard deviation of 8. Compute Cohen's d.",
+      "Confidence interval: a sample of 64 employees has a mean stress score of 10 with a standard deviation of 8. Compute the 95% confidence interval for the mean.",
+      "Multiple testing: a researcher runs 20 independent tests where no real effects exist, at p < 0.05. What is the chance of at least one 'significant' result?"
+    ],
+    "numbers": [
+      {
+        "label": "Positive predictive value of the screen (per 1,000 people)",
+        "calc": "True positives: 1,000 x 5% x 88% = 44. False positives: 1,000 x 95% x 12% = 114. PPV = 44 / (44 + 114) = 44 / 158 = about 28%",
+        "explain": "Even a good screen gives mostly false alarms when the condition is uncommon. A positive screen means 'assess properly', not 'diagnosed'. The same logic applies to lie detection, insider-threat flags and fraud alerts."
+      },
+      {
+        "label": "Cohen's d for the therapy trial",
+        "calc": "d = (18 - 14) / 8 = 0.5",
+        "explain": "A medium effect by Cohen's rule of thumb. If scores are roughly normal, the average treated person scores better than about 69% of the waiting-list group. Meaningful, but many treated people still overlap with untreated people."
+      },
+      {
+        "label": "95% confidence interval for mean stress",
+        "calc": "Standard error = 8 / sqrt(64) = 1.0; 10 +/- 1.96 x 1.0 = 8.04 to 11.96",
+        "explain": "The data are consistent with a true average anywhere from about 8 to 12. Quadrupling the sample to 256 would halve the width, because precision grows with the square root of the sample size."
+      },
+      {
+        "label": "Chance of at least one false positive in 20 tests",
+        "calc": "1 - 0.95^20 = 1 - 0.358 = about 0.64 (64%)",
+        "explain": "Test enough things and something will look 'significant' by luck. That is why fishing through many outcomes and reporting only the winner is so misleading."
+      }
+    ],
+    "answer": "A positive screen means only about a 28% chance of depression in this population, because the low base rate produces many false positives. The therapy shows a medium effect (d = 0.5), so roughly 69% of untreated people score worse than the average treated person. The mean stress is plausibly between about 8 and 12. And 20 null tests give about a 64% chance of at least one false 'discovery'. Together: always ask for the base rate, the effect size, the interval and how many tests were run."
+  },
+  "tech": {
+    "title": "Skill drill: the five-question claim check",
+    "why": "Every week you will hear claims like \"studies show\" from managers, vendors, influencers and even clinicians. Being able to question a claim politely and precisely is a career skill in psychology, therapy, HR and security. It protects clients from ineffective treatments, companies from wasted budgets, and you from looking naive in interviews. This drill turns today's statistics into a conversation you can actually have.",
+    "lang": "drill",
+    "code": "When someone says \"Research proves X\", ask (politely, in order):\n\n1. WHAT EXACTLY?\n   \"What was measured, and how? Behaviour, or a questionnaire?\"\n2. WHO AND HOW MANY?\n   \"Who were the participants, how many, and how were they chosen?\"\n3. COMPARED WITH WHAT?\n   \"Was there a control group? Were people randomly assigned?\"\n4. HOW BIG, HOW SURE?\n   \"What was the effect size and the confidence interval?\"\n5. HAS IT REPLICATED?\n   \"Has an independent team found the same thing? Any meta-analysis?\"\n\nPRACTICE CLAIMS (answer the 5 questions for each):\n  a) \"Power posing for 2 minutes raises testosterone and confidence.\"\n  b) \"Visual learners learn best from pictures.\"\n  c) \"CBT is an effective treatment for depression.\"\n  d) \"Our training cut phishing clicks by 70%.\"\n\nMODEL LINE TO SAY ALOUD:\n  \"Interesting - do you know the effect size, and whether it's been\n   replicated? I'd like to know how confident we can be before we act.\"",
+    "explain": "Work through the four practice claims on paper, using what you know or a quick search for meta-analyses. Good looks like: (a) original 2010 study, failed hormonal replication (Ranehill et al., 2015), weak evidence; (b) learning-styles matching lacks support; (c) strong evidence from many trials and meta-analyses, with moderate effects; (d) uncontrolled vendor claim, unproven. Practise the model line until it sounds curious, not combative."
+  },
+  "terms": [
+    {
+      "term": "P-value",
+      "def": "The probability of getting results at least as extreme as those observed if there were truly no effect. It does not measure the size or importance of an effect.",
+      "use": "\"p = 0.03 tells me the result is unlikely under no effect, not that the effect is big or 97% certain.\""
+    },
+    {
+      "term": "Effect size",
+      "def": "A number describing how big a difference or relationship is, such as Cohen's d for group differences or r for correlations.",
+      "use": "\"It's significant, but the effect size is d = 0.1, too small to justify retraining everyone.\""
+    },
+    {
+      "term": "Confidence interval",
+      "def": "A range of values that is consistent with the data at a stated confidence level (often 95%), showing how precise an estimate is.",
+      "use": "\"The 95% confidence interval runs from almost zero to a large benefit, so this trial is too small to conclude much.\""
+    },
+    {
+      "term": "Statistical power",
+      "def": "The probability that a study will detect a real effect of a given size; it rises with larger samples and bigger effects.",
+      "use": "\"With 20 people per group, the study had low statistical power, so a null result tells us little.\""
+    },
+    {
+      "term": "P-hacking",
+      "def": "Trying many analyses or data choices and reporting only those that reach statistical significance, which inflates false positives.",
+      "use": "\"Eleven outcomes measured, one reported: that smells like p-hacking.\""
+    },
+    {
+      "term": "Preregistration",
+      "def": "Publicly recording a study's hypotheses, methods and analysis plan before collecting or examining the data.",
+      "use": "\"Because the trial was preregistered, we can check that the main outcome wasn't switched afterwards.\""
+    },
+    {
+      "term": "Internal validity",
+      "def": "How confidently a study can claim that the cause it tested really produced the effect, rather than some other factor.",
+      "use": "\"Without random assignment, the internal validity is weak; motivated volunteers may explain the gains.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A study reports p = 0.01 for a new mindfulness app. What can you correctly conclude from the p-value alone?",
+      "options": [
+        "There is a 99% chance the app works",
+        "The effect is large and practically important",
+        "Data this extreme would be unlikely if the app truly had no effect, but the size and importance of the effect are unknown",
+        "The result will definitely replicate"
+      ],
+      "answer": 2,
+      "why": "A p-value only describes how surprising the data are under the no-effect assumption. You need effect sizes, intervals and replication to judge importance and reliability."
+    },
+    {
+      "q": "A condition affects 2% of people. A test has 90% sensitivity and 90% specificity. Roughly what share of positive results are true cases?",
+      "options": [
+        "About 90%",
+        "About 50%",
+        "About 2%",
+        "About 16%"
+      ],
+      "answer": 3,
+      "why": "Per 1,000 people: 20 have it, 18 test positive; 980 do not, 98 test falsely positive. 18 / (18 + 98) = about 16%. Low base rates produce many false positives."
+    },
+    {
+      "q": "Researchers find that employees who use the company gym report less stress. What is the best interpretation?",
+      "options": [
+        "The gym causes lower stress, so make gym use compulsory",
+        "There is a correlation; less-stressed people may have more time for the gym, or a third factor may drive both, so an experiment is needed to show cause",
+        "The finding is useless because it is correlational",
+        "Stress causes people to avoid exercise, proven"
+      ],
+      "answer": 1,
+      "why": "Correlation does not establish direction or rule out third variables. Correlational findings are still informative, but causal claims need randomised or carefully designed studies."
+    },
+    {
+      "q": "What did the Open Science Collaboration (2015) find?",
+      "options": [
+        "About 36% of 100 replicated psychology studies produced significant results, and effect sizes were roughly halved",
+        "Nearly all psychology findings replicated perfectly",
+        "Psychology studies are fraudulent",
+        "Only cognitive psychology studies failed to replicate"
+      ],
+      "answer": 0,
+      "why": "About 36% of replications were significant versus about 97% of originals, with smaller effects; social psychology fared worse than cognitive. The lesson is caution and better methods, not that all psychology is fake."
+    },
+    {
+      "q": "Which practice most directly protects against p-hacking and switching outcomes after seeing the data?",
+      "options": [
+        "Publishing in a high-impact journal",
+        "Using a larger font for tables",
+        "Preregistering hypotheses and the analysis plan before collecting data",
+        "Reporting only significant results"
+      ],
+      "answer": 2,
+      "why": "Preregistration fixes the plan in advance, so readers can check whether the analysis and main outcome matched it."
+    }
+  ],
+  "talk": {
+    "scenario": "A clinical supervisor asks you: \"A client read online that a new 'brain-retraining' programme cures anxiety in two weeks. How would you evaluate that claim with them?\"",
+    "model": "I'd take the client's hope seriously and then look at the evidence together. First, is there a randomised trial with a control group, or just testimonials? Then I'd check who was studied, the effect size and confidence interval, whether the trial was preregistered with enough statistical power, and whether independent teams have replicated it. I'd compare that with treatments that have strong evidence for anxiety, such as CBT with exposure, while being honest that no treatment works for everyone. The aim is an informed choice, not dismissing the client."
+  },
+  "reflect": "Think of a psychology 'fact' you believed before this course (for example about learning styles, personality types, body language or willpower). Run it through the five-question claim check. What did you find, and how does it feel to update a belief? Which claim in your current job or field deserves the same scrutiny?"
+}

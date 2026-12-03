@@ -1,0 +1,739 @@
+{
+  "category": "work-negotiation",
+  "title": "Work psychology & negotiation",
+  "group": "Skills",
+  "about": "Organisational psychology in action: motivation, leadership, teams and psychological safety, feedback, conflict, selection testing, and negotiation (BATNA, anchoring, interests vs positions, principled negotiation, tactical empathy). Tested in I-O psychology courses, HR/people roles, management interviews and assessment centres.",
+  "tips": [
+    "Name the model first (SDT, Herzberg, Vroom, Adams, Karasek, Thomas-Kilmann), then apply it to the vignette.",
+    "Negotiation: separate positions from interests, and know your BATNA before you talk.",
+    "Anchors are powerful: prepare an evidence-based number and do not bargain from an extreme one.",
+    "Prefer answers that use objective criteria, specific behavioural feedback and structured methods.",
+    "Psychological safety and just culture increase reporting; punishment of honest errors drives concealment.",
+    "Be wary of options that rely on lying, threats or debunked methods such as eye-movement lie cues."
+  ],
+  "seconds": 75,
+  "questions": [
+    {
+      "id": "wrk-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "In negotiation, what is a BATNA?",
+      "options": [
+        "The written agreement both parties sign once the deal is settled",
+        "A tactic for making the first offer so the other side anchors on it",
+        "Your best alternative if this deal fails: your walk-away option",
+        "The lowest price you announce publicly at the start of the talks"
+      ],
+      "answer": 2,
+      "why": "Coined by Fisher and Ury in *Getting to Yes* (1981). Your BATNA is your walk-away option, like having another job offer in your pocket. The stronger it is, the less you need this deal and the more leverage you have."
+    },
+    {
+      "id": "wrk-002",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Chidi has a job offer from Lumen Tech at 6.0 million naira a year. He is now negotiating with Harbour Analytics, who offer 5.4 million.",
+      "q": "What is Chidi's BATNA in the Harbour negotiation?",
+      "options": [
+        "Accepting Harbour's current offer of 5.4 million",
+        "Accepting the Lumen Tech offer at 6.0 million",
+        "Staying silent until Harbour raises its offer",
+        "Asking Harbour Analytics to match 7 million"
+      ],
+      "answer": 1,
+      "why": "The BATNA is the best thing he can do *without* Harbour: take Lumen's offer. It tells him not to accept less than roughly its value (adjusting for non-salary factors) from Harbour."
+    },
+    {
+      "id": "wrk-003",
+      "type": "mcq",
+      "level": 2,
+      "q": "A seller opens at a very high price, and the buyer's counteroffers stay close to that number. Which effect is at work?",
+      "options": [
+        "The endowment effect: the buyer starts to value the item as if already owned",
+        "Reciprocity: the buyer feels obliged to return the seller's opening move",
+        "Regression to the mean: offers drift back toward the item's average price",
+        "Anchoring: the first number pulls later estimates toward it"
+      ],
+      "answer": 3,
+      "why": "Tversky and Kahneman (1974) showed even random numbers anchor estimates. Galinsky and Mussweiler (2001) found first offers often predict final outcomes. Defence: know your own research-based number and, if an anchor is extreme, name it and re-anchor rather than bargaining from it."
+    },
+    {
+      "id": "wrk-004",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Two departments fight over one meeting room on Friday afternoons. Sales says 'We need the room.' Engineering says 'We need the room.' On asking why, Sales wants a quiet space for client calls; Engineering wants the big screen for a demo.",
+      "q": "What principled-negotiation move has just happened?",
+      "options": [
+        "Anchoring with an extreme demand so the eventual compromise favours one side",
+        "Moving from positions (demands) to interests (reasons), opening up options",
+        "Splitting the difference so each department gets the room on alternate weeks",
+        "Using a strong BATNA as a threat to make the other department back down"
+      ],
+      "answer": 1,
+      "why": "Fisher and Ury's core advice: **focus on interests, not positions**. Like the two sisters who both want an orange, one for juice and one for peel. Here, Sales could use a quiet small room and Engineering the big screen."
+    },
+    {
+      "id": "wrk-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which of these is one of Fisher and Ury's four principles of principled negotiation?",
+      "options": [
+        "Open with an extreme first offer to set the anchor",
+        "Separate the people from the problem",
+        "Concede early to build goodwill with the other side",
+        "Reveal as little information as you possibly can"
+      ],
+      "answer": 1,
+      "why": "The four: separate the people from the problem; focus on interests, not positions; invent options for mutual gain; insist on objective criteria. The aim is a wise agreement reached efficiently without damaging the relationship."
+    },
+    {
+      "id": "wrk-006",
+      "type": "mcq",
+      "level": 2,
+      "passage": "In a pay talk, the manager says 'We can't pay more than 400,000 a month.' Amaka replies: 'Help me understand how that figure was set. What do market surveys show for this role?'",
+      "q": "Which principle is Amaka using?",
+      "options": [
+        "Proposing to split the difference",
+        "Insisting on objective criteria",
+        "Bluffing about a competing job offer",
+        "Revealing her BATNA to gain leverage"
+      ],
+      "answer": 1,
+      "why": "Shifting to independent standards (market data, published pay bands) moves the debate from a battle of wills to what is fair. It is harder to dismiss than 'I want more'."
+    },
+    {
+      "id": "wrk-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Chris Voss's 'tactical empathy' approach (Never Split the Difference, 2016), what is 'labelling'?",
+      "options": [
+        "Giving each person on the other side a nickname to make the talks feel friendlier",
+        "Telling the other side calmly how they ought to feel about the current offer",
+        "Writing down every concession made so the other side cannot later deny it",
+        "Naming the other person's emotion aloud, e.g., 'It sounds like you're worried'"
+      ],
+      "answer": 3,
+      "why": "Labels start with 'It seems/sounds/looks like...'. Naming an emotion tends to calm it (related research on 'affect labelling', Lieberman et al. 2007) and shows you understand without agreeing. It is empathy as a skill, not sympathy or surrender."
+    },
+    {
+      "id": "wrk-008",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is 'mirroring' in tactical empathy?",
+      "options": [
+        "Agreeing with everything they say until they feel obliged to agree back",
+        "Copying the other person's posture exactly so they subconsciously trust you",
+        "Repeating their last few key words as a question to invite them to say more",
+        "Matching every offer the other side makes with an identical counteroffer"
+      ],
+      "answer": 2,
+      "why": "If someone says 'The budget is really tight this quarter', you say 'Tight this quarter?' They tend to explain more, revealing interests. Used to understand, not to trick."
+    },
+    {
+      "id": "wrk-009",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Your BATNA is weak (no other buyers) but the other side does not know it. They ask: 'Do you have other offers?'",
+      "q": "What is the most ethical and effective response?",
+      "options": [
+        "Threaten to walk away to signal strength, even though you have nowhere else to go",
+        "Invent a competing offer, since bluffing is expected and strengthens your position",
+        "Admit your weak position at once and accept their terms to keep the relationship",
+        "Don't lie; redirect to interests, e.g., 'Let's look at what makes this work for both of us'"
+      ],
+      "answer": 3,
+      "why": "Lying about facts can be unethical, may be fraud, and destroys trust if discovered. You are not obliged to reveal everything. Redirecting to interests keeps integrity and keeps the negotiation moving. Meanwhile, work to improve your BATNA."
+    },
+    {
+      "id": "wrk-010",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is the ZOPA in a negotiation?",
+      "options": [
+        "A legal clause that stops either party reopening the negotiation for a set period",
+        "The overlap between the most the buyer will pay and the least the seller will accept",
+        "The first offer made by either side, which sets the range for all later counteroffers",
+        "The time limit agreed at the start, after which both sides must accept or walk away"
+      ],
+      "answer": 1,
+      "why": "If a seller's walk-away is 80 and a buyer's is 100, the ZOPA is 80-100. Where in that range the deal lands depends on information, anchors and skill. If the ranges do not overlap, there is no deal to be had."
+    },
+    {
+      "id": "wrk-011",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Team leader Bisi asks her team: 'What went wrong on the last project, and what could I have done differently?' A junior admits a mistake without fear.",
+      "q": "Which concept does this team show?",
+      "options": [
+        "Psychological safety",
+        "Groupthink",
+        "Scientific management",
+        "Social loafing"
+      ],
+      "answer": 0,
+      "why": "Amy Edmondson (1999) defined **psychological safety** as a shared belief that the team is safe for interpersonal risk-taking (admitting errors, asking questions). Google's Project Aristotle (2015) found it was the top factor in effective teams. It is not about being 'nice'; standards can stay high."
+    },
+    {
+      "id": "wrk-012",
+      "type": "mcq",
+      "level": 2,
+      "q": "Edmondson's early hospital research found that better-led nursing teams reported MORE medication errors. What was the explanation?",
+      "options": [
+        "Better leaders tended to hire less experienced, more error-prone nurses",
+        "They felt safe to report errors, while other teams hid theirs",
+        "Better-led teams worked longer shifts, so fatigue caused more mistakes",
+        "Error reporting was compulsory only on the wards with the better leaders"
+      ],
+      "answer": 1,
+      "why": "Her surprising finding (published 1996/1999) was a reporting effect: higher numbers reflected openness, not worse care. Lesson for security teams too: more incident reports can mean a healthier culture, not more incidents."
+    },
+    {
+      "id": "wrk-013",
+      "type": "mcq",
+      "level": 1,
+      "q": "According to Self-Determination Theory (Deci & Ryan), which three needs support intrinsic motivation at work?",
+      "options": [
+        "Pay, status and job security",
+        "Achievement, power and affiliation",
+        "Autonomy, competence and relatedness",
+        "Fear, reward and punishment"
+      ],
+      "answer": 2,
+      "why": "SDT says people thrive when they have some choice (**autonomy**), feel effective (**competence**) and feel connected (**relatedness**). Pay matters, but controlling rewards can crowd out interest in tasks people already enjoy. (Achievement-power-affiliation is McClelland's needs theory.)"
+    },
+    {
+      "id": "wrk-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "Herzberg's two-factor theory says that pay, working conditions and company policy are mainly:",
+      "options": [
+        "Irrelevant: Herzberg found pay and conditions had no effect on how employees feel",
+        "The only factors that matter: Herzberg found they fully predict job performance",
+        "Motivators: improving them is the main route to deep and lasting job satisfaction",
+        "Hygiene factors: lacking them causes dissatisfaction, improving them doesn't strongly motivate"
+      ],
+      "answer": 3,
+      "why": "Herzberg (1959): **hygiene factors** prevent dissatisfaction; **motivators** (achievement, recognition, responsibility, the work itself) drive satisfaction. Evidence for a strict two-factor split is mixed, but the distinction is a useful lens."
+    },
+    {
+      "id": "wrk-015",
+      "type": "mcq",
+      "level": 2,
+      "q": "Goal-setting theory (Locke & Latham) predicts the highest performance from which kind of goal?",
+      "options": [
+        "'Do your best' goals, which leave people free to stretch themselves",
+        "Easy goals that guarantee success and so build motivation over time",
+        "Specific, challenging goals with feedback and commitment",
+        "Vague, open goals that leave plenty of room for creative approaches"
+      ],
+      "answer": 2,
+      "why": "Decades of studies show specific, hard goals beat 'do your best'. Caveats: for complex, novel tasks, learning goals can work better, and over-narrow targets can encourage cutting corners (Ordóñez et al. 2009)."
+    },
+    {
+      "id": "wrk-016",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A call centre rewards staff purely on calls handled per hour. Average call length drops, but complaints and repeat calls rise sharply.",
+      "q": "Which concept best explains this?",
+      "options": [
+        "Regression to the mean: unusually long calls naturally return to average length",
+        "The Hawthorne effect: staff speed up because they know they are being watched",
+        "Goodhart's law: when a measure becomes the target, people game it",
+        "Low psychological safety: staff are too afraid to admit customers' problems"
+      ],
+      "answer": 2,
+      "why": "Staff are rushing calls to hit the metric. Use balanced measures (resolution rate, satisfaction, quality checks) and explain the purpose behind targets. Same risk in security: rewarding 'low click rate' can discourage reporting."
+    },
+    {
+      "id": "wrk-017",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A manager tells an employee: 'You're unprofessional.' The employee is confused and defensive.",
+      "q": "Which feedback improvement would help most?",
+      "options": [
+        "Save it for the annual review, where it can be weighed against the whole year",
+        "Describe the behaviour and its impact, e.g., 'You interrupted twice; the client went quiet'",
+        "Put the same comment in an anonymous note so the employee does not feel targeted",
+        "Repeat the word 'unprofessional' more firmly until the employee accepts the label"
+      ],
+      "answer": 1,
+      "why": "Models like SBI (Situation-Behaviour-Impact, Center for Creative Leadership) keep feedback specific and observable. Labels attack identity and trigger defence; behaviour can be changed. Timely beats annual."
+    },
+    {
+      "id": "wrk-018",
+      "type": "mcq",
+      "level": 3,
+      "q": "Kluger and DeNisi's (1996) meta-analysis of feedback interventions found:",
+      "options": [
+        "It helped on average, but in about a third of cases made performance worse",
+        "Feedback had no measurable effect on performance once pay was controlled for",
+        "Negative feedback was consistently more effective than positive feedback overall",
+        "Feedback improved performance in every study, regardless of how it was given"
+      ],
+      "answer": 0,
+      "why": "This is a classic finding: feedback is powerful but risky. Feedback about the task and how to improve helps; feedback that threatens self-image can backfire."
+    },
+    {
+      "id": "wrk-019",
+      "type": "mcq",
+      "level": 2,
+      "passage": "In a team conflict, Ngozi says: 'Let's each list what we need from the project schedule, then design something that covers both lists.'",
+      "q": "Which conflict-handling style (Thomas-Kilmann) is this?",
+      "options": [
+        "Avoiding",
+        "Accommodating",
+        "Compromising",
+        "Collaborating"
+      ],
+      "answer": 3,
+      "why": "The Thomas-Kilmann model has five styles: competing, collaborating, compromising, avoiding, accommodating. Collaborating is high on both assertiveness and cooperation: seek a solution that fully meets both sides' concerns. It takes time, so it suits important issues."
+    },
+    {
+      "id": "wrk-020",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which conflict style is high in cooperativeness but low in assertiveness (giving the other side what they want)?",
+      "options": [
+        "Accommodating",
+        "Competing",
+        "Collaborating",
+        "Avoiding"
+      ],
+      "answer": 0,
+      "why": "Accommodating is useful when the issue matters more to the other person or to build goodwill, but overused it builds resentment. Avoiding is low on both."
+    },
+    {
+      "id": "wrk-021",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which selection method generally has among the highest validity for predicting job performance?",
+      "options": [
+        "Years of formal education, used on its own as the main criterion",
+        "Structured interviews and mental ability tests",
+        "Handwriting analysis (graphology) of a candidate's cover letter",
+        "Unstructured, informal conversations about the candidate's interests"
+      ],
+      "answer": 1,
+      "why": "Schmidt and Hunter's (1998) meta-analysis ranked GMA tests and structured interviews high; graphology near zero. Sackett et al. (2022) re-analysed and placed **structured interviews** at the top, with GMA somewhat lower than previously thought. Unstructured interviews are prone to bias."
+    },
+    {
+      "id": "wrk-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "What makes an interview 'structured'?",
+      "options": [
+        "The interviewer improvises follow-ups based on rapport with each candidate",
+        "Everyone gets the same job-relevant questions, scored against a set guide",
+        "It is held in a formal room with a panel of at least three senior interviewers",
+        "It lasts exactly one hour, so every candidate has the same amount of time"
+      ],
+      "answer": 1,
+      "why": "Standardised questions and anchored rating scales reduce bias and let you compare candidates fairly. Behavioural ('Tell me about a time...') and situational ('What would you do if...') questions are common types."
+    },
+    {
+      "id": "wrk-023",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A hiring manager rates a candidate highly on everything after noticing they went to the same university.",
+      "q": "Which bias is this?",
+      "options": [
+        "Recency effect from the last answer",
+        "Central tendency bias in the ratings",
+        "Halo effect (plus similarity bias)",
+        "Contrast effect with the prior candidate"
+      ],
+      "answer": 2,
+      "why": "The **halo effect** (Thorndike 1920) is when one positive trait colours judgements of unrelated traits. Similarity ('like me') bias adds to it. Structured scoring with separate criteria helps."
+    },
+    {
+      "id": "wrk-024",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A company uses a personality test in hiring. Applicants who score high on 'conscientiousness' are rated slightly better performers a year later (r = 0.2).",
+      "q": "Which statement is most accurate?",
+      "options": [
+        "r = 0.2 is too weak to be of any use, so the test should be dropped from hiring",
+        "r = 0.2 means 20% of high scorers will turn out to be good performers",
+        "It proves conscientiousness causes high performance in every kind of job",
+        "Modest predictive validity: useful as one part of selection, not the sole tool"
+      ],
+      "answer": 3,
+      "why": "Conscientiousness is the most consistent Big Five predictor of job performance, with modest correlations (around 0.2 in meta-analyses such as Barrick & Mount 1991). Modest validities add up when combined with other methods. Faking and adverse impact must also be checked."
+    },
+    {
+      "id": "wrk-025",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is transformational leadership?",
+      "options": [
+        "Stepping back and leaving the team to make all decisions with little or no guidance",
+        "Leading mainly through clear rewards for good performance and penalties for poor work",
+        "Inspiring a shared vision, stimulating people's thinking and showing individual care",
+        "Transforming the organisation's structure and brand regardless of how staff respond"
+      ],
+      "answer": 2,
+      "why": "Bass (1985) described four 'I's: idealised influence, inspirational motivation, intellectual stimulation, individualised consideration. Contrast with **transactional** leadership (exchange of rewards for performance). Most good leaders use both."
+    },
+    {
+      "id": "wrk-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about leadership research is best supported?",
+      "options": [
+        "Height is the single most reliable predictor of a leader's long-term success",
+        "Effectiveness depends partly on the situation, and leader behaviours can be learned",
+        "Great leaders are born with a fixed set of traits that training cannot change",
+        "Leadership style has no measurable effect on team performance or wellbeing"
+      ],
+      "answer": 1,
+      "why": "Early 'great man' trait theories gave way to behavioural and contingency models (Fiedler; situational leadership). Some traits (e.g., extraversion) correlate modestly with leader emergence, but skills and context matter a lot."
+    },
+    {
+      "id": "wrk-027",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A new manager wants staff to report security incidents quickly. Last year, two employees who reported clicking a phishing link were named in a company-wide email and lost bonuses.",
+      "q": "What is the most likely effect of last year's response, and the best fix?",
+      "options": [
+        "Staff will hide incidents; adopt a just culture that thanks reporters",
+        "Staff will report more quickly, because they now fear punishment for hiding",
+        "No lasting effect, because staff soon forget how earlier incidents were handled",
+        "Staff will click fewer links, so slow reporting will no longer be a real problem"
+      ],
+      "answer": 0,
+      "why": "Punishing honest mistakes destroys psychological safety, so people conceal errors and attackers get more time. A **just culture** separates honest mistakes from reckless or malicious behaviour. Fast reporting is a key security control."
+    },
+    {
+      "id": "wrk-028",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is social loafing?",
+      "options": [
+        "People putting in less effort in a group than when working alone",
+        "A group making a riskier decision than its members would alone",
+        "Managers delegating so much that they stop contributing themselves",
+        "Employees spending work time chatting socially with colleagues"
+      ],
+      "answer": 0,
+      "why": "Ringelmann's rope-pulling observations and Latané et al. (1979) clapping studies show effort drops in groups when individual contributions are invisible. Fixes: make contributions identifiable, keep teams small, give meaningful tasks."
+    },
+    {
+      "id": "wrk-029",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A board unanimously approves a risky acquisition. Members later admit they had doubts but stayed quiet because the chair seemed certain and everyone else agreed.",
+      "q": "Which phenomenon is this, and one remedy?",
+      "options": [
+        "Psychological safety; shorten discussion so members cannot dwell on doubts",
+        "Halo effect; replace the chair's allies with newly recruited board members",
+        "Groupthink; the leader speaks last and someone plays devil's advocate",
+        "Social loafing; give each board member an individual performance bonus"
+      ],
+      "answer": 2,
+      "why": "Janis (1972) described **groupthink**: pressure for consensus suppresses dissent. Remedies: leaders withhold their view initially, invite critics, use anonymous input, run a pre-mortem."
+    },
+    {
+      "id": "wrk-030",
+      "type": "mcq",
+      "level": 1,
+      "q": "In negotiation, what is the difference between a position and an interest?",
+      "options": [
+        "A position is the stated demand; an interest is the need behind it",
+        "There is no difference; the two terms are used interchangeably",
+        "A position is emotional, while an interest is always purely financial",
+        "A position is legally binding, while an interest is only a preference"
+      ],
+      "answer": 0,
+      "why": "'I want a 20% raise' is a position. 'I need to cover rising rent and feel valued' is an interest. Interests can often be met in several ways (pay, title, remote days, training)."
+    },
+    {
+      "id": "wrk-031",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Seller: 'The price is 1,000.' Buyer: 'I'll pay 600.' Seller: 'Let's just meet in the middle at 800.'",
+      "q": "What is the main weakness of automatically splitting the difference?",
+      "options": [
+        "It rewards whoever anchored more extremely and ignores real value",
+        "It is illegal in most commercial contracts under competition law",
+        "It always produces the fairest outcome, so it has no real weakness",
+        "It can only work when a neutral mediator proposes the midpoint"
+      ],
+      "answer": 0,
+      "why": "Splitting the middle feels fair but a wild opening anchor drags the midpoint. Better: check objective criteria (market value) and explore trades on other terms (delivery, warranty)."
+    },
+    {
+      "id": "wrk-032",
+      "type": "mcq",
+      "level": 3,
+      "passage": "In a salary negotiation, the recruiter asks: 'What's your current salary?' The candidate is underpaid now.",
+      "q": "What is the strongest response?",
+      "options": [
+        "Refuse to discuss pay at any stage until a written offer has been made",
+        "Inflate the current figure slightly, since recruiters rarely check payslips",
+        "Redirect to market value: 'For this role and level, I'm looking at X to Y'",
+        "Give the low current salary exactly and ask for a 5% increase on top of it"
+      ],
+      "answer": 2,
+      "why": "Anchoring on a low current salary carries underpayment forward. Some jurisdictions (several US states and cities) ban salary-history questions. Lying risks the offer. Using market data is honest and stronger."
+    },
+    {
+      "id": "wrk-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "In the Behavioral Change Stairway Model used in crisis negotiation (FBI), what comes first?",
+      "options": [
+        "Rapport",
+        "Influence",
+        "Behavioural change",
+        "Active listening"
+      ],
+      "answer": 3,
+      "why": "The stairway: active listening, empathy, rapport, influence, behavioural change (Vecchi, Van Hasselt & Romano 2005). You cannot jump to influence without first listening and showing understanding."
+    },
+    {
+      "id": "wrk-034",
+      "type": "mcq",
+      "level": 3,
+      "passage": "In a tense supplier negotiation, the other side says: 'This is our final offer. Take it or leave it.' You suspect it isn't final.",
+      "q": "Which response is most consistent with principled negotiation?",
+      "options": [
+        "Tell them firmly that you know they are lying and that the offer is not final",
+        "Make an equally extreme counter-threat to show you cannot be pressured either",
+        "Accept immediately, because pushing back on a final offer risks losing the deal",
+        "Calmly test it: 'How did you arrive at this? What would let us look at other terms?'"
+      ],
+      "answer": 3,
+      "why": "Fisher and Ury suggest not reacting to tactics but recognising them and steering back to interests and criteria. Calibrated 'how/what' questions (Voss) invite the other side to solve the problem with you."
+    },
+    {
+      "id": "wrk-035",
+      "type": "mcq",
+      "level": 1,
+      "q": "What does organisational (industrial-organisational) psychology study?",
+      "options": [
+        "The physical design of office furniture, lighting and equipment alone",
+        "Clinical disorders in employees, diagnosed and treated at the workplace",
+        "Accounting, financial strategy and the economics of company growth",
+        "Behaviour at work: selection, motivation, leadership, teams and change"
+      ],
+      "answer": 3,
+      "why": "I-O or occupational psychology applies psychology to workplaces. In the UK the protected title is 'occupational psychologist' (HCPC registered). Ergonomics overlaps but is a separate field."
+    },
+    {
+      "id": "wrk-036",
+      "type": "mcq",
+      "level": 3,
+      "q": "What is the 'Hawthorne effect', and what is the caveat about its original studies?",
+      "options": [
+        "Observed people change behaviour; re-analyses found the original data weak",
+        "Pay rises have no effect on output, as the 1920s factory studies showed",
+        "Better lighting always improves productivity, as the factory studies proved",
+        "Managers perform worse when watched, so supervision should be minimised"
+      ],
+      "answer": 0,
+      "why": "The Western Electric Hawthorne studies became a famous story of observation boosting output. Later re-analyses (e.g., Levitt & List 2011) found the original evidence weak. The concept of reactivity to observation is still worth guarding against."
+    },
+    {
+      "id": "wrk-037",
+      "type": "mcq",
+      "level": 2,
+      "passage": "An employee is told to fix a problem but has no authority to change the process causing it, and keeps being blamed for repeat failures.",
+      "q": "Which work-stress model best describes this situation?",
+      "options": [
+        "Expectancy theory: he no longer believes effort leads to valued rewards",
+        "Job demands-control (Karasek): high demands with low control cause strain",
+        "Equity theory: he compares his pay with colleagues and feels underpaid",
+        "Maslow's hierarchy: unmet safety needs block higher-level motivation at work"
+      ],
+      "answer": 1,
+      "why": "Karasek (1979): high demands plus low decision latitude predict strain and health problems. Giving people control over how they meet demands is a key protective factor."
+    },
+    {
+      "id": "wrk-038",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Tunde discovers a colleague doing the same job earns noticeably more. His effort drops, though his own pay hasn't changed.",
+      "q": "Which theory best explains this?",
+      "options": [
+        "Herzberg's motivators: his work no longer gives him achievement or growth",
+        "Theory Y: he naturally seeks responsibility, so pay should not matter",
+        "Equity theory (Adams): perceived unfairness in comparison lowers effort",
+        "Goal-setting theory: his targets have become too easy to stretch him"
+      ],
+      "answer": 2,
+      "why": "Adams (1963) argued fairness is relative. Perceived inequity leads people to reduce effort, ask for more, or leave. Transparent pay criteria reduce this."
+    },
+    {
+      "id": "wrk-039",
+      "type": "mcq",
+      "level": 1,
+      "q": "In expectancy theory (Vroom), motivation is high when people believe:",
+      "options": [
+        "Failing to perform will be followed quickly by a clear and certain punishment",
+        "The task is easy enough that success is guaranteed with very little effort",
+        "Their manager is watching closely and will notice any drop in their effort",
+        "Effort leads to performance, performance is rewarded, and they value the reward"
+      ],
+      "answer": 3,
+      "why": "Expectancy x instrumentality x valence. If any link breaks (e.g., 'promotions are political anyway'), motivation drops."
+    },
+    {
+      "id": "wrk-040",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A tech firm introduces 'unlimited holiday'. Average days taken falls. Staff say they are unsure what is 'acceptable' and don't want to look less committed than colleagues.",
+      "q": "Which explanation fits best?",
+      "options": [
+        "Unclear norms: people copy cautious colleagues to avoid seeming uncommitted",
+        "Unlimited holiday always speeds burnout recovery, so fewer days are needed",
+        "Regression to the mean: holiday-taking was unusually high the year before",
+        "Staff are so intrinsically motivated by their work that they dislike holidays"
+      ],
+      "answer": 0,
+      "why": "When rules are vague, people look to others (social proof) and fear signalling low commitment. Some firms add a minimum holiday or leaders model taking time off. Default and norm design matter."
+    },
+    {
+      "id": "wrk-041",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which approach to giving negative feedback is best supported?",
+      "options": [
+        "Saved up for the annual review so it can be weighed fairly",
+        "Wrapped in lots of praise so the person barely notices it",
+        "Public, so the whole team learns from one person's mistake",
+        "Timely, private, specific, future-focused and two-way"
+      ],
+      "answer": 3,
+      "why": "The 'feedback sandwich' can blur the message. Clear, respectful, specific feedback with a plan works better. Asking 'How do you see it?' builds ownership."
+    },
+    {
+      "id": "wrk-042",
+      "type": "mcq",
+      "level": 3,
+      "passage": "You are negotiating a contract renewal with a long-term partner. You could squeeze a 10% better price by exploiting their urgent deadline, but it would leave them feeling cheated.",
+      "q": "What does negotiation research suggest weighing?",
+      "options": [
+        "You should always concede on price to keep long-term partners satisfied",
+        "Only the immediate price matters, since contracts enforce whatever is agreed",
+        "Relationships never affect business outcomes once a contract has been signed",
+        "Subjective value: felt fairness predicts future cooperation and follow-through"
+      ],
+      "answer": 3,
+      "why": "Curhan, Elfenbein and Xu (2006) showed 'subjective value' (feelings about outcome, process, self and relationship) predicts later willingness to work together. In repeated games, a reputation for fairness pays."
+    },
+    {
+      "id": "wrk-043",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which question best reflects 'tactical empathy' when a client is angry?",
+      "options": [
+        "'Please calm down, honestly this delay isn't really that big a deal for you.'",
+        "'Sounds like this delay put you in a tough spot. What's the biggest impact?'",
+        "'I'm sorry, but that is company policy and there is nothing I can do about it.'",
+        "'If you had read the terms carefully, you would have expected this delay.'"
+      ],
+      "answer": 1,
+      "why": "Label the emotion, then ask an open 'what' question. Dismissing or quoting policy escalates conflict. Empathy here means understanding, not necessarily agreeing."
+    },
+    {
+      "id": "wrk-044",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why do skilled negotiators often prepare several 'packages' of offers at once (multiple equivalent simultaneous offers)?",
+      "options": [
+        "Their choice reveals their priorities and gives them a sense of control",
+        "It confuses the other side so that they accept a worse deal without noticing",
+        "It lets you avoid discussing interests, since the packages speak for themselves",
+        "Contract law requires at least two alternative offers in formal negotiations"
+      ],
+      "answer": 0,
+      "why": "Offering two or three packages of equal value to you lets you learn what the other side values most, and supports integrative trades. Research by Medvec and colleagues supports this approach."
+    },
+    {
+      "id": "wrk-045",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A recruiter for a security role says: 'We use a lie-detection interview where we watch eye movements; candidates who look up-right are lying.'",
+      "q": "What is the best evidence-based critique?",
+      "options": [
+        "Eye-movement lie cues failed when tested, and lie detection is near chance",
+        "Eye movements reveal lies reliably, but only when candidates are under stress",
+        "Because every candidate gets the same questions, the method counts as valid",
+        "The method is valid, but only for right-handed candidates who look up-right"
+      ],
+      "answer": 0,
+      "why": "The NLP 'eye-accessing cue' claim failed when tested. Bond and DePaulo (2006) found average lie-detection accuracy of about 54%. Using such methods in hiring is unfair and legally risky."
+    },
+    {
+      "id": "wrk-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is a 'pre-mortem' in team decision-making?",
+      "options": [
+        "A review meeting held after a project has actually failed",
+        "A medical check carried out before a new employee starts",
+        "Imagining the project has already failed and asking why",
+        "Removing weak team members before a project gets going"
+      ],
+      "answer": 2,
+      "why": "Gary Klein's technique gives permission to voice doubts, counteracting groupthink and overconfidence."
+    },
+    {
+      "id": "wrk-047",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is a sign of low psychological safety in a team?",
+      "options": [
+        "Disagreements are raised and discussed openly in the team",
+        "People ask questions freely, even in large meetings",
+        "People stay silent and admit mistakes only when caught",
+        "New ideas are tested, and failures are discussed for learning"
+      ],
+      "answer": 2,
+      "why": "Silence and hidden errors are classic signs. Leaders build safety by framing work as learning, admitting their own fallibility, and responding productively to bad news (Edmondson)."
+    },
+    {
+      "id": "wrk-048",
+      "type": "mcq",
+      "level": 2,
+      "passage": "During a negotiation, the other side's lead suddenly becomes very friendly, offers small favours and then asks for a large concession 'as a friend'.",
+      "q": "What should you recognise?",
+      "options": [
+        "Proof that they will honour the deal, because friends keep their word",
+        "Possible use of reciprocity and liking; judge the request on its merits",
+        "A sign that your BATNA is strong and they are afraid you will walk away",
+        "A legally binding offer, since favours were accepted before the request"
+      ],
+      "answer": 1,
+      "why": "Cialdini's principles of **reciprocity** and **liking** can be used ethically or as tactics. Stay warm but separate the relationship from the substance: 'I appreciate that. Let's look at how this term fits our criteria.'"
+    },
+    {
+      "id": "wrk-049",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A director wants to reduce staff turnover and proposes a large one-off retention bonus. Exit interviews show leavers cite poor manager relationships and lack of growth.",
+      "q": "What is the most evidence-informed recommendation?",
+      "options": [
+        "Target the causes: manager training, career paths and stay interviews",
+        "Pay the bonus only, since money is the main driver of turnover for everyone",
+        "Hire more staff so that leavers can be replaced faster when they resign",
+        "Stop doing exit interviews, since they only collect complaints from leavers"
+      ],
+      "answer": 0,
+      "why": "Match the intervention to the diagnosis. Money can help with hygiene-type issues, but if the drivers are managers and growth, a bonus delays rather than solves turnover."
+    },
+    {
+      "id": "wrk-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "In negotiation, what is 'logrolling'?",
+      "options": [
+        "Trading concessions on low-priority issues for gains on high-priority ones",
+        "Delaying the negotiation indefinitely until the other side loses patience",
+        "Rolling over and accepting the other side's first offer to avoid conflict",
+        "Splitting every issue down the middle so that both sides gain equally"
+      ],
+      "answer": 0,
+      "why": "Integrative negotiation creates value when parties rank issues differently. E.g., a supplier cares about payment timing, you care about delivery speed: trade them."
+    }
+  ]
+}

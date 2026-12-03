@@ -1,0 +1,227 @@
+{
+  "day": 20,
+  "week": 3,
+  "title": "Beyond CBT: the other therapies",
+  "theme": "Therapy skills",
+  "minutes": 50,
+  "mindset": "There is no single 'right' therapy - each school is a different lens on suffering, and the professional skill is matching the lens, the evidence and the person.",
+  "cards": [
+    {
+      "title": "Why so many therapies?",
+      "body": "Therapies grew from different answers to one question: *why do people suffer?* Psychodynamic says hidden conflicts from the past. Person-centred says a blocked drive to grow. CBT says unhelpful thinking and behaviour. Systemic says relationships. Newer 'third wave' therapies (DBT, ACT) say struggling against feelings makes them worse. Think of them as different maps of the same city: each highlights some roads and hides others. Most experienced therapists are **integrative**: they borrow tools from several maps while keeping one main theory for coherence."
+    },
+    {
+      "title": "Psychodynamic therapy",
+      "body": "Descended from Freud but much changed. The idea: patterns from early relationships repeat unconsciously, including with the therapist (**transference**). Sessions explore feelings, defences (like denial or intellectualising), recurring relationship themes and the past. Modern short-term forms run 16-30 sessions. Evidence: weaker in quantity than CBT, but meta-analyses (for example Shedler's 2010 review in *American Psychologist*) report meaningful effects, especially for depression and some personality problems. Critics note fewer large, high-quality trials. Myth to bust: today's psychodynamic therapy is rarely a couch five times a week."
+    },
+    {
+      "title": "Person-centred therapy",
+      "body": "**Carl Rogers** (1950s) argued people have an inner drive to grow, like a plant reaching for light, and therapy should provide the right conditions rather than expert advice. His 1957 paper named the core conditions: **empathy** (deeply understanding the client's world), **unconditional positive regard** (warm acceptance of the person, not necessarily every action) and **congruence** (being genuine, not hiding behind a professional mask). Evidence: the relationship qualities Rogers named predict outcomes across all therapies. As a stand-alone treatment, it is used for mild-to-moderate depression (for example 'counselling for depression' in the UK NHS)."
+    },
+    {
+      "title": "DBT and ACT: the third wave",
+      "body": "**Dialectical behaviour therapy (DBT)**, created by Marsha Linehan for chronically suicidal people with borderline personality disorder, balances acceptance and change. It teaches four skill sets: mindfulness, distress tolerance, emotion regulation and interpersonal effectiveness, through individual therapy, skills groups and phone coaching. Trials show reduced self-harm and hospital use. **Acceptance and commitment therapy (ACT)**, by Steven Hayes, teaches people to notice thoughts without obeying them (*defusion*), make room for feelings and act on values. Its evidence is growing and promising, though early trials were often small."
+    },
+    {
+      "title": "EMDR: works, but why?",
+      "body": "**EMDR** (eye movement desensitisation and reprocessing) was developed by Francine Shapiro in the late 1980s. The client recalls a traumatic memory while following the therapist's finger side to side (or taps, or tones). The WHO (2013) and NICE (2018) recommend it for PTSD, and trials support it. The controversy: dismantling studies (for example Davidson & Parker's 2001 meta-analysis) suggested the eye movements add little; the active ingredient may simply be structured **exposure** to the memory plus cognitive processing. A useful lesson: a therapy can work for reasons other than its founder's theory."
+    },
+    {
+      "title": "Schema, systemic, MI and groups",
+      "body": "**Schema therapy** (Jeffrey Young) targets lifelong patterns ('schemas' such as abandonment or defectiveness) and has trial support for borderline personality disorder. **Family and systemic therapy** treats the family as the unit; family-based treatment (the 'Maudsley approach') is a first-line option for adolescent anorexia. **Motivational interviewing** (Miller & Rollnick, 1991) helps people resolve ambivalence about change, with strong evidence for alcohol problems. **Group therapy** uses peers; Irvin Yalom listed healing factors like universality (\"I'm not the only one\") and hope."
+    },
+    {
+      "title": "Choosing: evidence, fit, culture",
+      "body": "Professionals match therapy to the problem using guidelines (NICE, APA): ERP for OCD, trauma-focused CBT or EMDR for PTSD, DBT for recurrent self-harm with BPD, family-based treatment for teen anorexia. Then they consider the person: preference, culture, readiness and access. In Nigeria and much of Africa, families are central and stigma is high, so family involvement, faith-sensitive framing and group or community formats can improve uptake. Zimbabwe's **Friendship Bench** (psychiatrist Dixon Chibanda) trained lay 'grandmothers' in problem-solving therapy and reduced depression symptoms in a 2016 trial in *JAMA*."
+    }
+  ],
+  "dives": [
+    {
+      "name": "DBT distress tolerance (TIPP and radical acceptance)",
+      "analogy": "When the house is on fire you do not redesign the kitchen; you get everyone out safely. Distress tolerance is the fire drill for emotional emergencies.",
+      "how": [
+        "Recognise the crisis: emotion is so intense (say 8/10 or more) that thinking is offline and an urge to act harmfully is rising.",
+        "TIPP to bring the body down fast: Temperature (cold water on the face triggers the dive reflex and slows heart rate), Intense exercise briefly, Paced breathing (exhale longer than inhale), Paired muscle relaxation.",
+        "Distract and self-soothe until the wave peaks and passes (emotions are time-limited).",
+        "Radical acceptance: fully acknowledge reality as it is ('this has happened') without approving it, which stops the extra suffering of fighting what cannot be changed right now.",
+        "Once calmer, use problem solving or emotion regulation skills, and contact the therapist or a crisis line if risk remains."
+      ],
+      "thinking": "DBT clinicians hold a dialectic: 'You are doing the best you can, AND you need to do better.' They validate first, then push for change. They also track target behaviours in a hierarchy: life-threatening behaviour first, then therapy-interfering behaviour, then quality-of-life issues.",
+      "risks": "Skills are not a full treatment for someone at high risk; standard DBT includes therapist support and a team. 'Radical acceptance' is misused when it means accepting abuse; it means acknowledging facts so you can act wisely, including leaving. Cold water techniques are not advised for people with some heart conditions or eating disorders without medical advice.",
+      "best": "Learn the skills for your own bad days and teach them as self-help, but never as a substitute for crisis or professional care for someone who is self-harming or suicidal."
+    },
+    {
+      "name": "ACT and psychological flexibility",
+      "analogy": "Thoughts are like passengers shouting on your bus. You do not have to throw them off or obey them; you can keep driving towards where you want to go while they shout.",
+      "how": [
+        "Acceptance: make room for uncomfortable feelings instead of fighting them.",
+        "Defusion: see thoughts as words ('I'm having the thought that I'm a failure') rather than facts.",
+        "Present moment: notice what is happening now, with mindfulness.",
+        "Self-as-context: you are the observer of thoughts, not the thoughts themselves.",
+        "Values: clarify what matters (being a caring parent, learning, honesty).",
+        "Committed action: take steps towards values even when uncomfortable. These six processes form the 'hexaflex'."
+      ],
+      "thinking": "An ACT therapist asks 'Is that working for you in the long run?' rather than 'Is that thought true?' The target is workability, not truth. Avoidance that brings short-term relief but shrinks life is the main enemy.",
+      "risks": "Can be misheard as 'just accept your bad situation'. Metaphors can feel gimmicky if over-used. Evidence quality has improved since 2010 but some reviews still flag small trials and allegiance effects (researchers who love the therapy studying it).",
+      "best": "Use it when people are stuck arguing with their thoughts, with chronic pain, or long-term conditions. Pair acceptance with concrete valued action so it never becomes resignation."
+    },
+    {
+      "name": "Motivational interviewing (MI)",
+      "analogy": "Instead of pushing a car uphill, you help the driver find their own reasons to turn the key.",
+      "how": [
+        "Engage: build a trusting, respectful relationship.",
+        "Focus: agree what change you will talk about (drinking, smoking, medication).",
+        "Evoke: draw out the person's own reasons, listening for 'change talk' (desire, ability, reasons, need) and reflecting it back.",
+        "Plan: when readiness rises, help them make their own plan.",
+        "Throughout, use OARS skills (open questions, affirmations, reflections, summaries) and roll with resistance rather than arguing."
+      ],
+      "thinking": "MI practitioners treat ambivalence as normal: people both want and do not want change. Arguing for change makes the person defend the other side (the 'righting reflex' backfires). So they ask: 'What would make this worth it to you?'",
+      "risks": "Using MI skills to steer someone towards the practitioner's goal (a sale, a confession) is manipulation, not MI; Miller and Rollnick stress it must serve the person's interests. It is less useful when the person is already ready to act.",
+      "best": "Respect autonomy, evoke rather than install motivation, and be transparent about your own role. Strong evidence for alcohol and some health behaviours; mixed for others."
+    }
+  ],
+  "story": {
+    "title": "Marsha Linehan reveals her own story (2011)",
+    "body": "In June 2011, Marsha Linehan, creator of DBT, told a public audience and *The New York Times* that as a teenager in 1961 she had been hospitalised for over two years, repeatedly self-harming and secluded. Decades later she built DBT for people others called 'untreatable'. Her 1991 trial with chronically suicidal women with BPD showed fewer suicide attempts and hospital days than usual care, and later trials supported it. Her disclosure challenged stigma: an expert can also have lived experience. The lesson: hope is clinically real, and recovery from severe suffering is possible with the right help."
+  },
+  "hunt": "A client tells a newly qualified therapist she has PTSD after a car crash. The therapist says: \"I only do person-centred work. Trauma-focused therapy is too clinical. We'll talk about whatever comes up, for as long as you like.\" Eighteen months later she still avoids cars and has nightmares. What is the problem?\n\nAnswer: The model was chosen by the therapist's preference, not evidence. For PTSD, NICE (2018) and APA guidelines recommend trauma-focused therapies such as trauma-focused CBT or EMDR. Warmth matters but is not enough here. There was no assessment, goal setting or outcome monitoring to spot the lack of progress. Best practice: offer evidence-based options, respect choice, and refer on if not trained in what the client needs.",
+  "lab": {
+    "title": "Match the therapy to the person",
+    "goal": "Recommend a first-line evidence-based therapy for four short vignettes and justify the choice like a clinician.",
+    "steps": [
+      "Read each vignette and name the main problem.",
+      "Recall which therapy guidelines favour for that problem.",
+      "Consider one personal or cultural factor that could change delivery.",
+      "Write a one-line justification."
+    ],
+    "numbers": [
+      {
+        "label": "Vignette A",
+        "calc": "Chidi, 28: checks door locks 40 times nightly, late for work. Main problem: OCD",
+        "explain": "First-line: CBT with exposure and response prevention."
+      },
+      {
+        "label": "Vignette B",
+        "calc": "Lena, 24: repeated self-harm, intense unstable relationships, emotional storms. Main problem: features of BPD",
+        "explain": "DBT (or other specialist BPD therapy such as mentalisation-based treatment or schema therapy)."
+      },
+      {
+        "label": "Vignette C",
+        "calc": "Tunde, 45: drinks heavily, 'not sure I have a problem', wife wants him to stop",
+        "explain": "Motivational interviewing to resolve ambivalence, then a structured alcohol programme."
+      },
+      {
+        "label": "Vignette D",
+        "calc": "Amara, 15: rapidly losing weight, restricting food, family worried",
+        "explain": "Family-based treatment for adolescent anorexia, alongside medical monitoring."
+      }
+    ],
+    "answer": "A: ERP; B: DBT; C: MI; D: family-based treatment with medical oversight. In every case a pro also checks risk (especially B and D), asks about preferences, and adapts for culture - for example involving family and faith leaders respectfully in a Nigerian context while protecting confidentiality and the client's choices."
+  },
+  "tech": {
+    "title": "Skill drill: ACT defusion and DBT's STOP",
+    "why": "Two of the most useful self-regulation skills from the third wave take under a minute and need no therapist: defusion loosens the grip of a sticky thought, and DBT's STOP prevents acting on impulse when emotions spike. Both are useful in arguments, in high-pressure work moments and when someone is trying to rush you into a decision - exactly the moment manipulators exploit.",
+    "lang": "drill",
+    "code": "PART A - DEFUSION (60 seconds)\n1. Notice a sticky thought. Say it silently: 'I'm going to mess this up.'\n2. Add: 'I'm having the thought that I'm going to mess this up.'\n3. Add: 'I notice I'm having the thought that I'm going to mess this up.'\n4. Rate how strongly it grips you now (0-10) versus at step 1.\n5. Ask: 'If I follow my values here, what is one small action I'd take?'\n   Do it, with the thought still present.\n\nPART B - DBT 'STOP' (when an urge spikes)\nS - Stop. Freeze. Do not act or reply yet.\nT - Take a step back. Breathe out slowly, longer than you breathe in (x3).\nO - Observe. What am I feeling? What is happening? What are the facts?\nP - Proceed mindfully. 'What action fits my goals and values?'\n\nPractice phrases:\n'I'm noticing the urge to send this angry email.'\n'I can feel this and still choose what I do next.'\n'Let me come back to you in ten minutes.'",
+    "explain": "Practise each part twice today on low-stakes moments (traffic, an annoying message) so they are automatic when stakes are high. Good looks like a measurable drop in grip (say from 8 to 5) and a pause between feeling and action. These are self-help skills; they are not a treatment for someone in crisis. If urges involve self-harm, contact a professional or crisis line."
+  },
+  "terms": [
+    {
+      "term": "Unconditional positive regard",
+      "def": "Rogers' core condition of warmly accepting a person as they are, without making acceptance depend on their behaviour (which does not mean approving every action).",
+      "use": "\"Even when he described the affair, she held unconditional positive regard and stayed curious rather than judging.\""
+    },
+    {
+      "term": "Congruence",
+      "def": "In person-centred therapy, the therapist being genuine and transparent, so their words match their inner experience, rather than hiding behind a professional facade.",
+      "use": "\"Clients notice a lack of congruence when a therapist says 'I'm fine with that' but looks tense.\""
+    },
+    {
+      "term": "Transference",
+      "def": "In psychodynamic thinking, a client unconsciously relating to the therapist with feelings and patterns from earlier important relationships, such as with a parent.",
+      "use": "\"His anger when I was late may be transference; his father often let him down.\""
+    },
+    {
+      "term": "Radical acceptance",
+      "def": "A DBT skill: fully acknowledging reality as it is, without approving of it, to reduce the extra suffering caused by fighting what cannot be changed right now.",
+      "use": "\"Radical acceptance of the diagnosis let her stop asking 'why me' and start planning treatment.\""
+    },
+    {
+      "term": "Cognitive defusion",
+      "def": "An ACT skill of stepping back from thoughts and seeing them as passing words and pictures rather than literal truths or orders.",
+      "use": "\"Try cognitive defusion: thank your mind for the thought, then choose your action.\""
+    },
+    {
+      "term": "Change talk",
+      "def": "In motivational interviewing, anything the person says in favour of change (desire, ability, reasons, need, commitment), which the practitioner listens for and reflects back.",
+      "use": "\"When he said 'I hate how my kids see me drunk', that was change talk, so I reflected it.\""
+    },
+    {
+      "term": "Integrative therapy",
+      "def": "An approach that combines theories and techniques from more than one school of therapy in a planned, coherent way, tailored to the client.",
+      "use": "\"She works integratively: a CBT structure, with person-centred warmth and some schema work for long-standing patterns.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dismantling studies of EMDR suggest what about the eye movements?",
+      "options": [
+        "They are the essential active ingredient",
+        "They may add little; exposure to the memory and processing may do most of the work",
+        "They make EMDR harmful",
+        "They prove EMDR works through hypnosis"
+      ],
+      "answer": 1,
+      "why": "Meta-analyses such as Davidson & Parker (2001) found little added benefit from eye movements. EMDR still works and is recommended, but likely for reasons other than the original theory."
+    },
+    {
+      "q": "Which therapy was designed specifically for chronically suicidal people with borderline personality disorder?",
+      "options": [
+        "Acceptance and commitment therapy",
+        "Person-centred therapy",
+        "Motivational interviewing",
+        "Dialectical behaviour therapy"
+      ],
+      "answer": 3,
+      "why": "Marsha Linehan developed DBT for this group, combining CBT change strategies with acceptance and mindfulness."
+    },
+    {
+      "q": "A client says, 'I know I should cut down, but drinking is the only way I relax.' The practitioner replies, 'Part of you wants to cut down, and part of you worries about losing your way to unwind.' Which approach is this?",
+      "options": [
+        "Motivational interviewing - reflecting both sides of ambivalence",
+        "Exposure therapy",
+        "Psychodynamic interpretation of transference",
+        "Schema therapy limited reparenting"
+      ],
+      "answer": 0,
+      "why": "A double-sided reflection of ambivalence, without arguing, is a hallmark MI skill."
+    },
+    {
+      "q": "In ACT, the main question about a troubling thought is usually:",
+      "options": [
+        "Is this thought true or false?",
+        "What childhood event caused this thought?",
+        "Is acting on this thought workable for the life I want?",
+        "How can I get rid of this thought completely?"
+      ],
+      "answer": 2,
+      "why": "ACT focuses on workability and values, not on disputing or eliminating thoughts."
+    },
+    {
+      "q": "Which is the strongest evidence-based first choice for a 15-year-old with anorexia nervosa?",
+      "options": [
+        "Long-term individual psychoanalysis",
+        "EMDR",
+        "Group therapy with adults",
+        "Family-based treatment with medical monitoring"
+      ],
+      "answer": 3,
+      "why": "Family-based treatment (the Maudsley approach) has the best evidence for adolescent anorexia, alongside medical checks because the illness can be life-threatening."
+    }
+  ],
+  "talk": {
+    "scenario": "A clinical psychologist interviewing you for an assistant role asks: \"Beyond CBT, which therapies do you know, and how would you decide what to recommend?\"",
+    "model": "I'd start from the problem and the guidelines: ERP for OCD, trauma-focused CBT or EMDR for PTSD, DBT for recurrent self-harm in borderline personality disorder, family-based treatment for adolescent anorexia, and motivational interviewing when ambivalence is the barrier. Across all of them, Rogers' core conditions - empathy, unconditional positive regard and congruence - underpin the alliance. I'd be honest about evidence quality, for example that EMDR works but eye movements may not be the active ingredient. Then I'd weigh the person's preferences and culture, and, at assistant level, always work under supervision."
+  },
+  "reflect": "Which therapy's view of suffering fits your own life best - hidden past patterns, blocked growth, unhelpful thoughts, fighting your feelings, or relationship systems? What does that suggest about how you naturally try to fix problems, and what might you be missing?"
+}

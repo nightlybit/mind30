@@ -1,0 +1,220 @@
+{
+  "day": 31,
+  "week": 5,
+  "title": "Mastering yourself: sleep, stress, habits and knowing when to get help",
+  "theme": "Self-regulation & Wellbeing",
+  "minutes": 45,
+  "mindset": "You cannot read, help or protect other people well while running yourself on empty - self-care is not softness, it is maintenance for the instrument you work with.",
+  "cards": [
+    {
+      "title": "Why the helper needs maintenance",
+      "body": "Therapists, security analysts and negotiators all use one main tool: their own mind. Tired, stressed minds take more mental shortcuts, notice less and react more emotionally, which is exactly what social engineers and manipulators exploit (Day 2). Counsellors call the cost of caring **compassion fatigue**; SOC teams call it alert fatigue. Analogy: a pilot does the pre-flight checks on the aircraft every time, not only when something sounds wrong. Today is your own pre-flight checklist, built on evidence, with honest notes on what is hype."
+    },
+    {
+      "title": "Sleep: the cheapest performance upgrade",
+      "body": "Most adults need about 7-9 hours. In Van Dongen and colleagues' 2003 lab study, people limited to 6 hours a night for two weeks slid steadily in attention tests until they performed about as badly as people kept awake for a night or two - yet they rated themselves only slightly sleepy. Lesson: you are a poor judge of your own tiredness. For ongoing insomnia, the first-line treatment in major guidelines is **CBT-I** (cognitive behavioural therapy for insomnia), not sleeping pills. Caution: some popular sleep books overstate the evidence."
+    },
+    {
+      "title": "Exercise: medicine with few side effects",
+      "body": "The WHO (2020) recommends 150-300 minutes of moderate activity a week (brisk walking counts) plus muscle strengthening twice a week. For mood, a large 2024 BMJ network meta-analysis (Noetel and colleagues) found walking or jogging, yoga and strength training gave meaningful reductions in depression symptoms, with effects comparable to some standard treatments, though many trials were small and short. Analogy: exercise is not a magic pill, but it is a reliable dimmer switch for stress and low mood."
+    },
+    {
+      "title": "Habits: less willpower, more design",
+      "body": "The popular '21 days to form a habit' has no scientific basis. In Lally and colleagues' 2010 study, it took a median of about **66 days** for a new daily behaviour to feel automatic, with a huge range (about 18 to 254 days). And 'ego depletion' - the idea that willpower is a fuel tank that runs dry - largely failed a 23-lab replication in 2016. Better tools: **implementation intentions** ('When X happens, I will do Y'), making good habits easy and bad ones awkward, and tracking without perfectionism. Missing one day barely matters."
+    },
+    {
+      "title": "Self-compassion and growth mindset, honestly",
+      "body": "**Self-compassion** (Kristin Neff, 2003): treating yourself as you would a good friend when you fail - kindness, common humanity, mindful awareness. Studies link it to lower anxiety and depression and more willingness to fix mistakes, not laziness. **Growth mindset** (Carol Dweck): believing abilities can grow. Large reviews (Sisk et al. 2018; Macnamara & Burgoyne 2023) found average effects of mindset interventions are small, mostly for struggling students. Use it as a helpful attitude, not a miracle."
+    },
+    {
+      "title": "Resilience is common, not rare",
+      "body": "George Bonanno's research on bereavement and trauma (from about 2004) found that the most common response to a potentially traumatic event is **resilience**: a stable pattern of functioning with temporary distress. Others show recovery over months, some delayed problems, and a minority chronic distress. This matters: you do not need to 'process' every hard event in therapy, and forcing debriefing on everyone can even backfire (single-session critical incident debriefing is not recommended in guidelines such as NICE). Support, sleep and connection come first."
+    },
+    {
+      "title": "When self-help is not enough",
+      "body": "Get professional help when symptoms last more than two weeks and affect work, sleep or relationships; when you use alcohol or drugs to cope; when you feel hopeless; or when friends say they are worried. If you have thoughts of suicide or self-harm, tell someone now and contact crisis help: emergency services or the nearest hospital emergency department; in the UK Samaritans on 116 123; in the US call or text 988; in Nigeria, emergency departments and federal neuropsychiatric hospitals, plus current helpline lists from groups like MANI. Asking for help is a professional skill."
+    }
+  ],
+  "dives": [
+    {
+      "name": "CBT-I: retraining the brain to sleep",
+      "analogy": "Like retraining a dog that has learned the sofa is for playing: you make the bed mean only one thing again - sleep.",
+      "how": [
+        "Sleep diary for 1-2 weeks: bedtime, time to fall asleep, wake-ups, rise time, how rested you feel.",
+        "Stimulus control: bed only for sleep (and sex); if awake about 20 minutes, get up, do something calm in dim light, return when sleepy.",
+        "Sleep restriction (done with a clinician): temporarily limit time in bed to roughly the time actually asleep, then widen it as sleep becomes efficient.",
+        "Cognitive work: challenge catastrophic thoughts like 'If I don't sleep, tomorrow is ruined'.",
+        "Fixed wake-up time every day, including weekends; light exposure in the morning."
+      ],
+      "thinking": "Sleep clinicians first rule out other causes: sleep apnoea (loud snoring, gasping, daytime sleepiness), depression, pain, medication, shift work. Then they treat insomnia as a learned pattern that can be unlearned. Their rule of thumb: fix the wake-up time first, and the rest follows.",
+      "risks": "Sleep restriction can cause heavy daytime sleepiness at first - not suitable for people with bipolar disorder, seizures or safety-critical jobs without clinical supervision. Obsessing over sleep trackers can create 'orthosomnia' (anxiety about perfect sleep). Pills give short-term help but carry dependence and fall risks.",
+      "best": "Use digital or clinician-led CBT-I programmes with evidence behind them, keep sleep hygiene tips as support rather than the whole treatment, and see a doctor about snoring, breathing pauses or persistent daytime sleepiness."
+    },
+    {
+      "name": "Implementation intentions and habit design",
+      "analogy": "Like programming an 'if-then' rule in code: once the trigger fires, the action runs without a new decision.",
+      "how": [
+        "Choose one small behaviour (e.g. 10 minutes of Recall review).",
+        "Attach it to an existing cue: 'After I make my morning tea, I will open Recall.'",
+        "Plan for obstacles: 'If I'm travelling, I will do 3 cards on my phone at the airport.'",
+        "Remove friction for good habits (app on home screen) and add friction for bad ones (phone charging outside the bedroom).",
+        "Track with a simple tick; aim for consistency, not perfection. Expect weeks, not days."
+      ],
+      "thinking": "Behaviour scientists think in cues, routines and rewards, not character. Gollwitzer and Sheeran's 2006 meta-analysis of 94 studies found implementation intentions had a medium-to-large effect on goal achievement. Experts ask: 'What is the exact situation where this fails?' and plan for that.",
+      "risks": "Too many habits at once; 'all-or-nothing' thinking after one slip; using habit tracking as another source of self-criticism; trusting influencer claims (21 days, 2-minute power poses) without evidence.",
+      "best": "Start tiny, stack on stable cues, plan for obstacles, celebrate repetitions, and review monthly. Combine with self-compassion: a missed day is data, not failure."
+    },
+    {
+      "name": "Mental Health First Aid for yourself and others",
+      "analogy": "Like physical first aid: you are not the surgeon, but you can keep someone safe and get them to the right help.",
+      "how": [
+        "MHFA was developed in Australia in 2000 by Betty Kitchener and Anthony Jorm and is now taught in many countries.",
+        "Its action plan (ALGEE): Approach, assess and assist with any crisis; Listen non-judgementally; Give support and information; Encourage professional help; Encourage other supports.",
+        "For suicide risk: ask directly and calmly ('Are you thinking about killing yourself?'), stay with the person, remove access to means if safe, and connect them to emergency or crisis services.",
+        "For yourself: know your **relapse signature** - your personal early warning signs - and have a written plan of who to contact."
+      ],
+      "thinking": "First aiders aim for safety and connection, not diagnosis or cure. Asking directly about suicide does not plant the idea; research reviews indicate it does not increase risk and can bring relief. They never promise secrecy when life is at risk.",
+      "risks": "Trying to be someone's therapist; promising confidentiality about suicide; managing a crisis alone; burnout from being everyone's helper. Evidence shows MHFA improves knowledge and confidence; evidence that it changes the recipients' outcomes is weaker.",
+      "best": "Take a certified MHFA course, keep local crisis contacts saved, involve professionals early, and debrief with someone you trust after supporting a person in crisis."
+    }
+  ],
+  "story": {
+    "title": "Van Dongen's sleep-restriction study (2003): you can't feel your own deficit",
+    "body": "Hans Van Dongen, David Dinges and colleagues kept 48 healthy adults in a lab and limited them to 4, 6 or 8 hours in bed a night for 14 days; another group stayed awake for three days. The 6-hour group showed growing lapses in attention and working memory until, by two weeks, their performance resembled that of people kept awake for one to two nights. Yet their sleepiness ratings levelled off: they felt only slightly tired. Lesson: chronic short sleep quietly erodes judgement, and the brain doing the judging is the one that is impaired. Plan sleep like a deadline."
+  },
+  "hunt": "A wellness influencer posts: 'Science says it takes 21 days to build a habit! Do 2 minutes of power posing each morning to boost testosterone, and remember willpower is a battery, so decide everything before 10 a.m. Still struggling after 21 days? You lack discipline.' What is the problem?\n\nAnswer: Nearly every claim is myth. '21 days' is anecdote; Lally et al. (2010) found a median of about 66 days. Power posing's hormone effects failed to replicate (Ranehill et al. 2015), and co-author Dana Carney disowned it in 2016. The 'willpower battery' (ego depletion) failed a large multi-lab replication in 2016. Blaming discipline adds shame, which makes change harder. Better: implementation intentions, environment design, self-compassion.",
+  "lab": {
+    "title": "Audit your own sleep and activity for one week",
+    "goal": "Turn vague feelings ('I'm fine') into numbers and choose one evidence-based change.",
+    "steps": [
+      "Keep a simple diary for 7 days: lights-out time, estimated sleep, wake-up time, minutes of brisk activity, caffeine after 2 p.m. (yes/no).",
+      "Calculate weekly sleep debt against your need (assume 7.5 hours if unsure).",
+      "Compare your activity minutes with the WHO guideline (150-300 minutes moderate a week).",
+      "Write one implementation intention for the biggest gap."
+    ],
+    "numbers": [
+      {
+        "label": "Weekly sleep debt (example)",
+        "calc": "Need 7.5 h - average 6.0 h = 1.5 h a night x 7 = 10.5 h a week",
+        "explain": "That is like skipping more than one full night of sleep every week. Van Dongen's results suggest you will not feel how much this is costing your attention."
+      },
+      {
+        "label": "Activity vs WHO guideline (example)",
+        "calc": "3 walks x 20 min = 60 min; target at least 150 min; gap = 90 min",
+        "explain": "Adding three more 30-minute brisk walks closes the gap. Walking counts; it does not need a gym."
+      },
+      {
+        "label": "Realistic habit timeline",
+        "calc": "Lally et al. 2010: median about 66 days (range about 18-254)",
+        "explain": "Plan to keep a new habit for about two to three months before judging whether it has 'stuck'. Slow progress is normal, not failure."
+      }
+    ],
+    "answer": "In the example, the biggest gap is sleep (about 10.5 hours of debt a week). A strong plan: fixed wake-up time 6:30 a.m. every day; 'When my phone alarm says 10:30 p.m., I will put the phone to charge in the kitchen'; no caffeine after 2 p.m.; and 'After lunch on Monday, Wednesday and Friday, I will walk for 30 minutes.' Review after 4 weeks. If poor sleep continues despite good habits, or you snore loudly or wake gasping, talk to a doctor about insomnia or sleep apnoea."
+  },
+  "tech": {
+    "title": "Skill drill: the 90-second reset and a self-compassion break",
+    "why": "Under pressure - a hostile call, a crisis conversation, an interview, a manipulative email demanding urgent action - your stress system narrows thinking. Professionals use short, repeatable resets to get the thinking brain back online before they act. Slow breathing has reasonable evidence for lowering physiological arousal in the moment, and self-compassion phrases reduce the self-criticism that keeps stress going. This is a self-regulation skill, not a treatment for an anxiety disorder.",
+    "lang": "drill",
+    "code": "PART A - 90-SECOND RESET (use before a hard call or after a mistake)\n1. Notice and name: 'I'm noticing pressure / anger / fear.' (naming helps regulation)\n2. Breathe slowly: in through the nose for 4, out for 6. Repeat 6 times (about 1 minute).\n3. Feet on the floor: notice 3 things you can see, 2 you can hear, 1 you can feel.\n4. Ask: 'What is actually being asked of me right now? Do I need to act this second?'\n5. If something demands urgent money, passwords or secrecy: PAUSE AND VERIFY.\n\nPART B - SELF-COMPASSION BREAK (after a failure; adapted from Kristin Neff)\n1. Mindfulness: 'This is a moment of difficulty. This hurts.'\n2. Common humanity: 'Everyone who does real work makes mistakes like this.'\n3. Kindness: 'What would I say to a good friend right now?' - say that to yourself.\n4. Action: 'What is one small step to repair or learn from this?'\n\nPART C - WARNING SIGNS CHECK (weekly, 1 minute)\n- Sleep worse for 2+ weeks?   - Using alcohol/substances to cope?\n- Withdrawing from people?     - Feeling hopeless or thoughts of self-harm?\nIf yes to any: talk to someone you trust and a professional this week.\nIf thoughts of suicide: contact crisis or emergency help now - do not wait.",
+    "explain": "Practise Part A twice a day for a week when calm (so it is available when stressed), and once before any difficult conversation. Use Part B after any mistake, out loud or in writing. Good looks like a slower exhale, a noticeably calmer voice, and a decision you would still endorse an hour later. If anxiety or low mood persists despite practice, that is a reason to see a professional, not to try harder alone."
+  },
+  "terms": [
+    {
+      "term": "CBT-I",
+      "def": "Cognitive behavioural therapy for insomnia: a structured, evidence-based programme (sleep diary, stimulus control, sleep restriction, cognitive work) recommended as first-line treatment for chronic insomnia.",
+      "use": "\"Before we talk about sleeping pills, I'd recommend a CBT-I programme - it has the strongest long-term evidence.\""
+    },
+    {
+      "term": "Implementation intention",
+      "def": "An 'if-then' plan linking a specific situation to a specific action ('When I finish lunch, I will walk for 20 minutes'). Shown in meta-analyses to boost follow-through on goals.",
+      "use": "\"Instead of 'I'll exercise more', write an implementation intention with a clear trigger and time.\""
+    },
+    {
+      "term": "Self-compassion",
+      "def": "Treating yourself with the kindness you would give a friend when you struggle or fail, recognising that imperfection is shared by everyone, and noticing pain without exaggerating it (Neff 2003).",
+      "use": "\"Self-compassion isn't letting yourself off the hook - it makes people more likely to own and fix their mistakes.\""
+    },
+    {
+      "term": "Habit automaticity",
+      "def": "The degree to which a behaviour starts automatically from a cue without conscious decision. It grows gradually with repetition - a median of about 66 days in Lally et al. (2010).",
+      "use": "\"Your report-phishing habit isn't automatic yet; automaticity takes repetition, so keep the button easy to reach.\""
+    },
+    {
+      "term": "Resilience trajectory",
+      "def": "In Bonanno's research, the most common pattern after loss or trauma: brief distress but stable, healthy functioning over time. Other trajectories are recovery, delayed and chronic distress.",
+      "use": "\"Most staff will follow a resilience trajectory after the incident, so offer support and watch for the minority who struggle - don't force everyone into debriefing.\""
+    },
+    {
+      "term": "Mental Health First Aid (MHFA)",
+      "def": "A training programme (Australia, 2000) teaching the public to recognise mental-health problems and crises, offer initial support (ALGEE) and connect people to professional help.",
+      "use": "\"Two people on every shift are trained in Mental Health First Aid, but their job is to support and refer, not to treat.\""
+    },
+    {
+      "term": "Relapse signature",
+      "def": "A person's own pattern of early warning signs that their mental health is slipping (e.g. sleeping badly, skipping meals, avoiding friends), used to act early.",
+      "use": "\"My relapse signature starts with cancelling plans and staying up past 2 a.m., so that's my cue to call my GP and my sister.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In Van Dongen et al. (2003), what was most worrying about people sleeping 6 hours a night for two weeks?",
+      "options": [
+        "They felt very sleepy but performed normally",
+        "Their performance declined a lot, while they felt only slightly sleepy",
+        "They adapted fully after the first week",
+        "They performed better than the 8-hour group"
+      ],
+      "answer": 1,
+      "why": "Their attention deficits grew to levels similar to one or two nights of total sleep loss, yet their subjective sleepiness stayed fairly low. You cannot trust your feeling of being 'fine'."
+    },
+    {
+      "q": "Which is the recommended first-line treatment for chronic insomnia in major guidelines?",
+      "options": [
+        "Long-term sleeping pills",
+        "A strict 'sleep hygiene' leaflet alone",
+        "Cognitive behavioural therapy for insomnia (CBT-I)",
+        "Using a sleep tracker every night"
+      ],
+      "answer": 2,
+      "why": "CBT-I has strong evidence and lasting effects. Sleep hygiene alone is weak, pills are short-term, and trackers can increase sleep anxiety."
+    },
+    {
+      "q": "A friend says, 'It only takes 21 days to form a habit, and I've failed, so I'm just undisciplined.' What's the most accurate reply?",
+      "options": [
+        "Research suggests habits often take around two months or more, with big individual differences - and a slip doesn't reset progress",
+        "Correct - if it hasn't stuck in 21 days it never will",
+        "Habits form in 7 days if you use willpower",
+        "Habits depend only on personality type"
+      ],
+      "answer": 0,
+      "why": "Lally et al. (2010) found a median of about 66 days, ranging from about 18 to 254. Missing a single day had little effect on automaticity."
+    },
+    {
+      "q": "What do large reviews say about growth-mindset interventions?",
+      "options": [
+        "They transform outcomes for everyone",
+        "They have been completely debunked",
+        "They only work for adults",
+        "Average effects are small, with possible benefits mainly for some lower-achieving or at-risk students"
+      ],
+      "answer": 3,
+      "why": "Meta-analyses (Sisk et al. 2018; Macnamara & Burgoyne 2023) found small average effects with debate about quality. It is a useful attitude, not a cure-all."
+    },
+    {
+      "q": "A colleague tells you she has been thinking she 'would be better off dead'. What is the best first response?",
+      "options": [
+        "Change the subject so you don't put ideas in her head",
+        "Promise to keep it secret so she trusts you",
+        "Ask calmly and directly if she is thinking about suicide, stay with her, and connect her to crisis or professional help",
+        "Teach her your breathing drill and check in next week"
+      ],
+      "answer": 2,
+      "why": "Asking directly does not increase risk and shows you take it seriously. Never promise secrecy when life may be at risk, and never manage it alone - connect her to professional help now."
+    }
+  ],
+  "talk": {
+    "scenario": "A team lead in a 24/7 security operations centre asks you: 'My analysts are exhausted and making mistakes. They say they're fine. What would you suggest?'",
+    "model": "I'd start with sleep and workload, because studies like Van Dongen's show people chronically short of sleep underestimate how impaired they are. I'd review shift patterns and alert volume, and give people control over breaks - classic job demands and resources. For anyone with ongoing insomnia, CBT-I is the evidence-based route. I'd also train a few people in Mental Health First Aid, make it normal to ask for help, and make sure everyone knows how to reach professional and crisis support."
+  },
+  "reflect": "What is your personal relapse signature - the first two or three signs that you are running on empty? Write one implementation intention you will use the next time you notice them, and name one person you would tell."
+}

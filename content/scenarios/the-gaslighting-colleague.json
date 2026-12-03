@@ -1,0 +1,145 @@
+{
+  "id": "the-gaslighting-colleague",
+  "title": "The gaslighting colleague",
+  "area": "Influence & manipulation",
+  "after": 12,
+  "days": [12, 13],
+  "minutes": 7,
+  "role": "You are a project coordinator at a mid-sized engineering consultancy, eight months into the job.",
+  "setting": "You share a project with Femi, a senior coordinator who is charming with managers and well liked. Over the past month odd things have happened: deadlines you were 'told about' that you don't remember, a file you saved that 'never existed', and credit for your work going to him in meetings. You've started double-checking everything and lying awake replaying conversations. Your manager, Mrs Eze, is fair but busy. The company has an HR team and an employee assistance programme (EAP) offering free confidential counselling.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "In front of everyone",
+      "text": "In the weekly meeting Mrs Eze asks why the client report is late. Femi says smoothly, 'I told her last Monday it was due Thursday.' You don't remember that at all. After the meeting he catches you at the coffee machine: 'Don't worry about it. You've been forgetting a lot lately. Maybe it's stress? You're a bit sensitive at the moment.'",
+      "choices": [
+        {
+          "label": "Say nothing for now. Go back to your desk, check your email and chat history for any message about the deadline, and write down what was said today, with the date and time.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Strong move. Gaslighting works by making you doubt your own memory, so the antidote is external evidence. Checking records before reacting keeps you calm and factual, and a dated note captures details while they're fresh."
+        },
+        {
+          "label": "Confront him loudly in the open-plan office: 'You never told me anything, and you know it!'",
+          "next": "n1b",
+          "points": 3,
+          "feedback": "Your anger is understandable, but now colleagues saw you shouting and him looking calm. That fits his story that you're stressed and sensitive. Manipulators often benefit when you look emotional; facts are your strength."
+        },
+        {
+          "label": "Assume you probably did forget, and apologise to Mrs Eze for missing it.",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "This is the self-doubt gaslighting aims to create. Everyone forgets things, so it feels plausible, but you haven't checked. Apologising for something you may not have done puts a false record on file."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "Two weeks later",
+      "text": "The pattern continues. Femi 'reminds' you of conversations you don't recall and tells Mrs Eze you seem overwhelmed. You're sleeping badly and have started to wonder whether something is wrong with your memory. A friend says, 'That sounds like him, not you.'",
+      "choices": [
+        {
+          "label": "Start keeping a dated, factual log, move every agreement with Femi into writing, and talk to someone you trust (or the EAP) about how it's affecting you.",
+          "next": "n2",
+          "points": 7,
+          "feedback": "Good recovery. A written trail protects your reality and gives you evidence; support from outside the situation is a reality check and helps your wellbeing. It's never too late to start documenting."
+        },
+        {
+          "label": "Post on social media about a 'toxic narcissist colleague', without naming him. Everyone will know who you mean.",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "This hands him a real grievance against you. Public posts about colleagues can breach company policy and look like harassment, and labelling him a narcissist is armchair diagnosis. It shifts attention from his behaviour to yours."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The chat log",
+      "text": "You search your inbox and the team chat. There is no message from Femi about a Thursday deadline. There is, however, a message from Mrs Eze sent to Femi alone, two weeks ago, asking him to 'let the team know' the deadline. He never forwarded it. Now you have a fact. What do you do with it?",
+      "data": "Team chat search: 'deadline' + 'client report' (last 30 days)\n- 14 Oct, Mrs Eze -> Femi (direct): 'Report due Thurs 24th, please let the team know.'\n- No messages from Femi to you mentioning the deadline.\nYour calendar: no meeting with Femi on Monday 21st.",
+      "choices": [
+        {
+          "label": "Save copies, add them to your log, and from now on follow every verbal agreement with a short written recap: 'Just to confirm what we agreed today...'",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Exactly. Written recaps make it very hard to rewrite history later, without accusing anyone. Your log stays factual: dates, what was said, impact on the work. No opinions about his character."
+        },
+        {
+          "label": "Screenshot the chat and send it to the whole team: 'Just so everyone knows who actually dropped the ball.'",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "Being right isn't the same as handling it well. A public call-out embarrasses him, may break confidentiality rules about messages, and makes you look vindictive. Take evidence to the person, then the manager, not to the crowd."
+        },
+        {
+          "label": "Start secretly recording your conversations with Femi on your phone.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "Risky. Whether secret recording is legal depends on the country or state, and many employers ban it; it can count against you. Written recaps and a dated log are safer, and usually enough."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Turning it around",
+      "text": "You calmly raise it with Femi in private: 'I've checked and I can't find any message about the Thursday deadline. Going forward, let's confirm deadlines in writing.' His expression changes. 'Wow. I can't believe you'd accuse me. I've been covering for your mistakes for weeks, and this is the thanks I get? I'm honestly hurt.' He looks wounded.",
+      "choices": [
+        {
+          "label": "Don't take the bait. Stay calm and repeat your point: 'I'm not accusing you of anything. I'm suggesting we confirm deadlines in writing from now on.' Then end the conversation politely.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Well handled. This was DARVO: Deny, Attack, Reverse Victim and Offender. He denied, attacked your character and made himself the victim. Calmly repeating your one reasonable request, the 'broken record', refuses the reversal."
+        },
+        {
+          "label": "Apologise for upsetting him and drop the topic.",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "DARVO worked: within seconds the conversation became about his hurt feelings, not the missing message. Apologising rewards the tactic and confirms his framing that you're the problem."
+        },
+        {
+          "label": "Argue it out point by point until he admits what he did.",
+          "next": "n4",
+          "points": 3,
+          "feedback": "A confession is very unlikely, and long arguments give him more material to twist. You don't need him to admit anything. You need a clear boundary and a record."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Taking it further",
+      "text": "Your written recaps help, but Femi now tells others you're 'difficult' and 'paranoid', and you hear he's lobbying to take over your best client. Your log has 14 dated entries, several with emails attached. You still feel shaky, and you're tired of fighting alone.",
+      "choices": [
+        {
+          "label": "Ask Mrs Eze for a private meeting. Present a short summary of your log focused on work impact, ask for specific fixes (deadlines set in writing to the whole team, clear ownership), know your HR grievance route, and use the EAP for support.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "This is the professional path. Managers act on patterns, evidence and work impact, not personality complaints. Asking for process fixes makes it easy to help. Knowing the formal route, and looking after your own health, keeps you strong."
+        },
+        {
+          "label": "File a formal HR grievance describing Femi as a 'manipulative psychopath'.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Your evidence may be strong, but diagnosing a colleague undermines you. HR investigates behaviour, not labels. Describe what happened, when, and the impact. Let the facts make the case."
+        },
+        {
+          "label": "Keep your head down and absorb it. Complaining about a popular senior colleague will only make things worse.",
+          "next": "end-bad",
+          "points": 1,
+          "feedback": "A real fear, but silence lets the pattern grow and your wellbeing and reputation keep sliding. You have evidence, a fair manager and formal routes. Use them early, while the record is clear."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Back on solid ground",
+      "text": "Mrs Eze reads your summary and goes quiet. She admits she'd heard 'you're struggling' from Femi and hadn't questioned it. She starts sending deadlines to the whole team in writing and splits ownership of the client account clearly. When the forgotten-conversation trick stops working, Femi's behaviour fades. A few EAP sessions help you sleep again. The biggest change is inside you: you trust your own memory, because you have the evidence."
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Partly resolved",
+      "text": "Things improve, but not cleanly. Maybe the confrontation went public, maybe you backed down when he played the victim, or maybe your complaint got stuck on the labels instead of the facts. Mrs Eze is now aware there's a problem, but she isn't sure whose problem it is. You still have your log. With calmer, factual escalation, it could carry the weight it deserves."
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "His version wins",
+      "text": "Femi's story, that you're stressed, forgetful and difficult, becomes the accepted one. Your best client is moved to him. Your confidence collapses and you start to believe you really can't cope. Months later you resign. Afterwards a former colleague tells you Femi did the same to two others before you. The manipulation worked because it stayed invisible: no record, no witness, no formal route used."
+    }
+  },
+  "debrief": "Gaslighting is manipulation that makes someone doubt their own memory or perception, so they become dependent on the manipulator's version of reality. At work it often looks like denied conversations, 'helpful' concerns about your stress, and quiet reputation damage. DARVO, Deny, Attack, Reverse Victim and Offender, is a common response when challenged. The defence is boring and powerful: check external records before reacting, keep a dated factual log, move agreements into writing, stay calm and repetitive, and escalate to your manager or HR with evidence about behaviour and work impact, not labels or diagnoses. Look after yourself too: self-doubt and poor sleep are effects of the tactic, not proof you're the problem.",
+  "real": "The term comes from Patrick Hamilton's 1938 play Gas Light and the 1944 film Gaslight, in which a husband convinces his wife she is losing her mind. Psychologist Jennifer Freyd described DARVO in 1997; later studies (e.g. Harsey and Freyd, 2020) found it common when perpetrators are confronted. Workplace guidance from bodies like the UK's Acas recommends keeping records and raising issues informally, then formally."
+}

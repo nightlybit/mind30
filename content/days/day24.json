@@ -1,0 +1,213 @@
+{
+  "day": 24,
+  "week": 4,
+  "title": "Phishing, vishing & deepfakes",
+  "theme": "Social engineering",
+  "minutes": 50,
+  "mindset": "A lure is not a clever email - it is a manufactured emotion plus a request, and the defence is a habit that kicks in before the emotion wins.",
+  "cards": [
+    {
+      "title": "One attack, many channels",
+      "body": "**Phishing** is a deceptive message sent by email. **Spear phishing** is the same aimed at one person or team, using researched details. **Smishing** arrives by SMS or WhatsApp. **Vishing** (voice phishing) is a phone call. **Quishing** hides the link in a QR code. Think of them as one burglar trying different doors: the channel changes, the psychology does not. Each one creates a feeling (fear, urgency, curiosity, helpfulness) and attaches a request (click, pay, read me the code, reset the password). Spot the feeling-plus-request pair and you have spotted the attack, whatever the channel."
+    },
+    {
+      "title": "Anatomy of a lure",
+      "body": "Professionals break every lure into five parts. **1. Sender**: who it claims to be (a boss, a bank, IT). **2. Premise**: the story (invoice overdue, parcel held, password expiring). **3. Emotional hook**: urgency, fear, reward or curiosity. **4. Call to action**: the one thing it wants. **5. Pressure against checking**: \"I'm in a meeting, just do it\", \"keep this confidential\". Part 5 is the giveaway. Legitimate requests survive a pause and a call-back; scams are built to stop you doing either. Like a pickpocket's bump, the hook exists to pull your attention away from the hand."
+    },
+    {
+      "title": "Business Email Compromise: the quiet giant",
+      "body": "**BEC** is fraud where criminals impersonate a boss, supplier or lawyer to redirect a payment. Often there is no link or malware at all, just a convincing email from a hacked or look-alike account: \"Our bank details have changed, please pay the attached invoice to this new account.\" The FBI's Internet Crime Complaint Center (IC3) reported about **US$2.9 billion** in BEC losses in 2023 alone, far more than ransomware complaints that year. Why does it work? Authority, routine and timing: it arrives on a busy Friday, looks like normal business, and asks for something people do every week."
+    },
+    {
+      "title": "Vishing and the help desk",
+      "body": "A voice carries emotion that email cannot: a stressed sigh, background office noise, a confident tone. In September 2023, attackers linked to the Scattered Spider group reportedly called MGM Resorts' IT help desk, posed as an employee found via LinkedIn, and talked their way to access; MGM later estimated about **US$100 million** in impact on its results. Help desks are built to help, fast. That is a strength for customers and a weakness against impostors. The defender's fix is boring and powerful: identity checks that do not rely on facts an outsider can find online."
+    },
+    {
+      "title": "MFA fatigue: exploiting annoyance",
+      "body": "Multi-factor authentication (MFA) asks you to approve a login on your phone. In **MFA fatigue** (or push bombing), an attacker who already has a password spams approval requests until the tired or confused victim taps \"Approve\". In September 2022, an attacker breached Uber this way: a contractor received repeated pushes, then a WhatsApp message from someone claiming to be Uber IT saying approving would make them stop. Annoyance plus a fake helper did what a password alone could not. Fixes: number matching (type the code shown on screen), limits on push requests, and teaching people that an unexpected prompt means \"report\", not \"approve\"."
+    },
+    {
+      "title": "Deepfakes: seeing is no longer believing",
+      "body": "A **deepfake** is synthetic audio or video made by AI to imitate a real person. In early 2024, a finance employee at the engineering firm Arup in Hong Kong joined a video call where the \"CFO\" and several \"colleagues\" were all fakes, and made transfers totalling about HK$200 million (about **US$25 million**). Voice cloning now needs only seconds of public audio. Do not try to win by spotting glitches: the fakes improve monthly. Win with **process**: any unusual payment or access request is verified through a separate, pre-agreed channel, however real the face looks."
+    },
+    {
+      "title": "Measure the right thing: report rate",
+      "body": "Many companies run simulated phishing and celebrate a falling **click rate**. Professionals care more about the **report rate**: how many people flagged the email to security, and how fast. Why? Someone will always click; a well-crafted lure gets some people every time. But if the first report arrives within minutes, the security team can pull the email from every inbox before most people even see it. It is like a smoke alarm: you cannot prevent every spark, but early detection saves the building. A good programme rewards reporting, even after a click."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Structure of an authorised vishing call",
+      "analogy": "A professional test call is like a fire drill script: planned, timed, safe, and followed by a debrief, so the organisation learns without anyone getting hurt.",
+      "how": [
+        "Before the call: the pretext, target roles, allowed asks and forbidden topics are written into the signed rules of engagement. The client's trusted contact knows the testing window.",
+        "Opening: a plausible identity and reason for calling, kept consistent with the approved pretext (for example, an internal IT contractor checking a fictional ticket).",
+        "Rapport and context: brief small talk and specific, believable details that lower suspicion. This is where liking and authority are tested.",
+        "The ask: one clear, pre-approved request, such as confirming a non-sensitive detail or agreeing to an action. Real credentials are never recorded; the tester only notes whether the person would have complied.",
+        "Exit and record: end politely, never leave the person distressed, log time, outcome and which controls worked (for example, \"caller asked for a call-back number\"). The client debriefs staff afterwards without naming or shaming."
+      ],
+      "thinking": "A pro asks: \"What control am I testing?\" Not \"can I fool Amaka\" but \"does the help desk's identity check hold under pressure?\" Their rule of thumb is that every call should produce a finding about a process, not a story about a person. They also ask whether the call could cause real harm, panic or a real-world action they cannot undo.",
+      "risks": "Calls drifting outside scope, recording people where consent law forbids it, using distressing pretexts (a family emergency, a death, health scares), collecting real passwords, or embarrassing named staff in a report. Any of these can turn a legal test into an illegal or harmful act and destroy trust in the security team.",
+      "best": "Write the call plan and forbidden topics in advance, check local call-recording laws, stop immediately if someone becomes upset, never capture real secrets, report outcomes by role and control, and give the help desk a fair chance to pass with a clear verification procedure."
+    },
+    {
+      "name": "Measuring a phishing simulation properly",
+      "analogy": "Judging a goalkeeper only by goals conceded is unfair; you also count saves and how quickly they raised the alarm. Phishing metrics work the same way.",
+      "how": [
+        "Rate the difficulty of each simulated email, for example with the NIST Phish Scale (Steves, Greene and Theofanos, 2020), which scores visible cues and how well the premise fits the target's work.",
+        "Track delivery, open, click, data-entry and, most importantly, report rates, plus time-to-first-report.",
+        "Compare like with like: a hard, well-targeted lure and an easy, generic one cannot be compared directly.",
+        "Look at teams and processes, not individuals: which departments report quickly, which have no clear reporting button.",
+        "Feed results back into controls: email filtering, reporting tools, payment-verification rules and training."
+      ],
+      "thinking": "A pro is suspicious of a falling click rate. Did people get better, or did the simulations get easier? They ask: \"How fast would we have known about a real attack, and could we have contained it?\" A rising report rate and a shrinking time-to-first-report are the numbers they defend in a board meeting.",
+      "risks": "Gotcha culture: punishing clickers makes people hide mistakes, which is the worst outcome. Large field research has questioned some popular training methods; Lain, Kostiainen and Capkun (IEEE S&P 2022), studying over 14,000 employees, found that showing a training page right after a click did not reduce later clicking, while employee reporting was valuable. Over-testing also breeds resentment.",
+      "best": "Publish the metrics you care about (report rate and speed), thank reporters publicly, never punish a first click, vary difficulty honestly, and pair simulations with technical controls like email authentication and number-matching MFA."
+    }
+  ],
+  "story": {
+    "title": "The Arup deepfake video call, Hong Kong (2024)",
+    "body": "In January 2024, an employee in Arup's Hong Kong office received a message, apparently from the UK-based CFO, about a confidential transaction. The employee was suspicious at first, but then joined a video call where the CFO and other colleagues appeared and spoke. All of them were deepfakes built from public footage. Reassured, the employee made 15 transfers totalling about HK$200 million (about US$25 million). Hong Kong police described the case in February 2024 and Arup confirmed it in May. The lesson: the employee's first instinct was right, but a realistic face overrode it. Only an independent check, such as calling the CFO on a known number, would have stopped it."
+  },
+  "hunt": "An email to a finance officer at a fictional company, Northwind Ltd:\n\n\"From: Daniel Okafor (CEO) <d.okafor@northwind-ltd-group.com>\nBoarding a flight, can't talk. We must pay the advisers' retainer of N48,500,000 today before 3pm or we lose a confidential acquisition. Bank details attached. Don't discuss with anyone, legal is strict. Daniel\"\n\nWhat is the problem?\n\nAnswer: Classic BEC. A look-alike domain, a secret deal (justifies silence), a deadline (urgency), CEO authority (discourages questions) and \"can't talk\" (blocks the obvious check). New bank details plus bypassing normal approval is the red flag. Do not pay: call the CEO on a known number and report to security.",
+  "lab": {
+    "title": "Reading a phishing simulation report like a pro",
+    "goal": "Turn raw campaign numbers into the metrics that actually predict how well an organisation would survive a real attack.",
+    "steps": [
+      "A company of 800 staff runs an authorised, pre-announced-to-leadership simulated phishing campaign (fictional invoice lure, rated moderately difficult on the NIST Phish Scale).",
+      "Results: 800 delivered, 96 clicked the link, 30 entered something on the fake page (nothing stored, only a count), 184 reported the email.",
+      "Calculate click rate, data-entry rate and report rate.",
+      "Calculate the report-to-click ratio and interpret the time-to-first-report: the first report arrived after 4 minutes; the security team could pull the email from all inboxes 10 minutes later.",
+      "Decide what the board should hear and what to fix."
+    ],
+    "numbers": [
+      {
+        "label": "Click rate",
+        "calc": "96 / 800 = 0.12 = 12%",
+        "explain": "About one person in eight clicked. On its own, this tells you little: a harder lure would raise it, an easier one would lower it."
+      },
+      {
+        "label": "Data-entry rate (of all staff, and of clickers)",
+        "calc": "30 / 800 = 3.75%; 30 / 96 = about 31% of clickers",
+        "explain": "Most clickers stopped before typing anything. That second barrier (noticing the fake page) matters, and suggests the landing-page cues were spotted by about two thirds of clickers."
+      },
+      {
+        "label": "Report rate and report-to-click ratio",
+        "calc": "184 / 800 = 23%; 184 / 96 = about 1.9 reports per click",
+        "explain": "Nearly twice as many people reported as clicked. That is a healthy sign: the organisation's 'immune system' is reacting."
+      },
+      {
+        "label": "Exposure window",
+        "calc": "first report at 4 min + 10 min to purge = about 14 minutes",
+        "explain": "In a real attack, the malicious email would have been removed from every inbox within about a quarter of an hour, limiting how many people could ever see it."
+      }
+    ],
+    "answer": "The board headline is not \"12% clicked\" but \"we detected and could have contained this attack in about 14 minutes, with nearly two reports for every click\". Fix list: target the 30 data-entry cases with supportive (not punitive) follow-up as a group, add a payment-change verification rule, make the report button easier to find, and repeat with a lure of similar difficulty to compare fairly. No individual names go in the board report."
+  },
+  "tech": {
+    "title": "Skill drill: the pause-and-verify reflex",
+    "why": "Almost every phishing, vishing and deepfake attack depends on one thing: stopping you from checking through a second channel. Building a reflex that kicks in when you feel urgency plus a request protects your money, your employer and your family. It is also the core behaviour that security teams try to build in staff, so practising it yourself makes you a better trainer and a better tester.",
+    "lang": "drill",
+    "code": "STEP 1 - Name the feeling (out loud or in your head):\n  \"I feel rushed / scared / flattered / curious.\"\nSTEP 2 - Name the request:\n  \"They want me to pay / click / share a code / reset access.\"\nSTEP 3 - Ask the killer question:\n  \"If this is real, will it still be real in 10 minutes after I check?\"\nSTEP 4 - Verify out of band (a channel YOU choose):\n  \"Thanks - I'll call you back on the number in our directory.\"\n  \"I'll confirm with your manager on Teams before I action this.\"\nSTEP 5 - Report, even if it was real:\n  \"Forwarded to security - better a false alarm than a late one.\"\n\nPRACTICE DIALOGUE (with a friend playing the caller):\n  Caller: \"This is IT. Your account is locked, read me the code we just sent.\"\n  You:    \"I never read codes to anyone. I'll call the service desk number\n           on the intranet and reference this.\"\n  Caller: \"There's no time, you'll lose access!\"\n  You:    \"Then I'll lose access for ten minutes. Calling back now. Bye.\"",
+    "explain": "Practise with a friend or family member for five minutes: they play a pushy caller using made-up scenarios (never real banks or real people's details), and you run the five steps until the script feels natural. Good looks like this: you stay polite, you never argue about whether the story is true, you simply move the conversation to a channel you control. Then teach the same drill to one relative."
+  },
+  "terms": [
+    {
+      "term": "Business Email Compromise (BEC)",
+      "def": "Fraud in which criminals impersonate a boss, supplier or adviser by email to redirect payments or obtain sensitive data, often with no malware at all.",
+      "use": "\"The invoice looked routine, but a last-minute bank-detail change from a look-alike domain is textbook BEC.\""
+    },
+    {
+      "term": "Smishing",
+      "def": "Phishing by SMS or messaging apps such as WhatsApp, usually with a short urgent message and a link or phone number.",
+      "use": "\"The 'parcel held at customs' texts are a smishing wave; let's warn staff about personal phones too.\""
+    },
+    {
+      "term": "MFA fatigue",
+      "def": "Also called push bombing: flooding a user with login-approval prompts until they approve one out of annoyance or confusion.",
+      "use": "\"Uber 2022 showed MFA fatigue works when paired with a fake IT message; number matching cuts that risk.\""
+    },
+    {
+      "term": "Deepfake",
+      "def": "AI-generated audio, video or images that convincingly imitate a real person's face or voice.",
+      "use": "\"We can't rely on staff spotting a deepfake; we need a call-back rule for every unusual payment request.\""
+    },
+    {
+      "term": "Report rate",
+      "def": "The percentage of people who report a suspicious (or simulated) message to the security team, ideally measured alongside how quickly the first report arrives.",
+      "use": "\"Our click rate is flat, but the report rate doubled and time-to-first-report fell to four minutes.\""
+    },
+    {
+      "term": "NIST Phish Scale",
+      "def": "A method from the US National Institute of Standards and Technology (published 2020) for rating how hard a phishing email is to detect, based on its visible cues and how well its story fits the target.",
+      "use": "\"Before comparing quarters, rate both lures on the NIST Phish Scale, or we are comparing apples and oranges.\""
+    },
+    {
+      "term": "Quishing",
+      "def": "Phishing that hides the malicious link inside a QR code, often on posters, parking meters or PDF attachments, to slip past email link scanners.",
+      "use": "\"A sticker over the car-park QR code is quishing in the physical world.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A finance clerk gets a video call from the 'CFO' asking for an urgent confidential transfer. The face and voice look perfect. What is the best defence?",
+      "options": [
+        "Look closely for glitches around the eyes and mouth before deciding",
+        "Ask the CFO a personal question only the real CFO would know",
+        "Pause and verify through a separate, pre-agreed channel, such as calling the CFO's known number",
+        "Make the transfer, but in smaller amounts to limit loss"
+      ],
+      "answer": 2,
+      "why": "Deepfake quality keeps improving, and personal facts can be found online. The Arup case shows a realistic call can override doubt. Out-of-band verification through a channel you choose defeats the fake regardless of how good it looks."
+    },
+    {
+      "q": "Which metric best indicates that an organisation would contain a real phishing attack quickly?",
+      "options": [
+        "A high report rate and a short time-to-first-report",
+        "A click rate close to zero",
+        "The number of staff who completed annual training",
+        "The number of simulated emails sent per year"
+      ],
+      "answer": 0,
+      "why": "Someone usually clicks. Fast reports let the security team remove the email and block the sender before damage spreads, so report rate and speed predict resilience better than click rate."
+    },
+    {
+      "q": "In the 2022 Uber breach, what turned a stolen password into access?",
+      "options": [
+        "A zero-day exploit in the MFA app",
+        "A deepfake video of Uber's CEO",
+        "A malicious QR code on an office poster",
+        "Repeated MFA push requests plus a message from someone posing as IT telling the contractor to approve"
+      ],
+      "answer": 3,
+      "why": "This was MFA fatigue combined with a fake helper. The attacker exploited annoyance and trust in IT, not a technical flaw. Number matching and 'unexpected prompt = report' training reduce this risk."
+    },
+    {
+      "q": "During an authorised vishing test, the help-desk agent becomes visibly distressed and says they fear losing their job. What should the tester do?",
+      "options": [
+        "Push on to complete the ask, since the client paid for results",
+        "End the call calmly, record the outcome, and alert the client contact so the person is supported",
+        "Reveal the test and explain in detail what the agent did wrong",
+        "Call back later with a different pretext to finish the test"
+      ],
+      "answer": 1,
+      "why": "Professional rules of engagement put people's wellbeing above 'winning'. The tester stops, records, and makes sure the client debriefs and supports the person without blame. The finding is about process, not the individual."
+    },
+    {
+      "q": "Why is BEC often more costly than headline-grabbing malware attacks?",
+      "options": [
+        "It always uses advanced zero-day exploits",
+        "It only targets governments",
+        "It hides inside normal business routines like invoices and payments, so it rarely triggers technical alarms",
+        "Banks never reverse BEC payments under any circumstances"
+      ],
+      "answer": 2,
+      "why": "BEC usually has no malware: just a believable message that exploits authority and routine. FBI IC3 data (about US$2.9 billion in 2023) shows its scale. Payment-verification procedures are the key control."
+    }
+  ],
+  "talk": {
+    "scenario": "A CISO asks you: \"Our phishing click rate is stuck at 10%. Should we run more simulations and discipline repeat clickers?\"",
+    "model": "I would not discipline clickers, because it teaches people to hide mistakes, and hiding is far more dangerous than clicking. I would shift the headline metric to report rate and time-to-first-report, because those tell us how fast we could contain a real attack. I'd also rate each lure on the NIST Phish Scale so we compare difficulty fairly, and add hard controls for the expensive risks: call-back verification for payment changes, number-matching MFA and a tighter help-desk identity check. Field research, such as Lain and colleagues' 2022 study of over 14,000 employees, suggests reporting culture beats click-shaming."
+  },
+  "reflect": "Think of the last time a message made you feel rushed or scared (a bank alert, a 'boss' message, a family emergency text). What was the request attached to that feeling, and did you verify it through a separate channel? Write the one-sentence call-back phrase you will use from now on, and decide which family member you will teach it to this week."
+}

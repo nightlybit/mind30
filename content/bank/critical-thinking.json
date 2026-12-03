@@ -1,0 +1,739 @@
+{
+  "category": "critical-thinking",
+  "title": "Critical thinking: evaluating psychology claims",
+  "group": "Skills",
+  "about": "Evaluate pop-psychology headlines, study designs and famous myths: correlation vs causation, small samples, regression to the mean, base rates, survivorship, unfalsifiable claims. Tested in psychology degrees, research-methods exams, graduate aptitude tests and any role that reads evidence.",
+  "tips": [
+    "First ask 'compared to what?' A claim with no control group or comparison trend is weak.",
+    "Correlation: list a third variable and a reverse-causation story before accepting cause.",
+    "Extreme starting points regress toward average; check how people were recruited.",
+    "For screening and lie-detection claims, convert to natural frequencies (out of 1,000) and use the base rate.",
+    "Small samples, one study, no replication, big effect: be sceptical, and check for pre-registration.",
+    "If no possible result could disprove a claim, it is unfalsifiable, not powerful."
+  ],
+  "seconds": 75,
+  "questions": [
+    {
+      "id": "crt-001",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Headline: \"People who drink red wine live longer, study finds.\" The study compared 20,000 adults' self-reported drinking habits with death records over 10 years.",
+      "q": "What is the biggest problem with the headline's implied message that red wine makes you live longer?",
+      "options": [
+        "20,000 adults is too small a sample to detect an effect on lifespan",
+        "Ten years is too long a follow-up, so drinking habits will have drifted too far",
+        "Death records are a subjective outcome that depends on doctors' opinions",
+        "It is correlational, so a third factor such as wealth could explain both"
+      ],
+      "answer": 3,
+      "why": "Observational data show a **correlation**, not cause. Moderate wine drinkers tend to be wealthier and healthier in other ways (a **confounder**, like ice-cream sales and drownings both rising in summer). 20,000 is a large sample and death records are a hard, objective outcome, so those options are wrong."
+    },
+    {
+      "id": "crt-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "A friend says: \"We only use 10% of our brains, so this app unlocks the other 90%.\" What does the evidence say?",
+      "options": [
+        "Unknown, because brain scans cannot image the whole brain at the same moment",
+        "True for adults, whose brains prune unused areas, but not for growing children",
+        "Roughly true: most neurons are held in reserve and only fire under special training",
+        "A myth: scans show nearly all regions are active, and damage almost anywhere causes loss"
+      ],
+      "answer": 3,
+      "why": "The **10% brain myth** has no scientific basis. fMRI and PET show all regions are used, and the brain is metabolically expensive (about 20% of the body's energy), which evolution would not waste on idle tissue. Any app selling the 'other 90%' is selling a myth."
+    },
+    {
+      "id": "crt-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "A teacher tests each pupil's 'learning style' (visual, auditory, kinaesthetic) and then teaches each pupil only in that style. What does the evidence say?",
+      "options": [
+        "Good studies find no benefit from matching teaching to a pupil's preferred style",
+        "Matching helps children whose styles are still forming, but not adults with fixed styles",
+        "The approach works for kinaesthetic learners only, because movement aids memory",
+        "Matching each pupil's style reliably raises test scores, especially in maths and reading"
+      ],
+      "answer": 0,
+      "why": "Pashler and colleagues (2008) reviewed the evidence and found almost no studies with the right design, and those that existed did not support **meshing**. People have preferences, but teaching to them does not improve learning. What works is matching the method to the *content* (diagrams for maps, practice for skills), plus spacing and retrieval practice."
+    },
+    {
+      "id": "crt-004",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A pop-science book claims: \"Standing in a 'power pose' for two minutes raises testosterone, lowers cortisol and makes you take more risks.\" It cites one 2010 study with 42 participants.",
+      "q": "What is the most accurate summary of the current evidence?",
+      "options": [
+        "Large replications found no hormone effects; at most a small felt-power effect remains",
+        "Power posing works only when done in front of others, which earlier studies left out",
+        "The hormone effects have been replicated many times in large, pre-registered samples",
+        "The original study was retracted after an investigation found its data were fabricated"
+      ],
+      "answer": 0,
+      "why": "Carney, Cuddy and Yap (2010) was small. Ranehill et al. (2015, about 200 people) found no hormone or risk-taking effects, and the first author, Dana Carney, publicly said in 2016 she no longer believed the effect is real. It was not retracted for fraud. A small effect on *self-reported* feelings of power may remain. Small sample + flashy finding = check for replications."
+    },
+    {
+      "id": "crt-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "A survey finds that children who eat breakfast get better grades. Which conclusion is justified?",
+      "options": [
+        "Breakfast causes better grades, so schools should serve breakfast to raise attainment",
+        "They are associated, but the survey alone cannot show breakfast causes better grades",
+        "There is no real relationship, because surveys of children's habits are always unreliable",
+        "Better grades cause children to eat breakfast, because successful pupils feel hungrier"
+      ],
+      "answer": 1,
+      "why": "A survey shows **association**. Family routine, income or parental involvement could drive both. To test causation you need an experiment (e.g., randomly giving some schools a breakfast programme). Saying 'no relationship' throws away the real finding."
+    },
+    {
+      "id": "crt-006",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A sports magazine notes that athletes who appear on its cover often perform worse the following season. Readers call it 'the cover jinx'.",
+      "q": "Which explanation is most likely?",
+      "options": [
+        "Selection bias: the magazine reports only on cover athletes who later go on to fail",
+        "The magazine tends to choose athletes who are already carrying injuries into the next season",
+        "Regression to the mean: covers follow unusually good runs, which rarely last",
+        "Fame pressure causes measurable performance anxiety in every athlete who appears on a cover"
+      ],
+      "answer": 2,
+      "why": "**Regression to the mean**: an extreme score is partly luck, and luck does not repeat on demand, so the next score tends to be closer to average. Like a student who scores 98% on one test usually scoring a bit lower next time. No jinx is needed. Pressure may play a small role but is not the most likely general explanation."
+    },
+    {
+      "id": "crt-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "A therapist says: \"If my method works, the client improves. If the client gets worse, that shows deep healing has started, which also proves the method works.\" What is the flaw?",
+      "options": [
+        "It confuses correlation with causation in how clients improve",
+        "It relies on a sample of clients far too small to generalise from",
+        "It commits base-rate neglect about how common deep healing is",
+        "It is unfalsifiable: no possible result could count against it"
+      ],
+      "answer": 3,
+      "why": "Karl Popper's point: a scientific claim must say what evidence would prove it wrong. If both improvement and worsening 'prove' the method, it can never be tested. That is a warning sign of pseudoscience, not of a powerful therapy."
+    },
+    {
+      "id": "crt-008",
+      "type": "mcq",
+      "level": 1,
+      "q": "An article says: \"Every successful entrepreneur we interviewed dropped out of university, so dropping out leads to success.\" What is the main flaw?",
+      "options": [
+        "Reverse causation: success made the entrepreneurs drop out of university",
+        "The placebo effect: believing in success makes people succeed",
+        "Regression to the mean: unusual success tends to fade over time",
+        "Survivorship bias: dropouts who failed were never interviewed"
+      ],
+      "answer": 3,
+      "why": "**Survivorship bias** means looking only at the winners who 'survived' the filter. It is like studying planes that returned from battle and forgetting the ones that were shot down (Abraham Wald, WWII). To judge the claim you need to compare success rates of dropouts and graduates."
+    },
+    {
+      "id": "crt-009",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A screening test for a rare condition is 90% sensitive (catches 90% of true cases) and has a 9% false-positive rate. The condition affects 1% of people. Kemi tests positive.",
+      "q": "Roughly what is the chance Kemi actually has the condition?",
+      "options": [
+        "About 50%",
+        "About 91%",
+        "About 9%",
+        "About 90%"
+      ],
+      "answer": 2,
+      "why": "Use 1,000 people: 10 have it, 9 test positive. Of the 990 without it, 9% (about 89) also test positive. So about 9 of 98 positives are real, roughly 9%. Ignoring how rare the condition is (**base-rate neglect**) makes people guess 90%, as Gigerenzer showed with doctors."
+    },
+    {
+      "id": "crt-010",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A company reports that staff who took its mindfulness course had 30% fewer sick days the following year. Staff chose whether to sign up.",
+      "q": "What is the strongest alternative explanation?",
+      "options": [
+        "Sick-day records are always inaccurate and cannot be used as an outcome",
+        "Self-selection: healthier, more motivated staff may have volunteered",
+        "The sample was certainly too small to detect a 30% difference reliably",
+        "Mindfulness cannot affect physical health, so the result must be an error"
+      ],
+      "answer": 1,
+      "why": "When people **choose** the treatment, the groups differ before it starts. Volunteers may already be healthier or more conscientious. **Random assignment** fixes this by making groups similar on average. Saying mindfulness 'cannot' work goes beyond the evidence."
+    },
+    {
+      "id": "crt-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "A headline reads: \"Scientists prove video games cause violence.\" The study measured 60 students' noise-blast aggression in a lab right after playing a game. What should a careful reader say first?",
+      "options": [
+        "This is strong proof, because any randomised experiment establishes real-world causation",
+        "Lab studies are always worthless, so the finding tells us nothing about games at all",
+        "One small lab study cannot prove a real-world claim, and lab aggression is not real violence",
+        "Games must be safe, because the study used adult students rather than vulnerable children"
+      ],
+      "answer": 2,
+      "why": "Experiments can show short-term effects on a lab measure, but 'prove' is almost never the right word in science, and blasting a noise at a stranger is not street violence. Meta-analyses disagree on the size of game-aggression effects (Anderson et al. 2010 vs Ferguson's critiques). Lab studies are useful, not worthless."
+    },
+    {
+      "id": "crt-012",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Twenty patients with back pain tried a new herbal cream. Most felt better within three weeks.",
+      "q": "Which missing element most limits what we can conclude?",
+      "options": [
+        "A larger dose of the cream, to make any improvement more visible",
+        "A control group, because back pain often improves on its own",
+        "Patients' blood type, since herbal compounds act differently by type",
+        "A longer follow-up of several years before reporting any result"
+      ],
+      "answer": 1,
+      "why": "Without a control group, you cannot separate the cream's effect from **natural recovery**, **regression to the mean** (people try remedies when pain peaks) and **placebo**. A randomised, ideally blinded, comparison is needed."
+    },
+    {
+      "id": "crt-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "\"Brain scans show that people who meditate have thicker cortex in attention areas, so meditation grows your brain.\" The study compared long-term meditators with non-meditators. What is the flaw?",
+      "options": [
+        "It is cross-sectional: people with that brain structure may be drawn to meditation",
+        "The finding is unfalsifiable, because brain thickness cannot be tested by experiment",
+        "Meditation is known to shrink the cortex, so the finding must be a measurement error",
+        "Brain scans cannot measure cortical thickness accurately enough to compare groups"
+      ],
+      "answer": 0,
+      "why": "Comparing existing groups at one time point cannot show direction. Pre-existing differences (**reverse causation** or **selection**) are possible. A **longitudinal** or randomised design that scans the same people before and after training is needed. Pretty brain pictures also make weak claims seem stronger (the 'seductive allure' of neuroscience, Weisberg et al. 2008)."
+    },
+    {
+      "id": "crt-014",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which claim is falsifiable (could in principle be shown wrong)?",
+      "options": [
+        "Everything that happens to a person happens for a deeper reason they may not see",
+        "People who sleep under 6 hours score lower on a memory test than those who sleep 8",
+        "Your aura changes colour when you are sad, but no instrument can ever detect it",
+        "Your true personality is hidden and only appears when nobody is observing you"
+      ],
+      "answer": 1,
+      "why": "A falsifiable claim predicts something observable that could turn out false. The sleep claim names groups and a measurable outcome. The others are protected from any test."
+    },
+    {
+      "id": "crt-015",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A clinic advertises: \"98% of our clients would recommend us!\" The figure comes from an optional survey emailed to clients who completed the full programme.",
+      "q": "Why is the 98% figure misleading?",
+      "options": [
+        "A figure of 98% is statistically impossible for any satisfaction survey",
+        "Satisfaction surveys always underestimate how happy clients really are",
+        "Health clinics are legally barred from using percentages in their advertising",
+        "It excludes dropouts (likely the least satisfied) and relies on voluntary replies"
+      ],
+      "answer": 3,
+      "why": "Two filters inflate the number: **survivorship** (only completers asked) and **non-response bias** (satisfied people more likely to reply). Ask: what share of everyone who started responded, and what happened to dropouts?"
+    },
+    {
+      "id": "crt-016",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Study A (n=24) found a new memory supplement raised recall by 40%. Study B (n=1,200, pre-registered) found a 2% improvement, not statistically significant.",
+      "q": "How should a careful reader weigh these?",
+      "options": [
+        "Weight Study B more: small studies exaggerate effects, and it was pre-registered",
+        "Trust Study A, because a 40% effect is too large to have arisen from chance",
+        "Ignore both, because two studies that disagree cancel each other out completely",
+        "Average them, concluding the supplement improves recall by about 21% across both studies"
+      ],
+      "answer": 0,
+      "why": "Small samples bounce around, and the ones that get published tend to be the lucky big results (the 'winner's curse'). **Pre-registration** fixes the plan before data come in, blocking **p-hacking**. Simple averaging ignores the huge difference in precision."
+    },
+    {
+      "id": "crt-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "A wellness influencer says: \"Thousands of people say my detox tea cured their anxiety. You can't argue with that many testimonials.\" What is the best response?",
+      "options": [
+        "The claim is true as long as the influencer sincerely believes in the tea",
+        "Testimonials cannot rule out placebo, natural recovery and selective sharing",
+        "Anxiety cannot be measured, so neither the claim nor any criticism of it can be tested",
+        "Thousands of independent testimonials count as strong scientific evidence of a cure"
+      ],
+      "answer": 1,
+      "why": "Anecdotes are selected (people who felt no change rarely post) and uncontrolled. Anxiety fluctuates and often eases with time. Sincerity is not evidence. Treatments for anxiety with good trial evidence include CBT and some medications."
+    },
+    {
+      "id": "crt-018",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which design best tests whether a new reading programme causes better reading?",
+      "options": [
+        "Ask teachers to list which pupils they believe improved most during the year",
+        "Compare schools that chose the programme with schools that decided not to",
+        "Test programme pupils' reading after the programme and check it is above average",
+        "Randomly assign classes to the programme or usual teaching, then compare"
+      ],
+      "answer": 3,
+      "why": "**Random assignment** balances unknown differences between groups, so a difference afterwards points to the programme. Self-chosen schools differ in many ways; no-comparison and opinion designs cannot isolate the effect."
+    },
+    {
+      "id": "crt-019",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Kofi notices that every time he wears his lucky shirt to an interview, he gets a callback. He has worn it to three interviews.",
+      "q": "What best describes the problem with Kofi's reasoning?",
+      "options": [
+        "Three cases with no comparison cannot separate the shirt from chance",
+        "The shirt effect is unfalsifiable, because no interview could ever test it",
+        "Base-rate neglect: he ignores how many applicants usually get callbacks",
+        "Regression to the mean: his callbacks will drop back towards average soon"
+      ],
+      "answer": 0,
+      "why": "Three cases is far too few, and he has no comparison with interviews without the shirt. Confirmation bias also makes hits memorable. A 'lucky' ritual may help confidence, but the shirt is not the cause he thinks."
+    },
+    {
+      "id": "crt-020",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A paper tests 20 different personality traits against coffee drinking. One (openness) shows p = .04. The headline: \"Coffee drinkers are more creative.\"",
+      "q": "What is the main problem?",
+      "options": [
+        "Openness is not a measurable trait, so any result about it is meaningless",
+        "Multiple comparisons: about one chance 'hit' is expected in 20 tests",
+        "p = .04 means there is a 96% chance the coffee-openness link is real",
+        "Sample size is not reported, so no conclusion about the data is possible"
+      ],
+      "answer": 1,
+      "why": "Each test at the .05 level has a 5% false-alarm chance when there is no effect. Twenty tests give about one false alarm on average. Without correction (e.g., Bonferroni) or a pre-registered prediction, one hit is weak. Also, p = .04 is NOT the probability the effect is real, a very common misreading."
+    },
+    {
+      "id": "crt-021",
+      "type": "mcq",
+      "level": 3,
+      "q": "A researcher says: \"p = .03, so there is only a 3% chance my hypothesis is wrong.\" What is the correct interpretation?",
+      "options": [
+        "If there were no effect, results this extreme would appear about 3% of the time",
+        "The effect must be large and important, since p is well below .05",
+        "There is a 97% chance that the researcher's hypothesis is actually true",
+        "Another lab repeating the study would get the same result 97% of the time"
+      ],
+      "answer": 0,
+      "why": "A **p-value** is the probability of data this extreme *assuming the null hypothesis is true*. It says nothing directly about the probability the hypothesis is true, the size of the effect, or the chance of replication (see the ASA statement on p-values, 2016)."
+    },
+    {
+      "id": "crt-022",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A news story: \"Since our city installed more street lights, crime has dropped 15%.\" National crime fell 14% over the same period.",
+      "q": "What does the national figure suggest?",
+      "options": [
+        "Crime statistics are meaningless, so neither figure can be compared at all",
+        "Street lights increase crime, because the city did worse than it should have",
+        "The lights caused the 15% fall, since the drop started after they went up",
+        "Most of the drop probably reflects a wider trend, so the lights added little"
+      ],
+      "answer": 3,
+      "why": "Always ask: **compared to what?** A comparison trend (like a control group) shows the city did only about 1 point better than the country. Lights might still help a little, but the headline credits them with a change that was happening anyway."
+    },
+    {
+      "id": "crt-023",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is an example of confirmation bias when evaluating a psychology claim?",
+      "options": [
+        "Asking how big the reported effect was, not just whether it was significant",
+        "Looking for a replication of the finding by a different, independent lab",
+        "Searching only for articles that support your existing view on astrology",
+        "Checking whether a study randomly assigned participants to its conditions"
+      ],
+      "answer": 2,
+      "why": "**Confirmation bias** is seeking, noticing and remembering information that fits what we already believe. The other three are good critical-thinking habits."
+    },
+    {
+      "id": "crt-024",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A website claims a personality quiz is 'scientifically valid' because 90% of people say their results describe them 'very well'.",
+      "q": "Which effect best explains why people rate it so highly?",
+      "options": [
+        "The Hawthorne effect: people answer more honestly when they know they are observed",
+        "Regression to the mean: people's ratings drift towards the average over time",
+        "The placebo effect: believing the quiz is scientific makes its results come true",
+        "The Barnum (Forer) effect: vague, flattering statements feel personally accurate"
+      ],
+      "answer": 3,
+      "why": "Forer (1949) gave students the same generic profile and they rated it as highly accurate. Statements like 'you have a great deal of unused potential' fit nearly everyone. Real validity means the test predicts something measurable, not that people like their results."
+    },
+    {
+      "id": "crt-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "Is the Myers-Briggs Type Indicator (MBTI) a good tool for hiring decisions?",
+      "options": [
+        "Yes: it is the most validated personality test in occupational psychology",
+        "No, because research shows personality never predicts anything at work",
+        "No: types are unstable on retest and predict job performance poorly",
+        "Yes, provided candidates answer honestly and the results are interpreted by HR"
+      ],
+      "answer": 2,
+      "why": "Research shows weak **test-retest reliability** (many people change type within weeks) and little predictive validity for performance. Big Five traits (especially conscientiousness) do predict job performance modestly. So personality matters, just not via MBTI types."
+    },
+    {
+      "id": "crt-026",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A depression study reports that the new therapy 'reduced symptoms significantly' (p < .001). Buried in the table: average improvement of 1 point on a 63-point scale; n = 8,000.",
+      "q": "What is the key critical point?",
+      "options": [
+        "8,000 participants is too few for depression research, so the result is unreliable",
+        "A p-value that small proves the improvement could not have been a placebo effect",
+        "p < .001 proves the therapy is highly effective for most people with depression",
+        "Significant is not the same as clinically meaningful; huge samples flag tiny effects"
+      ],
+      "answer": 3,
+      "why": "Large samples detect tiny differences. Always look at **effect size** and whether the change matters to patients. On the BDI-II (0-63), a 1-point change is unlikely to be noticeable to a person; the minimal clinically important difference is usually several points."
+    },
+    {
+      "id": "crt-027",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which source should you generally trust most about whether a therapy works?",
+      "options": [
+        "A celebrity's detailed account of their own recovery",
+        "A systematic review or meta-analysis of randomised trials",
+        "A single newspaper article written by a health journalist",
+        "The therapist's own website listing their client success rates"
+      ],
+      "answer": 1,
+      "why": "**Systematic reviews** pool many trials using a pre-set method, reducing chance and cherry-picking. They are near the top of the evidence pyramid, though their quality depends on the trials included."
+    },
+    {
+      "id": "crt-028",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A parent says: \"After my son got his vaccinations, he was diagnosed with autism, so the vaccine caused it.\"",
+      "q": "Which reasoning error is this?",
+      "options": [
+        "Post hoc ergo propter hoc: assuming that what came after was caused by what came before",
+        "Regression to the mean: the child's behaviour was unusually typical before vaccination",
+        "Survivorship bias: only children who developed autism are being looked at",
+        "The Barnum effect: a vague diagnosis feels personally accurate to the parent"
+      ],
+      "answer": 0,
+      "why": "Autism signs often become noticeable around the age of routine vaccinations, so timing coincides. Large studies (e.g., a Danish cohort of about 650,000 children, Hviid et al. 2019) found no link. Wakefield's 1998 paper was retracted (2010) for misconduct. 'After' does not mean 'because'."
+    },
+    {
+      "id": "crt-029",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A study finds that people who own more books have children with higher reading scores. A politician proposes posting 100 free books to every household.",
+      "q": "What is the strongest critique of the policy logic?",
+      "options": [
+        "The study must have had a small sample, so the correlation is probably due to chance",
+        "Correlations between home books and reading scores are close to zero in most studies",
+        "Books are too expensive to post, so the policy would fail on cost alone",
+        "Books may mark parental education and reading habits, which posting books won't change"
+      ],
+      "answer": 3,
+      "why": "This treats a **proxy** as a cause. Book-filled homes often reflect deeper factors (parents who read aloud, education, time). Giving books might help somewhat, but the correlation overstates the likely benefit. A randomised book-gifting trial would test it directly."
+    },
+    {
+      "id": "crt-030",
+      "type": "mcq",
+      "level": 1,
+      "q": "A claim says: \"Left-brained people are logical; right-brained people are creative.\" What does the evidence say?",
+      "options": [
+        "It is accurate, and brain scans can sort people into the two personality types",
+        "It applies only to left-handed people, who are mostly right-brain dominant",
+        "Some functions are lateralised, but people are not left- or right-brained",
+        "Creativity happens only in the right hemisphere, so the claim is half true"
+      ],
+      "answer": 2,
+      "why": "Language tends to be lateralised to the left, for example, but a large scan study (Nielsen et al. 2013, over 1,000 people) found no evidence of individuals being overall 'left-' or 'right-brain dominant'. The personality-type version is pop-psychology."
+    },
+    {
+      "id": "crt-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "An app's study shows users' anxiety scores dropped from 'severe' to 'moderate' over 8 weeks. Users were recruited when their anxiety was at its peak. Which effect could explain the drop without the app?",
+      "options": [
+        "Base-rate neglect",
+        "Regression to the mean",
+        "Survivorship bias of the app company",
+        "The Dunning-Kruger effect"
+      ],
+      "answer": 1,
+      "why": "Recruiting people at an extreme point means many will drift back toward their usual level anyway. That is **regression to the mean**. A control group recruited the same way would show how much drop happens without the app."
+    },
+    {
+      "id": "crt-032",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A meta-analysis of 'ego depletion' (willpower running out like a fuel tank) found a moderate effect. A later pre-registered multi-lab replication (Hagger et al. 2016, 23 labs, over 2,000 people) found an effect near zero.",
+      "q": "Which is the most likely reason the original meta-analysis overestimated the effect?",
+      "options": [
+        "Publication bias: null results were less likely to be published and pooled",
+        "People's willpower genuinely changed between the original studies and the replication",
+        "Meta-analyses always underestimate effects, so the replication must be wrong",
+        "The replication labs worked in languages other than English, which altered the tasks"
+      ],
+      "answer": 0,
+      "why": "Meta-analyses can only pool what is published. If null results sit in file drawers (the **file-drawer problem**), the pooled effect is inflated. Pre-registered multi-lab studies publish whatever they find, making them more trustworthy for this question."
+    },
+    {
+      "id": "crt-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "\"Women talk three times as much as men,\" says a bestselling book. A study recording real speech (Mehl et al. 2007) found both sexes speak about 16,000 words a day. What lesson does this teach?",
+      "options": [
+        "Popular 'facts' often lack a source; check if a claim rests on measurement",
+        "Everyday speech cannot be measured scientifically, so both claims are guesses",
+        "Books are always wrong about psychology, so bestsellers should be ignored",
+        "The recording study showed that men actually talk more than women"
+      ],
+      "answer": 0,
+      "why": "Mehl and colleagues used recorders sampling daily speech and found no meaningful sex difference. The bestseller figure had no solid source. Ask: 'Who measured this, how, and where is the data?'"
+    },
+    {
+      "id": "crt-034",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is a placebo effect?",
+      "options": [
+        "Improvement from expectation and the treatment ritual, not the active ingredient",
+        "When patients drop out of a trial because they believe they got the dummy pill",
+        "A side effect caused by the real drug that patients mistake for an improvement",
+        "When a drug works in animal studies but fails to work in human trials"
+      ],
+      "answer": 0,
+      "why": "Placebo responses are real experiences (especially for pain and mood) driven by expectation and context. This is why trials compare a treatment with a placebo: the drug must beat the ritual, not just do something."
+    },
+    {
+      "id": "crt-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "A study found that people who use social media more report more depression. Which alternative explanation is reverse causation?",
+      "options": [
+        "Already-depressed people may spend more time on social media",
+        "Wealthier people use social media more and also report more stress",
+        "The depression questionnaire was too long, so tired people scored higher",
+        "Social media is too recent an invention for any reliable research on it"
+      ],
+      "answer": 0,
+      "why": "**Reverse causation** means the supposed effect is actually the cause. Withdrawn, low-mood people may scroll more. Longitudinal and experimental studies (e.g., randomised quitting studies) help sort out direction; current evidence suggests small average associations with much debate."
+    },
+    {
+      "id": "crt-036",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Researcher Ada analysed her data five different ways, removed some 'outliers' after seeing the results, and reported only the analysis that reached p < .05.",
+      "q": "What is this practice called, and why does it matter?",
+      "options": [
+        "Blinding; removing outliers after looking prevents the researcher's own bias",
+        "p-hacking; it inflates false positives, so many findings won't replicate",
+        "Meta-analysis; combining five analyses gives a more precise pooled estimate",
+        "Triangulation; checking several analyses strengthens confidence in the conclusion"
+      ],
+      "answer": 1,
+      "why": "Simmons, Nelson and Simonsohn (2011) showed that flexible choices (stopping rules, outlier removal, which measures to report) can push false-positive rates well above 5%. Pre-registration and sharing data reduce it. This helped explain the replication crisis (Open Science Collaboration 2015, about 36% of 100 studies replicated)."
+    },
+    {
+      "id": "crt-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "A self-help guru says: \"Positive thinking attracts good things. If bad things happen, you weren't positive enough.\" What makes this claim problematic?",
+      "options": [
+        "It confuses sensitivity with specificity when predicting good outcomes",
+        "It is unfalsifiable and blames victims for any bad outcome",
+        "It is well supported by randomised trials of positive thinking and wealth",
+        "It is drawn from a large representative sample of successful people"
+      ],
+      "answer": 1,
+      "why": "The claim has a built-in escape hatch, so no evidence can count against it. It also shifts blame onto people facing illness or poverty. Optimism has some modest links to coping, but 'manifesting' outcomes is not supported."
+    },
+    {
+      "id": "crt-038",
+      "type": "mcq",
+      "level": 1,
+      "q": "Why are double-blind trials used?",
+      "options": [
+        "So participants can choose their own group without feeling pressured",
+        "To make the study shorter by removing the need for a follow-up period",
+        "To save money, because blinded trials need fewer participants to recruit",
+        "So neither participants nor researchers know who got the real treatment"
+      ],
+      "answer": 3,
+      "why": "If the researcher knows who got the drug, they may rate improvement differently (**experimenter bias**). If the patient knows, expectations change the outcome. Blinding both protects against both."
+    },
+    {
+      "id": "crt-039",
+      "type": "mcq",
+      "level": 2,
+      "passage": "An online article: \"Study of 500 university students in the US shows that people prefer fairness in economic games, proving fairness is universal human nature.\"",
+      "q": "What is the main problem with generalising this claim?",
+      "options": [
+        "500 participants is too many, so trivial preferences become significant",
+        "Economic games are banned from psychology research by ethics boards",
+        "The sample is WEIRD and may not represent people in other cultures",
+        "University students never behave fairly, so the result must be an artefact"
+      ],
+      "answer": 2,
+      "why": "Henrich, Heine and Norenzayan (2010) showed many findings vary across cultures, and that economic-game offers differ between societies (Henrich et al. 2005). 'Universal' claims need samples from many cultures, including Africa and Asia."
+    },
+    {
+      "id": "crt-040",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A company runs a training course for employees with the worst sales figures last quarter. Next quarter their sales rise. The trainer claims credit. Employees with the best figures got praise, and their sales fell.",
+      "q": "What is the best conclusion?",
+      "options": [
+        "Training works and praise harms performance, so the firm should expand training and stop praise",
+        "Praise causes complacency, so managers should criticise top performers more often",
+        "Both changes fit regression to the mean; without a control group the training's effect is unknown",
+        "Sales figures are pure noise, so neither change tells the firm anything useful"
+      ],
+      "answer": 2,
+      "why": "Kahneman describes Israeli flight instructors who believed punishment worked and praise backfired, a classic regression illusion. Extreme quarters (good or bad) tend to be followed by more average ones. Compare trained vs untrained low performers to judge the course."
+    },
+    {
+      "id": "crt-041",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which question is MOST useful for checking a surprising psychology headline?",
+      "options": [
+        "How many times has the article been shared online so far?",
+        "Is the headline written in an exciting, memorable way?",
+        "Has it been replicated in a large, independent study?",
+        "Does the finding fit with what I already believe is true?"
+      ],
+      "answer": 2,
+      "why": "Replication is the strongest everyday check. Popularity and fitting your views are not evidence; the last option is confirmation bias in action."
+    },
+    {
+      "id": "crt-042",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Headline: \"Bilingual people get dementia 4 years later!\" Based on a hospital study comparing ages at diagnosis among patients who were bilingual vs monolingual.",
+      "q": "Which issue should a careful reader consider?",
+      "options": [
+        "Age at diagnosis equals age of onset, so the comparison has no hidden problems",
+        "The groups may differ in education, migration and when they seek diagnosis",
+        "Dementia cannot be diagnosed in hospitals, so the study measured something else",
+        "The study proves bilingualism causes protection, so the headline is accurate"
+      ],
+      "answer": 1,
+      "why": "Observational groups differ in many ways, and diagnosis age depends on when people see a doctor. Studies of the 'bilingual advantage' have mixed results, with some large studies finding little effect. The claim needs caution."
+    },
+    {
+      "id": "crt-043",
+      "type": "mcq",
+      "level": 3,
+      "q": "A test for detecting lies via 'microexpressions' is marketed to airports as 70% accurate. What is the most important missing information?",
+      "options": [
+        "The base rate and false-positive rate, since rare targets make most alarms false",
+        "The name of the company that developed and sold the test to the airports",
+        "Whether the screening uses recorded video or live observation of passengers",
+        "How many hours of training each screener needs before using the method"
+      ],
+      "answer": 0,
+      "why": "If 1 in 10,000 passengers is a threat, even a decent test flags thousands of innocent people for every real case. Also, the evidence for microexpression lie detection is weak; the US TSA's SPOT programme was criticised by the GAO (2013) for lacking scientific validation. People detect lies at about 54% accuracy (Bond & DePaulo 2006)."
+    },
+    {
+      "id": "crt-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "\"Sugar makes children hyperactive,\" say many parents. In double-blind studies, children given sugar vs a sugar-free sweetener showed no behaviour difference. Why might parents still believe it?",
+      "options": [
+        "The studies used too much sugar, which makes children sleepy rather than active",
+        "Sugar affects only children over ten, and most studies tested younger children",
+        "Expectations: parents told their child had sugar rated him as more hyperactive",
+        "Parents observe their own children better than researchers can in any trial"
+      ],
+      "answer": 2,
+      "why": "Meta-analysis (Wolraich et al. 1995) found no effect. Hoover and Milich (1994) told some mothers their son had sugar (he had placebo); those mothers rated him more hyperactive. Birthday parties are exciting with or without sugar."
+    },
+    {
+      "id": "crt-045",
+      "type": "mcq",
+      "level": 1,
+      "q": "What does 'sample size' affect most directly?",
+      "options": [
+        "Whether the study is ethical enough to pass a review board",
+        "Whether the hypothesis being tested is actually true or false",
+        "The average age of the participants who end up in the study",
+        "How precise an estimate is; small samples swing more by chance"
+      ],
+      "answer": 3,
+      "why": "Like tossing a coin 4 times vs 400 times: small samples give more extreme results by luck. Larger samples narrow the **confidence interval**. Size does not fix bad design or bias, though."
+    },
+    {
+      "id": "crt-046",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Trial: new anxiety drug vs placebo. 30% of the drug group dropped out because of side effects; 10% of the placebo group dropped out. Results were analysed only for people who finished.",
+      "q": "What is the main bias risk?",
+      "options": [
+        "Observer drift: raters' standards changed as the trial went on, biasing later scores",
+        "Attrition bias: analysing only completers can flatter the drug; intention-to-treat is preferred",
+        "Placebo groups always do better in anxiety trials, so the drug looks worse than it is",
+        "Demand characteristics: completers guessed the hypothesis and answered to please researchers"
+      ],
+      "answer": 1,
+      "why": "When dropouts differ between groups, the completers are no longer comparable. **Intention-to-treat** analysis includes everyone as randomised, which keeps the benefit of randomisation."
+    },
+    {
+      "id": "crt-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "\"Listening to Mozart makes babies smarter\" became a popular claim. What did the original 1993 study (Rauscher et al.) actually test?",
+      "options": [
+        "School grades over ten years in children who took classical music lessons",
+        "Brain growth in toddlers, measured by MRI scans before and after music sessions",
+        "A brief boost on one spatial task in college students, which often failed to replicate",
+        "Long-term IQ gains in infants who heard Mozart daily for their first year of life"
+      ],
+      "answer": 2,
+      "why": "The 'Mozart effect' was about adults and lasted minutes. Meta-analyses (Pietschnig et al. 2010) found little or no specific effect. The claim spread far beyond what the data showed, even leading a US state to hand out classical-music CDs to parents."
+    },
+    {
+      "id": "crt-048",
+      "type": "mcq",
+      "level": 1,
+      "q": "A friend says a horoscope predicted her week perfectly. Which explanation best fits?",
+      "options": [
+        "Horoscopes have been validated by controlled psychology research on personality",
+        "She has unusually high intuition, which lets her interpret the forecast well",
+        "Vague statements fit many weeks, and she remembers hits and forgets misses",
+        "Her week was shaped by the alignment of the stars at the time of her birth"
+      ],
+      "answer": 2,
+      "why": "This combines the **Barnum effect** and **selective memory**. Controlled tests of astrology (e.g., Carlson 1985 in Nature) found astrologers could not match charts to personality profiles above chance."
+    },
+    {
+      "id": "crt-049",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A study reports: \"Children diagnosed with ADHD are 2x more likely to be the youngest in their school year.\"",
+      "q": "What is the most defensible interpretation?",
+      "options": [
+        "Relative immaturity versus older classmates may be mistaken for ADHD symptoms",
+        "Being born late in the school year causes brain changes that produce ADHD",
+        "Older children are simply better at hiding their ADHD symptoms from teachers",
+        "ADHD is not a real condition, since diagnosis depends on birth month alone"
+      ],
+      "answer": 0,
+      "why": "Several large studies (e.g., in Canada and Taiwan) report this relative-age effect, suggesting some over-diagnosis of younger children. This does not mean ADHD is unreal; it shows how comparison context shapes judgement. (The exact ratio varies by study.)"
+    },
+    {
+      "id": "crt-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which feature is a red flag for pseudoscience in a psychology product?",
+      "options": [
+        "It reports effect sizes and confidence intervals alongside its main results",
+        "It relies on testimonials and the inventor's unpublished research",
+        "It cites randomised controlled trials run by independent research groups",
+        "It describes clearly which people it does NOT work for and why"
+      ],
+      "answer": 1,
+      "why": "Lilienfeld and colleagues list warning signs: reliance on anecdotes, no self-correction, evasion of peer review, overuse of jargon, and claims that it works for everyone. Honest products describe limits."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "day": 17,
+  "week": 3,
+  "title": "Psychosis, bipolar, personality, addiction and neurodevelopment",
+  "theme": "Clinical",
+  "minutes": 50,
+  "mindset": "The most stigmatised conditions are also the most misunderstood - behind every label is a person whose outcome depends hugely on early, respectful, evidence-based help.",
+  "cards": [
+    {
+      "title": "Psychosis: losing touch with shared reality",
+      "body": "**Psychosis** is a state, not a diagnosis: the mind loses contact with shared reality. **Hallucinations** are perceptions with no outside source, most often hearing voices. **Delusions** are fixed false beliefs held despite clear evidence, such as being followed by the secret service - and not explained by the person's culture or religion. A belief in witchcraft shared by one's community is not a delusion. Psychosis can occur in schizophrenia, bipolar disorder, severe depression, after drug use (cannabis, stimulants), with brain infections or dementia, or from extreme sleep loss. Finding the cause matters."
+    },
+    {
+      "title": "Schizophrenia: facts against myths",
+      "body": "**Schizophrenia** (DSM-5-TR) involves symptoms such as delusions, hallucinations, disorganised speech or behaviour, and **negative symptoms** - reduced motivation, emotion and speech - lasting at least 6 months with a decline in functioning. WHO estimates it affects about **24 million people** (about 1 in 300; 2022 fact sheet). Myth 1: it is not \"split personality\". Myth 2: most people with schizophrenia are not violent, and they are more often *victims* of violence than perpetrators. Myth 3: it is not hopeless - many recover substantially, especially with early intervention, medication, family support and work."
+    },
+    {
+      "title": "Bipolar disorder: more than mood swings",
+      "body": "Everyone has moods; **bipolar disorder** involves distinct *episodes*. **Bipolar I** needs at least one **manic episode**: at least a week of abnormally elevated or irritable mood with high energy, little need for sleep, racing thoughts, grand plans and risky spending or sex, often needing hospital care. **Bipolar II** involves **hypomania** (milder, at least 4 days) plus major depressive episodes. Worldwide surveys (Merikangas and colleagues, 2011) found about **2.4%** across the bipolar spectrum. **Lithium**, used since the late 1940s, remains a key treatment and reduces suicide risk. Sleep regularity matters enormously."
+    },
+    {
+      "title": "Personality disorders: long patterns, not bad people",
+      "body": "A **personality disorder** is an enduring, inflexible pattern of thinking, feeling and relating that causes distress or problems across life. DSM-5-TR keeps 10 named types, such as **borderline** (BPD: unstable relationships, self-image and emotions, fear of abandonment, impulsivity, self-harm), **antisocial** (ASPD: persistent disregard for others' rights, needing conduct problems before age 15) and **narcissistic** (NPD: grandiosity, need for admiration, low empathy). ICD-11 dropped most types for a **severity rating** (mild, moderate, severe) plus trait domains. Hopeful fact: in Zanarini's long-term McLean study most people with BPD achieved lasting symptomatic remission within 10 years."
+    },
+    {
+      "title": "Eating disorders: serious and often hidden",
+      "body": "**Anorexia nervosa** involves restricting food to a significantly low weight with intense fear of gaining weight and a distorted body image. It has one of the highest death rates of any mental disorder (Arcelus and colleagues' 2011 meta-analysis found mortality about 5-6 times that of peers). **Bulimia nervosa** involves binge eating followed by compensating (vomiting, laxatives, over-exercise); **binge-eating disorder** is bingeing without compensating and is the most common. **ARFID** covers restricted eating not driven by body image. They affect all genders, sizes and cultures. Family-based treatment for teenagers and CBT-E for adults have good evidence."
+    },
+    {
+      "title": "Addiction: brain, person and environment",
+      "body": "DSM-5-TR diagnoses a **substance use disorder** using 11 criteria (craving, loss of control, giving up activities, tolerance, withdrawal and others): 2-3 = mild, 4-5 = moderate, 6+ = severe. **Gambling disorder** is included, and ICD-11 added **gaming disorder**. The US National Institute on Drug Abuse frames addiction as a chronic brain disease; critics argue this understates choice, context and recovery. The truth sits in a biopsychosocial middle. The Vietnam study (Robins, 1974) is striking: many soldiers used heroin in Vietnam, yet most who were addicted there did not resume addiction after returning home. Environment matters."
+    },
+    {
+      "title": "ADHD and autism: different wiring",
+      "body": "**Neurodevelopmental** conditions start in childhood. **ADHD** involves persistent inattention and/or hyperactivity-impulsivity across settings; worldwide childhood prevalence is about **5%** (Polanczyk and colleagues, 2007), and for many it continues into adulthood. Sugar does not cause it. **Autism** involves differences in social communication plus restricted, repetitive behaviours or intense interests and often sensory sensitivity. CDC reported **1 in 36** US 8-year-olds identified in 2020 data (published 2023), a rise mostly explained by wider criteria and awareness. Vaccines do not cause autism: Wakefield's 1998 paper was retracted in 2010 and he was struck off."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Early intervention in psychosis",
+      "analogy": "Psychosis care is like treating a house fire: the sooner the fire brigade arrives, the more of the house you save. The delay before help is the time the fire burns.",
+      "how": [
+        "First episodes often begin in the late teens to mid-twenties, after a **prodrome**: weeks or months of withdrawal, falling grades, odd beliefs, poor sleep and suspiciousness.",
+        "Longer **duration of untreated psychosis** is associated with poorer outcomes, which led to specialist **early intervention in psychosis (EIP)** services such as those in the UK and Australia.",
+        "Treatment combines **antipsychotic medication** (lowest effective dose; side effects such as weight gain and stiffness must be monitored), **CBT for psychosis**, **family intervention**, and supported education and employment.",
+        "Safety and physical health matter: people with severe mental illness die on average many years earlier, largely from preventable physical illness.",
+        "In low-resource settings, WHO's mhGAP guidance trains general health workers to recognise and treat psychosis in primary care."
+      ],
+      "thinking": "A clinician asks: \"Is this psychosis, and what is causing it - drugs, a medical problem, mood, or a primary psychotic disorder?\" They avoid arguing with delusions; they explore how the belief affects the person and what distress it causes. Their rule of thumb: engage the person and the family early, and stay alongside them over years.",
+      "risks": "In Nigeria and elsewhere many people are taken first to prayer camps or traditional healers, sometimes chained or beaten, delaying care for years (Human Rights Watch documented this in 2019). Police and emergency responses can escalate frightened people. Heavy, high-potency cannabis use is linked to higher psychosis risk, especially in teenagers (Di Forti and colleagues, 2019).",
+      "best": "Work with faith and traditional leaders as partners and referrers, keep treatment humane and consensual wherever possible, involve families, focus on recovery goals the person chooses (work, school, relationships), and protect physical health. Only qualified psychiatrists and teams diagnose and prescribe."
+    },
+    {
+      "name": "Models of addiction and what helps",
+      "analogy": "Addiction is like a deep path worn across a field: each walk makes it easier to take the same route without thinking. Recovery means walking a new path again and again until it is easier - and changing the field so the old path is less inviting.",
+      "how": [
+        "**Moral model**: addiction as weakness or sin. It drives stigma and punishment and has little evidence of helping.",
+        "**Disease / brain model**: repeated use changes reward, stress and self-control circuits; useful for reducing blame and justifying medical treatment.",
+        "**Learning model**: use is reinforced (relief, pleasure) and cues trigger craving (recall classical and operant conditioning).",
+        "**Biopsychosocial model**: genes, mental health, trauma, poverty, peers and availability all interact.",
+        "Evidence-based help includes motivational interviewing, CBT, **contingency management** (rewards for verified abstinence - strong evidence for stimulants), mutual-help groups, and medications such as methadone or buprenorphine for opioid use disorder, plus **harm reduction** (naloxone, needle and syringe programmes)."
+      ],
+      "thinking": "A good addiction clinician asks: \"What does the substance do *for* this person?\" - relief from pain, trauma, boredom, social anxiety. They see ambivalence as normal and relapse as part of a chronic condition, not failure. Their rule: meet people where they are and keep them alive and engaged.",
+      "risks": "Shaming, \"tough love\" and forced detox without follow-up have poor results and raise overdose risk because tolerance drops. The famous **Rat Park** experiments (Bruce Alexander, around 1978-1981) suggested isolated rats drank more morphine than rats in enriched housing, but later replications were mixed - cite it as suggestive, not proof. Online gambling and betting apps, booming in Nigeria and elsewhere, use variable-ratio rewards that are especially habit-forming.",
+      "best": "Offer non-judgemental, voluntary, evidence-based care; treat co-occurring mental health problems together; involve family where helpful; and support housing, work and relationships. In everyday life: express concern without lecturing, and point to professional services and mutual-help groups."
+    }
+  ],
+  "story": {
+    "title": "Robins' Vietnam heroin study (1974) - how environment shapes addiction",
+    "body": "In 1971 US officials were alarmed by reports of widespread heroin use among soldiers in Vietnam, where cheap, pure heroin was everywhere. Sociologist **Lee Robins** led a study of returning servicemen. Many had used heroin in Vietnam and about 20% reported addiction there. Yet after returning home, only about 5% of those addicted in Vietnam relapsed into addiction within the first year, and about 12% within three years - far lower than in typical treatment populations. Leaving the cues, stress and easy supply of the war zone mattered. The lesson: addiction is real, but context, not just chemistry, strongly shapes it."
+  },
+  "hunt": "A news article reads: \"Police shot a man in Lagos after he behaved strangely at a bus stop. Neighbours say he was a known schizophrenic off his medication. Experts warn the mentally ill are a growing danger and families should keep such people at home or in prayer camps.\" What is the problem?\n\nAnswer: The article stigmatises and misleads. \"A known schizophrenic\" defines a person by a diagnosis; say \"a man living with schizophrenia\". People with severe mental illness are more often victims than perpetrators of violence, and most are never violent. Recommending confinement ignores evidence-based care and documented abuse (chaining) in some camps. A better story would ask why crisis services failed, how police can de-escalate, and how to make treatment accessible.",
+  "lab": {
+    "title": "Scoring a substance use disorder - and why severity matters",
+    "goal": "Practise how DSM-5-TR criteria are counted to rate severity, and see why a count is not the whole story.",
+    "steps": [
+      "Read the summary: Emeka, 34, drinks most nights. Over the past 12 months he has drunk more than intended, tried and failed to cut down, needs more alcohol to feel the effect, missed work twice after binges, and keeps drinking despite arguments with his wife about it. No withdrawal symptoms, no hazardous drink-driving reported.",
+      "Match each fact to a DSM-5-TR criterion (11 possible).",
+      "Count the criteria met and apply the severity bands: 2-3 mild, 4-5 moderate, 6 or more severe.",
+      "Consider what the count does not tell you."
+    ],
+    "numbers": [
+      {
+        "label": "Criteria matched",
+        "calc": "1 larger amounts than intended + 1 unsuccessful efforts to cut down + 1 tolerance + 1 failure to fulfil role obligations (missed work) + 1 continued use despite social problems = 5",
+        "explain": "Five of the eleven criteria appear to be met in this summary."
+      },
+      {
+        "label": "Severity band",
+        "calc": "5 criteria -> 4-5 band = moderate alcohol use disorder",
+        "explain": "This would suggest a moderate disorder if a qualified clinician confirmed it in a full assessment."
+      },
+      {
+        "label": "Missing information",
+        "calc": "Craving? Time spent getting or recovering from alcohol? Withdrawal? Mood, sleep, trauma, liver tests?",
+        "explain": "A thorough assessment might find more criteria or a co-occurring problem such as depression, which would change the plan."
+      }
+    ],
+    "answer": "On this summary Emeka meets about 5 criteria - a moderate alcohol use disorder - but only a qualified clinician can diagnose after a full assessment, including withdrawal risk (stopping alcohol suddenly after heavy use can be medically dangerous). The count guides severity; the formulation (why he drinks, what helps, what he wants) guides treatment. A friend's role is to share concern and encourage a doctor's visit, not to diagnose."
+  },
+  "tech": {
+    "title": "Skill drill: talking with someone who sees things differently",
+    "why": "You may one day be with a person who is psychotic, manic, intoxicated or overwhelmed - at work, in the family or on the street. Calm, respectful communication reduces fear and escalation and makes it more likely they accept help. These principles come from de-escalation training and mental health first aid, and they apply far beyond clinical settings.",
+    "lang": "drill",
+    "code": "Calm-connect drill (rehearse aloud)\n\n1. Safety first: keep a calm distance, stay between them and nothing sharp,\n   don't block their exit, and get help if anyone is in danger.\n2. Slow down: low, steady voice, short sentences, one question at a time.\n3. Introduce yourself and the aim:\n   \"I'm Chidi. I'm here to help. You seem really frightened.\"\n4. Don't argue with the belief or pretend to share it. Focus on the feeling:\n   They: \"The neighbours are putting poison in my water.\"\n   You:  \"That sounds terrifying. I'm not hearing what you're hearing,\n          but I can see how scared you are.\"\n5. Offer simple choices: \"Would you like to sit here or by the window?\"\n6. Find what they want: \"What would help you feel a bit safer right now?\"\n7. Bridge to help: \"Could we call your sister / a doctor together?\"\n8. If there is risk to life (theirs or others), call emergency services\n   and tell them it is a mental health crisis.\n\nAvoid: laughing, shouting, touching without permission, crowding,\n       threats (\"I'll call the police\"), or trying to restrain anyone.",
+    "explain": "Rehearse the phrases aloud alone or role-play with a friend using a made-up scenario. Good looks like: your voice stays slow, you validate the feeling without agreeing with the content, you offer choices, and you always know who you would call for professional or emergency help. This is a bridge to care, not treatment; diagnosis and treatment are for licensed clinicians."
+  },
+  "terms": [
+    {
+      "term": "Negative symptoms",
+      "def": "Reductions in normal functions in schizophrenia, such as low motivation, reduced speech, flat emotional expression and social withdrawal.",
+      "use": "\"His voices have settled, but negative symptoms - no motivation, little speech - are now the biggest barrier to returning to college.\""
+    },
+    {
+      "term": "Duration of untreated psychosis",
+      "def": "The time between the first psychotic symptoms and the start of effective treatment. Longer durations are linked to poorer outcomes.",
+      "use": "\"Two years at a prayer camp meant a long duration of untreated psychosis, so we need intensive early-intervention support now.\""
+    },
+    {
+      "term": "Hypomania",
+      "def": "A milder form of mania lasting at least 4 days: elevated or irritable mood, high energy and reduced need for sleep, noticeable to others but without severe impairment or psychosis.",
+      "use": "\"The three sleepless, super-productive days before each crash look like hypomania, so we should assess for bipolar II.\""
+    },
+    {
+      "term": "Personality disorder severity rating",
+      "def": "ICD-11's approach to personality disorder: rating overall severity (mild, moderate, severe) and describing prominent traits, instead of using named types.",
+      "use": "\"Under ICD-11 we'd record a moderate personality disorder severity rating with negative affectivity and a borderline pattern.\""
+    },
+    {
+      "term": "Contingency management",
+      "def": "A treatment that gives tangible rewards, such as vouchers, for verified goals like a negative drug test. It has strong evidence, especially for stimulant use.",
+      "use": "\"For methamphetamine use, contingency management has some of the best evidence of any intervention.\""
+    },
+    {
+      "term": "Harm reduction",
+      "def": "Policies and practices that reduce the damage from drug use without requiring people to stop first, such as naloxone, clean needles and drug checking.",
+      "use": "\"Handing out naloxone is harm reduction - it keeps people alive long enough to choose recovery.\""
+    },
+    {
+      "term": "Neurodiversity",
+      "def": "The view that natural variation in brains, as in autism and ADHD, is part of human diversity; it emphasises strengths and adjustments as well as difficulties.",
+      "use": "\"A neurodiversity approach meant changing the open-plan noise and meeting style, not just asking her to cope.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which statement about schizophrenia is accurate?",
+      "options": [
+        "It means having a split or multiple personality",
+        "People with schizophrenia are more often victims of violence than perpetrators, and many recover substantially",
+        "Almost everyone with schizophrenia is dangerous",
+        "It cannot be treated, so early intervention makes no difference"
+      ],
+      "answer": 1,
+      "why": "Schizophrenia is not split personality, most people with it are not violent, and outcomes are better with early, comprehensive treatment."
+    },
+    {
+      "q": "A friend has had 5 days of little sleep, racing ideas, huge spending and irritability, and now believes he is chosen to save the economy. What is the most appropriate response?",
+      "options": [
+        "Encourage him - his productivity shows he's finally motivated",
+        "Wait a month to see if it settles",
+        "Tell him calmly you're worried and help him get an urgent medical/psychiatric assessment; seek emergency help if there is danger",
+        "Diagnose bipolar I and suggest he borrows lithium"
+      ],
+      "answer": 2,
+      "why": "Possible mania with psychotic features needs urgent professional assessment. Never diagnose or share medication; connect to care quickly."
+    },
+    {
+      "q": "What did Lee Robins' study of US soldiers returning from Vietnam suggest?",
+      "options": [
+        "Heroin addiction is permanent once established",
+        "Soldiers relapsed at higher rates than civilian heroin users",
+        "Addiction is purely a moral failing",
+        "Most soldiers addicted in Vietnam did not resume addiction after returning home, showing the strong role of environment"
+      ],
+      "answer": 3,
+      "why": "Only about 5% of those addicted in Vietnam relapsed in the first year home. Change of setting, cues and supply strongly shaped outcomes."
+    },
+    {
+      "q": "How does ICD-11 differ from DSM-5-TR on personality disorders?",
+      "options": [
+        "ICD-11 mostly replaces named types with a severity rating plus trait domains (with a borderline pattern specifier)",
+        "ICD-11 adds ten more named personality disorder types",
+        "ICD-11 removed personality disorders completely",
+        "There is no difference between the two"
+      ],
+      "answer": 0,
+      "why": "ICD-11 rates personality disorder as mild, moderate or severe and describes trait domains; DSM-5-TR keeps 10 categories plus an alternative model in Section III."
+    },
+    {
+      "q": "A parent says, \"My son's ADHD came from sugar and his autism from vaccines.\" Which reply is evidence-based?",
+      "options": [
+        "Both are proven causes",
+        "Sugar causes ADHD, but vaccines don't cause autism",
+        "Neither is supported: controlled studies show sugar does not cause ADHD, and the vaccine-autism paper was retracted and repeatedly disproved",
+        "Vaccines cause autism, but sugar doesn't cause ADHD"
+      ],
+      "answer": 2,
+      "why": "Controlled trials (e.g. Wolraich and colleagues' 1995 meta-analysis) found no effect of sugar on behaviour, and large studies show no vaccine-autism link; Wakefield's paper was retracted in 2010."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer for a mental health charity role asks: \"How would you challenge stigma around severe mental illness in a community like Lagos or Kano?\"",
+    "model": "I'd start by partnering with people the community already trusts - religious leaders, traditional healers, community health workers - rather than opposing them, because many families go to them first. Together we'd share simple, accurate messages: psychosis and bipolar disorder are treatable, people living with schizophrenia are far more often victims than perpetrators of violence, and early help reduces the duration of untreated psychosis. I'd use person-first language, include people with lived experience as speakers, and push for practical access - WHO mhGAP-trained primary care, medication supply, and humane crisis responses instead of chaining. I'd measure attitudes before and after so we know it actually works."
+  },
+  "reflect": "Which of today's conditions did you hold the strongest beliefs about before this lesson? Where did those beliefs come from - films, news, religion, family - and which one changed?"
+}

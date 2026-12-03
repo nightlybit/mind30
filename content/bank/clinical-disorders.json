@@ -1,0 +1,1367 @@
+{
+  "category": "clinical-disorders",
+  "title": "Clinical psychology: disorders and diagnosis",
+  "group": "Knowledge",
+  "about": "Covers how mental disorders are defined and classified (DSM-5-TR, ICD-11), causal models, assessment tools, and the main disorder groups with differential-diagnosis vignettes. Tested in psychology degrees, licensing exams (EPPP-style) and mental health job interviews.",
+  "tips": [
+    "Learn the timelines: panic disorder 1 month of worry, GAD 6 months, MDD 2 weeks, persistent depression 2 years, PTSD over 1 month, hypomania 4 days, mania 1 week, schizophrenia 6 months.",
+    "In vignettes, look for the one feature that separates look-alikes: episodes vs chronic (bipolar vs ADHD), psychosis outside mood episodes (schizoaffective), ego-dystonic vs ego-syntonic (OCD vs OCPD).",
+    "Always ask 'could this be medical, a substance or culture?' before choosing a psychiatric label.",
+    "A screen is not a diagnosis; a risk item (like PHQ-9 item 9) is acted on whatever the total score.",
+    "Distrust absolute options ('always', 'never', 'caused only by'): mental health is biopsychosocial.",
+    "Use non-stigmatising language: 'a person with schizophrenia', 'died by suicide'."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "cln-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which feature is central to most modern definitions of a mental disorder (for example in DSM-5-TR)?",
+      "options": [
+        "Any strong emotional reaction to a stressful event",
+        "Behaviour that is statistically rare in the wider population",
+        "Beliefs or behaviour that conflict with the norms of one's society",
+        "Clinically significant distress or impairment in functioning"
+      ],
+      "answer": 3,
+      "why": "DSM-5-TR requires a disturbance that is usually linked to **significant distress or impairment** in social, work or other important areas. Rarity alone is not enough (genius is rare), norm-breaking alone is not enough (political dissent breaks norms), and an expectable reaction to loss or stress is explicitly excluded.",
+      "day": 15
+    },
+    {
+      "id": "cln-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which two systems do clinicians worldwide mainly use to classify mental disorders?",
+      "options": [
+        "DSM-5-TR (APA) and ICD-11 (WHO)",
+        "The PHQ-9 and GAD-7 questionnaires",
+        "DSM-5-TR and the MMPI-3 inventory",
+        "ICD-11 and the Big Five trait model"
+      ],
+      "answer": 0,
+      "why": "The **DSM-5-TR** (2022) is published by the American Psychiatric Association; **ICD-11** (in force from 2022) by the WHO and used for official health statistics globally, including in Nigeria and the UK NHS. The MMPI and PHQ-9/GAD-7 are assessment tools, and the Big Five is a personality trait model, not a diagnostic manual.",
+      "day": 15
+    },
+    {
+      "id": "cln-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "A team explains a client's depression as a mix of family history of depression, a habit of self-critical thinking, and recent job loss with little social support. Which model are they using?",
+      "options": [
+        "The moral model, which sees the problem as weak character",
+        "Pure behaviourism, which only looks at reinforcement history",
+        "The biopsychosocial model (Engel, 1977)",
+        "The medical model, which locates the cause in brain chemistry"
+      ],
+      "answer": 2,
+      "why": "George **Engel (1977)** proposed the **biopsychosocial model**: biological (genes), psychological (self-critical thinking) and social (job loss, support) factors interact. The medical model would focus mainly on biology; the moral model is a discredited view that blames character.",
+      "day": 15
+    },
+    {
+      "id": "cln-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two siblings share a strong genetic vulnerability to depression. Only the one who goes through a painful divorce becomes depressed. Which model best fits this?",
+      "options": [
+        "Genetic determinism: genes alone decide who becomes ill",
+        "Social causation: poverty alone produces mental illness",
+        "Learned helplessness: repeated uncontrollable shocks cause depression",
+        "Diathesis-stress: vulnerability shows only when enough stress arrives"
+      ],
+      "answer": 3,
+      "why": "The **diathesis-stress** model says a predisposition (diathesis) plus a trigger (stress) together push someone over a threshold. Like dry wood that only burns when a spark lands. Pure genetic determinism would predict both siblings become ill; learned helplessness is one psychological mechanism, not the framework described here.",
+      "day": 15
+    },
+    {
+      "id": "cln-005",
+      "type": "mcq",
+      "level": 2,
+      "q": "A therapist says: 'Your dad had depression, you tend to blame yourself, your partner left last month, you're avoiding friends, and your sister is a strong support.' In the 5 Ps formulation, the avoidance of friends is best labelled as:",
+      "options": [
+        "A precipitating factor",
+        "A perpetuating factor",
+        "A protective factor",
+        "A predisposing factor"
+      ],
+      "answer": 1,
+      "why": "The 5 Ps are **Presenting** problem, **Predisposing** (dad's depression, self-blame), **Precipitating** (partner leaving), **Perpetuating** (what keeps it going now: avoiding friends cuts off support and pleasure) and **Protective** (sister). Avoidance is a classic maintaining factor, not the original cause or the trigger.",
+      "day": 15
+    },
+    {
+      "id": "cln-006",
+      "type": "mcq",
+      "level": 1,
+      "q": "A screening questionnaire has 9 items scored 0-3, a total from 0 to 27, and an item asking about thoughts of being better off dead or of self-harm. Which tool is it?",
+      "options": [
+        "PHQ-9",
+        "AUDIT",
+        "PCL-5",
+        "GAD-7"
+      ],
+      "answer": 0,
+      "why": "The **PHQ-9** (Kroenke, Spitzer & Williams, 2001) mirrors the nine DSM depression symptoms; cut-offs of 5/10/15/20 suggest mild/moderate/moderately severe/severe. The GAD-7 has 7 anxiety items (0-21), the AUDIT is a 10-item WHO alcohol screen, and the PCL-5 is a 20-item PTSD checklist.",
+      "day": 15
+    },
+    {
+      "id": "cln-007",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client scores 4 overall on the PHQ-9 but answers 'several days' to item 9 (thoughts of being better off dead or hurting yourself). What should a worker using the tool do?",
+      "options": [
+        "Wait and see whether item 9 is endorsed again at the next appointment",
+        "Ask directly about suicidal thoughts and follow the risk procedure",
+        "Ignore it, because a total under 5 means only minimal depression",
+        "Reassure the client that a low total score means they are not at risk"
+      ],
+      "answer": 1,
+      "why": "Item 9 is a **risk item** and is acted on regardless of the total score. The right move is to ask calmly and directly, stay with the person, and connect them to professional or crisis help using the service's protocol. A low total does not cancel a positive risk answer, and asking about suicide does not plant the idea (Dazzi et al., 2014).",
+      "day": 15
+    },
+    {
+      "id": "cln-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about screening tools such as the PHQ-9 and GAD-7 is most accurate?",
+      "options": [
+        "A score above the published cut-off is enough to confirm a diagnosis",
+        "They are only valid when given by a psychiatrist",
+        "They flag people who may need full assessment; they do not diagnose alone",
+        "They measure personality traits that stay stable across a person's whole lifetime"
+      ],
+      "answer": 2,
+      "why": "Screens are **sensitive but imperfect**: they produce false positives and false negatives, and they ignore context (medical causes, grief, culture). A diagnosis needs a clinical interview. They can be self-completed or given by trained staff, and they measure current symptom severity (last two weeks), not stable traits.",
+      "day": 15
+    },
+    {
+      "id": "cln-009",
+      "type": "mcq",
+      "level": 2,
+      "q": "A researcher wants the most reliable way to decide whether participants meet DSM-5 criteria for different disorders. Which tool fits best?",
+      "options": [
+        "A projective test such as the Rorschach inkblots",
+        "A structured clinical interview such as the SCID-5",
+        "An unstructured chat about the person's life story",
+        "A single self-report screen such as the GAD-7"
+      ],
+      "answer": 1,
+      "why": "**Structured interviews** (SCID-5, MINI) ask the same criterion-based questions in a fixed order, which raises inter-rater reliability. Unstructured interviews vary between clinicians; the Rorschach has weak validity for diagnosis; a single screen covers only one area and cannot confirm criteria.",
+      "day": 15
+    },
+    {
+      "id": "cln-010",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which approach has the strongest evidence for reducing public stigma about mental illness?",
+      "options": [
+        "Contact: meeting and hearing from people with lived experience",
+        "Protest campaigns that condemn stigmatising media",
+        "Telling the public that mental illness is purely a brain disease",
+        "Avoiding any public talk about mental illness"
+      ],
+      "answer": 0,
+      "why": "Reviews (e.g. Corrigan et al., 2012; Thornicroft et al., 2016) find **contact-based** interventions reduce stigma most, at least in the short term. Purely biological messages can increase perceptions of dangerousness and permanence. Protest can suppress statements without changing attitudes.",
+      "day": 15
+    },
+    {
+      "id": "cln-011",
+      "type": "mcq",
+      "level": 3,
+      "q": "Rosenhan's 1973 study 'On being sane in insane places' is often cited to show psychiatric diagnosis is unreliable. What is the most important caution about it today?",
+      "options": [
+        "It has been replicated many times with identical results in other hospitals",
+        "It showed diagnoses are perfectly reliable when made by trained experts",
+        "Later investigation (Cahalan, 2019) cast serious doubt on its data",
+        "It was a laboratory simulation with no real psychiatric hospitals involved"
+      ],
+      "answer": 2,
+      "why": "Rosenhan reported that healthy 'pseudopatients' were admitted and kept in hospitals. Journalist Susannah **Cahalan (2019)** found records that contradict parts of the account and could not trace some pseudopatients. Diagnosis reliability is a real issue, but this famous study is a weak foundation for it.",
+      "day": 15
+    },
+    {
+      "id": "cln-012",
+      "type": "mcq",
+      "level": 3,
+      "q": "A newspaper says 'depression is caused by a chemical imbalance - low serotonin'. Which response best reflects current evidence?",
+      "options": [
+        "Serotonin has been shown to have nothing at all to do with human mood, sleep or appetite",
+        "Low serotonin as the cause lacks support (Moncrieff, 2022), yet antidepressants can help",
+        "This is proven: brain scans show every depressed person always has low serotonin levels",
+        "Because the theory is wrong, antidepressants have been shown not to work for anyone at all"
+      ],
+      "answer": 1,
+      "why": "The simple 'low serotonin' story is not supported (Moncrieff et al., 2022). That is a claim about **cause**, not treatment: meta-analyses still show antidepressants beat placebo on average, modestly (Cipriani et al., 2018). Depression is best seen as biopsychosocial, not a single chemical shortage.",
+      "day": 15
+    },
+    {
+      "id": "cln-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which feature best describes ICD-11's approach to personality disorder compared with DSM-5-TR's main section?",
+      "options": [
+        "Personality disorder has been removed from ICD-11 entirely as too stigmatising",
+        "The same ten categorical types in three clusters as DSM-5-TR uses",
+        "Personality disorder can now be diagnosed only in children and adolescents",
+        "One diagnosis rated by severity, plus optional trait domains"
+      ],
+      "answer": 3,
+      "why": "ICD-11 rates **severity** (mild, moderate, severe) and adds trait qualifiers (negative affectivity, detachment, dissociality, disinhibition, anankastia) plus an optional borderline pattern. DSM-5-TR Section II keeps ten categorical types in clusters A, B and C, with a dimensional Alternative Model in Section III.",
+      "day": 15
+    },
+    {
+      "id": "cln-014",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which criticism of categorical diagnosis led to dimensional frameworks such as HiTOP and NIMH's RDoC?",
+      "options": [
+        "Categories were shown to have perfect reliability, so nothing more was needed",
+        "Dimensional systems are far older than categories and better established in practice",
+        "Symptoms vary on continua, and people with one label can share few symptoms",
+        "Categories make it too hard for insurers and health systems to pay for care"
+      ],
+      "answer": 2,
+      "why": "Two people can both meet criteria for major depression while sharing only one symptom, and most people with one disorder meet criteria for another. **HiTOP** (Kotov et al., 2017) organises psychopathology as dimensions; **RDoC** (about 2010) studies functions like threat processing across disorders. Categories remain practical for treatment and billing.",
+      "day": 15
+    },
+    {
+      "id": "cln-015",
+      "type": "mcq",
+      "level": 2,
+      "q": "A Nigerian student reports burning sensations in the head, blurred vision and inability to absorb what he reads during exam periods. What is the most useful clinical stance?",
+      "options": [
+        "Explore it as a cultural concept of distress ('brain fag') alongside assessing anxiety, depression and medical causes",
+        "Diagnose a psychotic disorder at once, because burning sensations in the head are unusual perceptions",
+        "Tell him it is only ordinary exam stress, so he just needs some rest and no further assessment",
+        "Dismiss the complaint as invalid because 'brain fag' is not a formal DSM-5-TR diagnosis"
+      ],
+      "answer": 0,
+      "why": "'**Brain fag**' was described among West African students and appears in the DSM's cultural concepts glossary. DSM-5-TR encourages a **Cultural Formulation Interview**: understand how the person explains the problem, then assess carefully. Unusual idioms are not psychosis, and dismissing them misses real distress.",
+      "day": 15
+    },
+    {
+      "id": "cln-016",
+      "type": "mcq",
+      "level": 1,
+      "q": "About how many people worldwide were living with a mental disorder in 2019, according to the WHO's World Mental Health Report (2022)?",
+      "options": [
+        "About 1 in 2 people at any one time worldwide",
+        "About 1 in 1,000 people",
+        "About 1 in 8 people (around 970 million)",
+        "About 1 in 100 people (around 78 million)"
+      ],
+      "answer": 2,
+      "why": "The WHO (2022) estimated about **970 million** people, roughly **1 in 8**, were living with a mental disorder in 2019, with anxiety and depression the most common. Lifetime risk is higher than point prevalence, but 'half of people at any one time' overstates it.",
+      "day": 15
+    },
+    {
+      "id": "cln-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "Under DSM-5-TR, a woman has had low mood, poor sleep and loss of interest for three weeks after her husband's death. What is true?",
+      "options": [
+        "She must be diagnosed with prolonged grief disorder, as happens with any bereavement",
+        "Depression can never be diagnosed within a year of a death under DSM-5-TR",
+        "Depression can be diagnosed if full criteria are met, judged against normal grief",
+        "Any low mood after a death automatically counts as major depressive disorder"
+      ],
+      "answer": 2,
+      "why": "DSM-5 (2013) removed the '**bereavement exclusion**'. Clinicians look for clues such as pervasive low mood (not waves of longing), worthlessness and self-loathing, which point more towards depression. Prolonged grief disorder needs at least 12 months since the death in adults (DSM-5-TR).",
+      "day": 15
+    },
+    {
+      "id": "cln-018",
+      "type": "mcq",
+      "level": 3,
+      "q": "A study of the 5-HTTLPR serotonin gene (Caspi et al., 2003) suggested it interacted with life stress to cause depression. What happened next?",
+      "options": [
+        "Large later studies (e.g. Border et al., 2019) did not support it",
+        "It proved that depression is caused by a single serotonin gene",
+        "It showed that life stress plays no real role in depression",
+        "It became the standard genetic test used to diagnose depression"
+      ],
+      "answer": 0,
+      "why": "The finding was a famous gene-by-environment example but failed in large samples. **Border et al. (2019)**, with hundreds of thousands of participants, found no support for popular candidate genes. Depression is heritable (about 35-40% from twin studies) but through many genes of tiny effect, plus environment.",
+      "day": 15
+    },
+    {
+      "id": "cln-019",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which tool is designed to screen for hazardous and harmful alcohol use?",
+      "options": [
+        "AUDIT (Alcohol Use Disorders Identification Test)",
+        "BDI-II (Beck Depression Inventory)",
+        "MoCA (Montreal Cognitive Assessment)",
+        "Y-BOCS (Yale-Brown Obsessive Compulsive Scale)"
+      ],
+      "answer": 0,
+      "why": "The 10-item **AUDIT** was developed for the WHO (Saunders et al., 1993). The MoCA screens cognitive impairment, the Y-BOCS rates OCD severity, and the BDI-II rates depression severity.",
+      "day": 15
+    },
+    {
+      "id": "cln-020",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 74-year-old becomes confused over two days, with attention that comes and goes and is worse at night, after starting a new medication. What is the most likely explanation?",
+      "options": [
+        "Normal ageing",
+        "Alzheimer's disease, which usually starts over days",
+        "Late-onset schizophrenia",
+        "Delirium, which needs urgent medical assessment"
+      ],
+      "answer": 3,
+      "why": "**Delirium** has an acute onset and fluctuating attention, often triggered by infection, medication or dehydration. It is a medical emergency. Dementia develops gradually over months to years; schizophrenia rarely starts this way at 74; sudden confusion is never normal ageing.",
+      "day": 15
+    },
+    {
+      "id": "cln-021",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client from a community where most people believe in spiritual attacks says an enemy has used juju against her family. She has no other unusual beliefs and functions well. Why is this not automatically a delusion?",
+      "options": [
+        "Because delusions are only diagnosed in people over the age of 40",
+        "Because only beliefs about the government or police count as delusions",
+        "Beliefs accepted within a person's culture or religion are not counted as delusions",
+        "Because a belief only counts as a delusion if it comes with hearing voices"
+      ],
+      "answer": 2,
+      "why": "DSM-5-TR defines a delusion as a fixed false belief **not** explained by the person's cultural or religious background. Clinicians must understand local beliefs before labelling. Concern rises if the belief is idiosyncratic, out of keeping with peers, rigid and linked to decline in functioning.",
+      "day": 15
+    },
+    {
+      "id": "cln-022",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which feature is required for a DSM-5-TR diagnosis of major depressive disorder?",
+      "options": [
+        "A clear stressful trigger such as bereavement or sudden job loss",
+        "Five or more symptoms lasting at least six months in a row",
+        "At least one past episode of mania or hypomania",
+        "Low mood or loss of interest, among 5+ symptoms for 2+ weeks"
+      ],
+      "answer": 3,
+      "why": "**MDD** needs at least 5 of 9 symptoms over 2 weeks, one of which must be **depressed mood or anhedonia** (loss of interest or pleasure). A trigger is not required. Any history of mania would point to bipolar disorder instead. Six months is the GAD duration.",
+      "day": 16
+    },
+    {
+      "id": "cln-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "Kemi has felt low, tired and self-critical most days for three years. She still works, but describes life as 'grey'. She has never had a two-month break from it. Which diagnosis fits best?",
+      "options": [
+        "Persistent depressive disorder (dysthymia)",
+        "Cyclothymic disorder (mild mood swings over years)",
+        "Seasonal affective disorder with winter-only low mood",
+        "Adjustment disorder after a recent life stressor"
+      ],
+      "answer": 0,
+      "why": "**Persistent depressive disorder** needs depressed mood most days for at least **2 years** in adults (1 year in young people), without symptom-free periods longer than 2 months. Adjustment disorder follows a stressor and resolves within months; cyclothymia includes hypomanic-type periods; no seasonal pattern is described.",
+      "day": 16
+    },
+    {
+      "id": "cln-024",
+      "type": "mcq",
+      "level": 1,
+      "q": "What best describes a panic attack?",
+      "options": [
+        "Constant background worry about many different topics lasting several months",
+        "A slow build-up of sadness and hopelessness over several weeks",
+        "A sudden surge of intense fear peaking within minutes, with body symptoms",
+        "Fear of one specific object, such as dogs, that appears only when it is present"
+      ],
+      "answer": 2,
+      "why": "A **panic attack** peaks within minutes and includes at least 4 of 13 symptoms. Panic attacks can occur in many disorders. Constant worry describes GAD; object-specific fear describes specific phobia.",
+      "day": 16
+    },
+    {
+      "id": "cln-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "Tunde has had several unexpected panic attacks. For the last two months he has worried constantly about having another, and has stopped going to the gym in case his heart races. Which diagnosis is most likely?",
+      "options": [
+        "Specific phobia of exercise",
+        "Illness anxiety disorder",
+        "Panic disorder",
+        "Generalised anxiety disorder"
+      ],
+      "answer": 2,
+      "why": "**Panic disorder** = recurrent **unexpected** panic attacks plus at least a month of worry about further attacks or behaviour change to avoid them. Avoiding exertion because it mimics panic sensations is typical. GAD worry spans many life topics; illness anxiety is preoccupation with having a serious illness without panic attacks driving it.",
+      "day": 16
+    },
+    {
+      "id": "cln-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "According to David Clark's (1986) cognitive model, what keeps the cycle of panic going?",
+      "options": [
+        "Unconscious conflict about forbidden childhood wishes",
+        "Too few rewarding activities in the person's week",
+        "Catastrophic misreading of normal body sensations",
+        "A measurable shortage of serotonin in the amygdala"
+      ],
+      "answer": 2,
+      "why": "Clark's model: a sensation is read as a sign of imminent disaster, which raises anxiety, which intensifies the sensation, in a loop. Treatment tests these beliefs, including **interoceptive exposure** (deliberately bringing on sensations). Loss of reward is the behavioural model of depression, not panic.",
+      "day": 16
+    },
+    {
+      "id": "cln-027",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is the core feature of generalised anxiety disorder (GAD)?",
+      "options": [
+        "Excessive, hard-to-control worry about many topics for 6+ months",
+        "Repeated unexpected panic attacks with worry about the next one",
+        "Fear focused mainly on being judged in social or performance situations",
+        "Intrusive memories and nightmares linked to a specific traumatic event"
+      ],
+      "answer": 0,
+      "why": "**GAD** is broad, persistent, hard-to-control worry (work, health, family, money) with symptoms such as restlessness, fatigue, poor concentration, irritability, muscle tension and poor sleep (3 needed in adults). The other options describe social anxiety, panic disorder and PTSD.",
+      "day": 16
+    },
+    {
+      "id": "cln-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "Amaka avoids eating in the canteen, presentations and phone calls because she fears people will see her blush and think she is incompetent. This has lasted a year. Which diagnosis fits best?",
+      "options": [
+        "Panic disorder",
+        "Agoraphobia",
+        "Avoidant personality disorder, which is diagnosed for any social fear",
+        "Social anxiety disorder"
+      ],
+      "answer": 3,
+      "why": "**Social anxiety disorder** is fear of scrutiny and negative evaluation in social or performance situations, usually lasting 6 months or more. Agoraphobia is fear of places where escape or help may be hard (crowds, transport) mainly because of panic-like symptoms. Avoidant PD is a more pervasive pattern across life, not simply any social fear.",
+      "day": 16
+    },
+    {
+      "id": "cln-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "In the Clark and Wells (1995) model of social anxiety, why do 'safety behaviours' (avoiding eye contact, rehearsing sentences, holding a glass tightly) keep the problem going?",
+      "options": [
+        "They are harmless personal habits that have no real effect on anxiety",
+        "They are effective coping strategies that therapists should encourage",
+        "They prevent the person learning that the feared outcome would not happen",
+        "They cause social anxiety in the first place by over-activating the amygdala"
+      ],
+      "answer": 2,
+      "why": "Safety behaviours give a false explanation for survival ('I was fine only because I rehearsed'), so the fear is never disconfirmed. They also increase self-focused attention and can produce the very signs feared (gripping a glass makes the hand shake). Therapy drops them in **behavioural experiments**.",
+      "day": 16
+    },
+    {
+      "id": "cln-030",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which group of symptoms defines OCD?",
+      "options": [
+        "Being very tidy and liking things organised in a particular way",
+        "A rigid, perfectionist personality style that the person sees as a strength",
+        "Obsessions and/or compulsions that are distressing or time-consuming",
+        "Excessive, hard-to-control worry about everyday problems such as money"
+      ],
+      "answer": 2,
+      "why": "**OCD** involves obsessions and/or compulsions that are time-consuming (often over an hour a day) or cause marked distress. Being tidy is not OCD, and saying 'I'm so OCD' trivialises a disabling condition. A rigid style seen as a strength is closer to obsessive-compulsive personality disorder (OCPD).",
+      "day": 16
+    },
+    {
+      "id": "cln-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "Ngozi has repeated unwanted images of stabbing her baby. She is horrified, hides knives and checks she has not harmed him. What does this most likely represent?",
+      "options": [
+        "Normal new-mother worry that will pass on its own and needs no support",
+        "Postpartum psychosis requiring immediate police involvement to protect the baby",
+        "Harm obsessions in OCD: unwanted thoughts not linked to higher risk of acting",
+        "A sign that, at some level, she secretly wants to harm her baby"
+      ],
+      "answer": 2,
+      "why": "Intrusive harm thoughts are common postnatally; in OCD they are **ego-dystonic** (felt as alien and horrifying) and drive avoidance and checking. The distress shows the thoughts go against her values. She deserves assessment and support (ERP works well). Postpartum psychosis is different: confusion, mood swings, delusions, a psychiatric emergency.",
+      "day": 16
+    },
+    {
+      "id": "cln-032",
+      "type": "mcq",
+      "level": 1,
+      "q": "In DSM-5, OCD moved out of the anxiety disorders chapter into a new chapter. Which other condition sits in the same 'Obsessive-Compulsive and Related Disorders' chapter?",
+      "options": [
+        "Generalised anxiety disorder",
+        "Post-traumatic stress disorder",
+        "Obsessive-compulsive personality disorder",
+        "Body dysmorphic disorder"
+      ],
+      "answer": 3,
+      "why": "The chapter includes OCD, **body dysmorphic disorder**, hoarding disorder, trichotillomania (hair-pulling) and excoriation (skin-picking). GAD stays with anxiety disorders; PTSD moved to trauma- and stressor-related disorders; OCPD is a personality disorder.",
+      "day": 16
+    },
+    {
+      "id": "cln-033",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client with OCD checks the stove 30 times, and also asks her partner many times a day 'Are you sure it's off?'. How should the repeated questions be understood?",
+      "options": [
+        "A sign of a separate dependent personality disorder needing its own diagnosis",
+        "A compulsion that maintains OCD; partners are helped to reduce reassurance",
+        "Healthy coping that the partner should always support to lower her anxiety",
+        "Evidence that she does not really have OCD, since compulsions are only physical"
+      ],
+      "answer": 1,
+      "why": "**Reassurance seeking** brings short-term relief, which negatively reinforces the urge, so doubt returns stronger. Family accommodation (giving reassurance, joining rituals) is linked to worse outcomes. In ERP, families learn to respond supportively without reassuring.",
+      "day": 16
+    },
+    {
+      "id": "cln-034",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which event meets PTSD Criterion A in DSM-5-TR?",
+      "options": [
+        "Being made redundant from a job",
+        "Failing an important exam",
+        "Watching news coverage of a disaster for leisure",
+        "Being held at gunpoint during a robbery"
+      ],
+      "answer": 3,
+      "why": "Criterion A requires exposure to **actual or threatened death, serious injury or sexual violence**: directly, as a witness, by learning it happened to someone close (violent or accidental), or through repeated exposure to details at work (e.g. first responders). Exam failure and redundancy can be very distressing but are not Criterion A; leisure media viewing is excluded.",
+      "day": 16
+    },
+    {
+      "id": "cln-035",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which list matches the four DSM-5-TR symptom clusters of PTSD?",
+      "options": [
+        "Intrusions; avoidance; negative mood and thinking; arousal",
+        "Mania; depression; mixed features; rapid cycling between states",
+        "Delusions; hallucinations; disorganised speech; negative symptoms",
+        "Obsessions; compulsions; avoidance; level of insight into beliefs"
+      ],
+      "answer": 0,
+      "why": "DSM-5 PTSD has four clusters: **intrusion** (flashbacks, nightmares), **avoidance**, **negative alterations in cognitions and mood** (blame, numbness), and **arousal/reactivity** (hypervigilance, startle, sleep problems), lasting over a month.",
+      "day": 16
+    },
+    {
+      "id": "cln-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two weeks after a serious car crash, Bayo has flashbacks, cannot sleep and avoids roads. What is the most accurate statement?",
+      "options": [
+        "He must have a single-session debriefing to talk through every detail now",
+        "Nothing is wrong, since these symptoms are a normal reaction to accidents",
+        "He meets PTSD criteria already and must start medication today",
+        "Too early for PTSD (needs over a month); many people recover naturally"
+      ],
+      "answer": 3,
+      "why": "**Acute stress disorder** covers 3 days to 1 month after trauma; PTSD needs over a month. Most people's symptoms fade, so guidelines (NICE 2018) suggest active monitoring and support, with trauma-focused treatment if symptoms persist. Single-session compulsory debriefing is not recommended and may harm (Rose et al., Cochrane review).",
+      "day": 16
+    },
+    {
+      "id": "cln-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which is the key difference between ICD-11 complex PTSD (CPTSD) and PTSD?",
+      "options": [
+        "CPTSD is diagnosed only after a single natural disaster, not repeated trauma",
+        "CPTSD has no re-experiencing or avoidance, only mood symptoms",
+        "CPTSD is simply the DSM-5-TR name for PTSD lasting more than a year",
+        "CPTSD adds problems with emotion regulation, self-concept and relationships"
+      ],
+      "answer": 3,
+      "why": "**CPTSD** is in ICD-11 (not DSM-5-TR). It usually follows prolonged or repeated trauma that is hard to escape (e.g. childhood abuse, torture, trafficking). It needs the PTSD core plus the three **disturbances in self-organisation**. Duration alone does not make PTSD 'complex'.",
+      "day": 16
+    },
+    {
+      "id": "cln-038",
+      "type": "mcq",
+      "level": 3,
+      "q": "In ICD-11, PTSD is defined more narrowly than in DSM-5-TR. Which three core elements does ICD-11 require?",
+      "options": [
+        "Dissociation, amnesia and depersonalisation symptoms after trauma",
+        "Re-experiencing, avoidance and a sense of current threat",
+        "Anger, irritability and a pattern of substance use",
+        "Low mood, guilt and loss of interest in activities"
+      ],
+      "answer": 1,
+      "why": "ICD-11 deliberately trimmed PTSD to core features: **re-experiencing** (felt as happening now, not just remembering), **avoidance**, and a **sense of current threat** (hypervigilance, startle). Mood and cognition symptoms appear in DSM-5-TR's broader criteria, but ICD-11 kept them out to reduce overlap with depression.",
+      "day": 16
+    },
+    {
+      "id": "cln-039",
+      "type": "mcq",
+      "level": 2,
+      "q": "Femi lost his job three weeks ago. He feels low and anxious and is struggling to sleep, but does not meet criteria for depression or an anxiety disorder. Which diagnosis may fit?",
+      "options": [
+        "Persistent depressive disorder",
+        "Adjustment disorder",
+        "Bipolar II disorder",
+        "PTSD, because job loss is traumatic"
+      ],
+      "answer": 1,
+      "why": "**Adjustment disorder** is distress or impairment out of proportion to a stressor (or functioning poorly), starting within 3 months of it and not meeting another disorder's criteria. Job loss is not a PTSD Criterion A event. Persistent depressive disorder needs 2 years.",
+      "day": 16
+    },
+    {
+      "id": "cln-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "A woman has been depressed every winter for five years, with oversleeping, carbohydrate craving and weight gain, and her mood lifts each spring. How does DSM-5-TR classify this?",
+      "options": [
+        "Major depressive disorder (recurrent) with seasonal pattern",
+        "Seasonal affective disorder as a separate stand-alone diagnosis",
+        "Bipolar I disorder",
+        "Persistent depressive disorder"
+      ],
+      "answer": 0,
+      "why": "In DSM-5-TR, 'seasonal affective disorder' is not a separate diagnosis; it is the **'with seasonal pattern' specifier** on recurrent depression (or bipolar). Light therapy has good evidence. Persistent depressive disorder needs continuous symptoms for 2 years, not seasonal ones.",
+      "day": 16
+    },
+    {
+      "id": "cln-041",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which phobia is distinctive because people often feel faint due to a drop in blood pressure, and may be taught 'applied tension' in treatment?",
+      "options": [
+        "Fear of flying (aviophobia) in small aircraft",
+        "Fear of heights (acrophobia) on tall buildings",
+        "Spider phobia (arachnophobia), with a racing heart",
+        "Blood-injection-injury phobia"
+      ],
+      "answer": 3,
+      "why": "**Blood-injection-injury** phobia shows a two-phase response: a brief rise then a sharp drop in heart rate and blood pressure (vasovagal response), leading to fainting. **Applied tension** (Öst) tenses muscles to raise blood pressure during exposure. Other phobias mostly raise arousal without fainting.",
+      "day": 16
+    },
+    {
+      "id": "cln-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about suicide and depression is accurate and safe?",
+      "options": [
+        "Talking about suicide can put the idea into a person's head",
+        "Only people with a diagnosed mental illness die by suicide",
+        "Asking directly about suicide does not increase risk",
+        "People who talk openly about suicide rarely act on it"
+      ],
+      "answer": 2,
+      "why": "Research (e.g. Dazzi et al., 2014) finds direct asking does **not** increase suicidal thinking and may reduce distress. Many who die by suicide told someone beforehand. Not everyone has a diagnosis. The right move: ask calmly and directly, stay with them, and connect them to crisis or professional help; never manage risk alone.",
+      "day": 16
+    },
+    {
+      "id": "cln-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about how anxiety disorders are maintained is best supported?",
+      "options": [
+        "Avoidance brings relief, which reinforces it and blocks new learning",
+        "Anxiety disorders are maintained only by genes, so behaviour makes no difference",
+        "Talking about fears always makes anxiety worse, so it should be discouraged",
+        "Anxiety fades fastest when people avoid their triggers as completely as possible"
+      ],
+      "answer": 0,
+      "why": "Mowrer's two-factor idea: fear is learned, and **avoidance** is maintained by relief (negative reinforcement). Each escape 'proves' the danger was real. Exposure-based therapies reverse this by approaching feared situations long enough to learn something new.",
+      "day": 16
+    },
+    {
+      "id": "cln-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "A man has had low mood, fatigue, weight gain, feeling cold and slowed thinking for four months. Before diagnosing depression, what should a careful clinician make sure is checked?",
+      "options": [
+        "His attachment style as a child, via an interview",
+        "His Myers-Briggs type, via a personality test",
+        "Thyroid function and other medical causes, via a doctor",
+        "Whether he fears social situations, via a short screening tool"
+      ],
+      "answer": 2,
+      "why": "**Hypothyroidism** commonly mimics depression (fatigue, weight gain, cold intolerance, slowed thinking). DSM criteria exclude symptoms due to a medical condition or substance. Mental health workers should ensure medical causes are ruled out. MBTI has weak validity and is not a clinical tool.",
+      "day": 16
+    },
+    {
+      "id": "cln-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which feature best distinguishes OCD worries from GAD worries?",
+      "options": [
+        "OCD never involves any anxiety, whereas GAD always involves strong anxiety",
+        "GAD worries always involve contamination, whereas OCD worries do not",
+        "GAD worries always stay on one single topic, while OCD jumps between topics",
+        "OCD obsessions feel alien and drive rituals; GAD worry covers everyday matters"
+      ],
+      "answer": 3,
+      "why": "OCD obsessions are often **ego-dystonic** (unwanted, odd, out of character) and neutralised by rituals. GAD worry tends to be about everyday matters (bills, health, family) and flows from topic to topic, with more 'what if' chains than rituals.",
+      "day": 16
+    },
+    {
+      "id": "cln-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about who develops PTSD after trauma is accurate?",
+      "options": [
+        "PTSD only affects soldiers who have been in active combat",
+        "Most people exposed to trauma do not develop PTSD",
+        "Everyone exposed to a traumatic event goes on to develop PTSD",
+        "Only people with weak willpower develop PTSD after trauma"
+      ],
+      "answer": 1,
+      "why": "Most people show **resilience** or recovery (Bonanno). Risk factors include interpersonal violence (e.g. rape), severity, previous trauma and lack of support afterwards; support after trauma is protective. PTSD is not a character flaw and affects civilians as well as soldiers.",
+      "day": 16
+    },
+    {
+      "id": "cln-047",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about schizophrenia is accurate?",
+      "options": [
+        "Most people with schizophrenia are violent to others",
+        "It is mainly caused by cold or critical parenting",
+        "It involves psychosis, not a 'split personality'",
+        "It means a person has two or more personalities"
+      ],
+      "answer": 2,
+      "why": "'Split personality' describes dissociative identity disorder, a different and rare condition. **Schizophrenia** involves symptoms such as delusions, hallucinations, disorganised speech and negative symptoms. Most people with it are not violent, and 'schizophrenogenic mother' theories were abandoned.",
+      "day": 17
+    },
+    {
+      "id": "cln-048",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which list contains only negative symptoms of schizophrenia?",
+      "options": [
+        "Agitation, racing thoughts, pressured speech, elation",
+        "Avolition, alogia, reduced emotional expression",
+        "Hallucinations, delusions, disorganised speech",
+        "Paranoia, grandiosity, hearing critical voices"
+      ],
+      "answer": 1,
+      "why": "**Negative** symptoms are a loss of normal functions: avolition, alogia, anhedonia, asociality and flat or blunted affect. They often predict functioning more than positive symptoms and respond less to medication. Hallucinations and delusions are **positive** symptoms; racing thoughts and pressured speech suggest mania.",
+      "day": 17
+    },
+    {
+      "id": "cln-049",
+      "type": "mcq",
+      "level": 2,
+      "q": "Chidi has heard voices and held persecutory beliefs for six weeks, and his functioning has dropped. He was well before that. Using DSM-5-TR timelines, which diagnosis currently fits best?",
+      "options": [
+        "Schizophrenia",
+        "Brief psychotic disorder",
+        "Delusional disorder",
+        "Schizophreniform disorder"
+      ],
+      "answer": 3,
+      "why": "Timelines: **brief psychotic disorder** 1 day to under 1 month; **schizophreniform** 1 to 6 months; **schizophrenia** at least 6 months total. Six weeks fits schizophreniform. Delusional disorder involves delusions without prominent hallucinations or major decline.",
+      "day": 17
+    },
+    {
+      "id": "cln-050",
+      "type": "mcq",
+      "level": 3,
+      "q": "A woman has had episodes of mania and of depression over years. She also hears voices and holds delusions for weeks at a time when her mood is completely stable. Which diagnosis fits best?",
+      "options": [
+        "Bipolar I disorder with psychotic features",
+        "Major depressive disorder with psychotic features",
+        "Borderline personality disorder",
+        "Schizoaffective disorder"
+      ],
+      "answer": 3,
+      "why": "In **bipolar disorder with psychotic features**, psychosis occurs only during mood episodes. **Schizoaffective disorder** requires psychotic symptoms for at least 2 weeks **without** a major mood episode, plus mood episodes for most of the illness. The psychosis outside mood episodes is the key clue.",
+      "day": 17
+    },
+    {
+      "id": "cln-051",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which explanation of schizophrenia is best supported?",
+      "options": [
+        "A single dominant gene that is passed directly from parent to child in every case",
+        "A purely social label applied to nonconformists, with no biological basis at all",
+        "Heritable vulnerability plus environmental risks such as heavy cannabis use and adversity",
+        "Spiritual attack or possession, which only spiritual treatment can address"
+      ],
+      "answer": 2,
+      "why": "Twin studies suggest heritability around 80%, but through many genes of small effect. Environmental risks include obstetric complications, childhood adversity, **heavy high-potency cannabis use** (Di Forti et al., 2019), migration and urbanicity. Many families in Nigeria first seek spiritual help; good care respects beliefs while offering evidence-based treatment.",
+      "day": 17
+    },
+    {
+      "id": "cln-052",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the difference between bipolar I and bipolar II disorder?",
+      "options": [
+        "Bipolar II is simply a milder version of bipolar I, with no depressive episodes",
+        "Bipolar I has only depressive episodes and bipolar II adds manic ones",
+        "Bipolar I needs full mania; bipolar II needs hypomania plus major depression",
+        "They are the same condition; the numbers refer to age of onset"
+      ],
+      "answer": 2,
+      "why": "**Bipolar I**: at least one manic episode (depression common but not required). **Bipolar II**: hypomania plus major depression, never full mania. Bipolar II is not 'mild': depressive episodes are often long and disabling.",
+      "day": 17
+    },
+    {
+      "id": "cln-053",
+      "type": "mcq",
+      "level": 2,
+      "q": "For about 10 days Bola has slept 2-3 hours a night without tiredness, talked rapidly, spent her savings on business schemes and believed she has a special mission from God. She was admitted to hospital. What is this?",
+      "options": [
+        "Generalised anxiety disorder with insomnia",
+        "A manic episode, indicating bipolar I disorder",
+        "A hypomanic episode, indicating bipolar II",
+        "Normal high energy and confidence after a win"
+      ],
+      "answer": 1,
+      "why": "**Mania** lasts at least a week (or any duration if hospitalised) and causes marked impairment. Grandiose delusions or hospitalisation make it mania by definition. **Hypomania** lasts at least 4 days, is noticeable to others but does not cause marked impairment or psychosis.",
+      "day": 17
+    },
+    {
+      "id": "cln-054",
+      "type": "mcq",
+      "level": 3,
+      "q": "A young man with chronic inattention and restlessness since age 6 is being assessed for bipolar disorder because he 'talks fast and is impulsive'. Which feature most helps distinguish bipolar disorder from ADHD?",
+      "options": [
+        "Bipolar disorder only begins after the age of 50, so age rules it out",
+        "Bipolar symptoms come in distinct episodes; ADHD is chronic from childhood",
+        "ADHD always involves psychosis, whereas bipolar disorder never does",
+        "Impulsivity occurs only in bipolar disorder and never in ADHD"
+      ],
+      "answer": 1,
+      "why": "Both can involve distractibility, talkativeness and impulsivity. The key is **episodicity**: bipolar involves clear changes from baseline (with reduced need for sleep, grandiosity). ADHD is a steady trait-like pattern from childhood. They can co-occur.",
+      "day": 17
+    },
+    {
+      "id": "cln-055",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which medication is a long-established mood stabiliser for bipolar disorder that also reduces suicide risk, and requires blood level monitoring?",
+      "options": [
+        "Diazepam",
+        "Lithium",
+        "Fluoxetine alone",
+        "Methylphenidate"
+      ],
+      "answer": 1,
+      "why": "**Lithium** remains a first-line maintenance treatment and has evidence for lowering suicide risk. It has a narrow therapeutic range, so blood levels, kidney and thyroid function are monitored. Antidepressants alone can trigger mania in bipolar disorder; methylphenidate is an ADHD stimulant; diazepam is a benzodiazepine.",
+      "day": 17
+    },
+    {
+      "id": "cln-056",
+      "type": "mcq",
+      "level": 1,
+      "q": "Personality disorders in DSM-5-TR's main section are grouped into clusters. Which cluster is described as 'dramatic, emotional or erratic'?",
+      "options": [
+        "Cluster A (paranoid, schizoid, schizotypal)",
+        "Cluster C (avoidant, dependent, obsessive-compulsive)",
+        "Cluster B (antisocial, borderline, histrionic, narcissistic)",
+        "Cluster D (depressive, passive-aggressive)"
+      ],
+      "answer": 2,
+      "why": "Cluster **A** = odd/eccentric; Cluster **B** = dramatic/emotional/erratic; Cluster **C** = anxious/fearful. There is no Cluster D in DSM-5-TR.",
+      "day": 17
+    },
+    {
+      "id": "cln-057",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which pattern best fits borderline personality disorder (BPD)?",
+      "options": [
+        "Fear of abandonment, unstable relationships and identity, impulsivity",
+        "Lifelong detachment from relationships and little interest in other people",
+        "Perfectionism, orderliness and rigid control without big emotional swings",
+        "Grandiosity, a strong need for admiration and a lack of empathy for others"
+      ],
+      "answer": 0,
+      "why": "**BPD** criteria (5 of 9) centre on instability of emotion, relationships and identity, impulsivity and self-harm. Detachment fits schizoid PD; grandiosity fits narcissistic PD; rigid perfectionism fits OCPD.",
+      "day": 17
+    },
+    {
+      "id": "cln-058",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about the long-term course of borderline personality disorder is best supported by research?",
+      "options": [
+        "Most people improve substantially over the years",
+        "It is untreatable and symptoms never improve",
+        "Medication alone is the recommended first-line treatment",
+        "It almost always worsens steadily with age"
+      ],
+      "answer": 0,
+      "why": "Zanarini and colleagues found most participants achieved symptom remission over a decade, though social and work functioning lagged. Specialist therapies (DBT, MBT, schema therapy) have evidence. NICE advises **against** medication as the main treatment for BPD itself. The 'untreatable' label is an outdated, stigmatising myth.",
+      "day": 17
+    },
+    {
+      "id": "cln-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which requirement is part of the DSM-5-TR diagnosis of antisocial personality disorder?",
+      "options": [
+        "Age 18+ and evidence of conduct disorder before 15",
+        "The pattern must first appear after age 30",
+        "A score above 30 on the Hare PCL-R checklist",
+        "At least one criminal conviction for violence"
+      ],
+      "answer": 0,
+      "why": "**ASPD** needs age 18+, a pervasive disregard for others' rights since 15, and conduct disorder signs before 15. A conviction is not required. The **Hare PCL-R** measures **psychopathy**, a related but different construct emphasising callousness and shallow emotion; many people with ASPD are not psychopaths.",
+      "day": 17
+    },
+    {
+      "id": "cln-060",
+      "type": "mcq",
+      "level": 2,
+      "q": "Ifeoma is a perfectionist manager who insists on rigid rules, struggles to delegate and believes her way is simply 'correct'. She has no intrusive thoughts or rituals and is not distressed by her habits. Which fits best?",
+      "options": [
+        "Generalised anxiety disorder with perfectionistic worry",
+        "OCD with unwanted obsessions and time-consuming rituals",
+        "Obsessive-compulsive personality disorder (OCPD) traits",
+        "Schizotypal personality disorder with magical thinking"
+      ],
+      "answer": 2,
+      "why": "**OCPD** is a pervasive pattern of perfectionism, orderliness and control that is usually **ego-syntonic** (felt as right). **OCD** involves unwanted obsessions and compulsions experienced as distressing (ego-dystonic). The names overlap, the conditions are different.",
+      "day": 17
+    },
+    {
+      "id": "cln-061",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about narcissistic personality disorder versus everyday use of the word 'narcissist' is most accurate?",
+      "options": [
+        "NPD can be diagnosed reliably by reading someone's social media posts",
+        "NPD is a pervasive, impairing clinical pattern; online labels are not diagnoses",
+        "Anyone who regularly posts selfies meets the criteria for NPD",
+        "NPD is by far the most common personality disorder in the population"
+      ],
+      "answer": 1,
+      "why": "DSM-5-TR NPD needs at least 5 of 9 criteria in a stable, pervasive pattern. Pop-psychology overuse of 'narcissist' and 'gaslighting' blurs real patterns with ordinary selfishness. Ethical professionals avoid diagnosing people they have not assessed (APA's 'Goldwater rule' for psychiatrists).",
+      "day": 17
+    },
+    {
+      "id": "cln-062",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which feature is required for a DSM-5-TR diagnosis of anorexia nervosa?",
+      "options": [
+        "Low weight from restriction, fear of weight gain, disturbed body image",
+        "Food avoidance due only to texture, with no body image concern",
+        "Loss of menstrual periods for at least three months, required in all cases",
+        "Binge eating at least once a week, followed by vomiting"
+      ],
+      "answer": 0,
+      "why": "DSM-5 **removed amenorrhoea** as a requirement. Anorexia has restricting and binge-eating/purging subtypes. Food avoidance driven by texture, fear of choking or low interest, without body image concerns, suggests **ARFID**.",
+      "day": 17
+    },
+    {
+      "id": "cln-063",
+      "type": "mcq",
+      "level": 2,
+      "q": "Sade binge eats about twice a week with a sense of loss of control, then vomits or exercises excessively. Her weight is in the normal range and her self-worth is tied to her shape. This has lasted six months. Which fits best?",
+      "options": [
+        "ARFID",
+        "Bulimia nervosa",
+        "Anorexia nervosa, binge-purge type",
+        "Binge eating disorder"
+      ],
+      "answer": 1,
+      "why": "**Bulimia nervosa**: recurrent binges plus compensatory behaviours (vomiting, laxatives, fasting, over-exercise) at least weekly for 3 months, with self-evaluation unduly shaped by weight/shape, without the low weight of anorexia. **Binge eating disorder** lacks regular compensatory behaviour.",
+      "day": 17
+    },
+    {
+      "id": "cln-064",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why is anorexia nervosa treated as a serious medical as well as psychological condition?",
+      "options": [
+        "Because it is caused by a viral infection of the gut",
+        "Because it only occurs in people who also have diabetes",
+        "Because it always resolves on its own without treatment",
+        "It has one of the highest mortality rates of any mental disorder"
+      ],
+      "answer": 3,
+      "why": "Meta-analysis (Arcelus et al., 2011) found anorexia has markedly raised mortality. Care involves medical monitoring (heart, electrolytes, and the risk of **refeeding syndrome** when nutrition restarts) alongside therapy. It affects all genders, ethnicities and body sizes (people can be at serious risk before looking very thin).",
+      "day": 17
+    },
+    {
+      "id": "cln-065",
+      "type": "mcq",
+      "level": 1,
+      "q": "In DSM-5-TR, how is the severity of a substance use disorder rated?",
+      "options": [
+        "By whether the person has ever been arrested or cautioned for drug offences",
+        "By whether the substance used is legal or illegal in that country",
+        "By the amount of the substance taken per day, in standard units",
+        "By the number of 11 criteria met (2-3 mild, 4-5 moderate, 6+ severe)"
+      ],
+      "answer": 3,
+      "why": "DSM-5 merged 'abuse' and 'dependence' into one **substance use disorder** with 11 criteria (impaired control, social impairment, risky use, tolerance, withdrawal). Severity is the count. Legality and quantity alone do not decide it.",
+      "day": 17
+    },
+    {
+      "id": "cln-066",
+      "type": "mcq",
+      "level": 3,
+      "q": "A patient takes prescribed opioids exactly as directed after surgery and now has tolerance and withdrawal when doses are missed. No other criteria are met. Does this meet opioid use disorder?",
+      "options": [
+        "Yes: tolerance plus withdrawal alone are always enough to diagnose it",
+        "No: tolerance and withdrawal don't count when taken as prescribed",
+        "No: opioid use disorder only applies to illegal opioids such as heroin",
+        "Yes: any opioid use for longer than a week counts as a disorder"
+      ],
+      "answer": 1,
+      "why": "DSM-5-TR explicitly excludes **tolerance and withdrawal** from the count when they occur during appropriate medical treatment. These are normal physiological adaptations (**physical dependence**), not the compulsive pattern that defines addiction. Prescription misuse can still meet criteria.",
+      "day": 17
+    },
+    {
+      "id": "cln-067",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which person most urgently needs medical (not just psychological) support to stop drinking?",
+      "options": [
+        "A person who has never had withdrawal symptoms when stopping",
+        "A daily heavy drinker who has had seizures when stopping before",
+        "A person who binge drinks once a month at weekend parties",
+        "A person who wants to cut down from two drinks a day to one"
+      ],
+      "answer": 1,
+      "why": "**Alcohol withdrawal** can cause seizures and delirium tremens, which can be fatal. Heavy dependent drinkers need **medically managed detox** (often with benzodiazepines). Stopping suddenly without support is dangerous for them, unlike most other substances where withdrawal is miserable but rarely life-threatening.",
+      "day": 17
+    },
+    {
+      "id": "cln-068",
+      "type": "mcq",
+      "level": 3,
+      "q": "Robinson and Berridge's (1993) incentive-sensitisation theory of addiction explains which puzzle?",
+      "options": [
+        "Why craving ('wanting') can grow even as pleasure from the drug ('liking') shrinks",
+        "Why addiction is purely a learned social habit with no brain basis",
+        "Why people never relapse after detox",
+        "Why only weak-willed people become addicted"
+      ],
+      "answer": 0,
+      "why": "The theory proposes that repeated use **sensitises** dopamine-linked 'wanting' systems to drug cues, while 'liking' (pleasure) does not grow and may fall. This helps explain intense cue-triggered craving and relapse long after withdrawal. It rejects the moral weakness view.",
+      "day": 17
+    },
+    {
+      "id": "cln-069",
+      "type": "mcq",
+      "level": 2,
+      "q": "Bruce Alexander's 'Rat Park' studies (about 1978-1981) are often used to say 'addiction is caused by isolation, not drugs'. What is the fairest summary?",
+      "options": [
+        "It showed that isolated rats never use drugs when given the choice",
+        "It proved conclusively that drugs are never addictive in themselves",
+        "Environment mattered, but replications were mixed and drugs still matter",
+        "It was a large human trial of housing policy for drug users"
+      ],
+      "answer": 2,
+      "why": "Rat Park supports the idea that **environment matters** (housing, connection, purpose), which fits the biopsychosocial view and harm-reduction work. But replication was inconsistent and it does not cancel pharmacology. Avoid one-cause stories, biological or social.",
+      "day": 17
+    },
+    {
+      "id": "cln-070",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about ADHD is supported by evidence?",
+      "options": [
+        "It only affects boys and reliably disappears at puberty",
+        "A heritable neurodevelopmental condition that often persists into adulthood",
+        "It is mainly caused by inconsistent or permissive parenting",
+        "It is mainly caused by eating too much sugar and food additives in childhood"
+      ],
+      "answer": 1,
+      "why": "Twin studies suggest heritability of about 70-80% (Faraone et al.). DSM-5-TR needs several symptoms before age 12, present in two or more settings. Sugar and parenting myths are not supported, and girls and adults are often under-diagnosed (more inattentive presentations).",
+      "day": 17
+    },
+    {
+      "id": "cln-071",
+      "type": "mcq",
+      "level": 1,
+      "q": "In DSM-5 (2013), what happened to Asperger's disorder?",
+      "options": [
+        "It was merged into autism spectrum disorder",
+        "It was moved into the personality disorders",
+        "It was renamed social anxiety disorder",
+        "It was removed as having never existed"
+      ],
+      "answer": 0,
+      "why": "DSM-5 combined autistic disorder, Asperger's and PDD-NOS into **autism spectrum disorder**: persistent differences in social communication and interaction, plus restricted, repetitive behaviours or interests (including sensory differences), with support levels 1-3. Some people still identify with 'Asperger's'.",
+      "day": 17
+    },
+    {
+      "id": "cln-072",
+      "type": "mcq",
+      "level": 1,
+      "q": "A parent asks whether vaccines cause autism. What is the accurate answer?",
+      "options": [
+        "No: large studies find no link, and the 1998 claim was retracted",
+        "Yes: the MMR vaccine has been proven to cause autism",
+        "Yes, but only when given to children under one year old",
+        "Possibly: the scientific evidence is evenly split either way"
+      ],
+      "answer": 0,
+      "why": "Wakefield's paper was **retracted** by The Lancet in 2010 and he was struck off the UK medical register. Large studies (e.g. Hviid et al., 2019, over 650,000 Danish children) found no increased autism risk with MMR. Autism is highly heritable and neurodevelopmental.",
+      "day": 17
+    },
+    {
+      "id": "cln-073",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 30-year-old woman is referred for 'social anxiety'. She has always found eye contact uncomfortable, prefers routines, is distressed by loud noise and bright lights, and has struggled to read unwritten social rules since childhood. What should the assessor consider?",
+      "options": [
+        "Antisocial personality disorder, because she avoids close contact",
+        "Schizophrenia, because she avoids eye contact and withdraws from people",
+        "Nothing beyond social anxiety, since autism is always diagnosed in early childhood and never missed",
+        "Possible autism, often missed in women and can look like, or co-occur with, social anxiety"
+      ],
+      "answer": 3,
+      "why": "Lifelong social communication differences, **sensory sensitivities** and preference for routines suggest autism. Many women are diagnosed in adulthood, partly due to **masking** (camouflaging). Social anxiety is about fear of evaluation and does not explain sensory and lifelong pattern features. They often co-occur.",
+      "day": 17
+    },
+    {
+      "id": "cln-074",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which disorder is classified in DSM-5-TR as a non-substance addictive disorder?",
+      "options": [
+        "Social media addiction",
+        "Gambling disorder",
+        "Shopping disorder",
+        "Sex addiction"
+      ],
+      "answer": 1,
+      "why": "**Gambling disorder** is the only behavioural addiction in DSM-5-TR's main text. Internet gaming disorder is listed in Section III for further study; ICD-11 includes **gaming disorder**. 'Shopping', 'social media' and 'sex addiction' are not official DSM diagnoses (ICD-11 has compulsive sexual behaviour disorder as an impulse-control disorder).",
+      "day": 17
+    },
+    {
+      "id": "cln-075",
+      "type": "mcq",
+      "level": 3,
+      "q": "A patient has had dramatic weakness of one arm since a stressful event. Neurological examination shows findings inconsistent with known nerve disease. Which DSM-5-TR diagnosis is being considered, and what is a key point?",
+      "options": [
+        "Functional neurological disorder: real, involuntary symptoms with positive signs",
+        "Factitious disorder, because the person must be deliberately pretending to be ill",
+        "Malingering, because there must be an external reward for the symptoms",
+        "A psychotic disorder, because the symptoms have no medical explanation"
+      ],
+      "answer": 0,
+      "why": "In **functional neurological disorder**, symptoms are genuine and involuntary. DSM-5 removed the requirement to identify a psychological trigger and emphasises **positive signs** (e.g. Hoover's sign) rather than only 'medically unexplained'. Factitious disorder involves deliberate deception; malingering involves faking for external gain.",
+      "day": 17
+    },
+    {
+      "id": "cln-076",
+      "type": "mcq",
+      "level": 2,
+      "q": "Ade constantly fears he has cancer despite normal tests, checks his body daily, and has few actual physical symptoms. Which diagnosis fits best?",
+      "options": [
+        "Illness anxiety disorder",
+        "Functional neurological symptom disorder",
+        "Delusional disorder, somatic type",
+        "Somatic symptom disorder"
+      ],
+      "answer": 0,
+      "why": "**Illness anxiety disorder**: preoccupation with having a serious illness with absent or mild symptoms. **Somatic symptom disorder** involves distressing physical symptoms plus excessive thoughts and behaviour about them. Ade can accept the possibility he is healthy, so it is not delusional.",
+      "day": 17
+    },
+    {
+      "id": "cln-077",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which sign would most suggest that a young person's sudden psychotic symptoms might be substance-induced rather than primary schizophrenia?",
+      "options": [
+        "The symptoms have continued for over a year without any substance use at all",
+        "There is a family history of schizophrenia in a close relative",
+        "The person hears voices commenting on his behaviour all day long",
+        "Symptoms began during heavy stimulant use and settled within weeks of stopping"
+      ],
+      "answer": 3,
+      "why": "DSM criteria require that a substance-induced psychotic disorder be explained by intoxication or withdrawal, with symptoms usually settling once the substance is out of the system (stimulants like methamphetamine, high-potency cannabis). Persisting symptoms in abstinence point towards a primary disorder.",
+      "day": 17
+    },
+    {
+      "id": "cln-078",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 19-year-old client says, 'I want everything to look perfect, and I hate how my nose looks; I check mirrors for hours and want surgery.' Others see no defect. Which is most likely?",
+      "options": [
+        "Anorexia nervosa",
+        "Body dysmorphic disorder",
+        "Narcissistic personality disorder",
+        "Normal teenage appearance concerns"
+      ],
+      "answer": 1,
+      "why": "**BDD**: preoccupation with perceived flaws that others cannot see or find slight, with repetitive behaviours (mirror checking, comparing, seeking reassurance). Cosmetic surgery rarely relieves it. Anorexia focuses on weight and shape and restriction. Hours of checking go well beyond normal concern.",
+      "day": 17
+    },
+    {
+      "id": "cln-079",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which feature is part of the hypomanic episode definition in DSM-5-TR?",
+      "options": [
+        "Raised or irritable mood and energy for 4+ days, without marked impairment",
+        "Lasting at least two weeks and causing severe impairment at work or home",
+        "Always including hallucinations or grandiose delusions",
+        "Mood that switches several times every hour in response to events"
+      ],
+      "answer": 0,
+      "why": "**Hypomania**: at least 4 days, observable change, no marked impairment, no psychosis, no hospitalisation. If any of those appear, it is mania. Mood changing every hour in response to events is more typical of BPD-related emotional instability than bipolar.",
+      "day": 17
+    },
+    {
+      "id": "cln-080",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which intervention for people who use opioids is supported by strong evidence for preventing deaths?",
+      "options": [
+        "Insisting on full abstinence before any help is offered",
+        "Scare campaigns showing graphic images of overdoses",
+        "Naloxone and methadone or buprenorphine treatment",
+        "Compulsory detention in unregulated prayer camps"
+      ],
+      "answer": 2,
+      "why": "**Harm reduction** keeps people alive. Naloxone reverses opioid overdose; methadone and buprenorphine reduce illicit use and mortality. Abstinence-only demands can push people away. In Nigeria and elsewhere, human rights groups have documented abuses such as chaining in some unregulated facilities.",
+      "day": 17
+    },
+    {
+      "id": "cln-081",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which differential is MOST important when a 45-year-old with no psychiatric history presents with new-onset personality change, apathy and odd behaviour over six months?",
+      "options": [
+        "A neurological or medical cause, such as frontotemporal dementia",
+        "ADHD that has only just started in middle age without earlier signs",
+        "A personality disorder that has only just begun in midlife, without earlier signs",
+        "A normal midlife crisis that will pass without any assessment"
+      ],
+      "answer": 0,
+      "why": "Personality disorders and ADHD begin in childhood or adolescence by definition. A **new** major change in mid-life calls for medical and neurological assessment (FTD often starts with personality change and apathy). This echoes Phineas Gage (1848): brain damage can change personality.",
+      "day": 17
+    },
+    {
+      "id": "cln-082",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client meets criteria for both major depression and GAD and drinks heavily. What does this most likely illustrate?",
+      "options": [
+        "The diagnoses must be wrong, because a person can only have one disorder",
+        "Only the alcohol problem should be recognised, as it explains everything",
+        "Depression always causes alcohol use, so only depression needs treating",
+        "Comorbidity is common; assess all problems and how they interact"
+      ],
+      "answer": 3,
+      "why": "**Comorbidity** is the norm in clinical settings. Anxiety and depression co-occur often, and alcohol may be used to self-medicate while also worsening mood and sleep. A good formulation explains the links and sets treatment priorities (e.g. safety, detox needs, then mood).",
+      "day": 17
+    },
+    {
+      "id": "cln-083",
+      "type": "mcq",
+      "level": 3,
+      "q": "In assessing a 7-year-old for ADHD, which is the best practice?",
+      "options": [
+        "Diagnose from a careful 10-minute observation in the quiet clinic",
+        "Rely only on the parent's report, since parents know the child best",
+        "Give a stimulant trial and diagnose ADHD if the child focuses better",
+        "Gather data from home and school, and rule out other explanations"
+      ],
+      "answer": 3,
+      "why": "ADHD needs impairing symptoms in **two or more settings**. Children often behave differently in a quiet clinic. Stimulants improve attention in many people without ADHD, so response is not diagnostic. Sleep problems, hearing loss, learning difficulties, anxiety and trauma can mimic ADHD.",
+      "day": 17
+    },
+    {
+      "id": "cln-084",
+      "type": "mcq",
+      "level": 2,
+      "q": "Musa, 16, refuses most foods since a choking episode last year, has lost weight and has no concern about his body shape. Which diagnosis fits best?",
+      "options": [
+        "Anorexia nervosa (restriction driven by weight fears)",
+        "Avoidant/restrictive food intake disorder (ARFID)",
+        "Binge eating disorder (recurrent episodes of overeating)",
+        "Bulimia nervosa (binge eating followed by purging)"
+      ],
+      "answer": 1,
+      "why": "**ARFID** involves restricting food for reasons other than body image: fear of choking or vomiting, sensory sensitivity, or low interest in food. Anorexia requires fear of weight gain or behaviour preventing it, plus body image disturbance.",
+      "day": 17
+    },
+    {
+      "id": "cln-085",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which group of personality disorders is described as 'anxious or fearful'?",
+      "options": [
+        "There is no anxious cluster",
+        "Cluster A: paranoid, schizoid and schizotypal",
+        "Cluster B: antisocial, borderline, histrionic and narcissistic",
+        "Cluster C: avoidant, dependent and obsessive-compulsive"
+      ],
+      "answer": 3,
+      "why": "**Cluster C** is anxious/fearful. Avoidant PD (fear of rejection), dependent PD (excessive need to be cared for) and OCPD (perfectionism and control). Cluster A is odd/eccentric; Cluster B dramatic/erratic.",
+      "day": 17
+    },
+    {
+      "id": "cln-086",
+      "type": "mcq",
+      "level": 3,
+      "q": "A woman with bipolar disorder is prescribed an antidepressant on its own for a depressive episode. Why might a psychiatrist be cautious?",
+      "options": [
+        "Antidepressants have no effect at all on mood in bipolar disorder",
+        "Without a mood stabiliser, they can trigger a switch into mania",
+        "Antidepressants cure bipolar disorder permanently if taken early",
+        "Antidepressants always cause psychosis in people with bipolar disorder"
+      ],
+      "answer": 1,
+      "why": "Guidelines advise caution with **antidepressant monotherapy** in bipolar disorder because of switch risk. Mood stabilisers (lithium, valproate - avoided in pregnancy), some antipsychotics (e.g. quetiapine) and psychoeducation are mainstays. Treatment decisions belong to prescribers.",
+      "day": 17
+    },
+    {
+      "id": "cln-087",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 22-year-old has had a year of social withdrawal, odd magical beliefs (e.g. that he can sense others' thoughts), eccentric dress and unusual perceptions, but no full delusions or hallucinations. Which diagnosis is worth considering?",
+      "options": [
+        "Schizoid personality disorder",
+        "Schizotypal personality disorder",
+        "Avoidant personality disorder",
+        "Schizophrenia"
+      ],
+      "answer": 1,
+      "why": "**Schizotypal PD** combines social anxiety and discomfort with **odd beliefs, magical thinking, unusual perceptions and eccentricity**, without sustained psychosis. **Schizoid PD** is detachment and restricted emotion without the oddness. In ICD-11 schizotypal disorder sits with the psychotic disorders.",
+      "day": 17
+    },
+    {
+      "id": "cln-088",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about recovery from serious mental illness is fairest?",
+      "options": [
+        "Recovery means stopping all medication as soon as possible",
+        "Nobody with schizophrenia ever improves over the long term",
+        "Only people with wealthy families recover from serious illness",
+        "Many people recover substantially or live meaningful lives with support"
+      ],
+      "answer": 3,
+      "why": "Long-term studies (e.g. WHO international follow-up studies) show heterogeneous outcomes, with many people improving considerably. The **recovery model** focuses on hope, agency and a meaningful life, not only symptom removal. Medication decisions are made with a prescriber.",
+      "day": 17
+    },
+    {
+      "id": "cln-089",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which 'differential diagnosis' reasoning is the most sound in a client with flashbacks, low mood and heavy alcohol use after an assault?",
+      "options": [
+        "Assume the assault explains everything, so no other assessment is needed",
+        "Assess all three and plan treatment for how they feed each other",
+        "Diagnose only alcohol use disorder, since trauma can't be treated while drinking",
+        "Diagnose only depression, because low mood is the main complaint"
+      ],
+      "answer": 1,
+      "why": "**PTSD + SUD** comorbidity is common. Integrated treatments (e.g. trauma-focused therapy alongside substance work) have support, and there is no rule that full abstinence must come first, though safety and detox needs must be addressed.",
+      "day": 17
+    },
+    {
+      "id": "cln-090",
+      "type": "mcq",
+      "level": 2,
+      "q": "An 11-year-old has severe temper outbursts several times a week, and is irritable most of the day between outbursts, since age 8. Which DSM-5 diagnosis was created partly to reduce over-diagnosis of bipolar disorder in children like this?",
+      "options": [
+        "Disruptive mood dysregulation disorder (DMDD)",
+        "Separation anxiety disorder (fear of being apart from parents)",
+        "Schizophrenia (psychosis with hallucinations or delusions)",
+        "Bipolar I disorder (distinct episodes of mania)"
+      ],
+      "answer": 0,
+      "why": "**DMDD** (ages 6-18, onset before 10) was added in DSM-5 after a sharp rise in paediatric bipolar diagnoses. Chronic irritability tends to predict later depression and anxiety, not bipolar disorder. Bipolar requires distinct episodes of mania or hypomania.",
+      "day": 17
+    }
+  ]
+}

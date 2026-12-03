@@ -1,0 +1,1517 @@
+{
+  "category": "social-influence",
+  "title": "Social psychology, influence and communication",
+  "group": "Knowledge",
+  "about": "Conformity, obedience, roles, bystanders, attitudes, attribution, prejudice, persuasion (Cialdini, ELM), manipulation tactics, communication and lie-detection evidence, and culture. Tested in psychology degrees, GRE/EPPP-style exams and security-awareness roles, and it underpins social engineering defence.",
+  "tips": [
+    "Learn the classic numbers and the caveats together: Asch about one-third of trials, Milgram 65 percent, lie detection about 54 percent, plus what later replications and archive studies found.",
+    "Informational influence = 'they probably know better' (ambiguous situations); normative influence = 'I want to fit in' (public compliance).",
+    "Name the technique from its sequence: small then big = foot-in-the-door; big refused then small = door-in-the-face; agreed terms then changed = low-ball.",
+    "For lie detection, options naming eye contact, fidgeting, microexpressions or NLP eye movements are myths; verbal detail and cognitive load have the better evidence.",
+    "In defence questions, the best answer is usually a process (independent verification, leadership permission to check) rather than 'be more careful' or blaming people.",
+    "Be wary of famous stories told without caveats: the Stanford Prison Experiment, the '38 witnesses' and power posing all come with serious critiques."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "soc-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Asch's line-judgement studies (1951-1956), participants answered after a group of confederates who unanimously gave an obviously wrong answer. What did Asch find?",
+      "options": [
+        "Nobody conformed, because the correct line was obvious and private judgement won out",
+        "Almost everyone conformed on every critical trial, showing conformity is nearly universal",
+        "They conformed on about a third of critical trials; about a quarter never conformed",
+        "They conformed only on trials where the lines were nearly identical and hard to judge"
+      ],
+      "answer": 2,
+      "why": "Overall conformity was about **37 percent** of critical trials; about 75 percent conformed at least once and about 25 percent never did. The task was unambiguous, so this shows **normative** pressure. Results vary by era and culture (Bond & Smith 1996 found lower conformity in later US studies and higher in collectivist cultures).",
+      "day": 10
+    },
+    {
+      "id": "soc-002",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Asch-style conformity, which change reduced conformity the most in his variations?",
+      "options": [
+        "Having participants write answers privately instead of aloud",
+        "One other group member giving the correct answer",
+        "Using strangers rather than classmates as the confederates",
+        "Making the unanimous majority bigger, from 3 to 15 people"
+      ],
+      "answer": 1,
+      "why": "When just **one** confederate broke unanimity, conformity fell sharply (to around 5 percent in Asch's partner condition). Increasing the majority beyond about three made little extra difference, and answering privately in writing *reduced* conformity rather than increasing it. In practice: one person speaking up gives others permission to do the same.",
+      "day": 10
+    },
+    {
+      "id": "soc-003",
+      "type": "mcq",
+      "level": 2,
+      "q": "A new engineer is unsure how to log a safety near-miss, so she copies exactly what experienced colleagues do, believing they know the correct procedure. What kind of social influence is this?",
+      "options": [
+        "Obedience to authority",
+        "Normative influence (fitting in)",
+        "Informational influence",
+        "Deindividuation in the group"
+      ],
+      "answer": 2,
+      "why": "**Informational influence** is conforming because you think others have better information, typical when a situation is unclear. It tends to produce real private acceptance. **Normative influence** is going along to be liked or avoid rejection, even when you privately disagree. Deutsch and Gerard (1955) made this distinction.",
+      "day": 10
+    },
+    {
+      "id": "soc-004",
+      "type": "mcq",
+      "level": 1,
+      "q": "At a meeting, everyone laughs at the director's joke. Tolu does not find it funny but laughs too, so as not to stand out. This is:",
+      "options": [
+        "Informational influence leading to private acceptance",
+        "Minority influence",
+        "The bystander effect",
+        "Normative influence leading to public compliance"
+      ],
+      "answer": 3,
+      "why": "Tolu changes her public behaviour but not her private view: **compliance** driven by **normative influence**, the wish to fit in. Informational influence would mean she actually came to believe the joke was funny because others did.",
+      "day": 10
+    },
+    {
+      "id": "soc-005",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Sherif's (1935) autokinetic study, people judged how far a stationary point of light in a dark room appeared to move. In groups, their estimates converged on a shared norm that persisted when they were later tested alone. Why?",
+      "options": [
+        "People feared being punished by the experimenter if their estimates differed from the group's",
+        "Participants were explicitly instructed by the experimenter to agree on one shared estimate",
+        "The light really did move a little, and the group pooled their observations to measure it accurately",
+        "The task was ambiguous, so people used others' answers as information and adopted the norm"
+      ],
+      "answer": 3,
+      "why": "The light only *seems* to move (an illusion), so there was no right answer. In ambiguous situations, others' judgements become **information**, producing internalised norms that persist alone. Asch's task, by contrast, had an obvious answer, which is why his results point to normative pressure.",
+      "day": 10
+    },
+    {
+      "id": "soc-006",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Milgram's original 1963 obedience study, what percentage of participants continued to the maximum 450-volt level?",
+      "options": [
+        "100 percent",
+        "About 1 percent",
+        "About 65 percent",
+        "About 25 percent"
+      ],
+      "answer": 2,
+      "why": "26 of 40 men (**65 percent**) went to 450 volts, far above the roughly 1 percent psychiatrists had predicted. Many showed great stress (sweating, nervous laughter). The 'shocks' were fake; the learner was a confederate. Later archive research has raised questions about how standardised the procedure was.",
+      "day": 10
+    },
+    {
+      "id": "soc-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "Milgram ran many variations of his obedience study. Which change produced the LOWEST obedience among these?",
+      "options": [
+        "Two other 'teachers' (confederates) refused to continue",
+        "The experimenter gave orders by telephone",
+        "The learner sat in the same room as the teacher",
+        "The study was moved from Yale to a run-down office building"
+      ],
+      "answer": 0,
+      "why": "Approximate full-obedience rates: run-down office about 48 percent, learner in the same room about 40 percent, orders by phone about 21 percent, and **two rebelling peers about 10 percent**. Social support for disobedience was the most powerful brake, which matters for building a culture where people challenge suspicious instructions.",
+      "day": 10
+    },
+    {
+      "id": "soc-008",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement best summarises how Milgram's obedience findings stand today?",
+      "options": [
+        "Replications find similar results, but archives show doubt and script changes; identification may matter more",
+        "The findings were entirely fabricated by Milgram, and no later study has ever found anything similar",
+        "The findings have been replicated exactly, with full 450-volt shocks, many times in modern universities",
+        "Milgram proved that only people with authoritarian personalities obey harmful orders from authority"
+      ],
+      "answer": 0,
+      "why": "Burger (2009) stopped at 150 volts for ethical reasons and found about 70 percent willing to continue, similar to Milgram's rate at that point. Perry (2012) documented deviations from the script and participant suspicion. Haslam and Reicher propose **engaged followership**: people continued because they identified with the experimenter's goals. Personality explained little of the variation.",
+      "day": 10
+    },
+    {
+      "id": "soc-009",
+      "type": "mcq",
+      "level": 2,
+      "q": "After a fraud, an employee says, 'I just did what my manager told me. It was his responsibility, not mine.' Milgram's term for this mindset is:",
+      "options": [
+        "The agentic state",
+        "Cognitive dissonance",
+        "Pluralistic ignorance",
+        "Informational influence"
+      ],
+      "answer": 0,
+      "why": "Milgram proposed that in hierarchies people shift into an **agentic state**, seeing themselves as an agent carrying out another's wishes and handing over responsibility. Critics note that it does not explain why many participants refused. Organisations reduce this by making individual responsibility and the right to refuse explicit.",
+      "day": 10
+    },
+    {
+      "id": "soc-010",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about the Stanford Prison Experiment (Zimbardo 1971) is best supported by later analysis (e.g. Le Texier 2018)?",
+      "options": [
+        "It has been replicated many times in prisons and universities with the same dramatic results",
+        "It proved scientifically that anyone given power over others will quickly become sadistic",
+        "Its only real problem was the ethical harm to participants; its scientific conclusions are solid",
+        "Staff coached guards toward harshness, so it cannot show that roles alone make people cruel"
+      ],
+      "answer": 3,
+      "why": "Archive recordings show staff coached guards toward harshness, demand characteristics were strong, only some guards were abusive, and the study was never a controlled experiment published in a top peer-reviewed journal at the time. It remains a powerful story about institutions, but not good evidence for 'situations automatically corrupt'.",
+      "day": 10
+    },
+    {
+      "id": "soc-011",
+      "type": "mcq",
+      "level": 3,
+      "q": "In the BBC Prison Study (Reicher & Haslam 2006), guards were not instructed to be tough. What happened?",
+      "options": [
+        "Nobody interacted at all because of the cameras, so the researchers could draw no conclusions",
+        "Guards did not automatically become tyrannical; prisoners formed a shared identity and resisted",
+        "Guards became abusive within hours, exactly as in Stanford, confirming the power of roles alone",
+        "Prisoners immediately obeyed every guard instruction, showing that roles produce total submission"
+      ],
+      "answer": 1,
+      "why": "Guards were reluctant to use authority and lacked a shared identity, while prisoners developed one and resisted. The regime collapsed. Reicher and Haslam argue that tyranny arises when people **identify** with a group and its leadership, not passively from roles. The study had its own design limits (it was filmed for TV).",
+      "day": 10
+    },
+    {
+      "id": "soc-012",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Darley and Latané's (1968) 'seizure' study, participants over an intercom heard another student apparently having a seizure. Those who believed they were the only listener helped far more often than those who believed four others could also hear. Which process best explains this?",
+      "options": [
+        "Deindividuation from wearing uniforms",
+        "The fundamental attribution error",
+        "Informational influence about the correct answer",
+        "Diffusion of responsibility"
+      ],
+      "answer": 3,
+      "why": "Alone, about 85 percent helped before the seizure ended; with four others believed present, about 31 percent did. When many could help, each person feels less personally responsible (**diffusion of responsibility**). Non-helpers were often anxious and conflicted, not uncaring.",
+      "day": 10
+    },
+    {
+      "id": "soc-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "Participants filling in forms see smoke pouring into the room. When alone, most report it; when with two calm confederates who ignore it, few do. What is the main explanation?",
+      "options": [
+        "Pluralistic ignorance: others' calm suggests no emergency",
+        "Social loafing, because the group shares the form-filling task",
+        "Diffusion of responsibility after deciding it is an emergency",
+        "Obedience to the authority of the calm confederates"
+      ],
+      "answer": 0,
+      "why": "In Latané and Darley's (1968) smoke-filled room study, 75 percent of lone participants reported the smoke but only 10 percent did with two passive confederates. People **look to others to define the situation**; everyone hiding their worry creates **pluralistic ignorance**. This is a stage earlier than diffusion of responsibility, which applies once it is judged an emergency.",
+      "day": 10
+    },
+    {
+      "id": "soc-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "The 1964 murder of Kitty Genovese is often told as '38 witnesses watched and did nothing'. What does later investigation show?",
+      "options": [
+        "The story is accurate in every detail and proves that city dwellers never help strangers in trouble",
+        "The event never happened; it was invented by a newspaper to sell copies and later retracted",
+        "The '38 witnesses' figure was exaggerated: few saw it clearly, one called police, a neighbour helped",
+        "Police records confirm 38 people watched the entire attack from start to finish without acting"
+      ],
+      "answer": 2,
+      "why": "The New York Times account inspired bystander research but was badly inaccurate (Manning, Levine & Collins 2007). Few witnesses saw much; some thought it was a drunken quarrel; at least one called police; neighbour Sophia Farrar held Genovese as she died. It is a parable, not evidence.",
+      "day": 10
+    },
+    {
+      "id": "soc-015",
+      "type": "mcq",
+      "level": 3,
+      "q": "Philpot and colleagues (2020) analysed CCTV of real public conflicts in Amsterdam, Lancaster and Cape Town. What did they find?",
+      "options": [
+        "Bystanders intervened only when police or security guards were already present at the scene",
+        "Nobody intervened in any of the incidents, confirming the bystander effect in real life",
+        "Someone intervened in about 9 of 10 incidents, and more bystanders meant more chance of help",
+        "The more bystanders there were, the less likely it was that anyone helped at all"
+      ],
+      "answer": 2,
+      "why": "Lab studies show each *individual* may be less likely to act in a crowd, but real-world footage showed intervention is the norm, and the chance that **someone** helps rises with group size. Both can be true: diffusion lowers each person's probability, but more people add more potential helpers.",
+      "day": 10
+    },
+    {
+      "id": "soc-016",
+      "type": "mcq",
+      "level": 1,
+      "q": "You collapse in a busy market and can still speak. Based on bystander research, what is the most effective way to ask for help?",
+      "options": [
+        "Wait until the crowd agrees among themselves on what to do",
+        "Shout 'Someone help!' as loudly as you can to the whole crowd",
+        "Point to one specific person and give them a specific task",
+        "Stay quiet and still so that you do not cause a scene or panic"
+      ],
+      "answer": 2,
+      "why": "Singling out one person removes **diffusion of responsibility** and **ambiguity**: they know it is an emergency and that *they* must act. The same applies at work: 'Ada, please report this phishing email to security' works better than 'someone should report this'.",
+      "day": 10
+    },
+    {
+      "id": "soc-017",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Diener and colleagues' (1976) Halloween study, children who were anonymous and in groups took extra sweets more often than named children who came alone. Which concept fits?",
+      "options": [
+        "Deindividuation",
+        "The foot-in-the-door effect",
+        "Self-serving bias",
+        "Informational influence"
+      ],
+      "answer": 0,
+      "why": "**Deindividuation** is a reduced sense of personal identity and accountability in anonymous groups, linked to norm-breaking. Later work refines this: anonymity does not always produce bad behaviour; it makes people follow whatever group norms are salient.",
+      "day": 10
+    },
+    {
+      "id": "soc-018",
+      "type": "mcq",
+      "level": 3,
+      "q": "Johnson and Downing (1979) found participants dressed in Ku Klux Klan-like robes gave more shocks, while those dressed in nurses' uniforms gave fewer shocks than controls. What does this support?",
+      "options": [
+        "Anonymity always makes people more aggressive, whatever costume or uniform they wear",
+        "Uniforms have no real effect on behaviour once participants know the study is about shocks",
+        "The SIDE model: anonymity increases conformity to the norms the group identity cues",
+        "People who choose nursing are naturally kinder, so the nurse costume group was self-selected"
+      ],
+      "answer": 2,
+      "why": "The **Social Identity model of Deindividuation Effects** (Reicher, Spears & Postmes 1995) argues anonymity shifts attention from personal identity to group identity and its norms. Nurse-like costumes cued caring norms. Online crowds can therefore be cruel or generous depending on the norms that dominate.",
+      "day": 10
+    },
+    {
+      "id": "soc-019",
+      "type": "mcq",
+      "level": 2,
+      "q": "A help-desk agent receives a call from someone claiming to be the CEO, angry and demanding an urgent password reset before a board meeting. Which defence best counters the authority lever?",
+      "options": [
+        "A rank-independent verification step, such as a call-back to a known number, backed by leadership",
+        "Asking the caller to confirm their job title, line manager and office location before resetting",
+        "Resetting the password quickly to avoid upsetting a senior person, then logging the request afterwards",
+        "Asking the caller to calm down and speak more politely, then resetting if they cooperate"
+      ],
+      "answer": 0,
+      "why": "Authority and urgency push people to comply quickly. The fix is a **rank-independent process** plus explicit permission to verify, so that following the process is never punished. Real cases such as the MGM Resorts 2023 help-desk vishing show the cost of identity checks that callers can talk around. Job titles are easy to find through OSINT.",
+      "day": 10
+    },
+    {
+      "id": "soc-020",
+      "type": "mcq",
+      "level": 3,
+      "q": "Hofling (1966) found 21 of 22 nurses prepared to give an overdose of an unfamiliar drug on phone orders from an unknown 'doctor'. Rank and Jacobson (1977) changed the drug to a familiar one (Valium) and let nurses talk to colleagues; only 2 of 18 complied. What is the best lesson?",
+      "options": [
+        "Nurses as a profession became more disobedient in general between 1966 and 1977",
+        "The original 1966 study was shown to be fraudulent, so its 21-of-22 figure should be ignored",
+        "Phone orders from doctors are always obeyed by nurses, regardless of the circumstances",
+        "Obedience depends on the situation: knowledge, time and peer consultation reduce improper compliance"
+      ],
+      "answer": 3,
+      "why": "The contrast shows that **familiarity** with the task and the ability to **check with peers** strongly reduce obedience to inappropriate authority. The security parallel is clear: give staff knowledge, time and a colleague or channel to consult before acting on unusual requests.",
+      "day": 10
+    },
+    {
+      "id": "soc-021",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Moscovici's (1969) study, a minority of confederates consistently called blue slides 'green', and some majority participants began to say 'green' too. When does minority influence work best?",
+      "options": [
+        "When the minority is larger than the majority",
+        "When the minority is consistent and confident over time",
+        "Only when the minority holds formal authority",
+        "When the minority changes its answer often to seem flexible"
+      ],
+      "answer": 1,
+      "why": "Moscovici found a **consistent** minority shifted about 8 percent of responses; an inconsistent minority had almost no effect. Minorities tend to cause deeper, private thinking (conversion) rather than quick public compliance. This is how whistleblowers and reformers can shift groups.",
+      "day": 10
+    },
+    {
+      "id": "soc-022",
+      "type": "mcq",
+      "level": 1,
+      "q": "Festinger and Carlsmith (1959) paid participants either $1 or $20 to tell the next person a boring task was fun. Which group later rated the task as more enjoyable, and why?",
+      "options": [
+        "Both groups rated it equally, because the size of payment has no effect on attitudes",
+        "Neither group, because almost all participants refused to lie once they heard the request",
+        "The $20 group, because larger rewards create more positive feelings about the whole experience",
+        "The $1 group: with little justification, they reduced dissonance by changing their attitude"
+      ],
+      "answer": 3,
+      "why": "**Cognitive dissonance** (Festinger 1957) is discomfort from holding inconsistent thoughts or acting against one's beliefs. With $20, the lie was justified by the money. With $1 there was **insufficient justification**, so people shifted their attitude ('maybe it was fun').",
+      "day": 11
+    },
+    {
+      "id": "soc-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "People who go through a harsh, embarrassing initiation to join a group tend to value the group more. This 'effort justification' effect (Aronson & Mills 1959) helps explain:",
+      "options": [
+        "Why free gifts create a feeling of obligation to give something back",
+        "Why people help less when other bystanders are present in an emergency",
+        "Why first impressions of new group members are so hard to change",
+        "Why hazing and costly commitments can increase loyalty to a group"
+      ],
+      "answer": 3,
+      "why": "If I suffered to get in, believing the group is worthless would clash with that effort, so I value it more. High-control groups and some scams use escalating costs to deepen commitment. Recognising this helps people judge a group on its merits, not on what they have already invested.",
+      "day": 11
+    },
+    {
+      "id": "soc-024",
+      "type": "mcq",
+      "level": 1,
+      "q": "After buying an expensive phone, Musa avoids negative reviews and reads glowing ones. This is best explained as:",
+      "options": [
+        "The bystander effect in consumer choice",
+        "Informational social influence from reviewers",
+        "Reducing post-decision dissonance",
+        "Social loafing in decision-making"
+      ],
+      "answer": 2,
+      "why": "After a hard choice, people boost the chosen option and downgrade the rejected one (Brehm 1956, 'spreading of alternatives') and seek confirming information. It feels better but can block learning from mistakes.",
+      "day": 11
+    },
+    {
+      "id": "soc-025",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which theory proposes that people infer their attitudes by observing their own behaviour, the way an outsider would, without needing an uncomfortable tension?",
+      "options": [
+        "Cognitive dissonance theory (Festinger 1957)",
+        "Self-perception theory (Bem 1967)",
+        "Social identity theory (Tajfel & Turner 1979)",
+        "Elaboration likelihood model (Petty & Cacioppo 1986)"
+      ],
+      "answer": 1,
+      "why": "Bem argued that 'I did it, so I must like it' needs no arousal. Later research suggests both theories apply: dissonance for actions clearly against one's attitudes (with measurable arousal), self-perception for vague or weak attitudes. Self-perception also helps explain the foot-in-the-door effect.",
+      "day": 11
+    },
+    {
+      "id": "soc-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "Despite clear evidence, a romance-scam victim keeps defending the 'partner' and sending money. Which approach by family is most likely to help?",
+      "options": [
+        "Cut off all contact until the victim admits they were foolish and apologises to the family",
+        "Argue harder each day with more facts and screenshots until the victim finally gives in",
+        "Mock the victim a little so they feel embarrassed enough to stop sending money",
+        "Stay non-judgemental, avoid shaming, share evidence gently and keep the relationship open"
+      ],
+      "answer": 3,
+      "why": "Admitting 'I was fooled and lost money' creates strong **dissonance** and shame, and **sunk costs** push toward 'one more payment'. Shame drives people toward the scammer, who offers reassurance. Fraud-support charities advise patient, respectful conversations and reporting to the police or fraud reporting service.",
+      "day": 11
+    },
+    {
+      "id": "soc-027",
+      "type": "mcq",
+      "level": 1,
+      "q": "A colleague arrives late and you immediately think, 'He's lazy and disorganised,' without considering traffic or a family emergency. This is:",
+      "options": [
+        "Self-serving bias about others",
+        "The fundamental attribution error",
+        "Cognitive dissonance reduction",
+        "The halo effect from first impressions"
+      ],
+      "answer": 1,
+      "why": "The **fundamental attribution error** (Ross 1977), also called correspondence bias, is over-explaining others' behaviour by personality and under-weighting the situation. It makes us harsher judges of others than of ourselves.",
+      "day": 11
+    },
+    {
+      "id": "soc-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "Ike says, 'I was late because of the traffic on Third Mainland Bridge, but Chinedu was late because he's careless.' This pattern is called:",
+      "options": [
+        "The just-world hypothesis",
+        "The actor-observer bias",
+        "Out-group homogeneity",
+        "Pluralistic ignorance"
+      ],
+      "answer": 1,
+      "why": "The **actor-observer bias** (Jones & Nisbett 1971) is explaining our own behaviour by situations and others' by dispositions. As actors we see the situation; as observers we mostly see the person. A 2006 meta-analysis (Malle) found the effect weaker than assumed, so treat it as a tendency.",
+      "day": 11
+    },
+    {
+      "id": "soc-029",
+      "type": "mcq",
+      "level": 1,
+      "q": "After a successful project Ada says, 'I nailed it because I'm talented,' but after a failed one she blames 'an unfair client'. This illustrates:",
+      "options": [
+        "Informational influence",
+        "Self-serving bias",
+        "The fundamental attribution error",
+        "Reactance"
+      ],
+      "answer": 1,
+      "why": "**Self-serving bias** is taking credit for success (internal) and blaming failure on outside factors. It protects self-esteem but can block learning. Good after-action reviews deliberately look at both personal and situational causes.",
+      "day": 11
+    },
+    {
+      "id": "soc-030",
+      "type": "mcq",
+      "level": 3,
+      "q": "Morris and Peng (1994) compared English and Chinese newspaper reports of the same murders. What did they find, and what does it suggest?",
+      "options": [
+        "Chinese reports gave more situational explanations, English ones more personal, suggesting culture shapes attribution",
+        "Both cultures explained the crimes in exactly the same way, showing attribution styles are universal",
+        "The study concluded that attribution styles are inherited and unaffected by language or culture",
+        "Chinese reports blamed only personality, showing the fundamental attribution error is strongest in collectivist cultures"
+      ],
+      "answer": 0,
+      "why": "This and Miller's (1984) work in India suggest people from more collectivist cultures often weigh **context** more. The 'fundamental' attribution error is therefore not equally fundamental everywhere, another reason to be careful with WEIRD samples.",
+      "day": 11
+    },
+    {
+      "id": "soc-031",
+      "type": "mcq",
+      "level": 3,
+      "q": "In Jones and Harris (1967), participants read essays praising or criticising Fidel Castro and were told the writers had been ASSIGNED their position. What did participants still conclude?",
+      "options": [
+        "That pro-Castro writers really held pro-Castro views, despite knowing the side was assigned",
+        "That the essays revealed nothing about the writers, since everyone knew the side was assigned",
+        "That all of the essay writers secretly opposed Castro and were hiding their true opinions",
+        "That assigned essays are more sincere than chosen ones because writers have nothing to prove"
+      ],
+      "answer": 0,
+      "why": "This classic demonstration of **correspondence bias** shows people infer attitudes from behaviour even when they know it was forced. In security, it explains why people assume a caller 'must be' who they say because of how they act.",
+      "day": 11
+    },
+    {
+      "id": "soc-032",
+      "type": "mcq",
+      "level": 2,
+      "q": "After a woman loses her savings to an investment scam, neighbours say, 'She must have been greedy; good people don't get scammed.' Which bias does this reflect?",
+      "options": [
+        "The mere exposure effect",
+        "Belief in a just world",
+        "Informational influence",
+        "Self-serving bias"
+      ],
+      "answer": 1,
+      "why": "Lerner's **just-world hypothesis** is the wish to believe people get what they deserve, which leads to **victim blaming**. Scammers are skilled professionals and target everyone; blaming victims makes people less likely to report fraud. Defenders and support workers should avoid it deliberately.",
+      "day": 11
+    },
+    {
+      "id": "soc-033",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which option correctly matches stereotype, prejudice and discrimination?",
+      "options": [
+        "Stereotype = belief; prejudice = attitude or feeling; discrimination = unfair behaviour",
+        "Prejudice = an unfair law; stereotype = a hate crime; discrimination = a private opinion",
+        "All three terms mean the same thing and are used interchangeably by psychologists",
+        "Stereotype = unfair behaviour; prejudice = belief about the group; discrimination = feeling"
+      ],
+      "answer": 0,
+      "why": "Social psychologists separate the **cognitive** (stereotype), **affective** (prejudice) and **behavioural** (discrimination) parts. They are related but can come apart: someone can know a stereotype without endorsing it, and institutions can discriminate without individual hostility.",
+      "day": 11
+    },
+    {
+      "id": "soc-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "Tajfel's 'minimal group' studies assigned schoolboys to groups on a trivial basis, such as preferring paintings by Klee or Kandinsky. When allocating points, what did boys often do?",
+      "options": [
+        "Favoured their in-group, sometimes maximising the gap over the out-group at a cost to their own",
+        "Refused to allocate any points, because they did not know the other boys in either group",
+        "Favoured the out-group, to appear fair and generous to the experimenters watching",
+        "Shared points perfectly equally, because the groups were based on something meaningless"
+      ],
+      "answer": 0,
+      "why": "Even meaningless categories produced **in-group favouritism** (Tajfel et al. 1971). This led to **social identity theory**: we gain self-esteem from our groups and are motivated to see them positively. Effects are typically about favouring 'us' more than harming 'them'.",
+      "day": 11
+    },
+    {
+      "id": "soc-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "Social identity theory (Tajfel & Turner 1979) explains in-group favouritism mainly in terms of:",
+      "options": [
+        "Competition for scarce resources such as jobs and land, which alone explains favouritism",
+        "Personality traits such as authoritarianism, which alone explain who favours their group",
+        "Genetic similarity between group members, which makes people favour biological relatives",
+        "Self-esteem gained from group memberships, so people want their groups to compare well"
+      ],
+      "answer": 3,
+      "why": "Social identity theory argues that categorisation + identification + comparison drives favouritism, even without competition. Realistic conflict theory (Sherif) focuses on competition for resources. Both have support and are often combined.",
+      "day": 11
+    },
+    {
+      "id": "soc-036",
+      "type": "mcq",
+      "level": 1,
+      "q": "A manager says of another department, 'They're all the same over there: lazy and political,' while describing his own team as 'a mix of very different people'. This is:",
+      "options": [
+        "Pluralistic ignorance about the other team",
+        "The self-serving bias",
+        "The bystander effect between departments",
+        "The out-group homogeneity effect"
+      ],
+      "answer": 3,
+      "why": "We see out-groups as more similar to each other than our own groups (Quattrone & Jones 1980). We know more individual in-group members and notice their differences. This feeds stereotyping and makes 'they're all like that' sound plausible.",
+      "day": 11
+    },
+    {
+      "id": "soc-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Sherif's Robbers Cave study (1954), hostility between two groups of boys at a summer camp was reduced most effectively by:",
+      "options": [
+        "Simply spending more time together at meals and films",
+        "Superordinate goals requiring both groups to cooperate",
+        "Lectures from counsellors about friendship and fair play",
+        "Separating the groups completely for the rest of the camp"
+      ],
+      "answer": 1,
+      "why": "Mere contact (shared meals, films) sometimes made fights worse. Cooperating on **superordinate goals** reduced hostility. Caveats: an earlier 1953 version broke down, and Perry (2018) documented that staff manipulated events, so the study is a vivid illustration more than clean evidence.",
+      "day": 11
+    },
+    {
+      "id": "soc-038",
+      "type": "mcq",
+      "level": 3,
+      "q": "A company wants to reduce tension between its field crews and office staff. Which plan best fits Allport's contact hypothesis and the meta-analytic evidence (Pettigrew & Tropp 2006)?",
+      "options": [
+        "A memo from the CEO telling everyone to respect each other and get along",
+        "Contact in which office staff supervise, inspect and grade the field crews' work",
+        "One large end-of-year party where both groups share a room and a meal",
+        "Mixed teams with equal status, a shared goal and visible leadership support"
+      ],
+      "answer": 3,
+      "why": "Allport (1954) said contact works best with **equal status**, **common goals**, **cooperation** and **institutional support**. Pettigrew and Tropp's meta-analysis of over 500 studies found contact reduces prejudice on average, even when not all conditions are met, but more when they are. Unequal, competitive contact can backfire.",
+      "day": 11
+    },
+    {
+      "id": "soc-039",
+      "type": "mcq",
+      "level": 3,
+      "q": "An HR team proposes using the Implicit Association Test (IAT) to screen job applicants for hidden racial bias. What is the best evidence-based response?",
+      "options": [
+        "The IAT is a validated lie detector for racism and should be used alongside interviews",
+        "The IAT has been proven to measure nothing at all, so it should never be used even in research",
+        "The IAT is reliable enough for court use, so it can certainly be used for hiring decisions",
+        "Its reliability is modest and it predicts individual behaviour weakly, so it should not screen individuals"
+      ],
+      "answer": 3,
+      "why": "IAT retest reliability is around .5, and meta-analyses (Oswald et al. 2013; Forscher et al. 2019) find weak links to behaviour and that changing IAT scores does not reliably change behaviour. It is a research and teaching tool for group-level patterns. Even its creators caution against individual diagnosis.",
+      "day": 11
+    },
+    {
+      "id": "soc-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Aronson's 'jigsaw classroom' (1971), each pupil learns one piece of a lesson and must teach it to their group. Why did this reduce prejudice in newly desegregated schools?",
+      "options": [
+        "It separated pupils by ethnic group so that each group could learn at its own pace",
+        "It made pupils interdependent and equal in status, so every member was needed",
+        "It rewarded the single best pupil in each class, motivating everyone to compete fairly",
+        "It removed all contact between pupils, so there was less opportunity for conflict"
+      ],
+      "answer": 1,
+      "why": "The jigsaw method applies the contact hypothesis: **cooperative interdependence** and **equal status** within a shared task. Evaluations reported better liking across groups and some academic gains, though effect sizes in later studies vary.",
+      "day": 11
+    },
+    {
+      "id": "soc-041",
+      "type": "mcq",
+      "level": 3,
+      "q": "Participants read statements about two groups in which the minority group and undesirable behaviours were both relatively rare. They later overestimated how often the minority group did undesirable things. This illustrates:",
+      "options": [
+        "Pluralistic ignorance about the minority group",
+        "Cognitive dissonance about prior beliefs",
+        "Social loafing during the reading task",
+        "Illusory correlation from distinctive pairings"
+      ],
+      "answer": 3,
+      "why": "Rare-plus-rare pairs are **distinctive** and memorable, so people overestimate how often they occur together, forming a stereotype from no real link. The same thing happens when the media spotlight rare crimes by minority groups.",
+      "day": 11
+    },
+    {
+      "id": "soc-042",
+      "type": "mcq",
+      "level": 3,
+      "q": "During an economic downturn and job shortages, hostility toward migrant workers rises in a city. Which theory most directly predicts this?",
+      "options": [
+        "The mere exposure effect",
+        "The elaboration likelihood model of persuasion",
+        "Self-perception theory of attitudes",
+        "Realistic conflict theory"
+      ],
+      "answer": 3,
+      "why": "**Realistic conflict theory** (Sherif; Campbell) links prejudice to real or perceived competition for jobs, land or status. Scapegoating also involves social identity and blame. Leaders can make this better or worse by how they frame scarcity.",
+      "day": 11
+    },
+    {
+      "id": "soc-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "LaPiere (1934) travelled the US with a Chinese couple and was refused service only once in about 250 places, yet when later asked by letter, most establishments said they would not serve Chinese guests. What does this show, and how did later theory refine it?",
+      "options": [
+        "Attitudes always perfectly predict behaviour, so the owners must have changed their minds later",
+        "General attitudes predict specific behaviour poorly; matching specificity improves prediction",
+        "Behaviour never relates to attitudes, so attitude questionnaires should be abandoned",
+        "The letters proved that the owners had lied to LaPiere's face during the visits"
+      ],
+      "answer": 1,
+      "why": "The **attitude-behaviour gap** is real, but the theory of planned behaviour (Ajzen 1991) shows attitudes predict better when specific, combined with social norms and perceived control. LaPiere's study had method limits (different people may have answered the letters).",
+      "day": 11
+    },
+    {
+      "id": "soc-044",
+      "type": "mcq",
+      "level": 1,
+      "q": "A supermarket offers free samples, and many customers who taste one feel they should buy something. Which of Cialdini's principles is at work?",
+      "options": [
+        "Social proof",
+        "Authority",
+        "Reciprocity",
+        "Scarcity"
+      ],
+      "answer": 2,
+      "why": "**Reciprocity**: we feel obliged to return favours, even unrequested ones. Cialdini (1984) described its use in sales and by fundraisers. Social engineers use small favours (holding a door, 'fixing' an IT issue) to create a sense of debt.",
+      "day": 12
+    },
+    {
+      "id": "soc-045",
+      "type": "mcq",
+      "level": 1,
+      "q": "A booking site says 'Only 2 rooms left at this price! 14 people are looking now.' Which principles are mainly being used?",
+      "options": [
+        "Scarcity, with social proof",
+        "Commitment, with reciprocity",
+        "Reciprocity, with liking",
+        "Authority, with unity"
+      ],
+      "answer": 0,
+      "why": "**Scarcity** ('only 2 left') makes things seem more valuable, especially when they are becoming scarce or others want them. '14 people looking' adds **social proof** and competition. Phishing uses fake scarcity ('offer ends in 1 hour') to cut thinking short.",
+      "day": 12
+    },
+    {
+      "id": "soc-046",
+      "type": "mcq",
+      "level": 1,
+      "q": "A hotel card saying 'most guests in this room reused their towels' increased towel reuse more than a general environmental message (Goldstein, Cialdini & Griskevicius 2008). Which principle is this?",
+      "options": [
+        "Social proof",
+        "Authority of the hotel management",
+        "Scarcity of clean towels",
+        "Reciprocity toward the hotel"
+      ],
+      "answer": 0,
+      "why": "**Social proof**: we look to what similar others do, especially people in our exact situation. The more local and similar the norm ('in this room'), the stronger. An ethical use at work: 'Most of your team already reports suspicious emails.' Never invent the statistic.",
+      "day": 12
+    },
+    {
+      "id": "soc-047",
+      "type": "mcq",
+      "level": 1,
+      "q": "Freedman and Fraser (1966) found that homeowners who first agreed to display a small 'Be a safe driver' sign were much more likely to later accept a large, ugly billboard in their garden. This is:",
+      "options": [
+        "The door-in-the-face technique",
+        "The low-ball technique",
+        "The that's-not-all technique",
+        "Foot-in-the-door"
+      ],
+      "answer": 3,
+      "why": "**Foot-in-the-door**: a small first request makes a larger related one more likely, probably because people come to see themselves as 'the kind of person who supports this' (self-perception) and want to stay consistent. Meta-analyses find the effect real but modest and dependent on conditions.",
+      "day": 12
+    },
+    {
+      "id": "soc-048",
+      "type": "mcq",
+      "level": 1,
+      "q": "Students were first asked to volunteer 2 hours a week for two years with young offenders. Almost all refused. They were then asked to chaperone the offenders for one afternoon, and many more agreed than in a control group asked only the small request. Which technique is this (Cialdini et al. 1975)?",
+      "options": [
+        "Foot-in-the-door",
+        "Door-in-the-face",
+        "Low-ball technique",
+        "Mere exposure effect"
+      ],
+      "answer": 1,
+      "why": "**Door-in-the-face**: a large request that is refused, followed by a smaller one. The retreat feels like a **concession**, which triggers reciprocity ('they gave way, so should I'), and the second request looks small by contrast. Negotiators and fundraisers use it, sometimes manipulatively.",
+      "day": 12
+    },
+    {
+      "id": "soc-049",
+      "type": "mcq",
+      "level": 1,
+      "q": "A car dealer agrees a great price with a buyer, then returns saying 'my manager won't allow the free insurance', raising the cost. Many buyers still go ahead. This is:",
+      "options": [
+        "Social proof",
+        "The low-ball technique",
+        "The door-in-the-face technique",
+        "Reciprocity"
+      ],
+      "answer": 1,
+      "why": "**Low-balling** (Cialdini et al. 1978) gets a commitment on attractive terms, then changes the terms. People stick with the decision because they already feel committed. A good defence is to ask yourself: 'Knowing the real terms, would I say yes from scratch?'",
+      "day": 12
+    },
+    {
+      "id": "soc-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised social engineering test, a tester calling an employee mentions they went to the same university and supports the same football club. Which principle is the pretext using, and what should the report recommend?",
+      "options": [
+        "Reciprocity; recommend that staff never accept any help or favours from callers",
+        "Authority; recommend removing all job titles from the company's public website",
+        "Scarcity; recommend banning all inbound phone calls to employees from unknown numbers",
+        "Liking through similarity; recommend verification however friendly the caller is"
+      ],
+      "answer": 3,
+      "why": "**Liking** is boosted by similarity, compliments and familiarity. Attackers find these details through OSINT (e.g. LinkedIn). Good reports explain the lever without shaming individuals and recommend process controls such as call-back verification.",
+      "day": 12
+    },
+    {
+      "id": "soc-051",
+      "type": "mcq",
+      "level": 2,
+      "q": "A person in a hi-vis vest with a clipboard walks into a site office and says 'Inspection, need to see the server room.' Staff let him in. Which principle mainly drove compliance?",
+      "options": [
+        "Unity through shared identity",
+        "Commitment and consistency",
+        "Authority, signalled by props",
+        "Reciprocity for a past favour"
+      ],
+      "answer": 2,
+      "why": "**Authority** can be signalled by titles, uniforms and confident behaviour, not real credentials (Bickman 1974 found people more likely to obey a uniformed stranger). The defence is a simple norm: verify visitors against a schedule and escort them, regardless of how official they look.",
+      "day": 12
+    },
+    {
+      "id": "soc-052",
+      "type": "mcq",
+      "level": 2,
+      "q": "Cialdini added a seventh principle in 'Pre-Suasion' (2016): influence based on a shared identity, such as 'we are family' or 'we are fellow Nigerians'. This principle is:",
+      "options": [
+        "Liking",
+        "Authority",
+        "Social proof",
+        "Unity"
+      ],
+      "answer": 3,
+      "why": "**Unity** is about shared identity ('one of us'), deeper than just liking someone. It explains why scams often target diaspora or faith communities ('affinity fraud'). Spotting a strong 'we' appeal paired with a money request is a useful red flag.",
+      "day": 12
+    },
+    {
+      "id": "soc-053",
+      "type": "mcq",
+      "level": 1,
+      "q": "An employee rushing between meetings glances at an email, sees the company logo and a confident tone, and clicks the link without reading carefully. According to the elaboration likelihood model (ELM), she was processing via the:",
+      "options": [
+        "Formal operational route",
+        "Central route",
+        "Agentic route",
+        "Peripheral route"
+      ],
+      "answer": 3,
+      "why": "The **ELM** (Petty & Cacioppo 1986) says that when motivation or ability to think is low (time pressure, distraction), people rely on **peripheral cues** such as logos, confidence and the number of arguments. Phishing works by creating these conditions. Slowing down moves people to the **central route**.",
+      "day": 12
+    },
+    {
+      "id": "soc-054",
+      "type": "mcq",
+      "level": 2,
+      "q": "According to the ELM, attitude change produced through the central route (careful thinking about strong arguments) tends to be:",
+      "options": [
+        "More lasting and more resistant to counter-arguments",
+        "Shorter-lived, because thinking hard creates more doubts",
+        "Identical in every way to peripheral-route attitude change",
+        "Impossible to measure, because it happens unconsciously"
+      ],
+      "answer": 0,
+      "why": "Central-route change involves the person's own thinking, so it is better integrated and more **durable**. Peripheral-route change depends on cues and fades or flips more easily. Good security awareness aims for central-route understanding ('why this matters'), not just slogans.",
+      "day": 12
+    },
+    {
+      "id": "soc-055",
+      "type": "mcq",
+      "level": 3,
+      "q": "Students hear a proposal for a new final exam. Some are told it would start next year (high personal relevance), others that it would start in ten years. The arguments are either strong or weak, from an expert or a non-expert. What does the ELM predict?",
+      "options": [
+        "Both groups are influenced only by the source's expertise, whatever the relevance",
+        "Both groups are influenced only by argument quality, whatever the relevance",
+        "High relevance: argument quality matters most; low relevance: expertise matters more",
+        "Neither group can be persuaded, because students resist all exam changes equally"
+      ],
+      "answer": 2,
+      "why": "This matches Petty, Cacioppo and Goldman (1981). High **involvement** raises motivation to elaborate, so argument **quality** dominates. Low involvement pushes people toward **peripheral cues** such as expertise. Things that cut elaboration (distraction, time pressure) make people more vulnerable to cue-based tricks.",
+      "day": 12
+    },
+    {
+      "id": "soc-056",
+      "type": "mcq",
+      "level": 2,
+      "q": "Countries with opt-out (presumed consent) organ donation registers have much higher registration than opt-in countries (Johnson & Goldstein 2003). Which nudge mechanism explains this?",
+      "options": [
+        "Defaults",
+        "Reciprocity toward the state",
+        "Fear appeals about death",
+        "The door-in-the-face technique"
+      ],
+      "answer": 0,
+      "why": "**Defaults** are among the strongest-evidence nudges: inertia, effort, and the sense that the default is the recommended choice keep people on it. Pension auto-enrolment in the UK is another example. Ethical defaults should be in people's interest and easy to change.",
+      "day": 12
+    },
+    {
+      "id": "soc-057",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 2022 meta-analysis of nudging (Mertens et al.) reported a medium average effect, but later re-analyses correcting for publication bias (e.g. Maier et al. 2022) found much weaker evidence. What is the most balanced conclusion?",
+      "options": [
+        "Average effects are probably smaller than first reported and vary; defaults have stronger support",
+        "Nudges never change behaviour at all, so governments should close their nudge units",
+        "Publication bias only affects medical research, so the original psychology meta-analysis stands",
+        "Nudges have now been proven to work reliably and strongly for every kind of behaviour"
+      ],
+      "answer": 0,
+      "why": "Publication bias inflates averages because small null studies stay in drawers. After correction, evidence for an overall effect weakens, but defaults and some well-designed nudges still show effects. The honest answer: test nudges locally and measure.",
+      "day": 12
+    },
+    {
+      "id": "soc-058",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which example crosses the line from ethical persuasion into manipulation?",
+      "options": [
+        "Explaining honestly why MFA protects staff accounts",
+        "Telling staff the real figure that most colleagues have already completed the training",
+        "Inventing a fake deadline and hiding key costs",
+        "Asking a colleague for a favour and explaining why you need it"
+      ],
+      "answer": 2,
+      "why": "A useful test: persuasion is **transparent**, respects the person's **ability to choose**, and you would be comfortable if they knew exactly what you were doing. Manipulation relies on deception, hidden pressure or exploiting weaknesses against the person's interests.",
+      "day": 12
+    },
+    {
+      "id": "soc-059",
+      "type": "mcq",
+      "level": 1,
+      "q": "Bisi's partner repeatedly denies things he clearly said, tells her she 'always remembers wrong' and is 'too sensitive', until she starts doubting her own memory. This pattern is called:",
+      "options": [
+        "Reactance",
+        "Gaslighting",
+        "Foot-in-the-door",
+        "Love-bombing"
+      ],
+      "answer": 1,
+      "why": "**Gaslighting** is a manipulation pattern that undermines someone's trust in their own perception and memory, making them more dependent on the manipulator. Helpful responses include keeping written records, talking to trusted others, and getting support from domestic-abuse services where control is involved.",
+      "day": 12
+    },
+    {
+      "id": "soc-060",
+      "type": "mcq",
+      "level": 1,
+      "q": "Within two weeks of meeting online, a new 'partner' sends constant messages, gifts and declarations that she is 'the one', then begins asking for money for an emergency. The early phase is best described as:",
+      "options": [
+        "Love-bombing, a common romance-scam red flag",
+        "Secure attachment forming quickly between two adults",
+        "The bystander effect, since nobody else warned her",
+        "Normal reciprocity in a healthy new relationship"
+      ],
+      "answer": 0,
+      "why": "**Love-bombing** is overwhelming affection and fast intimacy that builds attachment and lowers scepticism before demands start. Romance scams combine it with a crisis that requires money. Red flags: speed, refusing video calls or meetings, and any money request.",
+      "day": 12
+    },
+    {
+      "id": "soc-061",
+      "type": "mcq",
+      "level": 2,
+      "q": "When confronted about his behaviour, a manager denies it, attacks the credibility of the person raising it, and claims he is the one being bullied. Freyd (1997) named this pattern:",
+      "options": [
+        "DARVO",
+        "The low-ball technique",
+        "Pluralistic ignorance among colleagues",
+        "Self-perception of innocence"
+      ],
+      "answer": 0,
+      "why": "**DARVO** describes a response common in people confronted about wrongdoing. Research by Harsey and Freyd found it can make observers blame the real victim, and that learning about DARVO reduces this effect. Recognising the pattern helps investigators stay focused on the evidence.",
+      "day": 12
+    },
+    {
+      "id": "soc-062",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which description best captures 'coercive control' as described by Stark (2007), and now a criminal offence in England and Wales (Serious Crime Act 2015)?",
+      "options": [
+        "A single heated argument between partners in which one person shouts or makes threats",
+        "Any request one partner makes of the other about money, chores or social plans",
+        "An ongoing pattern of isolation, monitoring and control, harmful even without violence",
+        "A persuasion technique used ethically in sales to help customers commit to decisions"
+      ],
+      "answer": 2,
+      "why": "Coercive control focuses on the **pattern**: controlling money, friends, phones, movement and routines, often with threats. It traps victims and is a risk factor for later violence. The right move for a friend is to listen, believe, and connect them to specialist domestic-abuse services, not confront the abuser.",
+      "day": 12
+    },
+    {
+      "id": "soc-063",
+      "type": "mcq",
+      "level": 2,
+      "q": "A friend joins a group that tells him outsiders 'cannot understand', asks for more time and money each month, discourages contact with family, and punishes doubts. Which feature is most concerning?",
+      "options": [
+        "That the group has a recognised leader who gives talks",
+        "That members share meals and socialise together after meetings",
+        "That the group meets regularly, several times every week",
+        "Isolation from family plus escalating demands and punished doubts"
+      ],
+      "answer": 3,
+      "why": "High-control groups often combine **isolation**, us-vs-them thinking, gradual escalation of commitment and control of information and doubt (Lifton 1961 described 'milieu control'). Having a leader or meetings is normal. Keeping a warm, non-judgemental connection gives the person a way back.",
+      "day": 12
+    },
+    {
+      "id": "soc-064",
+      "type": "mcq",
+      "level": 2,
+      "q": "An SMS says: 'Your bank account will be suspended in 30 minutes. Verify now: [link].' Why are urgency messages so effective, and what is the best defence?",
+      "options": [
+        "Time pressure cuts careful thinking; pause and contact the bank via a known channel",
+        "Urgency only works on unintelligent people; the defence is to be smarter than scammers",
+        "The defence is to click the link to check it but never enter a password on the page",
+        "Urgency increases careful thinking, so the defence is to reply quickly while alert"
+      ],
+      "answer": 0,
+      "why": "Urgency and fear reduce the **ability and motivation** to scrutinise, exactly as the ELM predicts. Anyone can be caught when rushed. Teach a simple habit: **pause, verify independently** (app, number on the card), never via the message itself.",
+      "day": 12
+    },
+    {
+      "id": "soc-065",
+      "type": "mcq",
+      "level": 3,
+      "q": "Your organisation wants training that makes staff more resistant to manipulation. Which approach is best supported by inoculation research (McGuire 1961; Roozenbeek & van der Linden 2019)?",
+      "options": [
+        "Showing staff only real, full-strength scams without explanation so they learn by experience",
+        "Telling staff that smart, careful people do not fall for scams, to boost their confidence",
+        "Publicly punishing anyone who clicks a test phishing email, so that others learn from it",
+        "Prebunking: warn people and show weakened, explained examples of the techniques"
+      ],
+      "answer": 3,
+      "why": "**Inoculation theory** borrows from vaccines: a forewarning plus a weakened dose of a persuasive attack, with a refutation, builds resistance. Games such as 'Bad News' improved people's ability to spot manipulation techniques, though effects shrink over time and need boosters. Shame-based training reduces reporting.",
+      "day": 12
+    },
+    {
+      "id": "soc-066",
+      "type": "mcq",
+      "level": 1,
+      "q": "A manager emails: 'You MUST complete this survey. No exceptions. Non-completion will be noted.' Completion drops compared with a friendly request. Which concept explains this?",
+      "options": [
+        "Social proof from colleagues",
+        "Reciprocity toward the manager",
+        "Psychological reactance",
+        "The mere exposure effect"
+      ],
+      "answer": 2,
+      "why": "**Reactance** (Brehm 1966) is the motivation to restore a freedom that feels threatened, often by doing the opposite. Heavy-handed messages can backfire. Offering choice and reasons ('Here's why it matters; it takes 5 minutes') usually works better.",
+      "day": 12
+    },
+    {
+      "id": "soc-067",
+      "type": "mcq",
+      "level": 1,
+      "q": "A salesperson quotes a price, then before the buyer answers adds, 'And I'll throw in a free case and a second charger.' Sales go up. This is the:",
+      "options": [
+        "That's-not-all technique",
+        "Low-ball technique",
+        "Door-in-the-face technique",
+        "Foot-in-the-door technique"
+      ],
+      "answer": 0,
+      "why": "In **that's-not-all** (Burger 1986), extra value is added before the person responds, which feels like a concession and triggers reciprocity. Infomercials use it constantly ('But wait, there's more!').",
+      "day": 12
+    },
+    {
+      "id": "soc-068",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why does the foot-in-the-door technique work, according to the most common explanation?",
+      "options": [
+        "Agreeing changes self-image ('I support this'), and people then act consistently with it",
+        "The first request is always paid, so people expect to be paid again for the second one",
+        "People forget they agreed to the first request, so the second seems like a new decision",
+        "The first request makes people feel guilty for refusing, so they say yes to repair it"
+      ],
+      "answer": 0,
+      "why": "This is a **self-perception** account (Bem): behaviour shapes self-image, and people then want to be consistent. Effects are stronger when the first request is actually performed and is prosocial, and weaker when the second comes from a very different requester. Attackers use small first requests to build toward larger ones.",
+      "day": 12
+    },
+    {
+      "id": "soc-069",
+      "type": "mcq",
+      "level": 1,
+      "q": "People shown unfamiliar Chinese characters or faces several times later rate them more positively, even without remembering seeing them. This is:",
+      "options": [
+        "The mere exposure effect",
+        "Pluralistic ignorance",
+        "Cognitive dissonance reduction",
+        "Reactance to unfamiliar stimuli"
+      ],
+      "answer": 0,
+      "why": "**Mere exposure**: repeated exposure tends to increase liking, partly because familiar things are easier to process. Advertisers and propagandists use repetition. Familiarity can feel like truth too (the 'illusory truth effect'), which is why repeated false claims gain credibility.",
+      "day": 12
+    },
+    {
+      "id": "soc-070",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Langer's (1978) copy-machine study, a person asked to cut into the queue for a few copies. Compliance was about 60 percent with no reason, 94 percent with a real reason, and about 93 percent with 'because I have to make copies'. What does this show?",
+      "options": [
+        "For small requests, people often respond to 'because' without checking the reason",
+        "People always evaluate reasons carefully, so the 'copies' reason must have seemed genuine",
+        "Giving any reason at all reduces compliance, because it invites people to argue back",
+        "Queue-jumping requests succeed only when the requester offers payment or a favour"
+      ],
+      "answer": 0,
+      "why": "For small, low-cost requests people run on **mindless scripts**, so even a placebo reason worked. When the request was larger (20 copies), the empty reason no longer helped. Social engineers keep requests small and add a plausible 'because'; defenders should check the substance.",
+      "day": 12
+    },
+    {
+      "id": "soc-071",
+      "type": "mcq",
+      "level": 1,
+      "q": "A meta-analysis by Bond and DePaulo (2006) of over 200 studies found that people's average accuracy at telling lies from truths, without special aids, is about:",
+      "options": [
+        "About 90 percent for trained police",
+        "About 75 percent",
+        "About 54 percent",
+        "About 10 percent"
+      ],
+      "answer": 2,
+      "why": "Accuracy averaged about **54 percent**, with people better at recognising truths than lies (the 'truth bias'). Police, judges and other professionals did not perform much better, though they were often more confident. Confidence is not accuracy.",
+      "day": 13
+    },
+    {
+      "id": "soc-072",
+      "type": "mcq",
+      "level": 2,
+      "q": "A manager says, 'I can always tell when someone's lying: they avoid eye contact and fidget.' What does the research say?",
+      "options": [
+        "Gaze aversion is the single most reliable sign of deception found in meta-analyses",
+        "Liars always fidget more than truth-tellers, so fidgeting is a dependable sign",
+        "Eye-contact cues work well, but only for people raised in Western cultures",
+        "They are widely believed lie cues, but not reliable signs of lying"
+      ],
+      "answer": 3,
+      "why": "A survey across 58 countries (Global Deception Research Team 2006) found 'liars avoid eye contact' was the most common belief, yet DePaulo et al.'s (2003) meta-analysis found gaze aversion unrelated to lying. Anxious honest people may look away; practised liars can hold eye contact.",
+      "day": 13
+    },
+    {
+      "id": "soc-073",
+      "type": "mcq",
+      "level": 2,
+      "q": "A company is offered a training course that promises staff can spot liars through 'microexpressions'. What is the most accurate evaluation?",
+      "options": [
+        "Microexpression training reliably makes people over 90 percent accurate at spotting lies",
+        "Microexpressions appear every time someone lies, so trained staff can catch most liars",
+        "Microexpressions are a myth, because facial expressions never leak hidden emotions",
+        "Microexpressions are rare and inconsistent, and programmes like the TSA's SPOT lack evidence"
+      ],
+      "answer": 3,
+      "why": "Porter and ten Brinke (2008) found brief leaked expressions were rare and appeared in honest people too. The US Government Accountability Office (2013) found no scientific evidence supporting the TSA's behaviour-detection programme. Faces can leak emotion, but emotion is not the same as lying.",
+      "day": 13
+    },
+    {
+      "id": "soc-074",
+      "type": "mcq",
+      "level": 2,
+      "q": "A Neuro-Linguistic Programming (NLP) trainer says people look up and to the right when lying (constructing images) and up-left when remembering. What did Wiseman and colleagues (2012) find when testing this?",
+      "options": [
+        "That eye movements are 100 percent accurate in police interviews",
+        "No support: eye direction did not distinguish lies from truths",
+        "Support only for left-handed people, whose eye patterns are reversed",
+        "Strong support in every study, including real press conferences"
+      ],
+      "answer": 1,
+      "why": "Wiseman et al. ran several studies, including analysis of real press conferences, and found no relationship between eye-movement direction and lying. This NLP claim is a **myth**, and more broadly NLP has little empirical support.",
+      "day": 13
+    },
+    {
+      "id": "soc-075",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which interviewing approach has the best research support for improving lie detection (e.g. Vrij and colleagues)?",
+      "options": [
+        "Watching closely for nervous gestures such as touching the face or neck",
+        "Raising cognitive load, e.g. reverse-order recall or unexpected questions",
+        "Using aggressive accusations so that guilty people break under pressure",
+        "Relying on the experienced interviewer's gut feeling about the person"
+      ],
+      "answer": 1,
+      "why": "**Cognitive-load** approaches assume lying takes more mental effort than truth-telling, so extra load makes liars' stories thinner and less consistent. Meta-analyses (e.g. Vrij et al. 2017) show modest accuracy improvements, not magic. Accusatory methods raise the risk of false confessions.",
+      "day": 13
+    },
+    {
+      "id": "soc-076",
+      "type": "mcq",
+      "level": 3,
+      "q": "An investigator first chats with a person about neutral topics to see how they normally speak and move, then watches for changes when key questions are asked. What is the main limitation of this 'baseline' approach?",
+      "options": [
+        "Baselines are completely useless in every case and should never be taken",
+        "A baseline proves exactly when someone starts lying in an interview",
+        "Changes may reflect stress or fear of being disbelieved, not lying",
+        "Baselines only work over the phone, where body language cannot distract"
+      ],
+      "answer": 2,
+      "why": "Baselining is better than generic 'tells', but **behaviour change signals emotion or effort, not deception specifically**. An honest person accused of something serious may become very nervous. Treat changes as signals to ask more questions, not as conclusions.",
+      "day": 13
+    },
+    {
+      "id": "soc-077",
+      "type": "mcq",
+      "level": 2,
+      "q": "An honest employee, terrified of being disbelieved during a fraud inquiry, sweats and stammers. The investigator concludes she is lying. Ekman called this mistake:",
+      "options": [
+        "The halo effect",
+        "Reactance",
+        "The Pinocchio effect",
+        "The Othello error"
+      ],
+      "answer": 3,
+      "why": "Named after Othello misreading Desdemona's fear as guilt, the **Othello error** is mistaking a truthful person's fear of being disbelieved for signs of lying. It is why high-stakes interviews should focus on evidence and verifiable details, not demeanour.",
+      "day": 13
+    },
+    {
+      "id": "soc-078",
+      "type": "mcq",
+      "level": 3,
+      "q": "In the Strategic Use of Evidence (SUE) technique (Granhag & Hartwig), what does the interviewer do?",
+      "options": [
+        "Uses threats about likely sentences to pressure the suspect into a quick confession",
+        "Relies on the suspect's body language and eye movements to judge guilt or innocence",
+        "Withholds evidence early, gets the account, then reveals evidence to test for inconsistencies",
+        "Shows all the evidence immediately so that the suspect is overwhelmed and confesses quickly"
+      ],
+      "answer": 2,
+      "why": "SUE exploits the fact that guilty people tend to **avoid or deny** information they fear the interviewer has, while innocent people tend to be forthcoming. Revealing evidence late exposes statement-evidence inconsistencies. Lab studies show it substantially improves accuracy compared with early disclosure.",
+      "day": 13
+    },
+    {
+      "id": "soc-079",
+      "type": "mcq",
+      "level": 2,
+      "q": "What does a polygraph ('lie detector') actually measure, and what did the US National Research Council (2003) conclude?",
+      "options": [
+        "It measures brain activity patterns and can read a person's thoughts and memories",
+        "Arousal (heart rate, breathing, sweat); above chance but far from perfect, with false positives",
+        "It has no relationship with arousal; it works by detecting changes in voice pitch only",
+        "It directly detects the act of lying with near-perfect accuracy, which is why courts rely on it"
+      ],
+      "answer": 1,
+      "why": "The polygraph measures **arousal**, which can come from fear, anger or surprise as well as lying. The NRC (2003) found accuracy above chance in specific-incident testing but weak scientific foundations, especially for screening, where false positives are a serious problem. Many courts restrict polygraph evidence.",
+      "day": 13
+    },
+    {
+      "id": "soc-080",
+      "type": "mcq",
+      "level": 1,
+      "q": "A trainer says, 'Only 7 percent of communication is words; 55 percent is body language and 38 percent tone' (Mehrabian). What is wrong with this claim?",
+      "options": [
+        "The numbers are correct and apply to all communication, including emails and lectures",
+        "Mehrabian studied chimpanzee calls, not humans, so the figures do not apply to people",
+        "The figures came from single feeling-words with mismatched cues, not everyday conversation",
+        "Mehrabian actually found that words carry 93 percent of meaning, not 7 percent"
+      ],
+      "answer": 2,
+      "why": "Mehrabian (1967) studied how people judged **liking** from single words when tone or face **contradicted** the word. He has said the figures do not apply to ordinary conversation. If words were only 7 percent, you could understand a foreign-language film without subtitles.",
+      "day": 13
+    },
+    {
+      "id": "soc-081",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague says, 'I've been doing double shifts and my manager still says I'm not pulling my weight.' Which response best shows active listening?",
+      "options": [
+        "'My manager is even worse, let me tell you what he did to me last week.'",
+        "'You should just ask for a raise; if they say no, start looking for a new job.'",
+        "'You've been working extra hours and it sounds frustrating that it isn't being seen.'",
+        "'At least you have a job; lots of people would love to have your problems.'"
+      ],
+      "answer": 2,
+      "why": "Active listening means **reflecting content and feeling** so the person feels understood, before any advice. The other responses fix, minimise, or redirect the conversation. Reflection also checks your understanding: the speaker can correct you if you got it wrong.",
+      "day": 13
+    },
+    {
+      "id": "soc-082",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is an example of paraverbal communication?",
+      "options": [
+        "The exact words chosen in an email",
+        "Speaking slowly and softly",
+        "Writing a message in capital letters",
+        "Crossed arms and leaning back in the chair"
+      ],
+      "answer": 1,
+      "why": "Communication is often split into **verbal** (words), **paraverbal** (how words are said: tone, pace, volume, pauses) and **nonverbal** (face, posture, gestures, distance). In calls, including vishing, paraverbal cues carry a lot of the impression of confidence and authority.",
+      "day": 13
+    },
+    {
+      "id": "soc-083",
+      "type": "mcq",
+      "level": 2,
+      "q": "Chartrand and Bargh (1999) found that being subtly mimicked increased liking. A sales trainer concludes, 'Copy every gesture your client makes.' What is the best evaluation?",
+      "options": [
+        "Copying every gesture always guarantees trust, whatever the client notices",
+        "Mimicry has been shown to reduce liking in every study that tested it",
+        "Mild natural mimicry aids rapport, but obvious copying can backfire",
+        "Mimicry only works in written communication, not face-to-face meetings"
+      ],
+      "answer": 2,
+      "why": "The **chameleon effect** is real at modest strength, but when people notice they are being copied it can feel manipulative. Rapport comes from authentic attention, listening and respect. Some mimicry findings have had mixed replications, so treat them with caution.",
+      "day": 13
+    },
+    {
+      "id": "soc-084",
+      "type": "mcq",
+      "level": 3,
+      "q": "Research comparing verbal and nonverbal cues suggests that which type of cue is more useful for judging whether an account is truthful?",
+      "options": [
+        "Hand gestures and face-touching during the account",
+        "Checkable verbal detail (who, where, when)",
+        "Direction of gaze while answering questions",
+        "Posture shifts and fidgeting in the chair"
+      ],
+      "answer": 1,
+      "why": "Meta-analyses find **verbal** cues more diagnostic than nonverbal ones. Truthful accounts often contain more rich and **verifiable detail**. The Verifiability Approach (Nahari, Vrij & Fisher) exploits this: liars avoid details that could be checked. Accuracy gains are real but modest.",
+      "day": 13
+    },
+    {
+      "id": "soc-085",
+      "type": "mcq",
+      "level": 2,
+      "q": "According to Levine's truth-default theory, people usually assume others are honest unless something triggers suspicion. Why is this relevant to social engineering defence?",
+      "options": [
+        "Trusting by default is normal, so defences should use verification triggers, not lie-spotting",
+        "It proves people are gullible and cannot be trained, so awareness programmes are pointless",
+        "It means people are naturally suspicious of strangers, so social engineering rarely works",
+        "It shows lie detection training is highly effective, so staff should be taught to read callers"
+      ],
+      "answer": 0,
+      "why": "The **truth-default** helps everyday cooperation because most communication is honest. Attackers exploit it. Instead of expecting staff to read deception, build **trigger-based** rules: any change to bank details, gift-card request or password reset is verified out of band.",
+      "day": 13
+    },
+    {
+      "id": "soc-086",
+      "type": "mcq",
+      "level": 2,
+      "q": "Before a job interview, a friend plans to 'power pose' for two minutes to raise testosterone and lower cortisol, based on Carney, Cuddy and Yap (2010). What is the most accurate advice?",
+      "options": [
+        "Power posing is proven to raise testosterone and makes job offers much more likely",
+        "Power posing has been shown to harm performance by making candidates seem arrogant",
+        "The hormone effects failed to replicate; at most there may be small effects on feelings",
+        "Power posing works, but only if the pose is held for about an hour beforehand"
+      ],
+      "answer": 2,
+      "why": "A larger study (Ranehill et al. 2015) found no hormonal or behavioural effects, and Dana Carney publicly stated in 2016 that she did not believe the effects were real. Some later analyses suggest small effects on *self-reported* feelings. Preparation and practice are better uses of time.",
+      "day": 13
+    },
+    {
+      "id": "soc-087",
+      "type": "mcq",
+      "level": 2,
+      "q": "After a staff member clicked a phishing link, a security analyst needs an accurate account of what happened. Which interviewing approach is best?",
+      "options": [
+        "Reviewing their body language and eye contact for signs of guilt",
+        "A calm, non-accusatory interview starting with a free narrative",
+        "An accusatory interview to pressure them into admitting fault quickly",
+        "A quick yes/no checklist with no chance for them to explain anything"
+      ],
+      "answer": 1,
+      "why": "Information-gathering interviews (like the PEACE model used by UK police) produce more accurate and complete accounts than accusatory approaches. A **just culture** encourages quick, honest reporting, which matters more for incident response than blame.",
+      "day": 13
+    },
+    {
+      "id": "soc-088",
+      "type": "mcq",
+      "level": 1,
+      "q": "Henrich, Heine and Norenzayan (2010) argued much of psychology rests on 'WEIRD' samples. What does WEIRD stand for?",
+      "options": [
+        "Wealthy, Elite, Intelligent, Religious and Developed",
+        "Western, Educated, Industrialised, Rich and Democratic",
+        "Western, English-speaking, Independent, Rational and Diverse",
+        "Worldwide, Experimental, Inclusive, Reliable and Data-based"
+      ],
+      "answer": 1,
+      "why": "They noted that most participants in top psychology journals come from Western countries that hold a small share of the world's population, often university students. Findings on perception, fairness, reasoning and self-concept sometimes differ elsewhere, so 'universal' claims need cross-cultural testing.",
+      "day": 14
+    },
+    {
+      "id": "soc-089",
+      "type": "mcq",
+      "level": 2,
+      "q": "Segall and colleagues (1966) found that people from some non-Western, less 'carpentered' environments were less susceptible to the Müller-Lyer illusion (lines with arrow-heads). Why is this cited in the WEIRD debate?",
+      "options": [
+        "It shows perception is identical everywhere, so WEIRD samples are not a problem",
+        "It shows visual illusions are purely genetic and unaffected by surroundings",
+        "Even basic perception may be shaped by environment, so findings may not be universal",
+        "It proves that people raised in non-Western environments have poorer eyesight"
+      ],
+      "answer": 2,
+      "why": "The **carpentered-world hypothesis** proposes that growing up surrounded by rectangular buildings trains certain depth cues, changing susceptibility. The interpretation is debated, but the result shows that even 'low-level' effects can vary across cultures.",
+      "day": 14
+    },
+    {
+      "id": "soc-090",
+      "type": "mcq",
+      "level": 1,
+      "q": "Emeka is offered a job abroad. Before deciding, he consults his parents, uncles and older siblings, and weighs how the move will affect the whole family. This most reflects:",
+      "options": [
+        "An individualist orientation",
+        "A collectivist orientation",
+        "Low-context communication",
+        "Social loafing"
+      ],
+      "answer": 1,
+      "why": "**Collectivism** emphasises group goals, family obligations and interdependence; **individualism** emphasises personal goals and independence (Hofstede; Triandis). Nigeria scores as relatively collectivist on Hofstede's measures, but individuals within any country vary a lot.",
+      "day": 14
+    },
+    {
+      "id": "soc-091",
+      "type": "mcq",
+      "level": 2,
+      "q": "A British manager asks a Ghanaian supplier if a deadline is possible. The supplier says, 'We will see what we can do; it is a bit challenging.' The manager hears 'yes'. The supplier meant 'probably not'. This is best explained by:",
+      "options": [
+        "The bystander effect in supply chains",
+        "Cognitive dissonance about the deadline",
+        "High- vs low-context communication",
+        "Deindividuation in business email"
+      ],
+      "answer": 2,
+      "why": "Hall (1976) described **high-context** communication, where meaning lies in context, relationships and indirect phrasing, and **low-context** communication, where it is mainly in explicit words. Across cultures, check understanding gently ('What would help make it possible?') rather than assuming a direct yes or no.",
+      "day": 14
+    },
+    {
+      "id": "soc-092",
+      "type": "mcq",
+      "level": 2,
+      "q": "When giving critical feedback to a team member from a culture that places high value on 'face', which approach is usually wiser?",
+      "options": [
+        "Criticise openly in the team meeting so everyone learns from it",
+        "Give it privately, focused on the issue and how to improve",
+        "Send the feedback by group email so it is clearly documented",
+        "Avoid giving any feedback at all, to protect the relationship"
+      ],
+      "answer": 1,
+      "why": "**Face** (Ting-Toomey) is a person's public self-image and dignity. Public criticism can cause serious loss of face and damage trust. Private, specific, respectful feedback works better in most cultures, and especially in face-conscious ones.",
+      "day": 14
+    },
+    {
+      "id": "soc-093",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Cohen and Nisbett's studies (1996), male students from the US South reacted to a staged insult with larger increases in cortisol and testosterone and more aggressive behaviour than Northern students. Which concept does this support?",
+      "options": [
+        "The mere exposure effect",
+        "Low-context communication style",
+        "A culture of honour",
+        "Pluralistic ignorance about insults"
+      ],
+      "answer": 2,
+      "why": "Cohen and Nisbett linked **honour cultures** to herding economies where reputation for toughness deterred theft. The insult study shows culture shaping physiology and behaviour. Honour norms exist in many regions and affect conflict, violence and feuds.",
+      "day": 14
+    },
+    {
+      "id": "soc-094",
+      "type": "mcq",
+      "level": 2,
+      "q": "A Nigerian patient visits a clinic repeatedly with complaints of 'heat in the head', tiredness and body aches, with no physical cause found. Which response by the clinician best fits cultural psychiatry research?",
+      "options": [
+        "Order more scans and blood tests until a physical cause is eventually found",
+        "Tell the patient the symptoms are imaginary and that nothing is really wrong",
+        "Assume the patient is exaggerating symptoms to get time off work and sign them fit",
+        "Recognise distress is often expressed bodily, and assess mood with adapted tools"
+      ],
+      "answer": 3,
+      "why": "**Somatic expression** of distress is common worldwide and especially noted in many African and Asian settings (Ebigbo described 'heat in the head' and similar complaints in Nigeria). Dismissing symptoms damages trust. Culturally adapted screening and respectful questions about stress, sleep and mood work better.",
+      "day": 14
+    },
+    {
+      "id": "soc-095",
+      "type": "mcq",
+      "level": 2,
+      "q": "A community mental-health worker in a Nigerian town finds that many families believe mental illness is caused by spiritual attack and first seek help from religious or traditional healers. What is the most effective approach?",
+      "options": [
+        "Engage families and faith or traditional leaders respectfully, with psychoeducation and referral links",
+        "Tell families firmly that their beliefs are foolish superstition and that they must stop them",
+        "Ignore the beliefs altogether and focus only on prescribing medication as quickly as possible",
+        "Refuse to help any family that has already visited a traditional or religious healer"
+      ],
+      "answer": 0,
+      "why": "Surveys (e.g. Gureje et al. 2005 in Yoruba-speaking states) found supernatural explanations and high stigma were common. Collaborative models that work with trusted community figures, while protecting people from harmful practices such as chaining, improve access to care. Ridicule pushes people away.",
+      "day": 14
+    },
+    {
+      "id": "soc-096",
+      "type": "mcq",
+      "level": 3,
+      "q": "A Nigerian university student reports head and neck pain, a 'burning' feeling in the head, blurred vision and inability to concentrate or remember what he reads during exam season. DSM-5-TR lists a West African cultural concept of distress that fits this description. Which one?",
+      "options": [
+        "Koro",
+        "Hikikomori",
+        "Brain fag",
+        "Ataque de nervios"
+      ],
+      "answer": 2,
+      "why": "**Brain fag** was described among Nigerian students by Prince (1960): head and neck symptoms plus difficulty concentrating linked to intense study. DSM-5 lists it among cultural concepts of distress. Koro is fear of genital retraction (South and East Asia), ataque de nervios is a Latin American syndrome, and hikikomori is extreme social withdrawal (Japan).",
+      "day": 14
+    },
+    {
+      "id": "soc-097",
+      "type": "mcq",
+      "level": 3,
+      "q": "A trainer reads that Country X scores high on collectivism in Hofstede's data and tells staff, 'So every employee from Country X will put the group before themselves.' What is the error?",
+      "options": [
+        "The ecological fallacy",
+        "The fundamental attribution error",
+        "The Flynn effect in cultural scores",
+        "Pluralistic ignorance about culture"
+      ],
+      "answer": 0,
+      "why": "Hofstede's dimensions are **country-level** averages, often from IBM employees in the 1960s-70s. Variation within countries is large, and cultures change. Use dimensions as hypotheses to explore, not as stereotypes about individuals.",
+      "day": 14
+    },
+    {
+      "id": "soc-098",
+      "type": "mcq",
+      "level": 1,
+      "q": "Berry's acculturation model describes how migrants relate to their heritage and new culture. A Nigerian-British teenager keeps speaking Yoruba at home and celebrating Nigerian festivals while also fully joining British school and social life. This is:",
+      "options": [
+        "Assimilation",
+        "Marginalisation",
+        "Separation",
+        "Integration"
+      ],
+      "answer": 3,
+      "why": "Berry crossed two questions: keep heritage culture? join the new culture? **Integration** = yes/yes; **assimilation** = drop heritage, join new; **separation** = keep heritage, avoid new; **marginalisation** = neither. Integration is often (though not always) linked with better well-being.",
+      "day": 14
+    },
+    {
+      "id": "soc-099",
+      "type": "mcq",
+      "level": 3,
+      "q": "During an authorised social engineering assessment in a high power-distance organisation, junior staff complied with an 'urgent request from the managing director' without checking. Which recommendation best addresses the cultural factor?",
+      "options": [
+        "Assume nothing can be done in high power-distance cultures and focus on technical controls",
+        "Have leaders publicly authorise juniors to verify unusual requests, even from leaders",
+        "Tell junior staff to ignore all requests that come from senior staff by phone or email",
+        "Name and shame the staff who complied in the report so others take it seriously"
+      ],
+      "answer": 1,
+      "why": "In high **power-distance** settings (Hofstede), challenging seniors feels risky, so attackers impersonating executives exploit it. The fix is structural: leaders model and reward verification, and procedures make checking routine. Ethical SE reports never shame individuals.",
+      "day": 14
+    },
+    {
+      "id": "soc-100",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Ringelmann's rope-pulling and Latané's clapping studies, individuals put in less effort in groups than alone. Karau and Williams' (1993) meta-analysis found this 'social loafing' effect was:",
+      "options": [
+        "Identical in size in every culture studied, showing it is a human universal",
+        "Smaller in collectivist cultures and when contributions are identifiable",
+        "Larger when each person's individual effort can be identified and measured",
+        "Absent in all real workplaces, appearing only in laboratory rope-pulling tasks"
+      ],
+      "answer": 1,
+      "why": "**Social loafing** is reduced when contributions are **identifiable**, the task matters, groups are cohesive, and in more **collectivist** cultures (also Earley 1989 with Chinese trainees). Practical fix: clear individual roles inside team goals.",
+      "day": 14
+    }
+  ]
+}

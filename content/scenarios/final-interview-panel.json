@@ -1,0 +1,76 @@
+{
+  "id": "final-interview-panel",
+  "title": "The final panel",
+  "area": "Interview",
+  "after": 33,
+  "days": [33, 26, 27],
+  "minutes": 7,
+  "role": "You are a candidate in the final-round interview for a Security Awareness and Social Engineering Specialist role at a bank.",
+  "setting": "A video panel of three: Ngozi, the Head of Security Culture; Mark, a red-team lead who runs authorised tests; and Lisa, an HR business partner. The role combines designing awareness training, running authorised phishing and vishing simulations, and working with HR on just-culture policy. You've passed the technical round. Today is about judgement, ethics and how you'd work with people. Forty-five minutes. Each answer is scored on clarity, ethics and practical sense.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Ngozi: why this work?",
+      "text": "Ngozi smiles. 'Tell us about a time you changed someone's behaviour without forcing them.'",
+      "choices": [
+        { "label": "Use STAR: a specific situation, your task, the actions (listening, small steps, making the good behaviour easy) and a measured result.", "next": "n2", "points": 10, "feedback": "STAR (Situation, Task, Action, Result) keeps it concrete. Showing you change behaviour by making it easy and rewarding, not by scaring people, fits a security-culture role perfectly." },
+        { "label": "Talk about how people are the weakest link and need to be made afraid of clicking.", "next": "n1b", "points": 2, "feedback": "'Weakest link' and fear framing are red flags to modern security-culture leaders. The field has moved to seeing people as a defence layer, with reporting as the key behaviour." },
+        { "label": "Give a general answer about being a 'people person' with no specific example.", "next": "n1b", "points": 4, "feedback": "Behavioural questions want evidence. Without a specific story and result, the panel can't score you. Always have three or four STAR stories ready." }
+      ]
+    },
+    "n1b": {
+      "title": "Ngozi probes",
+      "text": "Ngozi asks, 'Can you give me a concrete example, and what changed afterwards?'",
+      "choices": [
+        { "label": "Recover with a clear STAR story and a number: 'Reports of suspicious emails in my team went from about 2 a month to about 15.'", "next": "n2", "points": 7, "feedback": "Good recovery. A specific result, ideally measured, makes your claim believable. Interviewers expect you to answer the follow-up well." },
+        { "label": "Repeat that awareness is about discipline and consequences.", "next": "end-bad", "points": 1, "feedback": "Doubling down on punishment after a hint suggests you'd run a fear-based programme. The panel is looking for someone who builds trust." }
+      ]
+    },
+    "n2": {
+      "title": "Mark: the ethics dilemma",
+      "text": "Mark leans in. 'Mid-vishing test, a help-desk agent tells you she's having a terrible day and starts crying. You're two minutes from a great finding. What do you do?'",
+      "choices": [
+        { "label": "'I'd end the call kindly, stop testing, follow our stop condition and alert the client contact so someone supports her. The finding can wait or be tested another way.'", "next": "n3", "points": 10, "feedback": "Exactly what an ethical red-team lead wants. People's welfare beats findings. Mentioning stop conditions and the client contact shows you know how real engagements run." },
+        { "label": "'I'd push on gently; she'll be fine, and the client needs the result.'", "next": "end-bad", "points": 0, "feedback": "This answer usually ends the interview. Exploiting a distressed person crosses an ethical line and probably breaks the rules of engagement." },
+        { "label": "'I'd finish the call quickly, then mention it in the report.'", "next": "n3", "points": 4, "feedback": "Noting it is good, but 'finish the call' means continuing to test a distressed person. The panel wants to hear you stop and escalate." }
+      ]
+    },
+    "n3": {
+      "title": "Lisa: the manager's request",
+      "text": "Lisa asks: 'A senior director wants the names of everyone who clicked last month's simulation so he can discipline them. How do you respond?'",
+      "choices": [
+        { "label": "Explain just culture: decline to share names for discipline, offer team-level data and support for repeat clickers, and explain that punishment reduces reporting, which is the behaviour that protects the bank.", "next": "n4", "points": 10, "feedback": "Clear, firm and constructive. You protect staff while giving the director something useful. Linking your answer to reporting rates shows you understand the metric that matters." },
+        { "label": "Share the names: he's senior and it's his team.", "next": "n4", "points": 2, "feedback": "Seniority doesn't settle ethics or policy. Naming people for discipline is likely to cut reporting and may conflict with the programme's agreed rules." },
+        { "label": "Refuse outright and report him to HR for asking.", "next": "n4", "points": 5, "feedback": "Right instinct, wrong delivery. Treating a manager's understandable question as misconduct damages the relationship. Explain, educate and offer an alternative." }
+      ]
+    },
+    "n4": {
+      "title": "Your questions",
+      "text": "Ngozi asks, 'Do you have any questions for us?'",
+      "choices": [
+        { "label": "Ask how they measure success (report rate? time to report?), how they handle staff who click, and who signs off on simulation lures.", "next": "end-best", "points": 10, "feedback": "These questions show you think about metrics, culture and ethics governance, the heart of the role. Good questions also tell you whether this is a place you'd want to work." },
+        { "label": "'No, I think you've covered everything.'", "next": "end-ok", "points": 3, "feedback": "A missed opportunity. Thoughtful questions are part of how panels judge interest and understanding." }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "The offer",
+      "text": "Two days later Ngozi calls with an offer. She says the panel was impressed that you put people's welfare first in the vishing dilemma, handled the director's request firmly but kindly, and asked about lure sign-off, 'which tells us you'd protect our staff and our reputation.' Mark adds that he wants you on his next authorised engagement.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Close, but not yet",
+      "text": "The feedback is positive on ethics but notes you were less concrete and engaged than the successful candidate. They encourage you to apply again and suggest preparing more STAR stories with measured results and questions that show your thinking.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Not a fit",
+      "text": "The panel thanks you politely and ends a little early. The feedback email says your answers suggested a fear- or results-first approach that conflicts with the bank's values. For a role that tests real people, ethical judgement isn't one score among many; it's the gate.",
+      "choices": []
+    }
+  },
+  "debrief": "Interviews for social engineering and awareness roles test judgement as much as knowledge. Use STAR stories with measured results. On ethics dilemmas, the winning pattern is consistent: stop when a person is harmed or distressed, stay in scope, escalate to the right contact, and protect individuals while still delivering value to the organisation. Show you understand just culture and that report rate, not click rate, is the metric that protects a company. Ask questions about measurement and ethics governance; they reveal your thinking and help you judge the employer.",
+  "real": "Mainstream guidance, including the UK NCSC's advice on phishing simulations and security culture, warns against punitive programmes and emphasises easy reporting. Professional social engineering courses and frameworks (for example SANS SEC467-style training) teach rules of engagement and stop conditions. Behavioural interviews built on STAR are standard practice in large employers, including banks."
+}

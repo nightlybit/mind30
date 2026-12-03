@@ -1,0 +1,212 @@
+{
+  "day": 18,
+  "week": 3,
+  "title": "How therapy actually works",
+  "theme": "Therapy skills",
+  "minutes": 45,
+  "mindset": "Therapy works - but less through magic techniques than through a trusting relationship, a shared explanation and a plan the client believes in, measured and adjusted as you go.",
+  "cards": [
+    {
+      "title": "Does therapy work at all?",
+      "body": "In 1952 psychologist **Hans Eysenck** claimed neurotic patients recovered at about the same rate with or without psychotherapy. The challenge stood for 25 years. In 1977 **Mary Lee Smith and Gene Glass** answered with one of the first **meta-analyses** - a study of studies - pooling 375 controlled trials. The average treated client was better off than about **75%** of untreated people (an effect size of about 0.68). Later reviews broadly confirm that psychotherapy has meaningful benefits for many common problems - comparable to many medical treatments - though effects are smaller in the best-controlled trials and some people do not improve."
+    },
+    {
+      "title": "The Dodo bird verdict",
+      "body": "In 1936 **Saul Rosenzweig** suggested that different therapies might work equally well because they share hidden common ingredients. He borrowed a line from *Alice in Wonderland*, where the Dodo judges a race: \"Everybody has won, and all must have prizes.\" In 1975 Luborsky and colleagues revived the idea, and it has been debated ever since. Large comparisons of genuine therapies (not sham controls) for problems such as depression often find small differences. Critics reply that some problems clearly favour specific methods: exposure for phobias and OCD, trauma-focused therapy for PTSD."
+    },
+    {
+      "title": "Common factors: what all good therapies share",
+      "body": "**Common factors** are the ingredients present across therapies. Jerome Frank's *Persuasion and Healing* (1961) listed them: an emotionally charged, confiding **relationship** with a helper; a healing **setting**; a **rationale** or explanation for the person's problems; and a **ritual** or procedure both believe in. Bruce Wampold's **contextual model** adds: the real relationship, **expectations** that treatment will help, and specific actions that promote healthy change. Think of a good coach: the drills matter, but they work because you trust the coach and believe the plan."
+    },
+    {
+      "title": "The therapeutic alliance",
+      "body": "Edward Bordin (1979) defined the **working alliance** as three linked parts: agreement on **goals** (what we are working towards), agreement on **tasks** (what we will do in sessions), and a **bond** of trust and respect. A large meta-analysis (Flückiger and colleagues, 2018) of about 300 studies and over 30,000 clients found a consistent link between alliance and outcome, with a correlation of about **0.28** - moderate, and one of the most robust findings in therapy research. Caution: correlation is not proof of cause, since clients who are improving may also like their therapist more."
+    },
+    {
+      "title": "The famous 40-30-15-15 pie - handle with care",
+      "body": "You may see a pie chart claiming outcome is 40% client factors and life events, 30% relationship, 15% hope and expectancy, and 15% technique. It comes from Michael Lambert (1992), who described the figures as rough estimates, not results from a statistical analysis. Later analyses (e.g. Wampold and Imel, 2015) assign different shares, and much outcome variance remains unexplained. Use the pie as a reminder that technique is not everything - not as a fact. Related, better-measured findings: **therapist effects** - some therapists consistently get better results than others - account for roughly 5% of outcome variance (Baldwin and Imel, 2013)."
+    },
+    {
+      "title": "Evidence-based practice and stepped care",
+      "body": "The APA (2006) defines **evidence-based practice** as integrating the best research evidence with clinical expertise in the context of the patient's characteristics, culture and preferences - a three-legged stool, not \"follow the manual blindly\". **Stepped care** organises services like a staircase: start with the least intensive treatment likely to work (guided self-help, group courses), monitor progress, and step up to individual therapy, medication or specialist care if needed. England's IAPT programme (launched 2008, now **NHS Talking Therapies**) is a well-known example, reporting recovery rates around 50% for people completing treatment."
+    },
+    {
+      "title": "Therapy, medication or both?",
+      "body": "For **mild** depression, psychological approaches are usually first choice; the drug-placebo gap is smaller when symptoms are mild (Fournier and colleagues, 2010). For **moderate to severe** depression, therapy and antidepressants have broadly similar short-term effects, and combining them tends to work better than either alone (Cuijpers and colleagues' meta-analyses). After treatment ends, people who had CBT appear less likely to relapse than those who stop medication (Hollon and colleagues, 2005). For psychosis and bipolar disorder, medication is central, with therapy alongside. Decisions belong to the person and their prescriber - never stop medication suddenly without medical advice."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The first session and the 5 Ps formulation",
+      "analogy": "A formulation is like a mechanic's diagnosis sheet: not just \"engine light on\" (the label) but why this car, why now, what keeps the fault going and what still works well - so the repair plan fits.",
+      "how": [
+        "**Before and at the start**: informed consent, how sessions work, fees, and the **limits of confidentiality** (for example, serious risk to self or others, child protection, court orders).",
+        "**Assessment**: the presenting problem in the client's words, history, current life, health, substance use, strengths, and a careful **risk assessment** including suicide and self-harm.",
+        "**Goals**: what would be different if therapy helped? Make them specific and the client's own.",
+        "**The 5 Ps formulation**: **Presenting** problem; **Predisposing** factors (vulnerabilities such as family history, early adversity); **Precipitating** factors (triggers - why now?); **Perpetuating** factors (what keeps it going - avoidance, rumination, debt, conflict); **Protective** factors (strengths, supports, faith, skills).",
+        "**Share it** collaboratively as a hypothesis (\"Does this fit?\"), agree a plan, and set up outcome measures."
+      ],
+      "thinking": "A skilled therapist pays most attention to the **perpetuating** factors, because that is where change can happen now, and to **protective** factors, because that is what the client will build on. Their guiding question: \"Why this person, with this problem, now - and what keeps it going?\" The formulation is revised as new information arrives.",
+      "risks": "Formulating too early and locking in; a formulation that is the therapist's theory rather than the client's story; ignoring culture, poverty or discrimination; skipping risk assessment; and promising total confidentiality, which no ethical therapist can do. A friend \"formulating\" someone uninvited is intrusive.",
+      "best": "Keep it short, in plain language, co-written with the client, and link every part to an action. Revisit it at reviews. In everyday life the 5 Ps are a powerful way to understand *your own* patterns - for others, use them only to listen better and encourage professional help."
+    },
+    {
+      "name": "Routine outcome monitoring and feedback",
+      "analogy": "Driving with a satnav that updates every few minutes beats driving from memory: you notice a wrong turn early. Session-by-session measures are the therapist's satnav.",
+      "how": [
+        "Before or at each session the client completes a short measure: e.g. PHQ-9, GAD-7, the Outcome Questionnaire-45 (Michael Lambert) or the very brief Outcome Rating Scale (Scott Miller and colleagues).",
+        "Scores are plotted against an expected recovery curve for similar clients.",
+        "If a client is **not on track**, the therapist gets an alert and discusses it openly: \"Your scores haven't moved. What's not working for you?\"",
+        "Alliance is checked too (e.g. a Session Rating Scale) so ruptures can be repaired before the client quietly drops out.",
+        "Plans are adjusted: change focus, add sessions, step up care or refer."
+      ],
+      "thinking": "Research suggests therapists overestimate their success and are poor at predicting who will deteriorate (Hannan and colleagues, 2005). Experts therefore trust data plus judgement over judgement alone. Their rule: \"If it isn't working by about session 4-6, talk about it and change something.\"",
+      "risks": "About 5-10% of adult clients get worse during therapy, and around 1 in 5 drop out (Swift and Greenberg's 2012 meta-analysis found about 20%). Measures used as box-ticking, or to judge therapists punitively, lose value. Questionnaires may not fit every culture or language.",
+      "best": "Use brief, validated measures, discuss scores with clients rather than filing them, invite honest feedback on the relationship (\"What would make these sessions more useful?\"), and take a not-on-track signal to supervision. Lambert's trials found feedback reduced deterioration and improved outcomes, especially for not-on-track clients."
+    }
+  ],
+  "story": {
+    "title": "Smith & Glass (1977) - the meta-analysis that answered Eysenck",
+    "body": "Hans Eysenck's 1952 review argued about two-thirds of neurotic patients improved within two years with or without therapy. Mary Lee Smith and Gene Glass collected 375 controlled outcome studies and invented a way to combine them: convert each result into an **effect size**. The average was about 0.68, meaning the typical treated client did better than about 75% of controls. Eysenck called it \"mega-silliness\", arguing that mixing good and bad studies proves nothing. The debate improved the science: today's meta-analyses rate study quality, check for publication bias and compare treatments directly. The lesson: therapy works on average - and the way you combine evidence matters."
+  },
+  "hunt": "A new counsellor tells her supervisor: \"After eight sessions my client says nothing's changed and her PHQ-9 went from 16 to 17. But CBT is the gold standard, so I'm sticking with the protocol. Our relationship is fine - she never complains. I'll just push the homework harder.\" What is the problem?\n\nAnswer: The client is not on track and the counsellor is ignoring the data. No improvement after eight sessions should trigger an open conversation about what isn't working, a review of the formulation and alliance (silence is not satisfaction), a risk check, and possibly a change of approach, stepped-up care or referral. Evidence-based practice combines research, clinical expertise and client preferences, guided by outcome monitoring - not more of the same.",
+  "lab": {
+    "title": "Turning effect sizes into something you can explain",
+    "goal": "Convert effect sizes and correlations from therapy research into plain-language statements a client or manager understands.",
+    "steps": [
+      "Take Smith and Glass's average effect size, d = 0.68.",
+      "Use the normal curve: a d of 0.68 places the average treated person at about the 75th percentile of the untreated group.",
+      "Translate the alliance-outcome correlation r = 0.28 into variance explained.",
+      "Work out what a 50% recovery rate in a stepped-care service means for 1,000 people."
+    ],
+    "numbers": [
+      {
+        "label": "Effect size to percentile",
+        "calc": "d = 0.68 -> about 75th percentile of controls (from the normal curve)",
+        "explain": "The average treated person ends up better off than about 3 out of 4 similar people who received no therapy."
+      },
+      {
+        "label": "Alliance and outcome",
+        "calc": "r = 0.28 -> r squared = 0.28 x 0.28 = about 0.08",
+        "explain": "The alliance statistically accounts for about 8% of differences in outcome - modest but meaningful, and bigger than most specific techniques show."
+      },
+      {
+        "label": "Stepped-care recovery",
+        "calc": "1,000 people completing treatment x about 50% recovery = about 500",
+        "explain": "About 500 people move below clinical thresholds; the other 500 need something more or different, which is why stepping up and monitoring matter."
+      },
+      {
+        "label": "Drop-out",
+        "calc": "1,000 starters x about 20% drop-out = about 200",
+        "explain": "Around 200 people may leave early; routine feedback and alliance checks aim to catch them first."
+      }
+    ],
+    "answer": "Therapy helps the average client more than about 75% of similar untreated people; the alliance explains roughly 8% of outcome differences; and even good services see around half of completers recover and around 1 in 5 drop out. Explained honestly: \"Therapy works for most people, a good fit with your therapist matters, and if it isn't helping after a few sessions we change something.\""
+  },
+  "tech": {
+    "title": "Skill drill: map yourself with the 5 Ps",
+    "why": "Case formulation is the core thinking skill of therapists and counsellors, and the 5 Ps make it learnable. Practising on yourself, with a minor everyday problem, teaches the method safely, builds self-understanding and prepares you for interviews where you may be given a vignette to formulate. It also shows why change targets what keeps a problem going, not just how it started.",
+    "lang": "drill",
+    "code": "5 Ps self-formulation (pick a minor, everyday problem - e.g. procrastination)\n\n1. PRESENTING - What is the problem, in one sentence, in your own words?\n   e.g. \"I put off big reports until the night before, then panic.\"\n2. PREDISPOSING - What made you more vulnerable over time?\n   e.g. \"High-pressure school; praised for being clever, not for effort.\"\n3. PRECIPITATING - What triggered it recently? Why now?\n   e.g. \"New role with vague deadlines and a critical manager.\"\n4. PERPETUATING - What keeps it going? (look for avoidance, relief, beliefs)\n   e.g. \"Scrolling gives instant relief; 'if it's rushed, failure isn't\n         really me' protects my pride.\"\n5. PROTECTIVE - What strengths and supports do you have?\n   e.g. \"I work well with a partner; I like checklists; supportive sister.\"\n\nThen:\n6. Circle ONE perpetuating factor you can change this week.\n7. Write ONE action that uses a protective factor to tackle it:\n   e.g. \"Book two 45-minute co-working sessions with a friend to start the report.\"\n8. Next week: rate 0-10 how much the problem bothered you, before vs after.\n\nInterview version: say it aloud in under 90 seconds, ending with\n\"...so my hypothesis is X, and I'd check it by asking Y.\"",
+    "explain": "Do this on paper for a minor personal habit, not a serious mental health problem or trauma, and not on another person without their invitation. Good looks like: each P is specific, the perpetuating factors explain why the problem continues today, and your action links directly to one of them. If doing this brings up distress, stop and consider talking to a qualified counsellor - formulating serious difficulties is work for a trained professional with the client."
+  },
+  "terms": [
+    {
+      "term": "Common factors",
+      "def": "Ingredients shared by all effective therapies - such as the relationship, a believable explanation, hope and a structured way of working - as opposed to technique-specific ingredients.",
+      "use": "\"Before switching models, I'd check the common factors: does she trust me, and does she believe the rationale?\""
+    },
+    {
+      "term": "Dodo bird verdict",
+      "def": "The claim (Rosenzweig, 1936) that genuine psychotherapies produce broadly similar outcomes, named after the Dodo in Alice in Wonderland who says everybody has won.",
+      "use": "\"The Dodo bird verdict fits depression reasonably well, but not phobias, where exposure clearly outperforms general talk.\""
+    },
+    {
+      "term": "Therapeutic alliance",
+      "def": "The collaborative bond between client and therapist, made up of agreement on goals, agreement on tasks and a relationship of trust (Bordin, 1979).",
+      "use": "\"We had a rupture in the therapeutic alliance after I pushed exposure too fast, so we repaired it before going on.\""
+    },
+    {
+      "term": "Stepped care",
+      "def": "A way of organising treatment that starts with the least intensive option likely to help and steps up to more intensive care if progress is not made.",
+      "use": "\"In stepped care he'll start with guided self-help and step up to individual CBT if his scores don't improve.\""
+    },
+    {
+      "term": "5 Ps formulation",
+      "def": "A case formulation framework summarising the Presenting problem and the Predisposing, Precipitating, Perpetuating and Protective factors.",
+      "use": "\"In our 5 Ps formulation, her perpetuating factors are avoidance and night shifts, so that's where we'll start.\""
+    },
+    {
+      "term": "Routine outcome monitoring",
+      "def": "Measuring a client's progress with short validated questionnaires regularly, often every session, to spot when therapy is not working.",
+      "use": "\"Routine outcome monitoring flagged him as not on track at session five, which prompted a review.\""
+    },
+    {
+      "term": "Therapist effects",
+      "def": "Consistent differences in outcomes between therapists, even when they deliver the same treatment to similar clients.",
+      "use": "\"Therapist effects are real, so our service uses outcome data in supervision to help every clinician improve.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did Smith and Glass's 1977 meta-analysis conclude?",
+      "options": [
+        "Therapy is no better than spontaneous recovery, as Eysenck claimed",
+        "Only psychoanalysis works",
+        "Only CBT has any effect",
+        "The average treated client was better off than about 75% of untreated people"
+      ],
+      "answer": 3,
+      "why": "Pooling 375 studies, they found an average effect size of about 0.68 - roughly the 75th percentile of controls - challenging Eysenck's 1952 claim."
+    },
+    {
+      "q": "Which three elements make up Bordin's working alliance?",
+      "options": [
+        "Agreement on goals, agreement on tasks and a bond of trust",
+        "Empathy, genuineness and unconditional positive regard",
+        "Assessment, formulation and intervention",
+        "Presenting, predisposing and precipitating factors"
+      ],
+      "answer": 0,
+      "why": "Bordin (1979) defined the alliance as goals, tasks and bond. Option B is Rogers' core conditions; option D is part of the 5 Ps."
+    },
+    {
+      "q": "A client's scores have not improved after six sessions of a well-delivered treatment. What does evidence-based practice suggest?",
+      "options": [
+        "Continue unchanged - the protocol has strong evidence",
+        "End therapy because the client is not motivated",
+        "Discuss it openly with the client, review the formulation and alliance, take it to supervision and consider changing or stepping up care",
+        "Double the homework without telling the client why"
+      ],
+      "answer": 2,
+      "why": "Routine outcome monitoring exists to catch not-on-track clients early. Evidence-based practice combines research, clinical expertise and client preferences, not rigid adherence."
+    },
+    {
+      "q": "In a 5 Ps formulation for someone with panic attacks, which is a perpetuating factor?",
+      "options": [
+        "A parent who also had anxiety",
+        "Avoiding the gym and carrying medication \"just in case\"",
+        "A supportive partner",
+        "A recent bereavement just before the attacks began"
+      ],
+      "answer": 1,
+      "why": "Avoidance and safety behaviours keep panic going. The parent is predisposing, the partner protective, and the bereavement precipitating."
+    },
+    {
+      "q": "How should you treat the \"40% client, 30% relationship, 15% hope, 15% technique\" pie chart?",
+      "options": [
+        "As precise, replicated data from a large trial",
+        "As proof that technique does not matter at all",
+        "As official APA policy",
+        "As Lambert's rough 1992 estimates - a useful reminder that technique isn't everything, but not a measured fact"
+      ],
+      "answer": 3,
+      "why": "Lambert described the percentages as estimates, not results of statistical analysis. Later work gives different figures."
+    }
+  ],
+  "talk": {
+    "scenario": "A clinical psychology training interviewer asks: \"Which matters more - the therapeutic relationship or the specific technique?\"",
+    "model": "I'd say it's a false choice, but the evidence pushes me to take the relationship very seriously. The alliance - agreement on goals and tasks plus a bond - correlates with outcome at about 0.28 across around 300 studies, and common factors like hope and a convincing rationale help explain why genuine therapies often perform similarly, the so-called Dodo bird verdict. But specificity matters for some problems: exposure for OCD and phobias, trauma-focused therapy for PTSD. So I'd build a strong alliance, choose the best-evidenced approach for the formulation, monitor outcomes every session, and change course with the client if we're not on track."
+  },
+  "reflect": "Think of the best teacher, coach or mentor you've had. Using Bordin's goals, tasks and bond, what did they get right - and which of those would you want from a therapist?"
+}

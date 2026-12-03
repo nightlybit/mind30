@@ -1,0 +1,1517 @@
+{
+  "category": "social-engineering",
+  "title": "Social engineering: psychology, attacks and professional engagements",
+  "group": "Knowledge",
+  "about": "Why people get manipulated, the SE attack cycle, OSINT and pretexting, phishing/BEC/vishing/deepfakes, physical SE and how authorised engagements are scoped, run and reported, with real cases from Mitnick to Arup 2024. Tested in security awareness, red-team and SE interviews and courses such as SANS SEC467.",
+  "tips": [
+    "Map every lure to the lever it pulls: authority, urgency/scarcity, social proof, reciprocity, liking, commitment or unity.",
+    "When an option names a process control (call back on a known number, second approver), it usually beats one that relies on spotting typos or faces.",
+    "In ethics questions, the answer that stays inside written scope and does least harm to real people is almost always right.",
+    "Know the cases by their mechanism: Twitter 2020 and MGM 2023 = phone pretexting; Uber 2022 = MFA fatigue; Arup 2024 = deepfake video; Coalfire 2019 = unclear authorisation.",
+    "Report rate and time-to-report matter more than click rate when judging awareness results.",
+    "Be suspicious of absolute statistics without a source and a year."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "se-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "In security, what does **social engineering** mean?",
+      "options": [
+        "Engineering social media platforms to be more secure against fake accounts, bots and online abuse by users",
+        "Manipulating people into giving access, information or money they should not, by exploiting trust",
+        "Any technical hacking of a computer network",
+        "Using sociology research to design office layouts"
+      ],
+      "answer": 1,
+      "why": "Social engineering targets the person, not the machine: it uses trust, helpfulness, fear and habit to get someone to open the door. Technical hacking may follow, but the core is human manipulation.",
+      "day": 22
+    },
+    {
+      "id": "se-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "Why do security professionals call people 'the attack surface' in social engineering?",
+      "options": [
+        "Because people can authorise, reset or reveal things, and their helpful, trusting instincts can be exploited",
+        "Because people are stupid and cannot be trained",
+        "Because computers can no longer be hacked technically",
+        "Because staff are usually the ones who write the malware, and so they are always the weakest part of a company network"
+      ],
+      "answer": 0,
+      "why": "Humans hold keys: passwords, approvals, door access. Attackers pick the easiest path, and a helpful person is often easier than a patched server. The point is not that people are stupid; normal, decent instincts are what gets exploited.",
+      "day": 22
+    },
+    {
+      "id": "se-003",
+      "type": "mcq",
+      "level": 2,
+      "q": "A caller says: \"This is Dr Okafor from the CEO's office. He needs the board pack emailed to his personal address in the next ten minutes.\" Which two influence levers are mainly at work?",
+      "options": [
+        "Reciprocity and liking",
+        "Authority and urgency (scarcity of time)",
+        "Social proof and commitment",
+        "Unity and reciprocity"
+      ],
+      "answer": 1,
+      "why": "The caller borrows the CEO's power (authority) and imposes a deadline (time scarcity/urgency) so the target obeys instead of thinking. Both push people from careful System 2 thinking into fast System 1 compliance.",
+      "day": 22
+    },
+    {
+      "id": "se-004",
+      "type": "mcq",
+      "level": 1,
+      "q": "An email to staff says: \"Over 300 of your colleagues have already completed the new benefits form. Don't miss out.\" Which Cialdini principle is the lure leaning on most?",
+      "options": [
+        "Social proof",
+        "Authority",
+        "Reciprocity",
+        "Commitment and consistency"
+      ],
+      "answer": 0,
+      "why": "'Everyone else has done it' is social proof (Cialdini, 1984): when unsure, we copy what similar others do. 'Don't miss out' adds a little scarcity, but the headline lever is the crowd.",
+      "day": 22
+    },
+    {
+      "id": "se-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "A visitor brings coffee for the reception team every morning for a week, then asks to 'quickly borrow a spare badge'. Which principle has the visitor been building?",
+      "options": [
+        "Scarcity",
+        "Authority",
+        "Social proof",
+        "Reciprocity"
+      ],
+      "answer": 3,
+      "why": "Small unsolicited gifts create a felt obligation to return the favour. Cialdini showed reciprocity works even when the gift was not requested, which is why defenders teach 'a favour is not a credential'.",
+      "day": 22
+    },
+    {
+      "id": "se-006",
+      "type": "mcq",
+      "level": 2,
+      "q": "A caller first asks an employee to confirm the company's office address (harmless), then the department name, then the employee's manager, then the VPN portal. Which principle explains why each step is easier to agree to?",
+      "options": [
+        "Reciprocity and social proof",
+        "Scarcity",
+        "Unity",
+        "Commitment and consistency"
+      ],
+      "answer": 3,
+      "why": "Once we have said yes to small requests we want to stay consistent with being a helpful person, so larger requests feel like a natural next step. Defenders teach staff to judge each request on its own, not on the conversation so far.",
+      "day": 22
+    },
+    {
+      "id": "se-007",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which of these is the classic four-stage social engineering attack cycle described by Mitnick and widely taught?",
+      "options": [
+        "Scan, exploit, escalate, persist",
+        "Plan, do, check, act",
+        "Research, build rapport, exploit trust, use the information and exit",
+        "Identify, protect, detect, respond and recover, then report back to the board"
+      ],
+      "answer": 2,
+      "why": "Mitnick's cycle (The Art of Deception, 2002): gather information, build rapport and trust, exploit that trust, then use what was gained (often feeding the next cycle). 'Scan/exploit' is technical pentesting; PDCA and the NIST functions are management frameworks.",
+      "day": 22
+    },
+    {
+      "id": "se-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why does the attack cycle often loop back to the start?",
+      "options": [
+        "Because attackers forget what they learned",
+        "Because the law requires them to restart",
+        "Because each stage must be repeated exactly three times before moving on to the next",
+        "Details learned (names, jargon, ticket numbers) make the next pretext more believable"
+      ],
+      "answer": 3,
+      "why": "Small, harmless-seeming facts become credibility for the next call. This is why 'it's only the internal extension list' is a dangerous thought: low-value data is a stepping stone.",
+      "day": 22
+    },
+    {
+      "id": "se-009",
+      "type": "mcq",
+      "level": 1,
+      "q": "Under stress and time pressure, people rely more on fast, automatic thinking. In Kahneman's terms, social engineers try to keep the target in:",
+      "options": [
+        "System 1",
+        "System 2",
+        "Working memory",
+        "Long-term memory"
+      ],
+      "answer": 0,
+      "why": "System 1 is fast and intuitive; System 2 is slow and deliberate (Kahneman, 2011). Urgency, fear and flattery keep people in System 1. Good defences (a mandatory pause, a call-back rule) deliberately force System 2.",
+      "day": 22
+    },
+    {
+      "id": "se-010",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about the human element in breaches is most accurate?",
+      "options": [
+        "Verizon reports that 99% of breaches are caused purely by phishing, and that every other cause is statistically negligible in every industry and region",
+        "Human factors play almost no role in modern breaches",
+        "Verizon's DBIRs attribute roughly two-thirds to three-quarters of breaches to a human element, which includes errors and misuse, not only social engineering",
+        "The human element figure only counts insiders who steal data deliberately; honest mistakes and stolen credentials are not counted at all"
+      ],
+      "answer": 2,
+      "why": "The DBIR 'human element' category is broad: social engineering, errors, misuse and stolen credentials. Quoting it as 'X% of breaches are phishing' overstates it. Always date and define statistics.",
+      "day": 22
+    },
+    {
+      "id": "se-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "Kevin Mitnick is best known in security history for:",
+      "options": [
+        "Gaining access largely through pretexting phone calls and manipulating staff, then teaching and writing about it",
+        "Inventing public-key cryptography",
+        "Writing the first computer worm in 1988, which spread across the early internet and crashed thousands of machines",
+        "Founding the FBI's cybercrime division"
+      ],
+      "answer": 0,
+      "why": "Mitnick was arrested in 1995 and later became a security consultant; his book The Art of Deception (2002) popularised the idea that the human is the weakest link. The 1988 worm was Robert Morris.",
+      "day": 22
+    },
+    {
+      "id": "se-012",
+      "type": "mcq",
+      "level": 3,
+      "q": "In the RSA breach (2011), attackers sent small groups of employees an email with an attachment titled roughly '2011 Recruitment Plan'. What was the key lesson for defenders?",
+      "options": [
+        "A targeted, boring-looking lure reaching only a few people can breach a security firm; one opened attachment is enough",
+        "Spam filters stop all targeted phishing, so any message that reaches a staff mailbox can always be treated as legitimate and safe to open",
+        "Only senior executives are ever targeted",
+        "Excel files are always safe to open"
+      ],
+      "answer": 0,
+      "why": "The email was caught by spam filtering for some recipients, yet one person opened it from the junk folder. The attachment exploited a then-unknown Flash flaw and led to theft of SecurID-related data. Layered defences and reporting matter more than one filter.",
+      "day": 22
+    },
+    {
+      "id": "se-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "In July 2020, attackers took over high-profile Twitter accounts to promote a bitcoin scam. How did they first get in?",
+      "options": [
+        "By exploiting a zero-day in the Twitter mobile app that exposed internal admin tools",
+        "By bribing Twitter's CEO",
+        "By phone spear-phishing employees into giving up credentials for internal tools",
+        "By guessing celebrities' passwords one at a time"
+      ],
+      "answer": 2,
+      "why": "Twitter said attackers targeted a small number of employees by phone (vishing), then used internal admin tools to hijack accounts. The lesson: internal support tools are crown jewels and staff who can use them need strong verification and least privilege.",
+      "day": 22
+    },
+    {
+      "id": "se-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "In the Uber breach (September 2022), the attacker had a contractor's password and then sent repeated MFA push prompts. What finally got the contractor to accept?",
+      "options": [
+        "A WhatsApp message posing as Uber IT, telling them to accept the prompt to make it stop",
+        "A deepfake video call from the CEO",
+        "A USB stick left in the car park",
+        "A fake job offer with a malicious attachment sent to their personal email address on LinkedIn"
+      ],
+      "answer": 0,
+      "why": "This combined MFA fatigue (wearing people down with prompts) with a pretext from 'IT'. Defences include number matching, phishing-resistant MFA and a clear rule: IT never asks you to approve a prompt you did not start.",
+      "day": 22
+    },
+    {
+      "id": "se-015",
+      "type": "mcq",
+      "level": 2,
+      "q": "The MGM Resorts incident (September 2023) is widely reported to have started with:",
+      "options": [
+        "A ransomware-infected slot machine",
+        "A compromised Wi-Fi router in a hotel room that was used to intercept guest and staff traffic",
+        "A phone call to the IT help desk impersonating an employee whose details came from LinkedIn",
+        "A malicious app in an official app store"
+      ],
+      "answer": 2,
+      "why": "Reports attributed it to the group known as Scattered Spider, who vished the help desk to gain access. MGM later estimated about US$100 million impact on its quarterly results. Help-desk identity verification became a board-level topic.",
+      "day": 22
+    },
+    {
+      "id": "se-016",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which defensive change most directly targets the common thread in the Twitter 2020, Uber 2022 and MGM 2023 incidents?",
+      "options": [
+        "Blocking all email attachments",
+        "Strong identity verification for anyone requesting access or approving logins (out-of-band checks, phishing-resistant MFA)",
+        "Installing more antivirus on laptops",
+        "Requiring longer passwords with special characters, changed every thirty days by all staff, contractors and temporary workers alike"
+      ],
+      "answer": 1,
+      "why": "All three abused a human verification step: an employee or help desk trusting a voice or message. None was mainly an attachment or password-complexity problem. Verifying identity through a channel the attacker does not control breaks the chain.",
+      "day": 22
+    },
+    {
+      "id": "se-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why do social engineers often pose as IT support rather than as a stranger?",
+      "options": [
+        "Because IT staff are legally exempt from security policies",
+        "Because nobody knows what IT does",
+        "IT legitimately asks for unusual technical things, and people expect to follow its instructions (authority plus plausibility)",
+        "Because IT pretexts rarely work, so attackers test them first on easier targets before targeting any staff at the real firm"
+      ],
+      "answer": 2,
+      "why": "A good pretext explains why the request is normal. 'IT needs you to approve this' sounds routine. That is why organisations publish what IT will never ask for.",
+      "day": 22
+    },
+    {
+      "id": "se-018",
+      "type": "mcq",
+      "level": 3,
+      "q": "A researcher claims 'People fall for scams because they are unintelligent.' What is the best evidence-based response?",
+      "options": [
+        "Susceptibility depends more on situation, emotion, time pressure and the lure's fit to the person than on general intelligence",
+        "Correct: IQ is the strongest predictor of phishing clicks, so only staff with low IQ scores need to be given any training at all",
+        "Correct: only older people fall for scams",
+        "Incorrect: only very intelligent people fall for scams"
+      ],
+      "answer": 0,
+      "why": "Well-targeted lures exploit context (a real supplier, a real deadline) and emotion. Security staff themselves fall for well-designed tests. Blaming intelligence breeds shame, which reduces reporting.",
+      "day": 22
+    },
+    {
+      "id": "se-019",
+      "type": "mcq",
+      "level": 1,
+      "q": "Cialdini's seventh principle, added in 2016 (Pre-Suasion), is:",
+      "options": [
+        "Urgency: act now before time runs out",
+        "Fear: the threat of loss or penalty",
+        "Curiosity",
+        "Unity: shared identity ('one of us')"
+      ],
+      "answer": 3,
+      "why": "The original six (1984) are reciprocity, commitment/consistency, social proof, authority, liking and scarcity. Unity, added later, is about shared identity: family, tribe, school, company. Attackers use it with 'fellow alumnus' or 'same team' pretexts.",
+      "day": 22
+    },
+    {
+      "id": "se-020",
+      "type": "mcq",
+      "level": 2,
+      "q": "An attacker opens a call: \"Hi, I'm in the Lagos office too, I was at your town hall on Friday — great question you asked!\" What is this mainly building?",
+      "options": [
+        "Liking and unity (similarity and shared identity)",
+        "Scarcity (the offer is limited and running out fast)",
+        "Authority (a title, rank or uniform)",
+        "Reciprocity (offering a favour first)"
+      ],
+      "answer": 0,
+      "why": "We say yes more to people we like and see as 'one of us'. Compliments and shared membership lower guard. The defence is to notice warmth arriving before a request and still verify.",
+      "day": 22
+    },
+    {
+      "id": "se-021",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about 'cost of social engineering' figures is most professionally responsible?",
+      "options": [
+        "Use the largest number you can find, because a huge, frightening figure persuades budget holders and boards the best of all",
+        "Quote the source, year and definition, e.g. 'FBI IC3 reported about US$2.9 billion in BEC losses for 2023', since figures vary",
+        "Statistics are unnecessary because everyone knows SE is costly",
+        "Average all sources together without dates"
+      ],
+      "answer": 1,
+      "why": "IC3 figures are complaints reported to the FBI, so they undercount. Dating and defining numbers keeps credibility with boards and avoids the myth-spreading the course warns about.",
+      "day": 22
+    },
+    {
+      "id": "se-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "Fear is often used in lures (\"Your account will be closed\", \"Police have a warrant\"). Psychologically, why does it work?",
+      "options": [
+        "Fear makes people more sceptical and careful, so threatening lures usually fail against trained staff",
+        "Strong threat narrows attention and pushes people to act fast to remove it, reducing careful checking",
+        "Fear only works on children",
+        "Fear increases System 2 reasoning"
+      ],
+      "answer": 1,
+      "why": "Threat triggers a fight/flight style response that narrows attention to escaping the danger. Good awareness training names this: 'strong emotion plus a deadline = slow down and verify'.",
+      "day": 22
+    },
+    {
+      "id": "se-023",
+      "type": "mcq",
+      "level": 1,
+      "q": "What does **OSINT** stand for?",
+      "options": [
+        "Operating system intelligence",
+        "Offensive security internet network tools used by testers to scan networks",
+        "Open-source intelligence: information from publicly available sources",
+        "Official secret intelligence"
+      ],
+      "answer": 2,
+      "why": "OSINT is intelligence from public sources: websites, social media, job adverts, company filings, news, public records. 'Open source' here means openly available, not open-source software.",
+      "day": 23
+    },
+    {
+      "id": "se-024",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised engagement, a tester reads the client's job adverts and finds they list specific software and the help-desk ticketing tool. Which OSINT category is this, and why is it useful?",
+      "options": [
+        "Personal financial data: it reveals salaries",
+        "Geolocation data: it reveals where staff live",
+        "It is not OSINT because job adverts are private documents shared only with applicants and recruiters",
+        "Organisational/technical footprint: tools and jargon a pretext can use to sound like an insider"
+      ],
+      "answer": 3,
+      "why": "Job adverts are a classic source of technology and process clues. Defenders review adverts for unnecessary detail. Knowing the right jargon is what makes a pretext sound real.",
+      "day": 23
+    },
+    {
+      "id": "se-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "On an authorised test, the tester discovers an employee's personal Instagram shows their children's school. What is the most ethical action?",
+      "options": [
+        "Use it in the pretext because it will be highly convincing to the target employee and their colleagues",
+        "Save it for a future engagement",
+        "Publish it in the report to show how exposed the employee is, with their name and photos included for emphasis",
+        "Do not collect or use it; stay on in-scope organisational information and avoid family or sensitive personal data"
+      ],
+      "answer": 3,
+      "why": "Professional SE minimises harm. Using family, health or other sensitive personal details goes beyond what most scopes allow and can cause real distress. Reports describe exposure categories without exposing individuals.",
+      "day": 23
+    },
+    {
+      "id": "se-026",
+      "type": "mcq",
+      "level": 3,
+      "q": "Under data-protection laws such as the UK/EU GDPR, why must an SE consultancy be careful even with publicly available personal data gathered during OSINT?",
+      "options": [
+        "Public data is automatically exempt from all data-protection rules, since anyone can lawfully read, copy and reuse it for any purpose",
+        "GDPR only applies to health data",
+        "Public availability does not remove data-protection duties: the firm still needs a lawful basis, minimisation and secure handling",
+        "GDPR only applies if the data is sold"
+      ],
+      "answer": 2,
+      "why": "Personal data is still personal data even if public. Good engagements state what will be collected, why, how it is stored and when it is deleted. Nigeria's NDPA 2023 sets similar principles.",
+      "day": 23
+    },
+    {
+      "id": "se-027",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is a **pretext** in social engineering?",
+      "options": [
+        "A text message sent a few days before the attack begins, to warn staff that a test is coming",
+        "A believable story and role used to explain who you are and why your request is normal",
+        "A legal contract signed before testing",
+        "A type of malware delivered by email"
+      ],
+      "answer": 1,
+      "why": "A pretext is the cover story: who I am, why I'm calling, why this request makes sense. In authorised tests, pretexts are agreed in the rules of engagement.",
+      "day": 23
+    },
+    {
+      "id": "se-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which pretext principle is most important for making a role believable?",
+      "options": [
+        "Keep it simple and plausible: a role the target expects, with a request that fits that role",
+        "Make the story as detailed and dramatic as possible",
+        "Always claim to be the CEO for maximum authority",
+        "Change your story whenever the target asks a question that you had not prepared an answer for"
+      ],
+      "answer": 0,
+      "why": "Over-complicated stories create more points to check and more chances to slip. Taught frameworks (e.g. Hadnagy) stress plausibility, knowing the role and keeping the 'ask' consistent with it.",
+      "day": 23
+    },
+    {
+      "id": "se-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "An authorised tester is choosing a pretext. Which would most likely be ruled out by a responsible scope?",
+      "options": [
+        "Telling an employee a relative has been in a serious accident to make them panic",
+        "Posing as a vendor following up on an invoice",
+        "Posing as a new starter asking for directions",
+        "Posing as a survey company asking staff about the office tools they use every single day"
+      ],
+      "answer": 0,
+      "why": "Pretexts that cause severe distress (bereavement, accidents, medical emergencies, layoffs) cause real harm and are commonly excluded. A test should measure processes, not traumatise staff.",
+      "day": 23
+    },
+    {
+      "id": "se-030",
+      "type": "mcq",
+      "level": 2,
+      "q": "A defender wants to reduce the organisation's OSINT footprint. Which action is most effective?",
+      "options": [
+        "Review public sources (website, job adverts, staff profiles, metadata) and remove unnecessary detail like org charts and tool names",
+        "Ban all employees from using social media under any circumstances, including their private accounts at home on weekends and holidays",
+        "Delete the company website",
+        "Ignore it because public information cannot be controlled"
+      ],
+      "answer": 0,
+      "why": "You cannot remove all public information, but you can trim the most useful bits for attackers. Outright bans are unrealistic and damage morale; targeted reduction plus training works better.",
+      "day": 23
+    },
+    {
+      "id": "se-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why do testers check **metadata** in documents an organisation has published online?",
+      "options": [
+        "Metadata always contains passwords in plain text, which is why testers read it in every file the client publishes",
+        "Metadata is only relevant to photographs",
+        "Metadata is illegal to read",
+        "Metadata can reveal usernames, software versions, file paths and author names that help someone sound like an insider"
+      ],
+      "answer": 3,
+      "why": "Office files and PDFs often carry author names and paths. Defenders strip metadata before publishing. Reading public metadata is normal OSINT; using it must still stay within scope.",
+      "day": 23
+    },
+    {
+      "id": "se-032",
+      "type": "mcq",
+      "level": 3,
+      "q": "During OSINT, a tester finds an exposed password list from an old data breach that includes client staff emails. Most professional rules of engagement would say:",
+      "options": [
+        "Do not try the passwords unless authorised; record that breached credentials exist and recommend resets and MFA",
+        "Log in with the passwords to prove the risk, then screenshot everything each account can access on the network",
+        "Sell the list to fund the engagement",
+        "Ignore it because it is not your problem"
+      ],
+      "answer": 0,
+      "why": "Using credentials to log in may be unauthorised access under laws like the UK Computer Misuse Act 1990 or US CFAA unless the scope permits it. The finding itself, handled discreetly, is valuable.",
+      "day": 23
+    },
+    {
+      "id": "se-033",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which of these is **not** a typical OSINT source?",
+      "options": [
+        "Company annual reports",
+        "A colleague's private mailbox opened with their password",
+        "Professional networking profiles and public conference talks",
+        "News articles"
+      ],
+      "answer": 1,
+      "why": "Accessing a private inbox without authorisation is intrusion, not open-source intelligence. OSINT is limited to what is publicly available, and ethics limit even that.",
+      "day": 23
+    },
+    {
+      "id": "se-034",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **elicitation**?",
+      "options": [
+        "Forcing someone to answer your questions under threat, as in a formal police interrogation",
+        "Drawing out information through natural conversation without direct, suspicious questions",
+        "Hacking a database to extract data",
+        "Sending a survey by email"
+      ],
+      "answer": 1,
+      "why": "Elicitation uses curiosity, flattery, deliberate false statements ('I heard you use X?') and people's wish to correct or appear knowledgeable. Defenders train staff to notice when small talk drifts toward sensitive detail.",
+      "day": 23
+    },
+    {
+      "id": "se-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "A stranger at a conference says: \"I bet your company still runs that ancient payroll system, right?\" The employee replies: \"No, we moved to a new one last year.\" Which elicitation technique was used?",
+      "options": [
+        "Quid pro quo: offering help in exchange for information",
+        "Tailgating",
+        "Baiting",
+        "A deliberate false statement that invites correction"
+      ],
+      "answer": 3,
+      "why": "People have a strong urge to correct errors. A deliberately wrong claim draws out the true detail. A good habit: notice when you are 'correcting' a stranger about internal systems.",
+      "day": 23
+    },
+    {
+      "id": "se-036",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which use of OSINT findings in the final report is most appropriate?",
+      "options": [
+        "List every employee's home address and personal social media profile to show the full scale of exposure to the board",
+        "Summarise categories and examples of exposure with personal details minimised, plus a practical reduction step for each",
+        "Include screenshots of staff's personal social media with names",
+        "Leave OSINT out of the report because it is public anyway"
+      ],
+      "answer": 1,
+      "why": "Reports are often widely shared inside the client. Minimising personal data protects staff while still showing risk. Recommendations make the finding useful.",
+      "day": 23
+    },
+    {
+      "id": "se-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "A tester's planned pretext is 'new IT contractor starting Monday'. What preparation makes this most believable within an authorised test?",
+      "options": [
+        "Know the client's real IT vendor or onboarding process in general terms and prepare consistent answers to likely questions",
+        "Forge a government ID card",
+        "Use a real employee's name and identity without their knowledge or consent, to make the story more convincing to staff",
+        "Invent a highly unusual story nobody has heard of"
+      ],
+      "answer": 0,
+      "why": "Plausibility comes from fitting known processes. Forging government ID is illegal and out of bounds; impersonating a specific real person usually needs explicit scope approval and care.",
+      "day": 23
+    },
+    {
+      "id": "se-038",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about OSINT ethics is correct?",
+      "options": [
+        "If it is on the internet, then any use of it is automatically legal and ethical",
+        "OSINT can never harm anyone",
+        "OSINT ethics only apply to journalists",
+        "Public does not mean every use of the information is ethical or lawful"
+      ],
+      "answer": 3,
+      "why": "Aggregation can create harm (doxxing, stalking) even when each piece is public. Professionals apply necessity, proportionality and scope.",
+      "day": 23
+    },
+    {
+      "id": "se-039",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why might an engagement scope exclude employees' personal social media accounts entirely, even though a real attacker would use them?",
+      "options": [
+        "Because personal accounts never contain anything at all that could be useful to an attacker or tester",
+        "Because real attackers never look at personal accounts",
+        "Because it would make the test too easy",
+        "To respect privacy and limit harm and legal risk; the client can still be advised about the threat"
+      ],
+      "answer": 3,
+      "why": "Authorised tests simulate threats within ethical limits. Saying 'attackers would use this' in the report, without collecting it, is a common compromise.",
+      "day": 23
+    },
+    {
+      "id": "se-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "A company's website lists every employee's direct-dial phone number and job title. From a defender's view, what is the main risk?",
+      "options": [
+        "It slows down the website",
+        "It gives callers names, roles and numbers for convincing vishing pretexts and for targeting finance or the help desk",
+        "It breaches copyright law",
+        "There is no risk, because phone numbers are public anyway and anyone can already look them up in a phone directory"
+      ],
+      "answer": 1,
+      "why": "Directory data helps attackers sound like insiders ('I'm calling for Ngozi in Accounts Payable'). A switchboard or contact form reduces this exposure.",
+      "day": 23
+    },
+    {
+      "id": "se-041",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **spear phishing**?",
+      "options": [
+        "Phishing sent in bulk to millions of random addresses all at once",
+        "A phishing message tailored to a specific person or small group",
+        "Phishing by text message only",
+        "A fishing technique used in oil platforms"
+      ],
+      "answer": 1,
+      "why": "Spear phishing is targeted: the sender uses names, roles and context to look legitimate. 'Whaling' is spear phishing aimed at senior executives.",
+      "day": 24
+    },
+    {
+      "id": "se-042",
+      "type": "mcq",
+      "level": 1,
+      "q": "**Vishing** and **smishing** mean:",
+      "options": [
+        "Video phishing and social-media account phishing",
+        "Virus phishing and smart-phone malware",
+        "Voice phishing and SMS/text-message phishing",
+        "Visual phishing and smart-card cloning"
+      ],
+      "answer": 2,
+      "why": "Vishing uses phone calls (often with caller-ID spoofing); smishing uses texts. Both exploit the fact that people check phone messages quickly and on the move.",
+      "day": 24
+    },
+    {
+      "id": "se-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "An accounts clerk receives an email from the real email address of a long-standing supplier saying their bank details have changed for this month's invoice. What is the safest action?",
+      "options": [
+        "Reply to the email asking if it is genuine",
+        "Pay as requested because the email address is correct and matches the one in the supplier record on file",
+        "Call the supplier on a number already on file (not the one in the email) before changing payment details",
+        "Update the details but pay half to test it"
+      ],
+      "answer": 2,
+      "why": "This is the classic Business Email Compromise (BEC) pattern; the supplier's mailbox itself may be compromised, so replying reaches the attacker. Out-of-band verification through a known number is the standard control.",
+      "day": 24
+    },
+    {
+      "id": "se-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is the key difference between BEC and ordinary mass phishing?",
+      "options": [
+        "BEC always contains ransomware attachments that encrypt the finance team's files, unlike ordinary mass phishing emails",
+        "BEC only targets individuals, not businesses",
+        "BEC usually has no malware or link: it uses a trusted identity to ask for payment or data in a normal-looking request",
+        "BEC is legal while phishing is illegal"
+      ],
+      "answer": 2,
+      "why": "Because there is often nothing technically malicious, filters miss BEC. The FBI IC3 reported about US$2.9 billion in BEC losses for 2023. The control is process: verify payment changes out of band.",
+      "day": 24
+    },
+    {
+      "id": "se-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "Users are spammed with MFA push requests at 2 a.m. until one taps 'Approve'. What is this attack called and what is the strongest technical fix?",
+      "options": [
+        "MFA fatigue (push bombing); use number matching or phishing-resistant MFA like FIDO2 keys or passkeys",
+        "Credential stuffing; require longer passwords and force a password reset for every user every single week",
+        "Tailgating; install turnstiles",
+        "Pretexting; block international calls"
+      ],
+      "answer": 0,
+      "why": "Simple yes/no pushes can be approved by a tired user. Number matching forces the user to be at the login screen; FIDO2/passkeys are bound to the real site, so they resist phishing and push bombing.",
+      "day": 24
+    },
+    {
+      "id": "se-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which red flag is most reliable for spotting a phishing email?",
+      "options": [
+        "Bad spelling and grammar, since genuine business emails are always written without any errors and phishing emails never are",
+        "A foreign-sounding sender name",
+        "An unexpected request pressuring you to act outside normal process (urgent payment, login, secrecy), whatever the spelling",
+        "Any email containing a link"
+      ],
+      "answer": 2,
+      "why": "Many lures are now well written, especially with AI tools. Focusing on 'bad spelling' teaches a weak heuristic. The stronger cue is context: unexpected, urgent, outside process, asks for credentials or money.",
+      "day": 24
+    },
+    {
+      "id": "se-047",
+      "type": "mcq",
+      "level": 3,
+      "q": "In early 2024, an employee at Arup's Hong Kong office transferred about US$25 million after a video call. What made this case notable?",
+      "options": [
+        "Everyone on the video call looked like the CFO and colleagues but was a deepfake, which overcame his earlier email suspicion",
+        "The attacker hacked Arup's bank directly without any human involvement, bypassing every employee and every approval process",
+        "The employee was the attacker",
+        "It was a phone call using a real CFO who was coerced"
+      ],
+      "answer": 0,
+      "why": "Hong Kong police reported a multi-person deepfake video call. The lesson: seeing and hearing is no longer proof of identity. Payment controls must rely on independent verification and multi-person approval, not recognising a face.",
+      "day": 24
+    },
+    {
+      "id": "se-048",
+      "type": "mcq",
+      "level": 2,
+      "q": "After the Arup case, which control best reduces deepfake-enabled payment fraud?",
+      "options": [
+        "Train staff to spot blinking or lip-sync glitches in video calls, and rely on that alone to approve large payments on the spot",
+        "Only accept payment requests made by video",
+        "Ban video calls entirely",
+        "Out-of-band verification through a pre-registered channel and a second approver for large or unusual transfers, whoever appears to ask"
+      ],
+      "answer": 3,
+      "why": "Visual tells become less reliable as tools improve. Process controls (call-back to known numbers, dual authorisation, code words for high-risk requests) work even when the fake is perfect.",
+      "day": 24
+    },
+    {
+      "id": "se-049",
+      "type": "mcq",
+      "level": 1,
+      "q": "A text says: \"Your parcel could not be delivered. Pay a small redelivery fee here.\" This is an example of:",
+      "options": [
+        "Vishing",
+        "Smishing",
+        "Whaling",
+        "Tailgating"
+      ],
+      "answer": 1,
+      "why": "Delivery and toll-fee texts are among the most common smishing lures. Small amounts lower suspicion; the real target is often card details.",
+      "day": 24
+    },
+    {
+      "id": "se-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "An authorised vishing test is being planned. Which structure fits standard professional practice?",
+      "options": [
+        "Keep calling the same employee until they give in",
+        "Agreed pretext and objectives, an opening that sets the role, a plausible in-scope request, a graceful exit and notes for the report",
+        "Threaten staff with disciplinary action and job loss to make them comply, and log the names of everyone who refused to cooperate with the caller",
+        "Record all calls secretly regardless of local law"
+      ],
+      "answer": 1,
+      "why": "Professional vishing measures whether processes hold, not how much pressure a person can take. Call-recording consent laws vary (e.g. one-party vs all-party consent in different US states), so recording must be cleared in the RoE.",
+      "day": 24
+    },
+    {
+      "id": "se-051",
+      "type": "mcq",
+      "level": 3,
+      "q": "A phishing simulation reports a 4% click rate and a 2% report rate. Which interpretation is best?",
+      "options": [
+        "Excellent result: 4% is a very low click rate, so no further awareness or reporting work is needed for the whole year ahead",
+        "The test failed because someone clicked",
+        "Report rate does not matter as long as clicks are low",
+        "The low report rate is a concern: few attempts are detected early, and click rates alone depend heavily on lure difficulty"
+      ],
+      "answer": 3,
+      "why": "Report rate (and time to first report) shows whether people act as sensors. One fast report can let the SOC pull a real campaign. Click rates swing with lure difficulty, which the NIST Phish Scale (2020) was designed to rate.",
+      "day": 24
+    },
+    {
+      "id": "se-052",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why is comparing click rates across two phishing simulations often misleading?",
+      "options": [
+        "Because click rates are always random numbers, so no two simulations can ever be compared fairly at any company",
+        "Because staff are never the same people",
+        "Because comparing numbers is unethical",
+        "Lures differ in difficulty and context, so fewer clicks may reflect an easier lure, not better behaviour"
+      ],
+      "answer": 3,
+      "why": "If month 1 used a perfect replica of an internal HR email and month 2 used an obvious prize lure, clicks will fall regardless of training. Rate lure difficulty and track report rates and trends.",
+      "day": 24
+    },
+    {
+      "id": "se-053",
+      "type": "mcq",
+      "level": 2,
+      "q": "A caller says they are from the bank's fraud team and asks you to read out the one-time code just sent to your phone 'to cancel a fraudulent transaction'. What is happening?",
+      "options": [
+        "Normal bank procedure for stopping fraud, used to confirm that you are the genuine account holder on file",
+        "A test of your phone's signal strength",
+        "A vishing scam: the code authorises a login or payment, and real banks never ask you to read codes out",
+        "A way for the bank to verify your address"
+      ],
+      "answer": 2,
+      "why": "One-time codes are given to you to prove it is you. Anyone asking for them is trying to become you. The safe move: hang up and call the number on the back of your card.",
+      "day": 24
+    },
+    {
+      "id": "se-054",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **quishing**?",
+      "options": [
+        "Quick phishing sent in bulk",
+        "Phishing using fun quizzes and polls on social media",
+        "Phishing using QR codes that lead to malicious sites",
+        "A defensive technique for quarantining emails"
+      ],
+      "answer": 2,
+      "why": "QR codes hide the destination URL and are often scanned on personal phones outside corporate protection. Fake parking-meter QR stickers are a known example.",
+      "day": 24
+    },
+    {
+      "id": "se-055",
+      "type": "mcq",
+      "level": 3,
+      "q": "A help desk receives a call from 'the CFO', voice matching recordings from earnings calls, demanding an urgent MFA reset because 'I'm travelling and locked out'. Best response?",
+      "options": [
+        "Follow the standard identity procedure whatever the seniority: call back via the HR system or verify through their manager; never rely on the voice",
+        "Reset immediately because the voice matches",
+        "Ask the caller security questions based on their public biography, press coverage and company website, and reset if they answer correctly",
+        "Refuse all resets for executives permanently"
+      ],
+      "answer": 0,
+      "why": "Voice cloning makes voice recognition unreliable. Public-biography questions are answerable by attackers via OSINT. A policy that seniority does not bypass verification is key, and leadership must back it.",
+      "day": 24
+    },
+    {
+      "id": "se-056",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which phrase in a message is the strongest signal of a BEC attempt?",
+      "options": [
+        "\"Please keep this confidential and don't discuss it with anyone until the deal closes.\"",
+        "\"Please find attached the minutes from Tuesday's meeting, as discussed with the whole team.\"",
+        "\"Kind regards, Finance Team.\"",
+        "\"The office will close early on Friday.\""
+      ],
+      "answer": 0,
+      "why": "Secrecy isolates the target from the colleague who would spot the fraud. Fake 'confidential acquisition' payments are a common BEC story. Secrecy plus urgency plus payment equals verify.",
+      "day": 24
+    },
+    {
+      "id": "se-057",
+      "type": "mcq",
+      "level": 2,
+      "q": "An HR officer gets an email from 'an employee' asking to change their salary account for direct deposit. Which BEC variant is this, and the control?",
+      "options": [
+        "Ransomware; restore from the latest backup and isolate the affected HR workstation from the network immediately at once",
+        "Romance scam; report to the police",
+        "Tailgating; check badges",
+        "Payroll diversion; verify the change in person or via a known contact, and require it through authenticated HR self-service"
+      ],
+      "answer": 3,
+      "why": "Payroll diversion is a common BEC variant. Requests by email alone should never change bank details.",
+      "day": 24
+    },
+    {
+      "id": "se-058",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why are well-written lures produced with generative AI a problem for traditional awareness training?",
+      "options": [
+        "They make phishing impossible to detect by anyone, so security awareness training is now pointless for every employee here",
+        "They remove cues like poor grammar that older training relied on, so training must shift to context, process and verification",
+        "They only affect English-speaking countries",
+        "AI lures cannot include links"
+      ],
+      "answer": 1,
+      "why": "Language quality was always a weak cue; AI makes it weaker. Behaviour-based rules (verify unexpected requests through another channel, report early) stay valid.",
+      "day": 24
+    },
+    {
+      "id": "se-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "In an authorised phishing simulation, which landing-page practice is most ethical?",
+      "options": [
+        "Don't collect real passwords; record the click or submit and show a short teachable page",
+        "Capture and store real passwords to prove the risk",
+        "Shame users by emailing their names to the whole company, with a league table of who clicked",
+        "Use the real login page of a well-known bank"
+      ],
+      "answer": 0,
+      "why": "Storing real credentials creates a liability and is usually unnecessary. Copying a real third-party brand can breach trademarks and confuse customers. Just-in-time, non-shaming education is the norm.",
+      "day": 24
+    },
+    {
+      "id": "se-060",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **whaling**?",
+      "options": [
+        "Targeted phishing aimed at senior executives",
+        "Phishing aimed at the whole internet at once",
+        "A physical intrusion into a building",
+        "Phishing using voice messages"
+      ],
+      "answer": 0,
+      "why": "Executives can approve payments and have public profiles that make targeting easier. Whaling lures often mimic legal, board or regulatory matters.",
+      "day": 24
+    },
+    {
+      "id": "se-061",
+      "type": "mcq",
+      "level": 3,
+      "q": "A Nigerian fintech sees a surge of customers losing money after calls from 'customer care' who ask them to share their screen to 'fix an app error'. Which defence response is most effective?",
+      "options": [
+        "Tell customers to buy more antivirus",
+        "Repeat in-app warnings that staff never ask for screen sharing, OTPs or PINs; add alerts for new-device logins and large transfers",
+        "Blame customers in public statements",
+        "Disable the app's customer-care phone line permanently, so that no impersonator can ever contact any customer by phone again"
+      ],
+      "answer": 1,
+      "why": "Remote-access and screen-sharing scams exploit trust in 'customer care'. Clear 'we will never' messaging plus transaction-level controls (cooling-off, alerts) attack both the psychology and the payoff.",
+      "day": 24
+    },
+    {
+      "id": "se-062",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is the best example of an out-of-band verification?",
+      "options": [
+        "Replying to the same email thread to confirm the payment request is genuine with the sender first",
+        "Receiving an emailed payment request, then phoning the requester on an internal-directory number",
+        "Calling the number in the email signature",
+        "Checking that the email has a company logo"
+      ],
+      "answer": 1,
+      "why": "Out of band means using a separate channel the attacker is unlikely to control. Email replies and numbers inside the suspicious message are 'in band'.",
+      "day": 24
+    },
+    {
+      "id": "se-063",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **tailgating** (or piggybacking)?",
+      "options": [
+        "Driving closely behind a company car",
+        "Reading someone's screen over their shoulder while they type a password or PIN in public",
+        "Cloning a website's design",
+        "Following an authorised person through a secure door without using your own badge"
+      ],
+      "answer": 3,
+      "why": "Tailgating exploits politeness: people hold doors. Some definitions separate tailgating (without the person's knowledge) from piggybacking (with consent), but both bypass access control.",
+      "day": 25
+    },
+    {
+      "id": "se-064",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why do props like a high-visibility vest, ladder or delivery box work in physical SE?",
+      "options": [
+        "They physically disable alarm systems",
+        "They signal a role that explains the person's presence, so others assume legitimacy and do not challenge",
+        "They are legally required for all visitors who enter a secured building during normal working hours, by law",
+        "They make the person invisible to CCTV"
+      ],
+      "answer": 1,
+      "why": "People use quick cues to classify others. A ladder says 'maintenance'. Defence: verify the job, not the outfit; contractors should be expected and escorted.",
+      "day": 25
+    },
+    {
+      "id": "se-065",
+      "type": "mcq",
+      "level": 1,
+      "q": "A person carrying two coffees and a stack of boxes waits at a badge-controlled door. What is the best-practice response for staff?",
+      "options": [
+        "Hold the door because refusing would be rude and the person's hands are clearly full with boxes",
+        "Ignore them and walk away",
+        "Politely offer to walk them to reception or call their host, not letting them in on your badge",
+        "Tackle them and call the police immediately"
+      ],
+      "answer": 2,
+      "why": "Full hands is a classic tailgating set-up. A friendly, non-confrontational script ('Let me get reception to sort your access') protects the door without accusing anyone.",
+      "day": 25
+    },
+    {
+      "id": "se-066",
+      "type": "mcq",
+      "level": 3,
+      "q": "In September 2019, two Coalfire penetration testers were arrested inside the Dallas County Courthouse in Iowa. What was the core lesson for the industry?",
+      "options": [
+        "Authorisation must come from whoever actually controls the premises, and scope (incl. after-hours, forced entry) must be explicit",
+        "Physical testing is always illegal in the US",
+        "Testers should run from police to protect the client",
+        "A verbal agreement is enough if the client is a government body, so no written scope or signed letter is needed at all"
+      ],
+      "answer": 0,
+      "why": "The testers were contracted by the state court administration, but the county controlled the building and disputed the authority. Charges were later dropped. The industry tightened rules on property ownership, emergency contacts and scope wording.",
+      "day": 25
+    },
+    {
+      "id": "se-067",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised physical test, a security guard detains the tester. What should the tester do?",
+      "options": [
+        "Stop, comply calmly, show the authorisation letter and ask the guard to call the emergency contact",
+        "Run, because the test would be compromised if a guard caught you, and the objective is to avoid detection",
+        "Argue that the guard has no right to stop them",
+        "Show a fake ID to stay in character"
+      ],
+      "answer": 0,
+      "why": "Safety comes first. The authorisation ('get-out-of-jail') letter with 24/7 contacts exists for this moment. Escalating risks injury and legal trouble.",
+      "day": 25
+    },
+    {
+      "id": "se-068",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **shoulder surfing**?",
+      "options": [
+        "Using a laptop on a train",
+        "Surfing the internet on someone else's Wi-Fi without first asking for their permission",
+        "Watching someone enter a PIN or password, or read a screen, over their shoulder",
+        "Copying a building badge"
+      ],
+      "answer": 2,
+      "why": "Shoulder surfing is low-tech observation. Privacy screens, covering keypads and awareness in public spaces reduce it.",
+      "day": 25
+    },
+    {
+      "id": "se-069",
+      "type": "mcq",
+      "level": 2,
+      "q": "A visitor badge system prints paper badges that look identical every day. What is the physical-security weakness?",
+      "options": [
+        "Paper badges damage the environment and cost the company too much to print for each visitor every day",
+        "Badges are easily copied or reused because there is no daily change, expiry or check against a log",
+        "Visitors cannot read them",
+        "Badges should always be removed at lunch"
+      ],
+      "answer": 1,
+      "why": "Good visitor badges expire visibly (colour or date), are tied to a host and log, and are collected at exit. Staff should feel able to ask about unknown badges.",
+      "day": 25
+    },
+    {
+      "id": "se-070",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which describes a strong physical-security culture?",
+      "options": [
+        "Only the security guard is responsible for doors",
+        "Staff are quietly reprimanded if they challenge a senior manager or visitor, to protect the managers' time and avoid embarrassment",
+        "Doors are left open in summer for ventilation",
+        "Staff feel safe and expected to politely challenge or report unbadged people, and are thanked even if the person is legitimate"
+      ],
+      "answer": 3,
+      "why": "Culture beats hardware: a turnstile fails if people hold side doors. Thanking challengers, including when it was the CEO, reinforces the behaviour.",
+      "day": 25
+    },
+    {
+      "id": "se-071",
+      "type": "mcq",
+      "level": 3,
+      "q": "An authorised physical test plans to enter a client's office by claiming to be a fire inspector. Why might the rules of engagement prohibit this pretext?",
+      "options": [
+        "Fire inspectors are never allowed in offices",
+        "It is too easy to succeed",
+        "Clients always prefer delivery-driver pretexts, because fire inspectors are never believable to reception staff or guards",
+        "Impersonating officials (police, fire, regulators) can be a criminal offence and erode trust in emergency services"
+      ],
+      "answer": 3,
+      "why": "Many jurisdictions criminalise impersonating officials. Professional RoEs usually ban law-enforcement or emergency-service pretexts.",
+      "day": 25
+    },
+    {
+      "id": "se-072",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **baiting** in physical SE?",
+      "options": [
+        "Offering money or gifts to a guard in exchange for letting you through a secured door unchecked",
+        "Holding a door for someone",
+        "Leaving an enticing item, such as a labelled USB stick, for someone to pick up and use",
+        "Sending a phishing email"
+      ],
+      "answer": 2,
+      "why": "Baiting uses curiosity and greed ('Salary Review 2025' on a USB stick). The defence: never plug in found media; hand it to IT/security.",
+      "day": 25
+    },
+    {
+      "id": "se-073",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why is dumpster diving still part of physical SE assessments?",
+      "options": [
+        "Because rubbish is always classified material",
+        "Because it is legal everywhere at any time",
+        "Discarded paper (org charts, invoices, printouts) can give names, processes and account details for pretexts",
+        "Because it reveals passwords stored in the cloud, which are always printed on discarded pages and shred bags"
+      ],
+      "answer": 2,
+      "why": "Shred-bins and clear disposal policies close this gap. Whether rummaging through waste is lawful varies by location and must be covered in the scope.",
+      "day": 25
+    },
+    {
+      "id": "se-074",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised test, reception asks the tester, posing as a vendor, to wait while they call the named host. The host says they expect no one. What does this demonstrate in the report?",
+      "options": [
+        "A control working: reception verified the visit with the host, a positive finding to highlight",
+        "A failure because the tester did not get in, so the test objective was not achieved by the team",
+        "Nothing worth reporting",
+        "That reception was rude"
+      ],
+      "answer": 0,
+      "why": "Good reports celebrate controls that worked and name the behaviour, which reinforces it. SE tests are about the organisation's resilience, not just 'getting in'.",
+      "day": 25
+    },
+    {
+      "id": "se-075",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which physical test objective is most appropriate for a hospital client?",
+      "options": [
+        "Test whether ward staff will leave patients unattended in order to help a 'lost visitor' find a department or toilet",
+        "Check whether non-public areas (records rooms, server cupboards) can be reached, avoiding clinical areas and patient care",
+        "Trigger a fire alarm to see if doors unlock",
+        "Enter operating theatres to show how weak security is"
+      ],
+      "answer": 1,
+      "why": "Do no harm: tests must avoid safety-critical disruption. Scope should exclude patient-care areas and anything like alarms that could create real danger.",
+      "day": 25
+    },
+    {
+      "id": "se-076",
+      "type": "mcq",
+      "level": 1,
+      "q": "An attacker tries to enter in a delivery uniform during the busy morning rush. Which principle explains why rush hours help them?",
+      "options": [
+        "Rush hour turns off CCTV",
+        "Uniforms are only checked at night",
+        "People are more suspicious when busy, because they are watching for exactly this kind of attempt to get in",
+        "High cognitive load and crowd flow reduce checking; people assume someone else verified the person"
+      ],
+      "answer": 3,
+      "why": "When busy, people rely on quick cues and assume someone else will challenge. Turnstiles and 'one badge, one person' rules help, alongside culture.",
+      "day": 25
+    },
+    {
+      "id": "se-077",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the main purpose of an engagement **scope**?",
+      "options": [
+        "To describe the attacker's motives",
+        "To state in writing what, who, when and how testing is allowed, and what is off-limits",
+        "To list all employees to be fired or disciplined after the test, based on who failed it",
+        "To advertise the tester's services"
+      ],
+      "answer": 1,
+      "why": "Scope protects the client, staff and tester. Anything outside it is not authorised, and acting outside it can be a crime.",
+      "day": 26
+    },
+    {
+      "id": "se-078",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is commonly called a 'get-out-of-jail' letter?",
+      "options": [
+        "A letter from a lawyer that makes any action legal, whatever the scope of testing and whoever is affected by it",
+        "A court order allowing hacking",
+        "A letter testers write after being arrested",
+        "A signed authorisation letter, carried by the tester, stating the work is approved and listing emergency contacts"
+      ],
+      "answer": 3,
+      "why": "It proves authorisation on the spot. It does not make out-of-scope actions legal and is only valid if signed by someone with authority over the target.",
+      "day": 26
+    },
+    {
+      "id": "se-079",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which person should sign authorisation for a physical SE test of a building?",
+      "options": [
+        "Any employee who agrees to the test, since all staff are able to approve access to the company's premises and systems",
+        "The tester's own manager",
+        "Someone with legal authority over the premises and systems (confirmed with the building owner if leased or shared)",
+        "The receptionist on duty that day"
+      ],
+      "answer": 2,
+      "why": "Coalfire 2019 showed the danger of authority disputes. If the client leases space, the landlord may control common areas, doors and guards.",
+      "day": 26
+    },
+    {
+      "id": "se-080",
+      "type": "mcq",
+      "level": 2,
+      "q": "What belongs in **rules of engagement** (RoE) for an SE test?",
+      "options": [
+        "Only the price and payment terms, plus the invoice dates and the account details for each phase of the work",
+        "Permitted and banned techniques, targets, times, data handling, stop conditions and emergency contacts",
+        "Only the names of employees to target",
+        "A list of excuses if the test fails"
+      ],
+      "answer": 1,
+      "why": "RoE translate scope into operational rules: e.g. 'no pretexts about health or bereavement', 'no forced entry', 'stop if a person becomes distressed'.",
+      "day": 26
+    },
+    {
+      "id": "se-081",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised vishing test, the employee starts crying and says they are scared of losing their job. What should the tester do?",
+      "options": [
+        "Continue because a real attacker would",
+        "Hang up and say nothing",
+        "Stop, reassure the person, reveal it is an exercise if the RoE allow, and inform the client contact per the welfare procedure",
+        "Report the employee's name to HR as a weak link in the organisation's security chain, so they can be retrained urgently"
+      ],
+      "answer": 2,
+      "why": "Do no harm outranks 'getting the flag'. Good RoE include a welfare stop condition and a debrief path.",
+      "day": 26
+    },
+    {
+      "id": "se-082",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why do professional SE reports avoid naming individual employees who 'failed'?",
+      "options": [
+        "Because data-protection law forbids recording any employee's name in a document of this kind, with no exceptions",
+        "Because testers never know who they spoke to",
+        "Because names make reports too long",
+        "The aim is to fix processes and culture; naming creates shame, legal and HR risk and discourages reporting"
+      ],
+      "answer": 3,
+      "why": "Findings focus on systemic causes ('help desk has no call-back procedure'). Data about individuals is kept minimal and secure, if needed at all.",
+      "day": 26
+    },
+    {
+      "id": "se-083",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client asks the tester to target an employee they suspect of disloyalty to 'catch him out'. What is the professional answer?",
+      "options": [
+        "Accept, as the client is paying",
+        "Accept but charge extra",
+        "Decline: SE tests measure organisational controls, and targeting one person for HR purposes is unethical and may be unlawful",
+        "Accept the job, but hand the results only to the client's HR director and keep them from the security team entirely, for confidentiality"
+      ],
+      "answer": 2,
+      "why": "Using SE as a disciplinary weapon causes real harm and can breach employment and privacy law. Professional bodies and good firms refuse it.",
+      "day": 26
+    },
+    {
+      "id": "se-084",
+      "type": "mcq",
+      "level": 3,
+      "q": "A tester gains access to a shared drive during an authorised test and sees payroll files. What is the correct action?",
+      "options": [
+        "Download everything as proof",
+        "Read a few files to assess how sensitive they are, and keep copies of anything that looks especially interesting for the report",
+        "Document access with minimal evidence (e.g. a folder listing), avoid opening or copying sensitive content, and report promptly",
+        "Delete the files to show impact"
+      ],
+      "answer": 2,
+      "why": "Evidence should prove access without creating new risk. Data minimisation and secure handling are standard practice.",
+      "day": 26
+    },
+    {
+      "id": "se-085",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the main purpose of a **debrief** after an SE engagement?",
+      "options": [
+        "To explain findings, what worked, root causes and recommendations, and support staff learning without blame",
+        "To announce which staff will be disciplined, and which departments will be audited more heavily during the next year",
+        "To show off the tester's skills",
+        "To sell more testing services only"
+      ],
+      "answer": 0,
+      "why": "Debriefs turn a test into improvement. Many firms also hold short staff-facing sessions so people learn from the exercise.",
+      "day": 26
+    },
+    {
+      "id": "se-086",
+      "type": "mcq",
+      "level": 3,
+      "q": "Mid-engagement, a tester realises a pretext succeeds against an outsourced call centre run by a third party not named in the contract. What should they do?",
+      "options": [
+        "Pause that line of testing and confirm with the client whether the third party is in scope and consented",
+        "Continue, because the call centre serves the client and so is automatically covered by the existing written scope",
+        "Test the call centre's other clients too",
+        "Never mention it in the report"
+      ],
+      "answer": 0,
+      "why": "Third parties are a frequent scope trap. Testing them without their permission can be unauthorised. Pausing and confirming is standard.",
+      "day": 26
+    },
+    {
+      "id": "se-087",
+      "type": "mcq",
+      "level": 2,
+      "q": "In the US, which law is most often cited as the main federal anti-hacking statute that unauthorised testing can breach?",
+      "options": [
+        "The Sarbanes-Oxley Act",
+        "The Americans with Disabilities Act",
+        "The Computer Fraud and Abuse Act (CFAA)",
+        "The Fair Labor Standards Act"
+      ],
+      "answer": 2,
+      "why": "The CFAA (1986) criminalises unauthorised access. The UK equivalent is the Computer Misuse Act 1990; Nigeria has the Cybercrimes (Prohibition, Prevention, etc.) Act 2015.",
+      "day": 26
+    },
+    {
+      "id": "se-088",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why should evidence from an SE test (call notes, recordings, photos) be encrypted and have a deletion date?",
+      "options": [
+        "Because recordings are always illegal to keep, so they must be destroyed straight after each call is finished",
+        "Because clients never want evidence",
+        "It holds personal data and sensitive security weaknesses; a leak would harm staff and give real attackers a map",
+        "Because encryption improves sound quality"
+      ],
+      "answer": 2,
+      "why": "Evidence handling is part of professional practice: least collection, secure storage, agreed retention, then secure deletion.",
+      "day": 26
+    },
+    {
+      "id": "se-089",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which tooling category is commonly used in **authorised** phishing simulations?",
+      "options": [
+        "Ransomware kits",
+        "Simulation platforms that send agreed lures, track clicks/reports and show training pages",
+        "Botnets rented from criminals to send the lures at very large scale across thousands of staff mailboxes",
+        "Credential-selling marketplaces"
+      ],
+      "answer": 1,
+      "why": "Legitimate platforms (commercial or open-source) log behaviour for metrics. Using criminal infrastructure would be unlawful and unethical.",
+      "day": 26
+    },
+    {
+      "id": "se-090",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which certification is specifically associated with social engineering in the security industry?",
+      "options": [
+        "CPA (Certified Public Accountant)",
+        "PMP (Project Management Professional), the standard credential for running red-team projects",
+        "SANS SEC467 (Social Engineering for Security Professionals) and specialist SE trainers' courses",
+        "Microsoft Excel Expert"
+      ],
+      "answer": 2,
+      "why": "SE has specialist training (e.g. SANS SEC467, Social-Engineer LLC courses). Broader certs like OSCP, CEH or CompTIA PenTest+ cover it only partly.",
+      "day": 26
+    },
+    {
+      "id": "se-091",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client wants to send a phishing test pretending to announce staff bonuses. What is the main ethical concern?",
+      "options": [
+        "Lures promising money or benefits staff need can feel cruel and damage trust; many organisations exclude them or handle them carefully",
+        "Bonus lures are too difficult",
+        "Bonus lures never get clicked",
+        "There is no concern, because it is only a test and employees understand that tests happen, so nobody will feel misled or upset"
+      ],
+      "answer": 0,
+      "why": "Real attackers use such lures, but tests have human costs. Public backlash has followed simulations offering fake bonuses. Weigh realism against trust, and involve HR and comms.",
+      "day": 26
+    },
+    {
+      "id": "se-092",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which is the strongest structure for an SE report finding?",
+      "options": [
+        "The tester's story told as an adventure, with all employee names, screenshots of every reaction and the funniest moments",
+        "A single sentence: 'Staff are the weakest link'",
+        "Only a list of passwords obtained",
+        "Observation, evidence (minimised), impact, root cause, a specific recommendation with an owner, plus positive findings"
+      ],
+      "answer": 3,
+      "why": "Actionable findings link behaviour to process causes and fixes. Vague blame ('people are weak') gives the client nothing to do.",
+      "day": 26
+    },
+    {
+      "id": "se-093",
+      "type": "mcq",
+      "level": 2,
+      "q": "An SE engagement is scheduled during the client's year-end financial close. Why might the client delay it?",
+      "options": [
+        "Tests are illegal at year end",
+        "Staff are always more secure at year end because of audits, so the results would be unrealistically good",
+        "Year-end means no emails are sent",
+        "To avoid disrupting critical business and to reflect normal operations rather than crisis conditions"
+      ],
+      "answer": 3,
+      "why": "Timing is part of scoping: avoid peaks, incidents, layoffs or holidays unless the objective is to test those conditions with explicit agreement.",
+      "day": 26
+    },
+    {
+      "id": "se-094",
+      "type": "mcq",
+      "level": 2,
+      "q": "The tester obtains a staff member's password during an authorised vishing test. What is best practice?",
+      "options": [
+        "Keep using it to explore the network and see how far the access goes, since real attackers would certainly do the same thing",
+        "Do not use it beyond the agreed objective, note that it was disclosed (not the password) and ensure the client resets it",
+        "Post it in the report to prove the finding",
+        "Sell it to a criminal to test the market"
+      ],
+      "answer": 1,
+      "why": "Reports shouldn't contain live secrets. Immediate reset closes the risk created by the test itself.",
+      "day": 26
+    },
+    {
+      "id": "se-095",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which situation should trigger an immediate stop and call to the client's emergency contact during a test?",
+      "options": [
+        "The pretext works on the first try",
+        "An employee asks the tester a hard question about their role and employer",
+        "The test is running ahead of schedule",
+        "Evidence that a real attacker is already active in the environment"
+      ],
+      "answer": 3,
+      "why": "Finding signs of a real breach or illegal activity changes everything. The RoE should say who to call and testers should stop to preserve evidence.",
+      "day": 26
+    },
+    {
+      "id": "se-096",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which phrase best describes the ethical aim of professional social engineering?",
+      "options": [
+        "Prove that employees are foolish",
+        "Leave people better prepared, not humiliated; improve the organisation's defences",
+        "Get as much data as possible at any cost, whatever the harm to staff or the client",
+        "Show that security teams are useless"
+      ],
+      "answer": 1,
+      "why": "Many trainers sum it up as leaving the target better off for having met you. The client buys resilience, not a trophy.",
+      "day": 26
+    },
+    {
+      "id": "se-097",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is a **white card** in an SE or red-team engagement?",
+      "options": [
+        "A card used to clone access badges so that testers can enter any secured area without being noticed by staff",
+        "A ban on all further testing",
+        "A pre-agreed allowance where the client grants a step (e.g. initial access) to save time and test later stages",
+        "An insurance certificate"
+      ],
+      "answer": 2,
+      "why": "White-carding lets an engagement focus on what matters (e.g. what happens after a successful phish) without spending days on initial access. It must be documented.",
+      "day": 26
+    },
+    {
+      "id": "se-098",
+      "type": "mcq",
+      "level": 3,
+      "q": "A UK firm wants to record vishing test calls for training purposes. Which approach is most defensible?",
+      "options": [
+        "Record secretly because tests are exempt from privacy law, as they are done for security reasons and are therefore lawful",
+        "Never take notes at all",
+        "Post the best recordings on social media as marketing",
+        "Get legal advice on recording and data-protection rules, document a lawful basis in the RoE, limit access and set retention"
+      ],
+      "answer": 3,
+      "why": "Recording personal conversations raises data-protection duties. Legal advice and written agreement in the RoE protect everyone. Publishing recordings would be a serious breach of trust.",
+      "day": 26
+    },
+    {
+      "id": "se-099",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why do engagements usually have a small 'trusted agent' group inside the client who knows about the test?",
+      "options": [
+        "So those people can warn their friends",
+        "So the test can be cancelled quietly if it is going well for the tester, before anyone in senior management sees the results",
+        "So the trusted agents can take credit",
+        "So incidents can be deconflicted quickly (e.g. staff report the test as a real attack) and testers have an authorised contact"
+      ],
+      "answer": 3,
+      "why": "Trusted agents verify the tester if challenged and stop real incident response from escalating unnecessarily, while keeping most staff unaware for a realistic test.",
+      "day": 26
+    },
+    {
+      "id": "se-100",
+      "type": "mcq",
+      "level": 2,
+      "q": "Staff reported an SE phone test to the SOC, which started an incident response. In the report, how should this be framed?",
+      "options": [
+        "As a failure because it disrupted the planned test and wasted the tester's time and effort",
+        "As a success: staff detected and reported it, and the response process was exercised",
+        "As wasted time for the SOC",
+        "It should be left out"
+      ],
+      "answer": 1,
+      "why": "Detection and reporting are the behaviours you most want. Reports should highlight time-to-report and the response quality.",
+      "day": 26
+    }
+  ]
+}

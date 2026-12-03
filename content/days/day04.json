@@ -1,0 +1,203 @@
+{
+  "day": 4,
+  "week": 1,
+  "title": "Learning & habits",
+  "theme": "Behavioural",
+  "minutes": 45,
+  "mindset": "Behaviour follows its consequences and its cues - change the cues and rewards, and behaviour changes without a war with willpower.",
+  "cards": [
+    {
+      "title": "Pavlov's dogs: learning by association",
+      "body": "Russian physiologist **Ivan Pavlov** (Nobel Prize 1904 for digestion research) noticed dogs salivating before food arrived. He paired a neutral signal, such as a metronome or buzzer, with food; soon the signal alone caused salivation. This is **classical conditioning**: learning that one thing predicts another. Your phone's notification sound making your stomach tighten, or the smell of a hospital making you anxious, are the same mechanism. Anxiety disorders and phobias partly grow this way - and can be partly unlearned this way, through exposure therapy."
+    },
+    {
+      "title": "Little Albert: a lesson in ethics",
+      "body": "In 1920, John Watson and Rosalie Rayner conditioned a baby, 'Little Albert', to fear a white rat by striking a loud metal bar whenever he touched it. The fear seemed to spread to similar furry things. The study is famous and deeply flawed: one child, weak measurement, no attempt to remove the fear, and no real consent. It would never pass an ethics board today. Use it as an example of conditioned fear AND of why research ethics, consent and debriefing now exist."
+    },
+    {
+      "title": "Operant conditioning: consequences shape behaviour",
+      "body": "Edward Thorndike's **law of effect** (1898) said behaviours followed by satisfying results get repeated. B.F. Skinner turned this into **operant conditioning** (1930s-50s). **Reinforcement** makes behaviour more likely; **punishment** makes it less likely. 'Positive' means adding something, 'negative' means removing something. So **negative reinforcement** is not punishment: it is removing something unpleasant, like a seatbelt alarm that stops when you buckle up. Avoidance works this way - escaping anxiety feels good, so avoidance grows."
+    },
+    {
+      "title": "Reinforcement schedules: why slot machines win",
+      "body": "How often a reward comes matters as much as the reward. **Fixed ratio**: reward every N actions (a loyalty card). **Fixed interval**: reward after set time (a monthly salary). **Variable interval**: unpredictable timing (checking for an email reply). **Variable ratio**: reward after an unpredictable number of tries - a slot machine. Variable ratio produces the highest, most stubborn response rates, because the next try might always pay. Pull-to-refresh feeds and loot boxes borrow this design; how far that amounts to 'addiction' is still debated."
+    },
+    {
+      "title": "The trouble with punishment",
+      "body": "Punishment can stop a behaviour in the moment, but it has known problems: it teaches what NOT to do, not what to do; it often teaches hiding; it models aggression; and it damages the relationship with the punisher. A 2016 meta-analysis (Gershoff & Grogan-Kaylor) covering over 160,000 children linked spanking with more aggression and mental-health problems, not better behaviour. At work, punishing people who click a phishing test or report a mistake has the same effect: fewer reports, more hiding."
+    },
+    {
+      "title": "Observational learning",
+      "body": "We also learn by watching. Albert Bandura's **social learning theory** showed children copy adults' behaviour, especially when the adult is rewarded, similar to them, or high-status. You learned to cook, swear, drive and handle conflict partly by watching. Bandura also described **self-efficacy**: belief that you can succeed at a task, which strongly predicts effort and persistence. Workplaces learn this way too: if staff see a colleague praised for reporting a suspicious call, reporting spreads; if they see her mocked, it stops."
+    },
+    {
+      "title": "Habits: behaviour on autopilot",
+      "body": "A **habit** is a behaviour triggered automatically by a cue in a stable context, with little thought - brushing teeth, reaching for the phone. Charles Duhigg popularised the **habit loop** (cue, routine, reward). How long does a habit take? In Lally et al. (2010), 96 volunteers built a new daily habit; the median time to automaticity was 66 days, ranging from 18 to 254 days. The '21 days' figure is a myth. Missing a single day did not ruin progress. Context and repetition, not motivation, carry habits."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Shaping and reinforcement in practice",
+      "analogy": "Like the 'hot and cold' game: you reward each step closer to the goal until the full behaviour appears.",
+      "how": [
+        "**Shaping**: reinforce small approximations of the target - first sitting at the desk, then 5 minutes of study, then 20.",
+        "Reinforce **immediately**: the closer the reward to the behaviour, the stronger the link.",
+        "Start with **continuous** reinforcement to build a behaviour, then move to **intermittent** reinforcement to make it durable.",
+        "Expect an **extinction burst**: when a reward stops, behaviour temporarily gets worse before it fades (a child's tantrum escalates when ignored, then drops).",
+        "Reinforce the replacement behaviour you want, not just stop the old one."
+      ],
+      "thinking": "A behaviour analyst asks 'what is this behaviour getting the person?' - attention, escape, a sensation, a tangible reward. This is the idea behind a **functional analysis**. Every persistent behaviour is being reinforced somewhere.",
+      "risks": "Accidental reinforcement: a parent who gives in to every fifth tantrum creates a variable-ratio schedule and a very persistent tantrum. Bribes that replace interest can backfire. Apps and casinos use reinforcement schedules to capture attention at the user's expense.",
+      "best": "Use reinforcement openly and with consent (therapy plans, training, self-management), reward effort and safe behaviour (like reporting), be consistent, and never use these principles to exploit vulnerable people."
+    },
+    {
+      "name": "Bandura and the Bobo doll",
+      "analogy": "Children are like interns: they copy what the senior staff actually do, not what the policy document says.",
+      "how": [
+        "In 1961, Bandura, Ross and Ross had 72 children aged about 3-6 watch an adult either attack an inflatable Bobo doll (hitting it with a mallet, shouting 'Sock him!') or play quietly.",
+        "Children who saw aggression later imitated it, often copying exact words and actions. Boys showed more physical aggression.",
+        "A 1965 follow-up showed that seeing the model punished reduced imitation, but children had still learned the behaviour - they performed it when offered rewards. Learning and performing are different.",
+        "This founded **social learning theory** and fed into debates on media violence."
+      ],
+      "thinking": "Experts separate 'learned' from 'will do': people learn far more by watching than they ever show. They also ask about the model: is it someone similar, powerful or rewarded?",
+      "risks": "Critics note the Bobo doll is designed to be hit (so 'aggression' was partly play), effects were measured within minutes, and lab settings may not match real life. Media-violence effects on serious real-world violence remain debated.",
+      "best": "Use modelling deliberately: leaders visibly following security and wellbeing practices, video examples of good behaviour in training, peer champions, and praising people publicly for the behaviour you want others to copy."
+    }
+  ],
+  "story": {
+    "title": "The Bobo doll experiment (Bandura, Ross & Ross, 1961)",
+    "body": "At Stanford, preschool children watched an adult in a playroom either punch, kick and hit a large inflatable clown with a mallet, or play calmly with toys. Children were then mildly frustrated and left with toys including Bobo. Those who had watched the aggressive adult were far more likely to copy the exact attacks and phrases. **Lesson**: behaviour can be learned without any direct reward, just by watching. **Critique**: Bobo invites hitting, the follow-up was short, and lab play is not real violence - but the core finding, that people learn by observation, has held up strongly."
+  },
+  "hunt": "A company launches 'Phish Shame Friday'. Every week, the names of staff who clicked the simulated phishing email are shown on a screen in the canteen, and repeat clickers must do extra training on Saturday. After three months, click rates are slightly down, but the number of staff reporting suspicious emails to the security team has dropped by half. The CISO calls it a success. What is the problem?\n\nAnswer: The programme uses public punishment, which teaches hiding and fear, not good behaviour. Staff who clicked something real now have every reason not to report it. Report rate (and fast reporting) matters more than click rate, because one early report lets the security team block an attack for everyone. Observational learning makes it worse: everyone saw colleagues shamed. Better: reinforce reporting immediately (thank-you messages, recognition), give quick private coaching to clickers, and measure report rate and time-to-report.",
+  "lab": {
+    "title": "Case lab: redesign a behaviour with learning theory",
+    "goal": "Analyse what keeps a behaviour going and design a change plan using cues, reinforcement and habits.",
+    "steps": [
+      "Choose a behaviour: your own (late-night scrolling, skipping exercise) or a workplace one (staff not locking screens, not reporting suspicious calls).",
+      "Do a mini functional analysis: Antecedent (what cue comes before?), Behaviour (exactly what is done?), Consequence (what reward or escape follows?).",
+      "Identify the schedule: is the reward continuous, fixed, or variable?",
+      "Design the change: remove or alter the cue, make the new behaviour easier, and reinforce it immediately.",
+      "Write one if-then plan (for example 'If I get into bed, then I put my phone on the charger in the kitchen').",
+      "Decide how you will measure progress for at least 66 days."
+    ],
+    "numbers": [
+      {
+        "label": "Habit timeline",
+        "calc": "Lally et al. (2010): 96 participants; median 66 days to reach automaticity; range 18-254 days; missing one day did not significantly harm progress.",
+        "explain": "Plan for about two months, not 21 days. Consistency in the same context matters more than perfection."
+      },
+      {
+        "label": "If-then plans",
+        "calc": "Gollwitzer & Sheeran (2006), meta-analysis of 94 studies: forming 'if-then' implementation intentions improved goal attainment with a medium-to-large effect (d about 0.65).",
+        "explain": "Linking a specific cue to a specific action helps the behaviour run more automatically when the cue appears."
+      }
+    ],
+    "answer": "Example - late-night scrolling. Antecedent: lying in bed, phone in hand. Behaviour: open social app. Consequence: novelty and escape from boredom on a variable-ratio schedule (sometimes something great appears), so it is very persistent. Plan: change the cue (charge phone outside the bedroom), make the alternative easy (book on the pillow), reward the new routine (a short, pleasant reading ritual), expect an extinction burst (strong urges in week 1), and track nights on a calendar. Workplace version: make reporting one click, thank reporters within minutes, and leaders model it."
+  },
+  "tech": {
+    "title": "Skill drill: ABC analysis out loud",
+    "why": "Therapists, coaches, parents and security-culture leads all need to answer one question: 'why does this behaviour keep happening?'. The ABC model (Antecedent, Behaviour, Consequence) is the simplest professional tool for it. Practising it on yourself and everyday situations trains you to stop judging behaviour and start explaining it - the first step to changing it ethically.",
+    "lang": "drill",
+    "code": "Pick a behaviour. Say each line out loud.\n\nA - ANTECEDENT\n  'Just before it happens, the cue is ______ (place, time, feeling, person).'\nB - BEHAVIOUR\n  'What is actually done, in observable words, is ______.'\nC - CONSEQUENCE\n  'Right after, the person gets ______ or escapes ______.'\nSCHEDULE\n  'That payoff comes every time / sometimes / unpredictably.'\nCHANGE\n  'I can change the cue by ______.'\n  'I can make the better behaviour easier by ______.'\n  'I can reward it immediately with ______.'\n\nPractice set:\n 1. You check email 60 times a day.\n 2. A colleague never locks her screen.\n 3. A teenager tantrums until he gets the phone back.\n 4. Staff never report odd phone calls to IT.\n\nWith a friend (peer coaching, not therapy):\n 'What usually happens right before you do it?'\n 'What does it give you, even for a moment?'",
+    "explain": "Run all four practice cases in 10 minutes. Good looks like: observable behaviour (not 'she is lazy'), a consequence that explains persistence (for example, item 4: reporting costs time and gets no thanks, so it fades), and a change that alters cues and rewards rather than adding punishment. Use the peer questions only for everyday habits; distress, addiction or self-harm need professional help."
+  },
+  "terms": [
+    {
+      "term": "Classical conditioning",
+      "def": "Learning that a neutral signal predicts something meaningful, so the signal alone starts to trigger the response (Pavlov).",
+      "use": "Her racing heart at the Teams ringtone is classical conditioning from months of stressful calls."
+    },
+    {
+      "term": "Operant conditioning",
+      "def": "Learning from consequences: behaviour followed by reinforcement increases, behaviour followed by punishment decreases (Skinner).",
+      "use": "From an operant conditioning view, the help desk is rewarded for speed, so skipping verification is being reinforced."
+    },
+    {
+      "term": "Negative reinforcement",
+      "def": "Making a behaviour more likely by removing something unpleasant - not the same as punishment.",
+      "use": "Avoiding the meeting gives instant relief from anxiety, so avoidance is negatively reinforced and grows."
+    },
+    {
+      "term": "Variable-ratio schedule",
+      "def": "Rewards come after an unpredictable number of responses, producing high, persistent behaviour - the slot-machine pattern.",
+      "use": "Pull-to-refresh is a variable-ratio schedule: you never know which swipe brings something new."
+    },
+    {
+      "term": "Extinction burst",
+      "def": "A temporary increase in a behaviour when its usual reward stops, before the behaviour fades.",
+      "use": "Expect an extinction burst - the tantrums will get worse for a few days before they drop."
+    },
+    {
+      "term": "Observational learning",
+      "def": "Learning by watching others and the consequences they receive, without doing it yourself first (Bandura).",
+      "use": "When the CEO bypassed the badge reader, observational learning taught everyone else it was acceptable."
+    },
+    {
+      "term": "Shaping",
+      "def": "Teaching a complex behaviour by reinforcing successive small steps closer to the goal.",
+      "use": "We are shaping the routine: two minutes of practice this week, ten minutes next week."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your car beeps until you fasten your seatbelt. Fastening it stops the beep, and you start buckling up faster. What is this?",
+      "options": [
+        "Positive punishment",
+        "Classical conditioning",
+        "Negative reinforcement",
+        "Observational learning"
+      ],
+      "answer": 2,
+      "why": "Removing an unpleasant stimulus (the beep) increases the behaviour. Negative reinforcement strengthens behaviour; punishment weakens it."
+    },
+    {
+      "q": "A parent ignores most tantrums but gives in about every fifth time. What is the likely result?",
+      "options": [
+        "Very persistent tantrums, because it is a variable-ratio-like schedule",
+        "Tantrums will quickly stop because most are ignored",
+        "No change, because rewards only work when given every time",
+        "The child will learn to ask politely"
+      ],
+      "answer": 0,
+      "why": "Intermittent, unpredictable reinforcement makes behaviour highly resistant to extinction. Consistency is key."
+    },
+    {
+      "q": "What did Lally et al. (2010) find about forming habits?",
+      "options": [
+        "Habits always form in 21 days",
+        "Missing one day resets the habit to zero",
+        "Motivation predicts habit formation better than repetition",
+        "The median was about 66 days, with a wide range, and missing a single day did not ruin progress"
+      ],
+      "answer": 3,
+      "why": "The range was 18-254 days. Repetition in a stable context drives automaticity; perfection is not required."
+    },
+    {
+      "q": "In Bandura's 1965 follow-up, children who saw the model punished copied less aggression - until they were offered rewards to copy. What does this show?",
+      "options": [
+        "Punishment erases learning",
+        "Learning and performance are different: behaviour can be learned and only shown when it pays",
+        "Children only learn from rewards they receive themselves",
+        "Aggression is purely genetic"
+      ],
+      "answer": 1,
+      "why": "The punished-model group had still learned the behaviour. This 'learning vs performance' distinction is central to social learning theory."
+    },
+    {
+      "q": "Which change would most improve a phishing-awareness programme from a learning-theory view?",
+      "options": [
+        "Publicly naming staff who click",
+        "Doubling the number of simulated phishing emails",
+        "Immediately thanking and recognising staff who report suspicious messages",
+        "Making the training videos longer"
+      ],
+      "answer": 2,
+      "why": "Immediate reinforcement of the desired behaviour (reporting) builds it; public punishment teaches hiding and reduces reporting."
+    }
+  ],
+  "talk": {
+    "scenario": "A head of security awareness asks you: 'Our staff keep clicking phishing simulations even after training. Should we introduce penalties?'",
+    "model": "I would be careful with penalties. Learning theory says punishment suppresses visible behaviour but teaches hiding, and it is the hidden real click we fear most. The behaviour we most need is fast reporting, so let's reinforce that immediately - one-click reporting, a personal thank-you within minutes, and visible recognition, so observational learning spreads it. Clickers get short, private, just-in-time coaching. And we measure report rate and time-to-report alongside click rate, because one early report protects everyone."
+  },
+  "reflect": "Pick one habit you want to break and one you want to build. For each, write the A-B-C (cue, behaviour, payoff). Which payoff is really keeping the bad habit alive, and what is one cue you could change this week?"
+}

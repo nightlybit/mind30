@@ -1,0 +1,208 @@
+{
+  "day": 27,
+  "week": 4,
+  "title": "Defending people: the human firewall",
+  "theme": "Social engineering",
+  "minutes": 50,
+  "mindset": "People are not the weakest link to be blamed - they are sensors to be equipped, and the best defence makes the safe action the easy, normal, thanked action.",
+  "cards": [
+    {
+      "title": "From weakest link to strongest sensor",
+      "body": "Security teams used to say \"humans are the weakest link\". Modern defenders flip it: humans are the only sensors that can notice a strange tone of voice, an odd request or a story that does not fit. A **human firewall** is an organisation where people spot, pause and report. Think of a neighbourhood watch: residents do not catch burglars themselves, they notice and call quickly. The defender's job is to make noticing easy (clear cues), pausing normal (verification rules) and reporting rewarding (fast, thankful response)."
+    },
+    {
+      "title": "Training that works vs training that doesn't",
+      "body": "Evidence is humbling. A once-a-year slideshow changes little. Large field studies have found weak effects: Lain and colleagues (2022, over 14,000 employees) found post-click training pages did not reduce later clicks, and Ho and colleagues (2025, nearly 20,000 health-system employees) found annual training and embedded training had little measurable effect on phishing failure. What helps more: **short, frequent, relevant** practice; easy one-click reporting; **technical controls** that remove decisions from people; and procedures such as call-backs for payments. Training is one layer, not the wall."
+    },
+    {
+      "title": "Verification beats detection",
+      "body": "Asking people to detect fakes is a losing game: deepfakes, perfect English and spoofed caller IDs make scams look real. Asking people to **verify** is a winning game. A **call-back rule** says: for any payment change, password reset or unusual request, hang up and call back on a number you already hold, not one in the message. Families can agree a **code word** for emergencies; the FBI recommended this in December 2024 because of AI voice cloning. Like checking a cheque's signature with the bank, the check happens outside the attacker's control."
+    },
+    {
+      "title": "Just culture: no blame for honest mistakes",
+      "body": "**Just culture**, a concept from aviation and healthcare safety (Reason, Dekker), separates honest error from reckless or malicious behaviour. If someone clicks and reports within a minute, they are a hero, not a failure. If people fear punishment, they hide mistakes and a five-minute problem becomes a five-week breach. Pilots report near misses because reporting is protected; security should work the same way. The message every leader must repeat: \"Report fast. You will be thanked, even if you clicked.\""
+    },
+    {
+      "title": "Insider threat psychology",
+      "body": "Not all human risk comes from outside. An **insider threat** is a current or former employee, contractor or partner who misuses access, through malice, negligence or being manipulated. Counter-intelligence uses the acronym **MICE** (Money, Ideology, Coercion or Compromise, Ego) for motives. Research on insider cases, such as Shaw and Sellers' (2015) critical-path model, shows a pattern: personal predispositions plus stressors (debt, grievance, divorce) plus concerning behaviours, then a poor organisational response. Good defence is mostly supportive management and fair treatment, not surveillance."
+    },
+    {
+      "title": "Scams on individuals: romance, pig butchering, sextortion, 419",
+      "body": "**Romance scams** build a relationship online, then invent a crisis needing money. **Pig butchering** (from Chinese *sha zhu pan*) fattens a victim with friendship and fake crypto profits before the \"slaughter\"; IC3 reported investment fraud as the costliest category in 2023, about US$4.6 billion. **Sextortion** threatens to share intimate images unless paid. **419** scams, named after the Nigerian Criminal Code section on obtaining property by false pretences, promise a fortune for a small fee. All share one engine: emotion first, isolation second, money third."
+    },
+    {
+      "title": "Protecting family and yourself",
+      "body": "Criminals target the lonely, the bereaved, the young and the old. Practical shields: a family **code word**; a rule that nobody sends money or codes because of an urgent call without first speaking to a trusted person; privacy settings that hide family links and travel plans; and a calm, non-judgemental promise to teenagers: \"If anyone ever threatens you online, come to me. You will not be in trouble.\" Shame is the scammer's best weapon. Removing shame removes their leverage."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Designing verification procedures",
+      "analogy": "A verification procedure is like a two-key system on a bank vault: no single person and no single message can open it, however convincing they are.",
+      "how": [
+        "List the high-value actions attackers want: payment-detail changes, large transfers, password and MFA resets, data exports, new supplier set-ups.",
+        "For each, define an out-of-band check: call back on a number from your own records, confirm through a second approved channel, or require a second approver.",
+        "Remove 'urgency override': state explicitly that no executive, however senior, can bypass the check, and that executives have agreed to this in writing.",
+        "Make it fast and easy: a short script, a directory that is up to date, and a help-desk identity check that does not rely on facts findable online.",
+        "Test it in authorised exercises and measure whether it holds under pressure."
+      ],
+      "thinking": "A defender asks: \"Where can one message move money or access?\" Every such point is a single point of failure. Their rule of thumb: a control that depends on a person spotting a fake will eventually fail; a control that requires independent confirmation fails far less often.",
+      "risks": "Procedures that are slow get bypassed. Call-back numbers taken from the suspicious email defeat the purpose. Senior leaders who demand exceptions teach everyone that the rule is optional. Knowledge-based questions (mother's maiden name, date of birth) are often public on social media.",
+      "best": "Keep procedures short, universal and endorsed from the top; use pre-registered contact details; celebrate people who delay a real executive to verify; and review procedures after every incident or near miss."
+    },
+    {
+      "name": "Supporting a scam victim",
+      "analogy": "Helping a scam victim is like first aid after a crash: stop further harm, reduce shock, then get professional help. Lecturing them about bad driving does not stop the bleeding.",
+      "how": [
+        "Lead with empathy: \"These criminals are professionals. This happens to smart people. I'm glad you told me.\"",
+        "Stop the bleeding: stop further payments or contact, call the bank's fraud line immediately (speed can sometimes recover funds), change passwords and enable MFA.",
+        "Preserve evidence: screenshots, transaction details, usernames, without forwarding intimate images.",
+        "Report: to the police and national channels (for example IC3 in the US, Action Fraud in the UK, the EFCC or the Nigeria Police cybercrime units in Nigeria) and to the platform.",
+        "Watch for recovery scams (people promising to get the money back for a fee) and for emotional crisis; if the person mentions self-harm or hopelessness, ask directly and calmly, stay with them and connect them to professional or crisis help."
+      ],
+      "thinking": "A skilled helper notices that victims feel shame, grief and fear at once, which keeps them silent and makes them vulnerable to a second scam. Their first goal is safety and connection, the second is practical damage control.",
+      "risks": "Blaming language (\"how could you fall for that?\") deepens shame and isolation. Sextortion is especially dangerous for teenagers because panic and shame can escalate quickly. Recovery-scam follow-ups target the same victims again.",
+      "best": "Stay calm and kind, act fast on money and accounts, report through official channels, never pay sextortion demands (payment rarely ends it), and bring in professional and crisis support whenever someone seems overwhelmed."
+    }
+  ],
+  "story": {
+    "title": "The Jordan DeMay sextortion case, Michigan and Lagos (2022-2024)",
+    "body": "In March 2022, Jordan DeMay, a 17-year-old from Marquette, Michigan, was contacted on Instagram by someone posing as a girl. After he shared an intimate image, he was threatened and pressured for money. Within hours he took his own life. US and Nigerian authorities traced the account to two brothers in Lagos, Samuel and Samson Ogoshi, who were extradited and in 2024 each sentenced to 17.5 years in US federal prison. His parents now campaign to warn families. Lessons: sextortion moves fast and runs on shame; teenagers need to know before it happens that they can tell a trusted adult and will be helped, not judged. If you or someone you know is struggling, contact local crisis services."
+  },
+  "hunt": "A security manager presents her plan: \"Phishing is up, so from next month every employee who clicks a simulated phishing email will be named in a monthly league table, lose their bonus eligibility on a second click, and repeat a 60-minute training video. That should scare people into paying attention.\" What is the problem?\n\nAnswer: This builds a fear culture, the opposite of just culture. People will hide real clicks instead of reporting them, which delays response to real attacks. Evidence suggests long, generic training and click-punishment have weak effects. Public shaming also harms trust and wellbeing. Better: celebrate fast reporting, keep training short and relevant, offer supportive coaching for repeat clicks, and add technical and procedural controls such as call-backs and number-matching MFA.",
+  "lab": {
+    "title": "Spot the scam pattern: a romance-to-investment timeline",
+    "goal": "Recognise the stages of a pig-butchering scam from a victim's account, and calculate how losses escalate, so you can intervene early for a friend or relative.",
+    "steps": [
+      "Your aunt tells you about 'David', a man she met through a wrong-number WhatsApp message nine weeks ago. He says he is an engineer working offshore.",
+      "Week 1-3: daily good-morning messages, photos, shared meals over video (camera 'always broken').",
+      "Week 4: he shows his own crypto trading profits and invites her to try a platform. She invests N500,000 and sees a 'balance' grow.",
+      "Week 6: she adds N2,000,000. Week 8: she adds N5,000,000. Week 9: she tries to withdraw and is told to pay a 20% 'tax' first.",
+      "Identify the stages, total the money, and plan a kind intervention."
+    ],
+    "numbers": [
+      {
+        "label": "Total paid in so far",
+        "calc": "500,000 + 2,000,000 + 5,000,000 = N7,500,000",
+        "explain": "Each payment was larger than the last: a classic escalation pattern as trust and fake 'profits' grow."
+      },
+      {
+        "label": "Escalation factor",
+        "calc": "5,000,000 / 500,000 = 10 times the first deposit",
+        "explain": "The small first deposit and visible fake gains are the 'fattening' stage. The scammer is building commitment and sunk cost."
+      },
+      {
+        "label": "Requested 'withdrawal tax' if the fake balance shows N12,000,000",
+        "calc": "20% x 12,000,000 = N2,400,000",
+        "explain": "A fee to release money is a hallmark of fraud. Real platforms deduct fees from the balance; they do not demand new money first. Paying will lead to further 'fees'."
+      }
+    ],
+    "answer": "Stages: contact (wrong-number message), grooming (daily affection, excuses to avoid live video), fattening (small investment, fake gains), escalation (larger deposits), slaughter (withdrawal blocked, 'tax' demanded). Total lost: N7.5 million, with a further N2.4 million demanded. Intervention: no blame (\"these are organised professionals\"), stop all payments and contact, call the bank's fraud line, preserve evidence, report to the EFCC or police cybercrime unit, warn her about 'recovery agents', and check on her emotionally: loss and betrayal can be devastating."
+  },
+  "tech": {
+    "title": "Skill drill: setting up a family safety plan",
+    "why": "Voice cloning, fake emergencies and sextortion target families, especially parents, grandparents and teenagers. A ten-minute family conversation, done calmly in advance, is one of the highest-value security actions you can take. It uses everything this week taught: verification beats detection, and removing shame removes the scammer's power. It is also good practice for leading awareness sessions at work.",
+    "lang": "drill",
+    "code": "1. CHOOSE A FAMILY CODE WORD\n   Pick a word that is not online (not a pet's name you've posted).\n   \"If anyone calls claiming to be me in trouble, ask for the word.\"\n\n2. AGREE THE PAUSE RULE\n   \"Nobody sends money, codes or photos because of an urgent call\n    or message until they've spoken to one other family member.\"\n\n3. AGREE CALL-BACK NUMBERS\n   Save each other's numbers; always call back on the saved number.\n\n4. THE NO-SHAME PROMISE (say it to teenagers and elders alike)\n   \"If anyone threatens or pressures you online, tell me. You won't be\n    in trouble. We'll handle it together. Never pay, never negotiate.\"\n\n5. KNOW WHERE TO REPORT\n   Bank fraud line, police cybercrime unit (EFCC / IC3 / Action Fraud),\n   the platform's report button.\n\n6. REHEARSE ONE SCENARIO\n   You: \"Mum, it's me, I've been arrested, send money now!\"\n   Mum: \"What's our word?\" ... \"I'll call you back on your number.\"",
+    "explain": "Run this at the next family meal or call. Keep it light, not scary; frame it as \"criminals now use AI to copy voices, so let's be one step ahead\". Good looks like everyone knowing the word, the pause rule and the no-shame promise, and one person rehearsing the scenario. Review it once a year."
+  },
+  "terms": [
+    {
+      "term": "Human firewall",
+      "def": "An organisation where people reliably notice, pause, verify and report suspicious requests, supported by easy procedures and a no-blame culture.",
+      "use": "\"A human firewall isn't about perfect people; it's about fast reporting and solid call-back rules.\""
+    },
+    {
+      "term": "Just culture",
+      "def": "A safety culture that treats honest mistakes as learning opportunities while still holding people accountable for reckless or malicious acts.",
+      "use": "\"Under just culture, the employee who clicked and reported in a minute gets thanked, not disciplined.\""
+    },
+    {
+      "term": "Call-back verification",
+      "def": "Confirming a request by hanging up and contacting the person or organisation on contact details you already hold, never ones supplied in the request.",
+      "use": "\"Every bank-detail change goes through call-back verification, even if the CFO is shouting.\""
+    },
+    {
+      "term": "Family code word",
+      "def": "A secret word agreed in advance between family members to confirm identity in an emergency call, defeating impersonation and AI voice cloning.",
+      "use": "\"The 'son' on the phone sounded real, but he couldn't give the family code word.\""
+    },
+    {
+      "term": "Pig butchering",
+      "def": "A long-con fraud (from Chinese sha zhu pan) that builds friendship or romance and shows fake investment profits before taking as much money as possible.",
+      "use": "\"Wrong-number message, weeks of chat, then a crypto platform: that's pig butchering.\""
+    },
+    {
+      "term": "Sextortion",
+      "def": "Blackmail that threatens to share intimate images or videos unless the victim pays or provides more images; often aimed at teenagers.",
+      "use": "\"With sextortion, don't pay, preserve evidence, report to the platform and police, and support the victim.\""
+    },
+    {
+      "term": "MICE (insider motives)",
+      "def": "A counter-intelligence acronym for common motives behind insider betrayal: Money, Ideology, Coercion or Compromise, and Ego.",
+      "use": "\"Using MICE, this looks like money plus ego: debt and a grievance after being passed over.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "An employee clicks a phishing link, realises, and reports it within a minute. Under just culture, what should happen?",
+      "options": [
+        "They lose bonus eligibility to deter future clicks",
+        "They are thanked, the email is purged, and the incident becomes a learning example",
+        "They repeat a 60-minute training video",
+        "Their name is shared so others learn"
+      ],
+      "answer": 1,
+      "why": "Fast reporting is exactly what limits damage. Punishing it teaches people to hide clicks, which is far more dangerous."
+    },
+    {
+      "q": "Your grandfather gets a call from someone sounding exactly like you, saying you've been arrested and need money urgently. Which defence works best against AI voice cloning?",
+      "options": [
+        "Listening carefully for robotic sounds",
+        "Asking the caller where they went to primary school",
+        "Asking for the family code word and calling back on your saved number",
+        "Sending a smaller amount first to test"
+      ],
+      "answer": 2,
+      "why": "Clones can sound perfect and many personal facts are online. A pre-agreed code word and a call-back on a known number move verification outside the scammer's control."
+    },
+    {
+      "q": "In a pig-butchering scam, why does the victim see growing 'profits' early on?",
+      "options": [
+        "To build trust and commitment so they invest larger sums before the money is taken",
+        "Because the platform is real but badly managed",
+        "Because early investors are paid out of genuine trading gains",
+        "To satisfy financial regulators"
+      ],
+      "answer": 0,
+      "why": "The fake gains are the 'fattening' stage. They exploit commitment, greed and sunk cost so the victim invests more before withdrawals are blocked."
+    },
+    {
+      "q": "What does large-scale field research suggest about annual phishing awareness training on its own?",
+      "options": [
+        "It eliminates phishing risk if completed by all staff",
+        "It works best when paired with public shaming",
+        "It is more effective than technical controls",
+        "Its measurable effect on real click behaviour is small, so it should be one layer among procedures, reporting and technical controls"
+      ],
+      "answer": 3,
+      "why": "Studies such as Lain et al. (2022) and Ho et al. (2025) found weak effects from common training approaches. Layered defences and reporting culture matter more."
+    },
+    {
+      "q": "A friend's 15-year-old is being threatened with release of an intimate image unless he pays. What is the right first step?",
+      "options": [
+        "Pay quickly to make it stop",
+        "Confiscate his phone and punish him",
+        "Reassure him he is not in trouble, stop contact without paying, preserve evidence, report to the platform and police, and watch his emotional safety closely",
+        "Negotiate with the blackmailer for a lower amount"
+      ],
+      "answer": 2,
+      "why": "Paying rarely ends sextortion. Shame and panic are the biggest dangers, so reassurance and support come first, then evidence, reporting and, if there is any sign of crisis, professional help."
+    }
+  ],
+  "talk": {
+    "scenario": "An HR director asks you: \"We've done awareness training for years and people still fall for scams. Is training a waste of money?\"",
+    "model": "Training is not a waste, but on its own it is weak; large field studies have found small effects from annual and post-click training. The bigger gains come from turning people into a human firewall: one-click reporting that gets a fast thank-you, a just culture where clicking and reporting is safe, and call-back verification for payments and resets so nobody has to spot a perfect fake. I'd keep training short, frequent and relevant, add technical controls, and measure report rate and speed rather than click rate. And I'd extend it to staff's families, because scams like sextortion and pig butchering hit people at home too."
+  },
+  "reflect": "Who in your family is most exposed to scams right now: an older relative, a lonely friend, a teenager? Write down when this week you will have the family safety conversation, the code word idea you will propose, and the exact no-shame sentence you will say. How would you want someone to respond if you had been scammed?"
+}

@@ -1,0 +1,211 @@
+{
+  "day": 15,
+  "week": 3,
+  "title": "What counts as a mental disorder?",
+  "theme": "Clinical",
+  "minutes": 45,
+  "mindset": "A diagnosis is a useful, imperfect map agreed by experts to guide help - not a verdict on who a person is.",
+  "cards": [
+    {
+      "title": "Where is the line between struggling and a disorder?",
+      "body": "Everyone feels sad, worried or odd sometimes. Clinicians use rough tests often taught as the **4 Ds**: **Deviance** (unusual for the person's culture), **Distress** (it causes suffering), **Dysfunction** (it gets in the way of work, study, relationships or self-care) and sometimes **Danger** (to self or others). Think of a car warning light: a flicker once is not a breakdown, but a light that stays on and stops you driving needs a mechanic. No single D is enough: being unusual is not a disorder, and grief after a death is distressing but normal."
+    },
+    {
+      "title": "The official definition",
+      "body": "The **DSM-5-TR** (American Psychiatric Association, 2022) defines a mental disorder as a syndrome of clinically significant disturbance in thinking, emotion regulation or behaviour that reflects a dysfunction in underlying psychological, biological or developmental processes, usually linked to significant distress or disability. It excludes expected reactions (normal grief) and socially deviant behaviour such as political or religious dissent - unless it comes from a dysfunction. Philosopher Jerome Wakefield (1992) summarised the idea as **harmful dysfunction**: something inside is not working as it should, *and* that causes harm."
+    },
+    {
+      "title": "Two rulebooks: DSM-5-TR and ICD-11",
+      "body": "Two manuals set the shared vocabulary. The **DSM** is published by the American Psychiatric Association; DSM-5 came in 2013 and its text revision, **DSM-5-TR**, in 2022. The **ICD** is the World Health Organization's classification of *all* diseases; **ICD-11** was adopted in 2019 and came into effect on 1 January 2022. Most of the world, including Nigeria's health system and the UK's NHS, officially codes with ICD; US research and insurance lean heavily on DSM. They mostly agree, with some differences - for example ICD-11 replaced named personality disorder types with a severity rating. Neither is a biological test."
+    },
+    {
+      "title": "Biopsychosocial: no single cause",
+      "body": "In 1977 psychiatrist **George Engel** argued in *Science* that illness should be understood through three lenses together: **biological** (genes, brain, hormones, sleep, physical illness), **psychological** (thoughts, emotions, coping, learning history) and **social** (poverty, relationships, discrimination, culture, work). Picture a three-legged stool: take one leg away and the picture falls over. Depression after job loss in Lagos may involve a family history (bio), a habit of self-blame (psycho) and debt plus isolation (social). Each lens points to a different kind of help."
+    },
+    {
+      "title": "Diathesis-stress: the loaded spring",
+      "body": "Why do two people face the same disaster and only one becomes unwell? The **diathesis-stress model** (developed by Meehl, 1962, and Zubin and Spring, 1977) says illness appears when a **vulnerability** (diathesis - genes, early adversity, temperament) meets enough **stress**. Think of a spring already partly compressed: a smaller push makes it snap. A person with high vulnerability may become unwell after modest stress; a person with low vulnerability may need huge stress. Modern versions add **protective factors** - support, skills, income, faith communities - that stop the spring from snapping."
+    },
+    {
+      "title": "How common is it? (dated figures)",
+      "body": "The WHO's **World Mental Health Report (2022)** estimated that in 2019 about **970 million people - 1 in 8 worldwide** - were living with a mental disorder, most commonly anxiety (about 301 million) and depression (about 280 million). WHO also estimated anxiety and depression rose by about **25%** in the first year of COVID-19. Suicide caused **more than 700,000 deaths** a year (2019 data). In Nigeria, the 2006 Nigerian Survey of Mental Health and Wellbeing (Gureje and colleagues) found about **12%** had experienced a disorder in their lifetime, and only a small minority of recent cases received any treatment."
+    },
+    {
+      "title": "Stigma: the second illness",
+      "body": "Patrick Corrigan's research separates **public stigma** (others believing people with mental illness are dangerous, weak or cursed) from **self-stigma** (the person believing it about themselves). Self-stigma creates a \"why try\" effect: \"Who would hire someone like me?\" Stigma delays help-seeking by years. Language matters: \"a person with schizophrenia\" rather than \"a schizophrenic\"; \"died by suicide\" rather than \"committed suicide\", which implies a crime. In Nigeria attempted suicide is still an offence under the Criminal Code, which advocates argue deters people from seeking help."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Screening tools: PHQ-9 and GAD-7",
+      "analogy": "A screening questionnaire is like a smoke alarm. It is cheap, quick and sensitive, and it goes off for burnt toast as well as real fires. Someone still has to check whether there is a fire.",
+      "how": [
+        "The **PHQ-9** (Kroenke, Spitzer & Williams, 2001) asks how often in the last 2 weeks a person was bothered by each of the 9 DSM depression symptoms, scored 0-3 each (total 0-27).",
+        "Scores of 5, 10, 15 and 20 are the usual cut-offs for mild, moderate, moderately severe and severe symptoms; 10 or more is a common threshold to look further.",
+        "Item 9 asks about thoughts of being better off dead or of self-harm. Any positive answer needs a same-day, direct and caring conversation about safety by a trained person.",
+        "The **GAD-7** (Spitzer and colleagues, 2006) does the same for anxiety: 7 items, total 0-21, cut-offs 5, 10 and 15.",
+        "A positive screen leads to a full **clinical assessment** by a qualified professional: history, duration, impairment, physical causes, risk and context."
+      ],
+      "thinking": "A clinician treats a score as a *question*, not an answer: \"This says moderate depressive symptoms - is it depression, grief, a thyroid problem, a crisis at work, or a bad fortnight?\" They track scores over time to see whether treatment is helping, which is where these tools shine.",
+      "risks": "Using a questionnaire as a diagnosis, especially in low-prevalence settings where false positives pile up; using tools not validated in the local language or culture; employers or apps collecting scores without consent or proper care; and ignoring item 9. Online \"tests\" with no follow-up can frighten people or falsely reassure them.",
+      "best": "Use validated, translated versions, explain why you are asking, get consent, protect the data, and always have a pathway behind the screen - who will follow up, how quickly, and what happens if risk is disclosed. Diagnosis is made only by qualified, licensed clinicians."
+    },
+    {
+      "name": "The limits of labels: reliability, comorbidity and dimensions",
+      "analogy": "Diagnostic categories are like drawing country borders on a map of a mountain range: the borders are useful for administration, but the land itself rises and falls gradually.",
+      "how": [
+        "**Reliability** asks whether two clinicians give the same diagnosis to the same person. In the DSM-5 field trials (Regier and colleagues, 2013) agreement was good for some disorders (e.g. PTSD) but only questionable for major depression and generalised anxiety disorder.",
+        "**Comorbidity** - having two or more diagnoses - is the rule, not the exception; anxiety and depression very often travel together.",
+        "Most symptoms lie on a **continuum** with normal experience, so cut-offs are partly a judgement call.",
+        "Newer frameworks respond to this: the NIMH's **Research Domain Criteria** (RDoC, launched about 2009-2010) and **HiTOP** (Kotov and colleagues, 2017), which describe problems as dimensions rather than boxes."
+      ],
+      "thinking": "Experienced clinicians use labels pragmatically: \"Does this diagnosis help me choose a treatment, predict the course, or get the person support?\" They hold the formulation - the person's story - as more important than the code, and they revisit the label as they learn more.",
+      "risks": "**Reification**: treating a label as a thing (\"her BPD made her do it\") rather than a description. Labels can stick and bias later clinicians (diagnostic overshadowing - physical illness missed because \"it's just anxiety\"). Over-diagnosis can medicalise normal sadness; under-diagnosis leaves people without help, especially where services are scarce.",
+      "best": "Explain diagnoses in plain language, collaboratively, as working hypotheses. Pair the label with a formulation and with strengths. Use person-first language unless the person prefers otherwise (many autistic people prefer identity-first language), and review diagnoses when new information arrives."
+    }
+  ],
+  "story": {
+    "title": "Rosenhan's \"On Being Sane in Insane Places\" (1973) - and its critics",
+    "body": "David Rosenhan reported that he and seven others got admitted to US psychiatric hospitals by claiming to hear a voice say \"empty\", \"hollow\" and \"thud\", then behaved normally. Most were discharged with \"schizophrenia in remission\"; stays averaged 19 days. The paper shook psychiatry and helped push DSM-III (1980) toward explicit criteria. But journalist Susannah Cahalan's investigation, *The Great Pretender* (2019), found Rosenhan's own records differed from the published account and some pseudo-patients could not be traced. The lesson: labels can be sticky - and famous studies deserve scrutiny too."
+  },
+  "hunt": "An HR manager announces: \"Every employee will complete the PHQ-9 online this week. Anyone scoring 10 or above will be flagged to their line manager as 'clinically depressed', given a reduced workload, and the result filed in their personnel record.\" What is the problem?\n\nAnswer: A PHQ-9 is a screen, not a diagnosis; only a qualified clinician diagnoses, and in a workplace many scores over 10 will be false positives. Sharing health data with managers and personnel files without explicit consent breaches confidentiality and likely data-protection law (e.g. GDPR, Nigeria's NDPA 2023), fuels stigma and invites dishonest answers. There is no plan for item 9 (self-harm thoughts). Better: an optional, confidential screen run by occupational health with a clear clinical follow-up pathway.",
+  "lab": {
+    "title": "Base rates: what a positive PHQ-9 really means",
+    "goal": "Calculate how many positive screens are true cases at different prevalence levels, the way clinicians and public-health teams reason.",
+    "steps": [
+      "Use the original validation figures: a PHQ-9 of 10 or more had about 88% sensitivity and 88% specificity for major depression (Kroenke and colleagues, 2001).",
+      "Imagine screening 1,000 employees where 5% have major depression.",
+      "Count true positives, false positives and the positive predictive value (PPV): the chance a positive is a real case.",
+      "Repeat for a clinic where 30% of patients have major depression."
+    ],
+    "numbers": [
+      {
+        "label": "Workplace, 5% prevalence: true positives",
+        "calc": "50 people with depression x 88% = 44",
+        "explain": "44 of the 50 people with depression screen positive; 6 are missed."
+      },
+      {
+        "label": "Workplace, 5% prevalence: false positives",
+        "calc": "950 without depression x 12% = 114",
+        "explain": "114 people without major depression also screen positive - more than twice the number of real cases."
+      },
+      {
+        "label": "Workplace PPV",
+        "calc": "44 / (44 + 114) = 44 / 158 = about 28%",
+        "explain": "Only about 1 in 4 positive screens is a true case. Calling everyone over 10 \"depressed\" would be wrong most of the time."
+      },
+      {
+        "label": "Clinic, 30% prevalence: PPV",
+        "calc": "300 x 88% = 264 true; 700 x 12% = 84 false; 264 / 348 = about 76%",
+        "explain": "The same test is far more trustworthy where depression is common. A test's meaning depends on who you test."
+      }
+    ],
+    "answer": "In a workplace with 5% prevalence, a positive PHQ-9 is a true case only about 28% of the time; in a clinic with 30% prevalence it rises to about 76%. Real-world accuracy also varies with language, culture and setting. This is why screening must always lead to a proper clinical assessment, and why labelling people from a questionnaire is both inaccurate and harmful."
+  },
+  "tech": {
+    "title": "Skill drill: noticing and asking about wellbeing",
+    "why": "You will not diagnose anyone, but as a colleague, friend or manager you can notice change, open a door and help someone reach a professional. Mental health first aid courses teach exactly this. Asking directly and kindly about how someone is - including about suicide, if you are worried - does not plant the idea; research reviews find it does not increase risk and can bring relief.",
+    "lang": "drill",
+    "code": "Notice - Ask - Listen - Connect (a peer conversation, not an assessment)\n\n1. NOTICE change from their normal: sleep, mood, withdrawal, work quality,\n   drinking, irritability, giving things away, talk of hopelessness.\n2. ASK privately and plainly:\n   \"I've noticed you've seemed really low the last few weeks. How are you doing?\"\n   \"How are you really?\" (ask twice - the first answer is often 'fine')\n3. LISTEN without fixing: reflect what you hear.\n   \"It sounds like everything has been piling up.\"\n4. IF YOU ARE WORRIED, ASK DIRECTLY ABOUT SUICIDE:\n   \"Sometimes when people feel this bad they think about ending their life.\n    Are you having thoughts like that?\"\n   - If yes: stay calm, thank them for telling you, don't leave them alone if in\n     immediate danger, and connect them NOW to emergency services, a doctor or a\n     crisis line (e.g. 988 in the US, Samaritans 116 123 in the UK/Ireland).\n5. CONNECT to help:\n   \"Would you be willing to see a doctor or counsellor? I can help you book it\n    or come with you.\"\n6. FOLLOW UP in a day or two: \"I've been thinking about you. How did it go?\"\n\nAvoid: diagnosing (\"you're bipolar\"), promising secrecy about risk,\n       \"just pray / exercise / snap out of it\", or handling risk alone.",
+    "explain": "Rehearse the opening and the direct suicide question aloud on your own until you can say them calmly - most people freeze the first time. Then use steps 1-3 in a real check-in with someone you care about. Good looks like: you ask privately, listen more than you talk, use plain language, and know in advance which local service you would point to. You are a bridge to professional help, not the help."
+  },
+  "terms": [
+    {
+      "term": "Harmful dysfunction",
+      "def": "Wakefield's (1992) definition of a disorder: an internal mechanism is failing to work as it should, and this failure causes harm to the person.",
+      "use": "\"Grief after a death hurts, but it's not a harmful dysfunction - the mind is doing what it's built to do.\""
+    },
+    {
+      "term": "ICD-11",
+      "def": "The World Health Organization's International Classification of Diseases, 11th revision, in effect since 1 January 2022, used worldwide to code all health conditions including mental disorders.",
+      "use": "\"Our NHS records code the diagnosis under ICD-11, while the American paper used DSM-5-TR criteria.\""
+    },
+    {
+      "term": "Biopsychosocial model",
+      "def": "George Engel's (1977) approach of understanding illness through biological, psychological and social factors together.",
+      "use": "\"Using the biopsychosocial model, we look at her thyroid, her thinking patterns and her housing situation.\""
+    },
+    {
+      "term": "Diathesis-stress model",
+      "def": "The idea that mental disorders arise when an underlying vulnerability (diathesis) meets enough life stress.",
+      "use": "\"The diathesis-stress model explains why only some of the flood survivors developed lasting problems.\""
+    },
+    {
+      "term": "PHQ-9",
+      "def": "The Patient Health Questionnaire-9: a free, 9-item self-report screen for depression symptoms over the past two weeks, scored 0-27.",
+      "use": "\"Her PHQ-9 dropped from 18 to 8 over twelve sessions, so the treatment is helping.\""
+    },
+    {
+      "term": "Comorbidity",
+      "def": "Having two or more diagnosable conditions at the same time, such as depression and an anxiety disorder.",
+      "use": "\"Comorbidity is common here - most clients with panic disorder also meet criteria for depression at some point.\""
+    },
+    {
+      "term": "Self-stigma",
+      "def": "When a person with a mental health condition accepts negative stereotypes about it and applies them to themselves, lowering self-esteem and help-seeking.",
+      "use": "\"His self-stigma - 'only weak men see a psychologist' - kept him away from help for three years.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which of these best fits the DSM-5-TR idea of a mental disorder?",
+      "options": [
+        "Any behaviour that most people in society disapprove of",
+        "Feeling sad for a week after failing an exam",
+        "Holding unpopular political or religious views",
+        "A significant disturbance in thinking, emotion or behaviour that reflects an underlying dysfunction and usually causes distress or impairment"
+      ],
+      "answer": 3,
+      "why": "The definition needs clinically significant disturbance reflecting dysfunction. Expected reactions to stress and social deviance such as dissent are excluded."
+    },
+    {
+      "q": "In a population where 5% have major depression, a PHQ-9 with 88% sensitivity and 88% specificity gives a positive result. Roughly how likely is it that the person has major depression?",
+      "options": [
+        "About 28%",
+        "About 88%",
+        "About 50%",
+        "About 95%"
+      ],
+      "answer": 0,
+      "why": "With low prevalence, false positives outnumber true positives: 44 true vs 114 false per 1,000 people, giving a PPV of about 28%."
+    },
+    {
+      "q": "Two siblings grow up with the same family history of depression. After both lose their jobs, only one becomes depressed. Which model best explains this?",
+      "options": [
+        "The medical model: depression is purely genetic",
+        "The diathesis-stress model, with differences in vulnerability, stress and protective factors",
+        "The 4 Ds model",
+        "Rosenhan's labelling theory"
+      ],
+      "answer": 1,
+      "why": "Diathesis-stress (plus protective factors) explains why the same event affects people differently: vulnerability and support vary even within families."
+    },
+    {
+      "q": "What is the most accurate summary of Rosenhan's 1973 study today?",
+      "options": [
+        "It proved psychiatric diagnosis is completely meaningless",
+        "It has been replicated many times with identical results",
+        "It was influential in pushing psychiatry toward explicit criteria, but later investigation raised serious doubts about how it was conducted and reported",
+        "It was a fictional story never presented as research"
+      ],
+      "answer": 2,
+      "why": "The study helped motivate DSM-III's explicit criteria, but Cahalan's 2019 investigation found discrepancies in Rosenhan's records, so it should be cited with caution."
+    },
+    {
+      "q": "A friend answers \"yes\" when you ask directly whether she has had thoughts of ending her life. What is the best immediate response?",
+      "options": [
+        "Promise to keep it secret so she keeps trusting you",
+        "Change the subject so you don't make it worse",
+        "Tell her to pray more and sleep on it",
+        "Thank her for telling you, stay with her, and help her connect now with a doctor, crisis line or emergency services"
+      ],
+      "answer": 3,
+      "why": "Take it seriously, stay calm, don't leave someone at immediate risk alone, and connect them to professional help. Never promise secrecy about risk or manage it alone."
+    }
+  ],
+  "talk": {
+    "scenario": "A psychology interview panel asks: \"Some critics say psychiatric diagnosis just labels normal human suffering. How do you respond?\"",
+    "model": "I think the critics have a real point and an overstatement. Diagnoses aren't biological tests - reliability in the DSM-5 field trials was only questionable for depression and generalised anxiety, comorbidity is the norm, and many symptoms lie on a continuum, which is why dimensional frameworks like HiTOP exist. But categories in DSM-5-TR and ICD-11 still do useful work: they give a shared language, guide evidence-based treatment, and open doors to services. I'd use them as working hypotheses within a biopsychosocial formulation, explain them collaboratively, and watch for stigma and over-diagnosis."
+  },
+  "reflect": "Think of a hard period in your own life. Using the 4 Ds and the biopsychosocial model, what were the biological, psychological and social pieces - and what protected you?"
+}

@@ -1,0 +1,200 @@
+{
+  "day": 1,
+  "week": 1,
+  "title": "What psychology really is",
+  "theme": "Foundations",
+  "minutes": 45,
+  "mindset": "Psychology is not mind-reading or common sense with big words - it is the science of testing what people actually think, feel and do, and being honest about how sure we are.",
+  "cards": [
+    {
+      "title": "Welcome: from zero to fluent",
+      "body": "In 30 days you will go from 'I know nothing formal' to speaking comfortably with psychologists, therapists and security teams. You already have an advantage: you debug systems. People are systems too - noisy, emotional, social ones - and psychology is the discipline that studies them with data. Each day gives you short cards, real studies, a 'spot the problem' hunt, a case lab, a skill drill, vocabulary and a quiz. Week 1 is how minds work, week 2 people and influence, week 3 mental health and therapy, week 4 social engineering attack and defence."
+    },
+    {
+      "title": "Definition: mind AND behaviour",
+      "body": "**Psychology** is the scientific study of mind and behaviour. **Behaviour** is what you can observe: what someone says, clicks, buys, avoids. **Mind** is what you cannot see directly: thoughts, feelings, memories, motives. Psychologists infer the invisible from the visible, the way you infer a bug from logs. The word 'scientific' is the key part. Your aunt, your barber and a TikTok coach all have theories about people. A psychologist's job is to ask: 'How would we test that, and what did the test show?'"
+    },
+    {
+      "title": "A short history in four names",
+      "body": "**Wilhelm Wundt** opened the first psychology laboratory in Leipzig, Germany, in 1879 - the usual 'birthday' of the science. **William James** wrote *The Principles of Psychology* (1890) in the US, asking what the mind is *for*. **Sigmund Freud** (from the 1890s) made the unconscious famous, though most of his specific claims did not survive testing. **Behaviourists** like Watson and Skinner (1910s-1950s) said 'only study what you can measure', and the **cognitive revolution** (1950s-60s) brought thinking back, using the computer as a model of the mind."
+    },
+    {
+      "title": "The map of fields",
+      "body": "Psychology is a city with many districts. **Biological/neuro**: brain, hormones, genes. **Cognitive**: attention, memory, decisions. **Developmental**: change from baby to old age. **Social**: how other people change us. **Personality**: stable differences between people. **Clinical and counselling**: distress, disorders and therapy. **Health**: stress, illness, behaviour change. **Industrial-organisational (I/O)**: work, teams, selection. **Forensic**: crime, courts, witnesses. **Cultural**: how culture shapes all of the above. The American Psychological Association has over 50 divisions - one for almost every district."
+    },
+    {
+      "title": "Psychologist, psychiatrist, counsellor, coach",
+      "body": "A **psychiatrist** is a medical doctor who specialised in mental illness: can diagnose and usually prescribes medication. A **clinical psychologist** has years of postgraduate training (often a doctorate) in assessment, psychological therapy and research, and usually does not prescribe. A **counsellor or psychotherapist** is trained to deliver talking therapy, with training length varying by country. A **coach** works with healthy people on goals and is largely unregulated. Analogy: cardiologist, physiotherapist, personal trainer - all help the body, with very different training and limits."
+    },
+    {
+      "title": "Who is allowed to practise?",
+      "body": "Titles are regulated differently around the world. In the UK, titles such as 'clinical psychologist' and 'counselling psychologist' are protected by law and require registration with the **HCPC**; the British Psychological Society (BPS) accredits training. In the US, psychologists need a state **licence**, usually after an APA-accredited doctorate and supervised hours. In Nigeria, psychiatrists register with the **Medical and Dental Council of Nigeria**, and the **Nigerian Psychological Association** represents psychologists. This course teaches real skills and vocabulary, but it does not make you a therapist."
+    },
+    {
+      "title": "Why this course links therapy and social engineering",
+      "body": "A good therapist and a good social engineer study the same machine: trust, attention, emotion, memory, authority, belonging. The difference is **consent and purpose**. A therapist builds rapport to help someone, with their agreement. An authorised social-engineering tester exploits the same levers, inside a signed scope, to show a company where its people can be tricked - then fixes it without shaming anyone. A criminal uses the same levers with no consent at all. Knowing the psychology lets you help, test ethically, and defend."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The scientist-practitioner model",
+      "analogy": "Like an engineer who both fixes machines on site and reads the failure-analysis reports - practice informs research, and research corrects practice.",
+      "how": [
+        "Agreed at the Boulder Conference in Colorado (1949): clinical psychologists should be trained as both scientists and practitioners.",
+        "In practice: you use treatments with evidence behind them, measure whether your client is actually improving (for example with a questionnaire every session), and change course if not.",
+        "You read research critically - sample size, control group, replication - instead of trusting authority, charisma or 'it worked for my last client'.",
+        "Variants exist: the 'practitioner-scholar' (PsyD) model in the US leans more on practice, but still expects evidence-based work."
+      ],
+      "thinking": "An expert's first question about any method is 'compared to what?'. Most people improve somewhat with time, attention and hope, so a therapy, training course or awareness programme must beat a fair comparison, not just 'before vs after'.",
+      "risks": "Two opposite failures: the 'guru' who trusts only personal experience and charisma, and the rigid technician who applies a manual without listening to the person. Also, research samples are often narrow (mostly Western students), so results may not transfer.",
+      "best": "Use the best available evidence, combine it with clinical judgement and the client's values and culture (this three-part blend is how the APA defines evidence-based practice, 2006), measure outcomes, and be honest about uncertainty."
+    },
+    {
+      "name": "Levels of analysis",
+      "analogy": "Explaining a slow website: you can look at CPU, code, network or user load. All can be true at once. Explaining a person's anxiety works the same way.",
+      "how": [
+        "**Biological level**: genes, brain circuits, hormones, sleep, illness.",
+        "**Psychological level**: thoughts, beliefs, memories, learned habits, emotions.",
+        "**Social and cultural level**: family, work, poverty, religion, norms, discrimination.",
+        "Good explanations connect levels. Stress (social) changes hormones (biological), which changes attention and mood (psychological), which changes how people treat you (social)."
+      ],
+      "thinking": "When someone says 'it is just chemical' or 'it is just in their head' or 'it is just society', a professional hears a single-level explanation and asks what the other levels add.",
+      "risks": "Reductionism (only one level matters), and the reverse: being so 'holistic' you never test anything. Pop articles love 'brain scans prove' headlines that skip the psychological and social levels.",
+      "best": "Describe problems at several levels, then pick interventions at the level you can actually change - sleep, a thinking pattern, a work process, a verification policy."
+    }
+  ],
+  "story": {
+    "title": "Clever Hans, the horse who 'did maths' (1904-1907)",
+    "body": "In Berlin, a horse called Clever Hans seemed to answer arithmetic questions by tapping his hoof. A commission of experts in 1904 found no trickery. Then psychologist **Oskar Pfungst** ran controlled tests (published 1907): when the questioner did not know the answer, or Hans could not see him, Hans failed. The horse was reading tiny, unconscious changes in posture and breathing as the count reached the right number. **Lessons**: honest people can be fooled; testimonials are not tests; and humans leak cues they do not know they send. 'Clever Hans effects' are why good experiments are run 'blind'."
+  },
+  "hunt": "A LinkedIn post: 'I am a certified psychologist and life coach. My clients are mostly left-brained thinkers who have never unlocked the other 90% of their brain. Using the MBTI and your learning style, I can rewire your mindset in 6 sessions. 94% of my clients say they feel better!' What is the problem?\n\nAnswer: Almost every sentence is a red flag. 'Psychologist' plus 'certified' by an unnamed body suggests a title used without regulated registration. 'Left-brained' people are a myth (a 2013 University of Utah analysis of over 1,000 brain scans found no evidence of left- or right-brained people). The '10% of the brain' claim is false - scans show activity across the whole brain. MBTI has weak validity for decisions like this, and 'learning styles' matching fails controlled tests (Pashler et al., 2008). '94% feel better' has no comparison group: people seek help at their worst and often improve anyway.",
+  "lab": {
+    "title": "Case lab: route the right person to the right professional",
+    "goal": "Tell apart the roles in mental health and judge a claim with the 'compared to what?' test.",
+    "steps": [
+      "Read four mini-cases: (A) Tunde, 34, hears voices telling him he is being watched and has stopped sleeping; (B) Amaka, 27, wants to be more confident in job interviews; (C) Daniel, 45, has felt low for months, stopped enjoying things and is struggling at work; (D) A company wants to know why staff keep falling for fake invoice emails.",
+      "For each, decide who should lead: psychiatrist, clinical/counselling psychologist, coach, or an organisational/security-awareness specialist.",
+      "Then evaluate a claim using the numbers below: what would you need to know before believing a programme works?",
+      "Write one sentence per case explaining your routing, including when you would escalate urgently."
+    ],
+    "numbers": [
+      {
+        "label": "Replication reality check",
+        "calc": "Open Science Collaboration (2015): 100 published psychology studies re-run. Originals with significant results: 97%. Replications with significant results: about 36%. Replication effects were on average about half the original size.",
+        "explain": "Even published findings are not certainties. A single exciting study is a hypothesis, not a fact. Look for replications and meta-analyses."
+      },
+      {
+        "label": "Before-after trap",
+        "calc": "Programme: 50 stressed staff, 35 (70%) feel better after 8 weeks. Comparison group with no programme: 30 of 50 (60%) also feel better.",
+        "explain": "The programme's real added effect is about 10 percentage points, not 70%. People pick a bad moment to start help and often drift back toward normal (regression to the mean)."
+      }
+    ],
+    "answer": "(A) Tunde: possible psychosis with sleep loss - urgent medical assessment, so a psychiatrist or GP/mental health crisis team, with psychologists involved in treatment later. (B) Amaka: no illness described - a coach or skills course is reasonable; a psychologist if anxiety is severe. (C) Daniel: possible depression - GP or psychologist first, psychiatrist if severe or medication is considered; ask about thoughts of suicide and get help quickly if present. (D) Organisational/security-awareness specialist - this is a process and culture problem, not a 'stupid users' problem. On claims: always ask 'compared to what?' and 'has it replicated?'."
+  },
+  "tech": {
+    "title": "Skill drill: the five-question claim check",
+    "why": "Every week you will hear psychology claims from managers, vendors, influencers and even textbooks: 'this training cuts phishing clicks by 90%', 'this test reveals your true personality'. Professionals stay calm and curious, then ask a few sharp questions. Practising this out loud makes you sound credible in interviews and protects you from pop-psychology, bad vendors and scams that use science-sounding language.",
+    "lang": "drill",
+    "code": "Claim: '__________________________________'\n\n1. WHAT exactly is claimed?\n   'So the claim is that X causes Y in people like Z - have I got that right?'\n2. HOW was it tested?\n   'Was there a comparison group, or just before and after?'\n3. HOW BIG is the effect?\n   'How much difference, in real numbers, not just significant?'\n4. HAS IT REPLICATED?\n   'Has anyone independent found the same thing?'\n5. WHO benefits if I believe it?\n   'Who is selling this, and what would change their mind?'\n\nPractice claims:\n a) 'Power posing for 2 minutes raises testosterone.'\n b) 'You only use 10% of your brain.'\n c) 'Our awareness training makes staff 100% phish-proof.'\n d) 'Talking therapy helps many people with depression.'\n\nClose politely:\n 'Interesting - I would want to see the comparison group before I bet on it.'",
+    "explain": "Pick one claim from today's news or social media and run the five questions in under two minutes, out loud. Good looks like: curious not sneering, specific questions, and a fair verdict ('promising', 'weak', 'well supported'). For the practice set: (a) failed to replicate the hormone effect; (b) myth; (c) impossible claim - no training makes anyone immune; (d) well supported by many trials, with moderate effect sizes."
+  },
+  "terms": [
+    {
+      "term": "Psychology",
+      "def": "The scientific study of mind (thoughts, feelings, motives) and behaviour (what people observably do).",
+      "use": "Psychology is less about having opinions on people and more about testing those opinions."
+    },
+    {
+      "term": "Empiricism",
+      "def": "The principle that knowledge should come from careful observation and testing, not from authority or intuition alone.",
+      "use": "I like the idea, but empirically it has not held up in controlled trials."
+    },
+    {
+      "term": "Scientist-practitioner model",
+      "def": "The training ideal (Boulder Conference, 1949) that psychologists should both use research and think like researchers in their practice.",
+      "use": "In the scientist-practitioner spirit, we track outcome scores every session and change approach if they stall."
+    },
+    {
+      "term": "Psychiatrist",
+      "def": "A medical doctor who specialises in mental illness, can make medical diagnoses and usually prescribes medication.",
+      "use": "With psychotic symptoms and no sleep, he needs a psychiatrist's assessment today, not a coaching session."
+    },
+    {
+      "term": "Protected title",
+      "def": "A professional title that the law reserves for registered, qualified people, such as 'clinical psychologist' under the UK's HCPC.",
+      "use": "'Psychologist' on its own is not a protected title in the UK, so always check the register."
+    },
+    {
+      "term": "Folk psychology",
+      "def": "Everyday common-sense theories about why people act as they do - often useful, sometimes badly wrong.",
+      "use": "Folk psychology says 'opposites attract', but research on couples mostly finds similarity predicts attraction."
+    },
+    {
+      "term": "Levels of analysis",
+      "def": "Explaining behaviour at several layers at once: biological, psychological and social-cultural.",
+      "use": "Let's look at this burnout at every level of analysis - sleep, thinking patterns and the team's workload."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A friend says 'Psychology is just common sense.' What is the strongest professional response?",
+      "options": [
+        "Agree - most findings are obvious once explained",
+        "Common sense often contains contradictory sayings; psychology tests which ideas actually hold up, and some do not",
+        "Disagree - psychology is mostly about the unconscious, which common sense ignores",
+        "Psychology is the study of mental illness, so it is not about everyday sense"
+      ],
+      "answer": 1,
+      "why": "Folk sayings contradict each other ('birds of a feather' vs 'opposites attract'). Psychology's value is testing them. Findings can feel obvious only after you hear them (hindsight bias)."
+    },
+    {
+      "q": "Who can usually prescribe antidepressant medication?",
+      "options": [
+        "A life coach with a psychology degree",
+        "A registered counsellor",
+        "A psychiatrist (a medical doctor)",
+        "Any psychologist after three years of practice"
+      ],
+      "answer": 2,
+      "why": "Psychiatrists and other doctors prescribe. Psychologists generally do not, except in a few US states that allow specially trained psychologists limited prescribing rights."
+    },
+    {
+      "q": "A vendor says their staff-wellbeing app works because '80% of users felt better after a month'. What is the most important missing piece?",
+      "options": [
+        "The colour scheme of the app",
+        "Whether the users liked the vendor",
+        "The exact date of the survey",
+        "A comparison group of similar people who did not use the app"
+      ],
+      "answer": 3,
+      "why": "Without a comparison, you cannot separate the app's effect from time, attention, expectation and regression to the mean."
+    },
+    {
+      "q": "What did the Open Science Collaboration (2015) find when it re-ran 100 psychology studies?",
+      "options": [
+        "Only about a third to 40% of replications produced significant results, with smaller effects",
+        "Almost all findings replicated perfectly",
+        "None of the studies replicated",
+        "Replication only failed for studies done outside the US"
+      ],
+      "answer": 0,
+      "why": "About 36% of replications were significant versus 97% of originals, and effects were about half the size. This sparked the open-science reforms you will study on Day 28."
+    },
+    {
+      "q": "What best separates an ethical social-engineering tester from a criminal using the same techniques?",
+      "options": [
+        "The tester uses gentler psychological tricks",
+        "Written authorisation, an agreed scope, and a goal of fixing weaknesses without harming or shaming people",
+        "The tester only targets senior managers",
+        "Criminals use technology while testers only use conversation"
+      ],
+      "answer": 1,
+      "why": "The levers (authority, urgency, trust) are the same. Consent from the organisation, a signed scope and a protective purpose make it professional work."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer for a people-analytics or security-awareness role asks: 'You come from tech. What do you understand psychology to be, and how would you use it here?'",
+    "model": "I see psychology as the science of mind and behaviour - it turns intuitions about people into testable claims and is honest about effect sizes and replication. I think in levels of analysis: an incident like staff paying a fake invoice has social causes (pressure from leadership), psychological ones (urgency narrowing attention) and process ones (no call-back rule). As a scientist-practitioner, I would use interventions with evidence, measure outcomes against a comparison, and adjust. I also know where my role ends: clinical concerns go to licensed professionals."
+  },
+  "reflect": "Write down three 'facts' about people you have believed for years (for example 'opposites attract', 'you can see a liar in their eyes', 'people only change after hitting rock bottom'). For each one: where did you learn it, and what evidence would change your mind?"
+}

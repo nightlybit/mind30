@@ -1,0 +1,213 @@
+{
+  "day": 23,
+  "week": 4,
+  "title": "OSINT and pretexting: the research behind the con",
+  "theme": "Social engineering",
+  "minutes": 50,
+  "mindset": "Every convincing lie is built from public truths - so the attacker's research and the defender's footprint audit are the same skill pointed in opposite directions.",
+  "cards": [
+    {
+      "title": "What OSINT is",
+      "body": "**OSINT (open-source intelligence)** means collecting and analysing information that is publicly and legally available: websites, social media, news, company filings, job adverts, maps. 'Open source' here means *open sources*, not open-source software. Think of it as being a very patient librarian rather than a burglar. Journalists, police, due-diligence analysts, threat-intelligence teams and authorised social engineers all use it. The raw data is not intelligence yet; it becomes intelligence when you analyse it to answer a specific question, such as 'how exposed is this company to phone pretexting?'"
+    },
+    {
+      "title": "The categories of public information",
+      "body": "Public courses group OSINT into categories. **People and roles:** staff names, job titles, reporting lines (often from professional networking sites). **Organisation:** structure, suppliers, partners, office locations, events, press releases. **Technical:** domain names, email address formats, the software stack revealed by job adverts. **Physical:** building photos, badge designs, entrances, delivery routines. **Social media:** what staff post about work. **Public records:** company registries (UK Companies House, Nigeria's CAC), court records, procurement notices. **Document metadata:** author names and software hidden inside published files."
+    },
+    {
+      "title": "Ethics and law of collection",
+      "body": "'Public' does not mean 'anything goes'. Data-protection laws such as the EU/UK GDPR and the **Nigeria Data Protection Act 2023** still apply to personal data you collect and store, even for security work. Logging into accounts, guessing passwords or using stolen data crosses into computer misuse laws (UK Computer Misuse Act 1990, US CFAA, Nigeria's Cybercrimes Act 2015). In authorised work, the rules of engagement say what sources are allowed, usually excluding family members, personal accounts and anything that requires deception to view. Collect only what the scope needs, store it securely, and delete it afterwards."
+    },
+    {
+      "title": "What a pretext is",
+      "body": "A **pretext** is a believable cover story and role used to make a request seem normal: the new contractor, the auditor, the courier, the IT technician. Think of it as a costume plus a script plus a reason. Chris Hadnagy's books stress that a good pretext is built on research, is simple, fits the target's normal routine, and is something the tester can sustain naturally. In authorised work the pretext is written down and approved in advance, because some roles are off-limits: impersonating police or government officials is a crime in many countries."
+    },
+    {
+      "title": "Why pretexts work psychologically",
+      "body": "Pretexts borrow trust from familiar **scripts**: we know what 'IT support calling' or 'delivery for reception' looks like, so our brains fill in the rest (top-down processing, Day 3). Specific details act as credibility signals: a real manager's name, an internal project name, correct jargon. This is why a little OSINT makes a pretext powerful. Pretexts also give the target a reason to comply that matches their values: being helpful, avoiding trouble for a colleague, finishing work on time. The request seems like part of the job."
+    },
+    {
+      "title": "Legitimate OSINT and its limits",
+      "body": "OSINT does enormous good. **Bellingcat**, founded by Eliot Higgins in 2014, used public photos, videos and social posts to trace the Buk missile launcher linked to the downing of flight MH17, work later consistent with the findings of the Dutch-led investigation. Companies use OSINT to vet suppliers, and defenders use it to find leaked credentials and fake domains impersonating their brand. Limits: public data is often wrong, outdated or deliberately planted, so pros verify with multiple independent sources and grade their confidence rather than trusting a single post."
+    },
+    {
+      "title": "The defender's view: shrink the footprint",
+      "body": "Defenders run OSINT on themselves first. Typical fixes: remove direct-dial numbers and full org charts from public pages; publish role mailboxes (careers@) rather than named staff; scrub metadata from documents before posting; advise staff not to share badge photos, rosters or travel plans; vary job adverts so they do not list every internal tool; monitor for look-alike domains. Most importantly, assume some information will always be public, so design **verification** that does not rely on 'secret' facts a caller could find online, such as a date of birth or employee ID."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The OSINT cycle in an authorised engagement",
+      "analogy": "Like a building surveyor's report: walk around the outside, photograph what anyone could see, then tell the owner which windows look easiest to open - without breaking any.",
+      "how": [
+        "Requirements: start from the signed scope and a question (for example 'How easily could an outsider build a convincing help-desk pretext?').",
+        "Collection: gather from allowed public sources only, using passive methods that do not interact with the target, and log every source and time.",
+        "Processing: organise findings (people, roles, technical patterns, physical details) and remove anything out of scope, such as family or personal accounts.",
+        "Analysis: ask what an attacker could do with it, rate likelihood and impact, and verify with independent sources.",
+        "Reporting: present exposure by category and process, not as a 'wall of shame' of individuals, with practical fixes.",
+        "Disposal: securely delete collected personal data at the end, as agreed in the contract."
+      ],
+      "thinking": "Professionals constantly ask 'Do I need this?' and 'Would I be comfortable if this person saw my notes?' They prefer aggregate findings ('40 staff list their role and manager publicly') over personal dossiers. Their rule of thumb: collect the minimum that proves the risk.",
+      "risks": "Scope creep into private lives, collecting sensitive data (health, religion, family) that serves no purpose, creating fake social profiles to befriend staff without explicit approval, or using breach dumps of stolen passwords, which many firms and laws forbid. Bad OSINT reports can expose employees to harm if leaked.",
+      "best": "Follow written rules of engagement, use frameworks such as the Berkeley Protocol on Digital Open Source Investigations (2020) for good evidence practice, minimise and protect data, and report patterns with fixes."
+    },
+    {
+      "name": "Pretext design principles (and their defensive mirror)",
+      "analogy": "A pretext is like a theatre role: costume, script and motive must all match the stage. Defenders are the critics who check whether the actor really belongs in the play.",
+      "how": [
+        "Plausibility: the role and request match what really happens at the organisation (attacker side). Mirror: define what normal requests look like so unusual ones stand out.",
+        "Research-backed details: names, terms and timing from OSINT. Mirror: never treat knowing internal details as proof of identity.",
+        "Simplicity: few moving parts, easy to sustain. Mirror: ask one unexpected verification question or call back.",
+        "A reason for the request: deadline, outage, audit. Mirror: urgency triggers more checks, not fewer.",
+        "Ethical constraints: approved in writing, no distressing themes, no impersonating police or real named individuals without explicit approval. Mirror: report all such contacts so security sees patterns."
+      ],
+      "thinking": "An ethical tester designs a pretext to test a specific control ('Does the help desk verify identity before a reset?') rather than to trick a person for its own sake. The report then focuses on whether the control held.",
+      "risks": "Pretexts that exploit fear or grief (fake redundancies, a sick child, bonuses) cause real harm and damage trust in the security team; many organisations ban them. Over-elaborate pretexts collapse under questioning and teach nothing useful.",
+      "best": "Get every pretext signed off by the client, keep a 'stop' plan if someone becomes distressed, debrief kindly, and convert findings into process fixes and training."
+    }
+  ],
+  "story": {
+    "title": "The Strava heatmap and secret bases (January 2018)",
+    "body": "In November 2017 fitness app Strava published a global 'heatmap' of over a billion activities logged by users. In January 2018 Nathan Ruser, a 20-year-old Australian student, noticed bright jogging loops in remote areas of Syria, Afghanistan and elsewhere: the outlines of military bases, patrol routes and even individual soldiers' routines. Nobody had hacked anything; soldiers had simply left default sharing on. The story went global, and militaries reviewed rules on fitness trackers. Lessons: aggregated harmless data becomes sensitive intelligence, defaults matter more than training, and every organisation should run OSINT on itself before someone else does."
+  },
+  "hunt": "An authorised tester on a phone-pretexting engagement for a (fictional) energy firm shares their plan:\n\n\"The help-desk manager's personal Facebook says her son just started university. I'll call as his university about an emergency to get her staff ID. I'll also try a leaked password list against company emails. If that fails, I'll say I'm police.\"\n\nWhat is the problem?\n\nAnswer: Nearly all of it crosses the line. Personal accounts and family members are normally out of scope. A fake family emergency is a distress pretext that causes real harm. Using leaked passwords can break computer misuse and data-protection laws. Impersonating police is a crime in many countries. A professional plan tests the help-desk verification process with an approved, non-distressing pretext.",
+  "lab": {
+    "title": "Footprint audit: rank a company's public exposure",
+    "goal": "Score public exposures for a fictional company and prioritise fixes, the way a defender writes an OSINT findings table.",
+    "steps": [
+      "Company: 'Delta Pipeline Services' (fictional), 300 staff. Five findings came from passive OSINT.",
+      "Score each finding for likelihood an attacker uses it (1-5) and impact if used (1-5).",
+      "Risk = likelihood x impact. Rank from highest to lowest.",
+      "Propose one fix per top finding."
+    ],
+    "numbers": [
+      {
+        "label": "Finding A: help-desk direct line and 'we reset passwords by phone' on public support page",
+        "calc": "Likelihood 5 x Impact 5 = 25",
+        "explain": "Top risk: it invites help-desk vishing like the MGM 2023 case. Fix: identity verification via a known channel or manager approval before resets; remove the line from public pages."
+      },
+      {
+        "label": "Finding B: email format firstname.lastname@ obvious from press releases",
+        "calc": "Likelihood 5 x Impact 3 = 15",
+        "explain": "Hard to hide; accept it and rely on email filtering, phishing-resistant MFA and reporting."
+      },
+      {
+        "label": "Finding C: new-starter badge photos on staff social posts",
+        "calc": "Likelihood 3 x Impact 4 = 12",
+        "explain": "Helps physical impersonation. Fix: badge guidance in onboarding, badges that are not easy to copy, reception checks."
+      },
+      {
+        "label": "Finding D: job advert lists exact firewall and VPN products",
+        "calc": "Likelihood 3 x Impact 3 = 9",
+        "explain": "Useful to attackers and to fake 'vendor support' calls. Fix: describe skills generically and train staff that vendors do not call asking for access."
+      }
+    ],
+    "answer": "Priority order: A (25), B (15), C (12), D (9). The biggest gains come from process fixes (help-desk verification) rather than trying to hide everything. Present findings by category, never as a list of named 'careless' staff, and pair each with a practical fix."
+  },
+  "tech": {
+    "title": "Skill drill: audit your own digital footprint",
+    "why": "Before anyone can use OSINT against you or your family, you can do it to yourself. This defensive habit protects you from scams, SIM-swap fraud and impersonation, and it is the same skill security teams pay for. Doing it on yourself only keeps it legal and ethical; doing it on others needs their consent or written authorisation.",
+    "lang": "drill",
+    "code": "SELF-OSINT IN 30 MINUTES (on yourself only)\n\n1. SEARCH yourself: full name + city, + employer, + phone number, + email.\n2. IMAGES: search your profile photos; who else uses them?\n3. SOCIAL: view each profile while logged out. What can a stranger see?\n   - Employer, role, manager's name, office location?\n   - Birthday, hometown, school, pets (= common security answers)?\n   - Travel plans, badge photos, family names?\n4. BREACHES: check your email at a reputable breach-notification service\n   (e.g. Have I Been Pwned). Change reused passwords.\n5. FILES: check that photos you post have location data removed.\n6. SCORE each exposure: likelihood (1-5) x impact (1-5).\n7. FIX the top three today:\n   - Tighten privacy settings; remove birthday and phone from public view.\n   - Use fake answers for security questions, stored in a password manager.\n   - Turn on app-based or key-based MFA; add a SIM/port-out PIN with your carrier.\n8. FAMILY RULE: agree a code word for urgent money requests by phone.\n\nPRETEXT RED-FLAG CHECK (for calls you receive):\n'They knew my name and manager' = research, NOT proof of identity.",
+    "explain": "Do the audit today and repeat every six months. Good looks like: a short list of scored exposures, the top three fixed, and a family verification rule in place. Do not run this on colleagues, exes or strangers; that is surveillance, not security. In a professional engagement, OSINT on staff only happens under signed scope and data-protection rules."
+  },
+  "terms": [
+    {
+      "term": "OSINT",
+      "def": "Open-source intelligence: collecting and analysing publicly and legally available information to answer a specific question.",
+      "use": "\"Our OSINT review found that our help-desk process was described in detail on a public support page.\""
+    },
+    {
+      "term": "Passive reconnaissance",
+      "def": "Gathering information without directly interacting with the target, for example reading public websites and records rather than calling staff or probing systems.",
+      "use": "\"Phase one is passive reconnaissance only; no contact with staff until the client approves the pretexts.\""
+    },
+    {
+      "term": "Pretext",
+      "def": "A believable cover story and role used to make a request seem normal. In authorised testing, every pretext is approved in writing beforehand.",
+      "use": "\"The approved pretext was a new contractor needing directions to the server room, testing whether staff challenge visitors.\""
+    },
+    {
+      "term": "Digital footprint",
+      "def": "The trail of information about a person or organisation that exists online, from posts and profiles to records and file metadata.",
+      "use": "\"Shrinking executives' digital footprint makes impersonation and targeted phishing much harder.\""
+    },
+    {
+      "term": "Document metadata",
+      "def": "Hidden information stored inside files, such as author name, software version, creation date or photo location (EXIF data).",
+      "use": "\"The annual report's document metadata leaked internal usernames, so we now scrub files before publishing.\""
+    },
+    {
+      "term": "Elicitation",
+      "def": "Drawing out information through seemingly casual conversation, without asking directly, for example by making a deliberately wrong statement so the person corrects it.",
+      "use": "\"Staff training covers elicitation: friendly strangers at conferences asking which systems you use.\""
+    },
+    {
+      "term": "Mosaic effect",
+      "def": "When many individually harmless public details are combined into a picture that reveals something sensitive, like tiles forming a mosaic.",
+      "use": "\"No single post was secret, but the mosaic effect let us map the night-shift roster and the side entrance.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In 'open-source intelligence', what does 'open source' mean?",
+      "options": [
+        "Information from publicly and legally available sources",
+        "Intelligence gathered only with free software",
+        "Information leaked from hacked systems",
+        "Data shared openly by intelligence agencies"
+      ],
+      "answer": 0,
+      "why": "It refers to open sources of information such as public websites, records and media, not software licensing or stolen data."
+    },
+    {
+      "q": "Why should a help desk NOT treat a caller's knowledge of internal names and project terms as proof of identity?",
+      "options": [
+        "Because staff names are always secret",
+        "Because such details are often found through OSINT and are exactly what pretexts use to build credibility",
+        "Because only managers know project names",
+        "Because callers never know internal terms"
+      ],
+      "answer": 1,
+      "why": "Research-backed details are the core of a good pretext. Verification must use a channel or factor an outsider cannot obtain from public sources."
+    },
+    {
+      "q": "An authorised tester finds a leaked list of company email passwords online. What is the professional response?",
+      "options": [
+        "Try them on the company login page to prove the risk",
+        "Download and share them with the client's whole IT team",
+        "Follow the rules of engagement and law: typically do not use or store them, and notify the client contact through the agreed channel",
+        "Sell them to recover engagement costs"
+      ],
+      "answer": 2,
+      "why": "Using stolen credentials can break computer misuse and data-protection laws and is often out of scope. Report the exposure safely so the client can act."
+    },
+    {
+      "q": "What was the main lesson of the 2018 Strava heatmap incident?",
+      "options": [
+        "Fitness apps were hacked by a state actor",
+        "Soldiers deliberately leaked base locations",
+        "GPS data is always inaccurate",
+        "Aggregated harmless data and default settings can reveal sensitive information"
+      ],
+      "answer": 3,
+      "why": "No hacking happened: public, aggregated activity data with default sharing revealed bases and routines."
+    },
+    {
+      "q": "Which pretext is most likely acceptable in a signed, professional engagement?",
+      "options": [
+        "A new contractor asking reception for directions, to test visitor challenge procedures",
+        "A police officer investigating an employee",
+        "A hospital calling about a staff member's sick child",
+        "HR announcing redundancies to create panic"
+      ],
+      "answer": 0,
+      "why": "It tests a real control without causing distress or breaking impersonation laws. The others are illegal in many places or cause real harm."
+    }
+  ],
+  "talk": {
+    "scenario": "A security manager asks you: \"Before we run any phone tests, what would an OSINT phase look like, and how do we keep it ethical?\"",
+    "model": "I'd start from the signed scope and a clear question, such as how easily an outsider could build a help-desk pretext. Collection would be passive reconnaissance from public sources only - website, press releases, job adverts, company registries, document metadata - with every source logged, and no personal accounts, family members or leaked passwords. Under data minimisation I'd report patterns by category, not dossiers on individuals, and delete the data afterwards. The output is a ranked list of exposures with fixes, and any pretexts drawn from it would be approved in writing and avoid distressing themes. Finally, I'd recommend verification steps that don't rely on facts anyone could find online."
+  },
+  "reflect": "After doing the self-OSINT drill, what surprised you most about your own digital footprint? Which piece of public information about you would make the most convincing pretext for someone pretending to be you or your bank, and what will you change this week?"
+}

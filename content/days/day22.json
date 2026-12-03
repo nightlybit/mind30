@@ -1,0 +1,204 @@
+{
+  "day": 22,
+  "week": 4,
+  "title": "The psychology of social engineering",
+  "theme": "Social engineering",
+  "minutes": 50,
+  "mindset": "Social engineers do not hack people's stupidity; they hack normal, useful human instincts - trust, helpfulness, respect for authority - so the defence is better processes and a culture of pausing, not smarter victims.",
+  "cards": [
+    {
+      "title": "What social engineering really is",
+      "body": "**Social engineering (SE)** is manipulating people into doing something that helps an attacker: clicking a link, reading out a code, resetting a password, opening a door, sending money. Why bother hacking software when you can ask someone to open the gate? It uses everything from Days 6, 10 and 12: biases, obedience and influence. This week you study it as **authorised professionals** (testers hired with signed permission) and as **defenders**. Doing it without written authorisation is fraud or computer misuse in most countries, including under Nigeria's Cybercrimes Act 2015."
+    },
+    {
+      "title": "Why humans are the attack surface",
+      "body": "An **attack surface** is every point where an attacker can try to get in, like all the doors and windows of a house. Technology has hardened the windows; people remain the doors that can be talked open. Verizon's 2024 Data Breach Investigations Report found a non-malicious **human element** (being tricked, making errors) in about 68% of breaches. The FBI's IC3 recorded about US$2.9 billion in reported Business Email Compromise losses in 2023 alone. These are reported losses only, so the true figures are higher."
+    },
+    {
+      "title": "Cialdini mapped to attacks",
+      "body": "Cialdini's principles (Day 12) are the attacker's toolkit. **Authority:** \"This is IT security / the CEO.\" **Urgency and scarcity:** \"Your account locks in 30 minutes.\" **Liking:** friendly chat, shared hometown, flattery. **Social proof:** \"Everyone in your team has already updated.\" **Reciprocity:** a small favour first, then a request. **Commitment and consistency:** small yes, then bigger yes. **Unity:** \"We're both on the same team here.\" Real lures usually stack two or three: authority plus urgency is the most common pairing."
+    },
+    {
+      "title": "Hot states: why smart people click",
+      "body": "Under stress, fear or excitement, the brain shifts towards fast, automatic **System 1** thinking (Day 6) and the threat system (Day 2) narrows attention. Loewenstein called the gap between how we predict we will act when calm and how we really act when aroused the **hot-cold empathy gap**. In training rooms, everyone says \"I'd never fall for that.\" At 4:55 pm on a Friday, with an angry 'director' on the phone, the same people comply. Attackers deliberately create hot states: panic, greed, guilt, curiosity or the urge to help."
+    },
+    {
+      "title": "The social engineering attack cycle",
+      "body": "Kevin Mitnick described a four-stage cycle in *The Art of Deception* (2002). **1. Research:** gather information (OSINT, Day 23). **2. Develop rapport and trust:** use a believable story, insider language and names. **3. Exploit trust:** make the request. **4. Use the information:** the result fuels the next step, and the cycle repeats. Real attacks chain small, harmless-looking steps: an extension number here, a manager's name there, until the final request sounds completely normal. Defenders try to break the chain early, especially at stage 3."
+    },
+    {
+      "title": "The cases that taught the industry",
+      "body": "**Kevin Mitnick** (arrested 1995) talked staff into giving codes and source code, later becoming a security consultant. **RSA (2011):** a phishing email titled '2011 Recruitment Plan' carried a malicious spreadsheet; attackers stole SecurID-related data. **Twitter (2020):** phone spear-phishing of staff exposed internal tools. **Uber (2022):** repeated MFA push requests, then a WhatsApp message posing as IT. **MGM Resorts (2023):** a call to the IT help desk using details found online; MGM estimated about US$100 million impact. The common thread: trust, not technical genius."
+    },
+    {
+      "title": "The ethical line and the defender's view",
+      "body": "Professional SE testing needs a **signed scope**, **rules of engagement** and an **authorisation letter**; you test the *process*, not humiliate individuals. Never use pretexts that cause real distress (fake bereavements, layoffs, medical news) and never touch personal accounts. Defenders know blaming victims makes people hide mistakes. What works: verification procedures through a channel *you* choose, slowing down high-risk requests (payments, password resets, MFA changes), phishing-resistant MFA, and a just culture where reporting fast earns thanks. Stajano and Wilson (2011) showed scams exploit normal principles, not foolishness."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Stajano and Wilson's seven scam principles",
+      "analogy": "Like a list of the seven master keys a burglar carries: each opens a different but very common type of human lock.",
+      "how": [
+        "Distraction: while we focus on what grabs our interest, we miss the trick (the magician's principle).",
+        "Social compliance: we are trained not to question authority (police, bosses, IT).",
+        "Herd: we let our guard down when others appear to share the risk or have already acted.",
+        "Dishonesty: our own small dishonesty (a 'too good to be true' deal) makes us reluctant to report.",
+        "Kindness: we help people who seem to need it.",
+        "Need and greed: our desires and needs make us vulnerable to offers that meet them.",
+        "Time: under time pressure we decide differently and skip checks."
+      ],
+      "thinking": "Stajano and Wilson (University of Cambridge, published in Communications of the ACM, 2011) studied scams shown on the BBC TV series 'The Real Hustle'. Their key message to engineers: design systems around how people actually behave, rather than blaming users for being human.",
+      "risks": "Lists like this can be misused as a manipulation checklist, which is why ethical training frames them around recognition and system design. Another failure: training people to 'spot the trick' while leaving processes that reward speed over checks.",
+      "best": "Use the principles to audit processes: Where does our help desk feel pressure to be kind? Where does authority override checks? Where does time pressure skip verification? Fix those points with procedure."
+    },
+    {
+      "name": "Mapping a lure: principle, emotion, request, control",
+      "analogy": "Like a doctor reading symptoms: each feature of the message points to the underlying 'infection' and the right treatment.",
+      "how": [
+        "Identify the claimed identity and channel (email from 'CFO', call from 'IT').",
+        "List the influence principles used (authority, urgency, unity).",
+        "Name the emotion targeted (fear of blame, desire to help, greed).",
+        "Name the actual request (pay, reveal, click, approve, reset).",
+        "Map the control that should stop it (call-back to a known number, two-person payment approval, no MFA codes shared by phone, help-desk identity checks)."
+      ],
+      "thinking": "Professionals ask 'What is the ask?' before 'Is this real?' Any request to move money, share credentials, change payment details, reset MFA or bypass process is high-risk regardless of how real the sender seems. Content can be faked perfectly; process cannot be faked as easily.",
+      "risks": "Over-relying on 'spot the typo' training; modern lures, especially AI-written ones and deepfakes, have no typos. Treating each incident as one person's mistake instead of a process gap.",
+      "best": "Teach people to verify by the request type, not by the look of the message, and back them up publicly when they slow down a senior person who turns out to be real."
+    }
+  ],
+  "story": {
+    "title": "The Twitter account takeover (July 2020)",
+    "body": "On 15 July 2020, accounts of Barack Obama, Joe Biden, Elon Musk, Apple and others tweeted a 'double your Bitcoin' scam. Twitter said attackers used a phone spear-phishing attack: they called employees, posed as internal IT, and persuaded some to enter credentials on a fake site, reaching an internal admin tool. About 130 accounts were targeted and 45 tweeted. The scam collected over US$100,000 in Bitcoin. A 17-year-old from Florida, Graham Ivan Clark, later pleaded guilty and received a three-year sentence. Lessons: privileged internal tools need strong, phishing-resistant access controls, and phone calls deserve the same suspicion as emails."
+  },
+  "hunt": "An accounts officer at a (fictional) logistics firm gets this email at 4:52 pm on Friday:\n\n\"Hi Joy, boarding a flight for the Accra deal, can't take calls. Our supplier's bank details changed - send today's US$48,000 to the attached account before 5:30 or we lose the contract. Keep this confidential. Thanks for always being reliable. - Michael (CEO)\"\n\nJoy pays. What is the problem?\n\nAnswer: Classic Business Email Compromise: authority (CEO), urgency (5:30), scarcity (lose the contract), secrecy, flattery, and a built-in excuse to block verification (\"can't take calls\"). The real failure is process: bank details changed and paid the same day with no call-back to a known number and no second approver. Fix: mandatory call-back on bank changes and two-person approval; urgency never overrides verification.",
+  "lab": {
+    "title": "Why 'just train them not to click' is not enough",
+    "goal": "Use simple probability to show why defenders need layered controls and fast reporting, not perfect humans.",
+    "steps": [
+      "Assume a (fictional) company of 500 staff receives one convincing phishing email each.",
+      "Assume each person independently has a small chance of clicking.",
+      "Calculate the chance that at least one person clicks: 1 - (1 - p)^n.",
+      "Compare with how many people might report it, and how fast."
+    ],
+    "numbers": [
+      {
+        "label": "Click rate 3%",
+        "calc": "1 - 0.97^500 = 1 - 0.00000024 = about 99.99998%",
+        "explain": "With a realistic small click rate, it is almost certain that someone clicks. The attacker only needs one."
+      },
+      {
+        "label": "Click rate cut to 1% with great training",
+        "calc": "1 - 0.99^500 = 1 - 0.0066 = about 99.3%",
+        "explain": "Even after a big improvement, at least one click is still close to certain. Training alone cannot be the only control."
+      },
+      {
+        "label": "Reporting as the defender's advantage",
+        "calc": "Report rate 30% x 500 = about 150 reports; if the first arrives within 5 minutes, the security team can block the link and warn everyone",
+        "explain": "Defenders win by detecting quickly. One early report can neutralise the campaign for the other 499 people."
+      }
+    ],
+    "answer": "Clicks are a near-certainty at scale, so mature organisations measure report rate and time-to-first-report, not just click rate. They layer controls: email filtering, phishing-resistant MFA (such as FIDO2 security keys), payment verification, least privilege, and a no-blame reporting culture. Humans become sensors, not the single point of failure."
+  },
+  "tech": {
+    "title": "Skill drill: the four-question pause",
+    "why": "Every social engineering attack eventually makes a request. If you build a reflex of pausing on high-risk requests and verifying through a channel you choose, you defeat most phishing, vishing and BEC attempts, even convincing deepfakes. This drill protects you, your family and your workplace, and it is also the defender's core message you will teach others.",
+    "lang": "drill",
+    "code": "TRIGGER: any message or call that asks you to PAY, CLICK, LOG IN,\nSHARE A CODE, CHANGE DETAILS, RESET ACCESS or KEEP A SECRET.\n\nTHE FOUR-QUESTION PAUSE (say it in your head):\n1. WHO is really asking? (Name, role - and how do I know?)\n2. WHAT exactly are they asking me to do?\n3. WHY now? Is there pressure: urgency, secrecy, authority, a reward, fear?\n4. HOW can I verify through a channel I choose?\n   (Known number, official app, walk to their desk, ticket system.)\n\nPRACTISE THESE LINES OUT LOUD:\n'Happy to help - I'll call you back on the number in our directory.'\n'Our process says I verify all bank changes by phone. Two minutes.'\n'I never share codes by phone. IT will never ask for them.'\n'I can't skip that step, even for senior staff. It protects you too.'\n'Let me raise a ticket so there's a record.'\n\nIF IN DOUBT: Stop. Report to security. You will be thanked, not blamed.",
+    "explain": "Today, go through your last 20 emails and texts and tag any that contain a high-risk request; run the four questions on each. Then rehearse the call-back lines until they feel polite and natural. Good looks like: no shame in pausing, verification on a channel you chose, and reporting even when it turns out to be real. Do not 'test' friends or colleagues with fake lures; that requires authorisation."
+  },
+  "terms": [
+    {
+      "term": "Human attack surface",
+      "def": "All the ways attackers can reach an organisation through its people - staff, contractors, help desks, receptionists - rather than through technology.",
+      "use": "\"Our help desk is the biggest part of our human attack surface, so it needs strict identity checks before any MFA reset.\""
+    },
+    {
+      "term": "Human element",
+      "def": "Verizon DBIR's term for breaches involving a person's action or error, such as being tricked by social engineering, misusing access or making a mistake.",
+      "use": "\"The DBIR's human element figure tells us to invest in processes and reporting, not just firewalls.\""
+    },
+    {
+      "term": "Social engineering attack cycle",
+      "def": "Mitnick's four-stage pattern: research, develop rapport and trust, exploit trust, use the information - often repeated to chain small gains.",
+      "use": "\"We break the social engineering attack cycle at the 'exploit trust' stage with mandatory call-backs.\""
+    },
+    {
+      "term": "Hot-cold empathy gap",
+      "def": "Loewenstein's finding that when calm (cold) we underestimate how much emotion (hot states) will change our behaviour.",
+      "use": "\"Staff ace quizzes in training, but the hot-cold empathy gap means they behave differently under real pressure, so we drill realistic scenarios.\""
+    },
+    {
+      "term": "Security fatigue",
+      "def": "Weariness and resignation from too many security demands and warnings, which leads people to make careless or avoidant security choices (described in a 2016 NIST study by Stanton and colleagues).",
+      "use": "\"Twelve warnings a day cause security fatigue; we cut alerts to the ones that really matter.\""
+    },
+    {
+      "term": "Stajano-Wilson scam principles",
+      "def": "Seven reasons people fall for scams identified by Stajano and Wilson (2011): distraction, social compliance, herd, dishonesty, kindness, need and greed, and time.",
+      "use": "\"Using the Stajano-Wilson scam principles, the payroll process fails on time pressure and social compliance.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A caller claiming to be from IT says, 'Your account is locked and payroll runs in 20 minutes - read me the code we just texted you.' Which pair of principles is mainly being used?",
+      "options": [
+        "Reciprocity and liking",
+        "Social proof and unity",
+        "Authority and urgency",
+        "Commitment and consistency"
+      ],
+      "answer": 2,
+      "why": "The IT role claims authority; '20 minutes' creates urgency. This pair is the most common in real lures."
+    },
+    {
+      "q": "Why do security teams increasingly track report rate rather than only click rate?",
+      "options": [
+        "Click rates are impossible to measure",
+        "At scale someone almost always clicks, so fast reporting is what lets defenders contain an attack",
+        "Report rates are always higher, which looks better in board reports",
+        "Reporting replaces the need for technical controls"
+      ],
+      "answer": 1,
+      "why": "With hundreds of recipients, at least one click is near-certain. Early reports let the team block and warn everyone else."
+    },
+    {
+      "q": "Which statement best reflects the professional and legal line for social engineering testing?",
+      "options": [
+        "Testing is fine if your intentions are good",
+        "You may test any company that publishes staff details online",
+        "Only physical tests need permission",
+        "It requires written authorisation from someone with the right to grant it, a defined scope and rules of engagement"
+      ],
+      "answer": 3,
+      "why": "Without signed authorisation and scope, social engineering is fraud or unauthorised access, whatever the motive."
+    },
+    {
+      "q": "What did the MGM Resorts (2023) and Twitter (2020) incidents have in common?",
+      "options": [
+        "Both started with attackers using phone calls to manipulate staff into granting access",
+        "Both used a zero-day exploit in a firewall",
+        "Both were insider sabotage",
+        "Both were caused by weak Wi-Fi passwords"
+      ],
+      "answer": 0,
+      "why": "Both involved vishing: calls exploiting trust in internal IT or the help desk to gain access."
+    },
+    {
+      "q": "After a staff member is tricked by a phishing email, which response best improves future security?",
+      "options": [
+        "Name them in an all-staff email as a warning",
+        "Thank them for reporting, investigate the process gap, and improve controls",
+        "Dismiss them to show zero tolerance",
+        "Ignore it unless money was lost"
+      ],
+      "answer": 1,
+      "why": "Blame makes people hide mistakes. A just culture encourages fast reporting, which is the defender's biggest advantage."
+    }
+  ],
+  "talk": {
+    "scenario": "A CISO interviewing you for a security awareness role asks: \"Why do clever, trained people still fall for social engineering, and what would you change here?\"",
+    "model": "Social engineering exploits normal instincts - authority, helpfulness, urgency - and the hot-cold empathy gap means people who ace training behave differently under real pressure. So I'd treat our human attack surface as a process problem, not an intelligence problem. I'd identify high-risk requests like payment changes and MFA resets and put verification on a channel the employee chooses, with two-person approval for money. I'd measure report rate and time-to-first-report, not just clicks, reduce security fatigue by cutting noisy warnings, and build a just culture where people are thanked for reporting. Any simulated testing would be authorised, scoped and never used to shame individuals."
+  },
+  "reflect": "Recall a time you were rushed into a decision by someone with authority or by a deadline. Which principles were in play, and what four-question pause would have changed the outcome? Which high-risk requests in your own life (bank, SIM, email) need a personal verification rule?"
+}

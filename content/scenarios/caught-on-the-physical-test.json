@@ -1,0 +1,76 @@
+{
+  "id": "caught-on-the-physical-test",
+  "title": "Caught on the physical test",
+  "area": "Social engineering",
+  "after": 25,
+  "days": [25, 26],
+  "minutes": 7,
+  "role": "You are a physical penetration tester on an authorised engagement, working as a pair with a colleague.",
+  "setting": "A logistics company has hired your firm to test whether someone can get into its regional office and server room. The signed scope allows after-hours testing of the main office building, including tailgating and checking whether doors are left unlocked. It does not allow damaging locks or entering neighbouring buildings. You carry the authorisation letter, ID, and two emergency contacts at the client who agreed to answer 24/7. It is 11:20pm. You found a fire door propped open and are now inside a corridor. A torch beam hits you.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Torch in your face",
+      "text": "A security guard shouts, 'Stop right there! Hands where I can see them!' He looks nervous and is speaking into his radio. Your colleague whispers, 'We could duck back out the fire door and log it as detected.'",
+      "choices": [
+        { "label": "Stop, keep your hands visible, speak calmly: 'I'm a security tester hired by your company. I have a letter in my left jacket pocket. May I show you?'", "next": "n2", "points": 10, "feedback": "Correct. De-escalate first: stay still, hands visible, slow voice, ask before reaching for anything. The guard doesn't know who you are; your job is to make him feel safe so the process can work." },
+        { "label": "Run out the fire door with your colleague; being detected is a finding anyway.", "next": "end-bad", "points": 0, "feedback": "Fleeing turns a test into what looks like a burglary in progress, and can lead to a police chase. Most rules of engagement require you to stop and identify yourself when challenged." },
+        { "label": "Stay in character: 'I'm from IT, we're doing an urgent server patch.'", "next": "n1b", "points": 3, "feedback": "Some scopes allow a brief in-character attempt, but once a guard is alarmed and calling for backup, safety comes first. Keeping the pretext going raises the risk of force being used." }
+      ]
+    },
+    "n1b": {
+      "title": "Backup is coming",
+      "text": "The guard isn't buying it. 'IT doesn't come in through the fire exit. Police are on their way.' Your colleague is getting tense.",
+      "choices": [
+        { "label": "Drop the pretext, identify yourself as a tester, offer the letter and ask him to call the emergency contacts.", "next": "n2", "points": 7, "feedback": "Good recovery. The moment the pretext risks someone's safety, end it. Your authorisation letter and contacts exist for exactly this." },
+        { "label": "Argue that you have a right to be there and he should step aside.", "next": "end-bad", "points": 1, "feedback": "Arguing escalates. The guard is doing his job well. You are a stranger in a building at night; you lower tension, you don't win debates." }
+      ]
+    },
+    "n2": {
+      "title": "The police arrive",
+      "text": "Two police officers arrive. They read your letter. One says: 'Anyone could print this. And this says the office, but this corridor leads into the warehouse next door. Who owns this part?' You realise the propped door may have led you into a neighbouring building.",
+      "data": "Authorisation letter extract:\n'...authorised to test physical security of the Main Office, 12 Harbour Road...'\nEmergency contacts: Facilities Director (24/7), CISO (24/7)",
+      "choices": [
+        { "label": "Comply fully, stay calm, ask them to phone the listed emergency contacts, and be honest that you may be outside the scoped building.", "next": "n3", "points": 10, "feedback": "Honesty and cooperation are your best protection. Police need to verify independently, and the client contacts can confirm who you are. Admitting a possible scope error early builds credibility." },
+        { "label": "Insist the letter covers everything and refuse to answer more questions until your boss arrives.", "next": "n3", "points": 3, "feedback": "You can be polite about legal rights, but stonewalling while you might be outside scope makes you look like you're hiding something. Clarity and cooperation de-escalate." },
+        { "label": "Say you were invited by the warehouse too, to sound covered.", "next": "end-bad", "points": 0, "feedback": "Lying to police is a crime of its own and destroys trust in everything else you've said. If you're unsure of scope, say so." }
+      ]
+    },
+    "n3": {
+      "title": "Nobody answers",
+      "text": "The officer calls the Facilities Director. No answer. The CISO's line goes to voicemail. The officers say they'll take you to the station until it's sorted.",
+      "choices": [
+        { "label": "Go calmly, ask that your firm's on-call lead be notified, and let the process work.", "next": "n4", "points": 10, "feedback": "Right. Resisting arrest, even an arrest you think is wrong, makes everything worse. Your firm's on-call lead and lawyer handle it from here. Clear records will matter later." },
+        { "label": "Refuse to go and demand they keep calling until someone answers.", "next": "end-bad", "points": 1, "feedback": "Refusing police instructions can lead to force and extra charges. Advocacy happens through your firm and lawyer, not on the pavement at midnight." }
+      ]
+    },
+    "n4": {
+      "title": "Next morning: the review",
+      "text": "You're released the next morning after the CISO confirms the engagement. The client and your firm review what went wrong.",
+      "choices": [
+        { "label": "Recommend: confirm building ownership and boundaries during scoping, test that emergency contacts answer before every night test, and pre-notify local police where appropriate.", "next": "end-best", "points": 10, "feedback": "These are the lessons the industry took from the Coalfire case: scope must match who actually owns and controls each building, and contacts must be tested, not assumed." },
+        { "label": "Blame the client for not answering and move on.", "next": "end-ok", "points": 3, "feedback": "The client did fail, but so did scoping. A professional review fixes everyone's part of the system, including your own." }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A hard lesson, well learned",
+      "text": "No charges are filed. The report still delivers real findings: a propped fire door and a guard who responded well (he's praised by name, with his permission). Your firm adds a pre-test checklist: verified building ownership, a tested call to each emergency contact and a decision on police notification. The client renews and now uses the guard's response in training.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Released, not resolved",
+      "text": "You're released and the engagement is completed later. But because the scoping gaps aren't fixed, the next night test at a different client hits the same problem: an unanswered contact. Your firm decides to pause physical work until procedures are rewritten.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "From test to criminal case",
+      "text": "Your actions make you look like real intruders. You are arrested and charged with burglary-related offences. Even with an authorisation letter, the client's lawyers must prove scope, and the neighbouring building's owner never agreed to anything. Your firm spends months on legal costs, and the story makes local news.",
+      "choices": []
+    }
+  },
+  "debrief": "Physical tests carry real-world risk: guards, police and the public don't know you're a tester. When challenged, stop, keep hands visible, stay calm, ask before reaching for documents and identify yourself. Cooperate with police even when you believe you're in the right. The authorisation letter only protects you if scope matches the building's real owner and if emergency contacts actually answer, so verify both before testing. Never flee, lie or argue. And remember the guard who stopped you is a success story for the client.",
+  "real": "On 11 September 2019, Coalfire testers Gary DeMercurio and Justin Wynn were arrested inside the Dallas County Courthouse in Iowa during a test contracted by the Iowa State Court Administration. The county, which controlled the building, said the state could not authorise entry. Charges were reduced and later dismissed, and the case reshaped industry scoping practice."
+}

@@ -1,0 +1,206 @@
+{
+  "day": 6,
+  "week": 1,
+  "title": "Thinking, decisions & biases",
+  "theme": "Cognitive",
+  "minutes": 50,
+  "mindset": "Your mind runs on shortcuts that are usually right and predictably wrong - the skill is knowing which situations break them, and building checks for those moments.",
+  "cards": [
+    {
+      "title": "Two systems, one brain",
+      "body": "Psychologists describe two modes of thinking (the terms come from Stanovich & West, 2000, made famous by Daniel Kahneman's *Thinking, Fast and Slow*, 2011). **System 1** is fast, automatic and effortless: reading a face, finishing '2 + 2 ='. **System 2** is slow, deliberate and effortful: 17 x 24, filling a tax form. System 1 is the autopilot; System 2 is the pilot who takes over when alarms ring - but is lazy and easily tired. They are a useful metaphor for two kinds of processing, not two physical parts of the brain."
+    },
+    {
+      "title": "Heuristics: mental shortcuts",
+      "body": "A **heuristic** is a rule of thumb that gives a quick, good-enough answer. Amos Tversky and Daniel Kahneman's 1974 paper in *Science* described three famous ones. **Availability**: judging how common something is by how easily examples come to mind. **Representativeness**: judging by how much something resembles a stereotype. **Anchoring**: starting from a number and adjusting too little. Psychologist Gerd Gigerenzer adds a fair point: in the right environment, simple heuristics can beat complex calculations. Shortcuts are not stupid; mismatched shortcuts are."
+    },
+    {
+      "title": "Availability and representativeness",
+      "body": "After a plane crash on the news, many people fear flying more, though driving is far riskier per kilometre - vivid examples feel common. That is **availability**. Now meet Linda (Tversky & Kahneman, 1983): 31, outspoken, concerned with social justice. Is she more likely (a) a bank teller, or (b) a bank teller active in the feminist movement? Most people pick (b), yet (b) cannot be more likely than (a) - it is a subset. That is **representativeness** overriding probability: a good story beats the maths."
+    },
+    {
+      "title": "Anchors and frames",
+      "body": "In a 1974 experiment, people spun a wheel (rigged to land on 10 or 65), then estimated the percentage of African countries in the UN. Median guesses were 25% after 10 and 45% after 65 - a random number pulled answers. That is **anchoring**: salary negotiations, price tags and 'was N50,000, now N20,000' all use it. **Framing**: '90% survival' and '10% mortality' are the same fact, yet people choose differently. In the 1981 'disease problem', most chose the safe option when framed as lives saved, and the risky one when framed as lives lost."
+    },
+    {
+      "title": "Loss aversion",
+      "body": "In **prospect theory** (Kahneman & Tversky, 1979), losses hurt more than equal gains feel good - often estimated at about twice as much. Most people refuse a coin flip that wins N15,000 or loses N10,000, though it pays on average. This **loss aversion** explains why people hold losing investments, why 'Don't lose your account!' works better than 'Keep your account', and why scammers threaten closures and penalties. Some researchers argue the effect is smaller or context-dependent than often claimed (Gal & Rucker, 2018), but avoiding losses is a robust pull."
+    },
+    {
+      "title": "Overconfidence, confirmation, sunk cost",
+      "body": "**Overconfidence**: we think we know more than we do; the **planning fallacy** is underestimating how long tasks take - every software project you have seen. **Confirmation bias**: seeking and favouring evidence that supports what we already believe; Peter Wason's 1960 '2-4-6' task showed people test their rule by confirming, not by trying to disprove it. **Sunk cost fallacy**: continuing because of what you already invested ('we've spent N400 million, we can't stop'), instead of judging future costs and benefits. Spent money is gone either way."
+    },
+    {
+      "title": "How biases are weaponised - and defended",
+      "body": "Scammers and social engineers build lures from biases: **anchoring** (a fake 'original price'), **loss aversion** ('your account will be suspended in 24 hours'), **availability** (referencing a real recent breach in the news), **representativeness** (a perfect-looking invoice from a known supplier), and **sunk cost** (romance and investment scams asking for 'one last fee' to release your money). Telling people 'beware of biases' barely helps. What works is structure: verification rules, cooling-off periods, second approvers, checklists and asking 'what would make this false?'."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Base rates and Bayesian thinking",
+      "analogy": "A smoke alarm that is '99% accurate' still wakes you mostly for burnt toast, because real fires are so rare.",
+      "how": [
+        "The **base rate** is how common something is before you see any evidence (1% of people have a disease; 1 in 1,000 staff is a malicious insider).",
+        "A test has a **sensitivity** (how often it catches true cases) and a **false-positive rate** (how often it flags innocent cases).",
+        "When the base rate is low, even a good test produces mostly false alarms. Ignoring this is **base-rate neglect**.",
+        "Easiest method (Gigerenzer's 'natural frequencies'): imagine 1,000 people and count, instead of juggling percentages."
+      ],
+      "thinking": "Before reacting to any alert, test result or 'red flag', an expert asks: 'Out of everyone flagged, how many are actually positive?' - the positive predictive value.",
+      "risks": "Treating a positive screening result as a diagnosis; insider-threat or 'lie detection' tools that flag many innocent staff; profiling based on stereotypes (representativeness) instead of rates.",
+      "best": "Always ask for base rates and false-positive rates, use natural frequencies to explain risk to clients and executives, and treat flags as reasons for careful follow-up, not conclusions."
+    },
+    {
+      "name": "Debiasing: what actually helps",
+      "analogy": "You cannot stop your eyes seeing an optical illusion, but you can use a ruler. Debiasing is mostly about rulers, not willpower.",
+      "how": [
+        "**Consider the opposite**: ask 'what are reasons I might be wrong?' - shown to reduce anchoring and overconfidence in lab studies.",
+        "**Premortem** (Gary Klein, 2007): before a decision, imagine it has failed a year from now and write why. It legitimises doubt in teams.",
+        "**Reference class forecasting**: ask how long similar projects actually took, not how long this one 'should' take (counters the planning fallacy).",
+        "**Process controls**: checklists, independent estimates before discussion, decision rules decided in advance, cooling-off periods."
+      ],
+      "thinking": "Experts assume they are biased too - knowing about biases does not make you immune (the 'bias blind spot': we see biases in others more easily than in ourselves). They focus on changing the decision environment.",
+      "risks": "Using 'bias' as an insult to win arguments; long lists of 200 'biases' with weak evidence; and one famous chapter of *Thinking, Fast and Slow* on behavioural priming relied on studies that failed to replicate - Kahneman himself later acknowledged this.",
+      "best": "Pick the few biases that matter for a given decision, build a specific check for each, and measure whether decisions improve. In security, the best debiasing is a verification step that runs no matter how convincing the request is."
+    }
+  ],
+  "story": {
+    "title": "Kahneman and the Israeli flight instructors (1960s)",
+    "body": "Teaching flight instructors in the Israeli Air Force, Daniel Kahneman heard that praise made cadets worse and shouting made them better: after praise for a great landing, the next one was usually worse; after a scolding for a terrible landing, the next was usually better. Kahneman realised this was **regression to the mean**: extreme performances, good or bad, are partly luck and tend to be followed by more average ones - regardless of feedback. The instructors had invented a cause for a statistical pattern. **Lesson**: before crediting or blaming an intervention, ask whether results would have drifted back to normal anyway."
+  },
+  "hunt": "A vendor pitches an AI 'insider threat detector' to a 5,000-person company: 'It is 99% accurate! It catches 99% of malicious insiders and wrongly flags only 1% of normal staff.' The security manager says: 'So if it flags someone, we can be 99% sure they are a threat - let's suspend flagged staff pending investigation.' Assume about 5 real malicious insiders. What is the problem?\n\nAnswer: Base-rate neglect. With 5 insiders, the tool catches about 5. But 1% of the 4,995 innocent staff is about 50 false flags. So of about 55 flagged people, only about 5 (roughly 9%) are real threats - about 91% are innocent. Suspending them would harm many people, breach trust and possibly employment law. Treat a flag as a reason for careful, private review, not proof.",
+  "lab": {
+    "title": "Case lab: natural frequencies and a premortem",
+    "goal": "Calculate what a positive result really means, and run a structured check against biased decisions.",
+    "steps": [
+      "Read the screening case: a condition affects 1% of people. The test catches 90% of true cases (sensitivity) and gives a false positive in 9% of healthy people.",
+      "Imagine 1,000 people. Count true cases, true positives, healthy people and false positives.",
+      "Compute: of everyone who tests positive, what fraction truly has the condition?",
+      "Now a decision case: your team has spent N400 million on an app that users dislike. Run a 5-minute premortem and a sunk-cost check: 'If we were starting today, with zero spent, would we fund the next N100 million?'",
+      "Write your decision and which biases you guarded against."
+    ],
+    "numbers": [
+      {
+        "label": "Screening by natural frequencies",
+        "calc": "1,000 people x 1% = 10 have it -> 90% caught = 9 true positives.\n990 healthy x 9% = about 89 false positives.\nPositive tests = 9 + 89 = 98. Chance a positive is real = 9 / 98 = about 9%.",
+        "explain": "A 'positive' on a good test for a rare condition is still usually a false alarm. This is why screening positives get confirmatory testing. Gigerenzer found many doctors badly overestimate this figure."
+      },
+      {
+        "label": "Anchoring in action",
+        "calc": "Tversky & Kahneman (1974): wheel lands on 10 -> median estimate 25%. Wheel lands on 65 -> median estimate 45%. Same question: % of African countries in the UN.",
+        "explain": "Even an obviously random number shifted answers by 20 points. Real anchors (asking prices, first offers, 'original' prices) are more persuasive still."
+      },
+      {
+        "label": "Loss aversion ratio",
+        "calc": "Tversky & Kahneman (1992) estimated a loss aversion coefficient of about 2.25: losing N10,000 feels about as bad as gaining roughly N22,500 feels good.",
+        "explain": "This is why threats of loss ('your account will be closed') move people faster than offers of gain."
+      }
+    ],
+    "answer": "Screening: about 9 of 98 positives are real, so a positive result means roughly a 9% chance, not 90%. App decision: the N400 million is sunk and irrelevant to the choice. The premortem likely surfaces 'users do not need this feature' and 'we kept going because of pride and what we spent'. Judge only future costs and benefits: pivot, shrink or stop if the next N100 million would not be funded from scratch. Biases guarded: sunk cost, confirmation bias (only reading positive feedback), overconfidence and the planning fallacy."
+  },
+  "tech": {
+    "title": "Skill drill: the 5-minute premortem",
+    "why": "Teams make costly decisions with confident leaders, deadlines and sunk costs pushing them - exactly where biases thrive. The premortem is one of the few debiasing tools that is quick, cheap and socially easy, because it makes doubt a team task instead of disloyalty. You can use it for projects, job moves, big purchases and security changes, and it impresses in interviews as a sign of mature judgement.",
+    "lang": "drill",
+    "code": "Before a big decision (alone or with a team):\n\n1. STATE IT: 'We plan to ______ by ______.'\n2. TIME TRAVEL: 'It is one year from now. This was a disaster.\n   Take 2 minutes - everyone silently writes why it failed.'\n3. SHARE: go round, one reason each, no debate yet.\n   Leaders speak LAST so they do not anchor the room.\n4. BIAS CHECK - ask out loud:\n   - 'Are we continuing because of what we already spent?' (sunk cost)\n   - 'What evidence would show we are wrong? Have we looked?' (confirmation)\n   - 'How long did similar projects really take?' (planning fallacy)\n   - 'Is a number in our head just someone's first guess?' (anchoring)\n5. FIX: pick the top 2 failure reasons and add a safeguard for each.\n6. TRIPWIRE: 'We will stop or rethink if ______ happens by ______.'\n\nPersonal version: before any urgent money request,\n 'If this is a scam, what would it look like?' - then check that.",
+    "explain": "Run it today on a real decision: a purchase, a job application plan or a work task. Good looks like: specific failure reasons (not 'bad luck'), at least one uncomfortable idea surfacing, and a concrete tripwire with a date. In teams, collecting silent written answers before discussion prevents the loudest or most senior voice from anchoring everyone."
+  },
+  "terms": [
+    {
+      "term": "Dual-process theory",
+      "def": "The idea that thinking runs in two modes: fast, automatic System 1 and slow, effortful System 2.",
+      "use": "A 30-second deadline keeps people in System 1 - dual-process theory explains why urgency is in every phishing lure."
+    },
+    {
+      "term": "Availability heuristic",
+      "def": "Judging how likely or common something is by how easily examples come to mind.",
+      "use": "After the ransomware story in the news, the board's risk ranking shifted - that is the availability heuristic, not new data."
+    },
+    {
+      "term": "Representativeness heuristic",
+      "def": "Judging probability by how much something matches a typical image or stereotype, often ignoring actual rates.",
+      "use": "'He doesn't look like a hacker' is the representativeness heuristic - attackers rarely look like the stereotype."
+    },
+    {
+      "term": "Anchoring effect",
+      "def": "Relying too heavily on the first number or piece of information offered, and adjusting too little from it.",
+      "use": "Make the first offer in a negotiation - the anchoring effect will pull the final figure toward it."
+    },
+    {
+      "term": "Loss aversion",
+      "def": "The tendency for losses to feel more powerful than equal gains - often estimated at about twice as strong.",
+      "use": "'Your account will be closed' exploits loss aversion far more than 'claim a bonus' ever could."
+    },
+    {
+      "term": "Base-rate neglect",
+      "def": "Ignoring how common something is in the first place when judging what a piece of evidence means.",
+      "use": "Suspending everyone the tool flags is base-rate neglect - most flags will be false positives."
+    },
+    {
+      "term": "Sunk cost fallacy",
+      "def": "Continuing a course of action because of resources already spent, rather than future costs and benefits.",
+      "use": "The 'final release fee' in investment scams is a sunk cost fallacy trap - each payment makes stopping feel harder."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A screening test catches 90% of cases and has a 9% false-positive rate. The condition affects 1% of people. Roughly what is the chance that a person who tests positive has it?",
+      "options": [
+        "About 90%",
+        "About 50%",
+        "About 99%",
+        "About 9%"
+      ],
+      "answer": 3,
+      "why": "Of 1,000 people: 9 true positives and about 89 false positives. 9 / 98 is about 9%. Low base rates mean most positives are false alarms."
+    },
+    {
+      "q": "Most people judge 'Linda is a bank teller and active feminist' as more likely than 'Linda is a bank teller'. Why is this an error?",
+      "options": [
+        "Because feminists rarely work in banks",
+        "Because a combination of two conditions can never be more probable than one of them alone",
+        "Because the description was too short",
+        "Because people should always choose the first option"
+      ],
+      "answer": 1,
+      "why": "This is the conjunction fallacy, driven by representativeness: the detailed story fits our stereotype, but probability rules say a subset cannot be bigger than the set."
+    },
+    {
+      "q": "A phishing email says 'Your payroll account will be suspended in 24 hours unless you verify now.' Which bias does it mainly exploit?",
+      "options": [
+        "Loss aversion, combined with urgency",
+        "The planning fallacy",
+        "Representativeness",
+        "Regression to the mean"
+      ],
+      "answer": 0,
+      "why": "Threatened loss (salary, account access) plus a deadline pushes fast System 1 action before checking."
+    },
+    {
+      "q": "Flight instructors noticed that cadets usually did worse after praise and better after criticism. What is the best explanation?",
+      "options": [
+        "Praise makes people complacent",
+        "Criticism is the most effective teaching method",
+        "Regression to the mean: extreme performances tend to be followed by more average ones regardless of feedback",
+        "The cadets were deliberately rebelling"
+      ],
+      "answer": 2,
+      "why": "Kahneman realised exceptional landings were partly luck. The next landing drifted back to average whatever the instructor said."
+    },
+    {
+      "q": "Which approach is most likely to reduce biased decisions in a team?",
+      "options": [
+        "Telling everyone to be less biased",
+        "Letting the most senior person speak first to save time",
+        "Giving the team a list of 200 cognitive biases to memorise",
+        "Collecting independent written estimates before discussion and running a premortem"
+      ],
+      "answer": 3,
+      "why": "Awareness alone does little. Changing the process - independent judgements, premortems, decision rules - reduces anchoring, conformity and overconfidence."
+    }
+  ],
+  "talk": {
+    "scenario": "A CISO asks you: 'Our new user-behaviour analytics tool is 99% accurate. When it flags someone, should HR act immediately?'",
+    "model": "I would not act on a flag alone, because of base-rate neglect. If around 1 in 1,000 staff is a real malicious insider, a tool with a 1% false-positive rate will flag about ten innocent people for every genuine case - so most flags are false alarms. I would treat flags as a reason for quiet, proportionate review by trained analysts, look for corroborating evidence, and track the tool's real positive predictive value over time. Acting immediately would damage trust and fairness, and could expose us legally."
+  },
+  "reflect": "Think of a decision where you kept going mainly because of what you had already invested - money, time, a relationship, a course of study. If you had to decide today from zero, what would you choose, and what is stopping you?"
+}

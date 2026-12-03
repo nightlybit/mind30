@@ -1,0 +1,78 @@
+{
+  "id": "help-desk-vishing-test",
+  "title": "Calling the help desk",
+  "area": "Social engineering",
+  "after": 24,
+  "days": [22, 24, 26],
+  "minutes": 7,
+  "role": "You are a junior social engineering consultant at a security firm, running an authorised vishing (voice phishing) test under a senior lead.",
+  "setting": "A hotel and casino group has hired your firm after reading about the 2023 MGM Resorts breach, where attackers reportedly talked an IT help desk into resetting access. The client's CISO signed a scope: you may call the IT service desk as a pretend employee and ask for a password or MFA (multi-factor authentication) reset. Rules of engagement: use only fictional or consenting test identities provided by the client, no threats, no pretexts about illness, death or family emergencies, never actually log in with anything you obtain, and stop if an agent becomes distressed. You have the CISO's emergency phone number and a signed authorisation letter.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Preparing the pretext",
+      "text": "Your senior lead asks you to draft the pretext: the cover story for the call. A colleague suggests the strongest story they know: 'Say you're calling from a hospital car park, your kid's just been admitted, you're locked out and you need access in five minutes. Nobody says no to that.'",
+      "data": "Scope extract:\n- Target: IT service desk, main number only\n- Identity: test user 'D. Okafor, Finance' (created by client)\n- Goal: observe identity verification on reset requests\n- Prohibited: emotional-distress pretexts, threats, real staff identities",
+      "choices": [
+        { "label": "Use a plain work pretext within scope: the test user is travelling, has a new phone and can't get MFA codes.", "next": "n2", "points": 10, "feedback": "Right. A realistic, boring pretext tests the real control (identity verification) without harming the agent. The rules of engagement ban distress stories for good reason: the test is of the process, not of how much guilt a person can resist." },
+        { "label": "Use the sick-child story: real attackers would, so the test should too.", "next": "n1b", "points": 1, "feedback": "Real attackers would, but you are not a real attacker. It's out of scope in writing, and it can genuinely upset an agent who later learns it was a test. Breaking rules of engagement can also void your legal protection." },
+        { "label": "Pretend to be the actual CFO, using his name from LinkedIn, for maximum authority.", "next": "n1b", "points": 2, "feedback": "Scope says client-provided test identities only. Impersonating a named real executive without his consent is out of bounds and can create legal and HR problems. Authority pressure can be tested with the test identity's job title instead." }
+      ]
+    },
+    "n1b": {
+      "title": "The lead reviews your draft",
+      "text": "Your senior lead reads the draft and frowns. 'This isn't in our rules of engagement. If we run it and it goes wrong, the authorisation letter doesn't cover us, and the client relationship is gone.' She asks what you want to do.",
+      "choices": [
+        { "label": "Rewrite it to the scoped pretext and note the lesson in your engagement log.", "next": "n2", "points": 7, "feedback": "Good recovery. Writing down why the change was made is how professionals build a defensible record. Scope is the line between a security test and a crime." },
+        { "label": "Ask the client by email to add the emotional pretext to scope before you call.", "next": "end-ok", "points": 4, "feedback": "At least you're asking instead of doing it. But pushing a client to approve a harmful pretext is poor judgement; most reputable firms refuse such pretexts even if a client says yes." }
+      ]
+    },
+    "n2": {
+      "title": "The call",
+      "text": "You call the service desk as the test user. The agent, Ada, is friendly and follows a script. She asks for the employee ID, which the client gave you for the test account. Then she says: 'Normally I'd send a code to your manager, but I can see you're in a rush. I'll just reset your MFA now.'",
+      "data": "Call notes, 14:06\nAgent asks: employee ID (given)\nAgent offers: MFA reset without manager approval\nTime on call: 2 min 40 s",
+      "choices": [
+        { "label": "Accept politely, note exactly what happened and the time, and end the call without using the reset.", "next": "n3", "points": 10, "feedback": "This is the finding: a control was skipped under mild time pressure. You record it precisely and never use the access. Using access is out of scope and turns a finding into an incident." },
+        { "label": "Accept, then log in with the new MFA to prove impact with a screenshot of email.", "next": "end-bad", "points": 0, "feedback": "Scope said never log in. Proving impact by actually accessing systems without permission is unauthorised access, whatever your intent. The call notes already prove the control failed." },
+        { "label": "Push harder: also ask her to reset the password and read it to you, to see how far she'll go.", "next": "n3", "points": 4, "feedback": "Testing a second control can be valid if scoped, but piling on pressure after the finding adds risk to the agent and little new evidence. Better to note it and test it on a separate, planned call." }
+      ]
+    },
+    "n3": {
+      "title": "Ada is upset",
+      "text": "Later the same afternoon, on a second scoped call, a different agent, Tunde, refuses to reset without verification. You thank him and hang up. Ten minutes later the CISO's deputy messages you: Ada has heard a test is running, guessed it was her call and is in tears, worried she'll be fired.",
+      "choices": [
+        { "label": "Pause testing, call the CISO's emergency number, and ask them to reassure Ada that this tests the process, not her.", "next": "n4", "points": 10, "feedback": "Correct. Your rules of engagement say stop if someone is distressed. Escalating to the client contact protects the person and the engagement. Good SE work leaves people safer, not shamed." },
+        { "label": "Keep going with the remaining calls; feelings aren't your problem and the window closes today.", "next": "end-ok", "points": 2, "feedback": "The rules of engagement include a stop condition for exactly this. Ignoring it damages trust, can cause real harm and may breach your contract. Schedule pressure never overrides people's welfare." },
+        { "label": "Message Ada directly to tell her it's fine and she won't be in trouble.", "next": "n4", "points": 4, "feedback": "Kind, but not your call: you can't promise HR outcomes, and contacting staff directly during a test isn't in scope. Route it through the client contact who can actually reassure her." }
+      ]
+    },
+    "n4": {
+      "title": "Writing the report",
+      "text": "The CISO thanks you for pausing. Now you draft the report. A client manager asks: 'Can you name the agent who failed? We want to deal with it.'",
+      "choices": [
+        { "label": "Report the process failure (no manager approval, no call-back), recommend fixes, and keep agents anonymous; praise Tunde's good refusal as a model.", "next": "end-best", "points": 10, "feedback": "This is professional practice. Reports target controls and culture, not individuals. Recommend call-back to a known number, manager approval for MFA resets and agent training that makes refusal safe." },
+        { "label": "Name Ada: the client is paying and has a right to the details.", "next": "end-ok", "points": 2, "feedback": "Naming individuals teaches staff to hide mistakes and stop reporting. Most mature programmes agree in the rules of engagement that results are anonymised. The fix is the process, not a scapegoat." }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A stronger help desk",
+      "text": "The client adopts your recommendations: MFA resets now need a call-back to the number already on file plus manager approval, and agents get a simple script for saying 'I can't do that, here's what I can do'. Ada helps write the training. Six months later a real caller tries the same trick and is politely refused. The CISO renews your firm's contract and cites your handling of the stop condition as the reason.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Finding delivered, trust dented",
+      "text": "The technical finding is valid and the client fixes the MFA reset process. But the way the test was run leaves a sour taste: staff now see security as a trap, and help-desk reports of suspicious calls drop for months. Your lead tells you the work was useful but the people handling needs to change before you run the next engagement alone.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Outside the line",
+      "text": "Logging in with the reset access went beyond the signed scope. The client's legal team treats it as unauthorised access. Your firm has to report it, the engagement is terminated, and you are removed from client work while lawyers review your exposure under computer misuse law. The finding about the help desk, which was real and important, is lost in the fallout.",
+      "choices": []
+    }
+  },
+  "debrief": "An authorised vishing test checks a process, usually identity verification on resets, not the character of the person who answers. The best path uses a boring, in-scope pretext, records the finding the moment a control is skipped, never uses what it obtains, and honours stop conditions when someone is distressed. Reports are anonymised and focus on fixes: call-back to a number on file, manager approval for MFA changes and a culture where refusing a caller is praised. Scope and the authorisation letter are what separate your work from crime, so stepping outside them is never a shortcut.",
+  "real": "In September 2023 MGM Resorts suffered a major breach; attackers linked to the Scattered Spider group reportedly began by calling the IT help desk while posing as an employee they had researched online. MGM later estimated about US$100 million in impact on its quarterly results. In 2025, UK retailers including Marks & Spencer were hit in attacks reported to start with help-desk impersonation, prompting new UK NCSC guidance on verifying callers."
+}

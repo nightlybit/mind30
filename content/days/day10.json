@@ -1,0 +1,205 @@
+{
+  "day": 10,
+  "week": 2,
+  "title": "Going along: conformity, obedience & roles",
+  "theme": "Social",
+  "minutes": 45,
+  "mindset": "Ordinary people do surprising things under group pressure and authority, but the famous studies are more nuanced than the legends, and one voice of dissent changes everything.",
+  "cards": [
+    {
+      "title": "Why we go along with the group",
+      "body": "Humans evolved in small groups where being rejected could mean death, so we are wired to fit in. Psychologists separate two pressures. **Normative influence:** going along to be liked or avoid embarrassment, like laughing at a joke you did not get. **Informational influence:** going along because you assume others know better, like following a crowd towards an exit in a building you do not know. Both are often sensible. Problems arise when the group is wrong, or when someone deliberately fakes a crowd or an authority."
+    },
+    {
+      "title": "Asch's lines (1951)",
+      "body": "Solomon Asch asked people to say which of three lines matched a target line, an easy task. But the other 'participants' were actors who sometimes gave the same wrong answer. On those critical trials, about a third of answers went along with the wrong majority; about three quarters of people conformed at least once, while about a quarter never did. Crucially, when just **one actor gave the right answer**, conformity dropped sharply. A meta-analysis by Bond and Smith (1996) found higher conformity in more collectivist cultures and declining conformity in the US over time."
+    },
+    {
+      "title": "Milgram's obedience studies (1961-62, published 1963)",
+      "body": "Stanley Milgram at Yale told volunteers they were helping study learning by giving electric shocks to a 'learner' (an actor, no real shocks) for wrong answers. An experimenter in a grey lab coat calmly insisted 'please continue'. In the best-known version, 26 of 40 men (65%) went to the maximum 450 volts. But Milgram ran over 20 variations: obedience fell when the experimenter gave orders by phone, when the learner was in the same room, and to 10% when two peers refused. Many participants were visibly distressed: obedience did not mean they were happy to do it."
+    },
+    {
+      "title": "Zimbardo's prison study: the legend vs the record",
+      "body": "In 1971 Philip Zimbardo turned a Stanford basement into a mock prison with student 'guards' and 'prisoners'. It was stopped after six days, and was long taught as proof that roles alone turn good people cruel. Later evidence complicated this. Recordings and archives analysed by Thibault Le Texier (2018) showed the guards were briefed and encouraged to be tough, and one prisoner later said his breakdown was partly acted. The BBC Prison Study (Reicher and Haslam, 2002) found guards did not spontaneously become tyrants. Lesson: leadership and identity, not roles alone, drive abuse."
+    },
+    {
+      "title": "The bystander effect, and the Kitty Genovese myth",
+      "body": "In 1964 the New York Times reported that 38 neighbours watched Kitty Genovese's murder and did nothing. Later investigations, and Manning, Levine and Collins (2007), showed this was badly exaggerated: few saw the attack and at least one person called police. Still, Darley and Latane's 1968 experiments showed a real effect: people alone helped faster than people who believed others were present, through **diffusion of responsibility**. Yet a 2020 study of real CCTV footage (Philpot and colleagues) found someone intervened in about 9 of 10 public conflicts. Groups often do help."
+    },
+    {
+      "title": "Deindividuation and roles",
+      "body": "**Deindividuation** is losing your sense of individual identity in a crowd, uniform or online anonymity. In a 1976 Halloween study (Diener and colleagues), trick-or-treaters who were anonymous and in groups were more likely to take extra sweets. Modern research (Reicher's social identity model) shows anonymity does not make people mindless; it makes them follow the **group's norms** more strongly, good or bad. A masked crowd can riot or protect; it depends on the identity it shares. This explains online pile-ons, mob justice and also disciplined peaceful protests."
+    },
+    {
+      "title": "Authority as a social engineering lever",
+      "body": "Attackers rarely need hypnosis; they borrow authority. A caller claiming to be the CEO, IT, the bank or the police; a hi-vis vest and clipboard; an email signed by the finance director. Business email compromise and help-desk vishing attacks such as MGM Resorts (2023) exploited exactly this. In **authorised** red-team tests, testers use authority pretexts only within signed scope and rules of engagement; impersonating real police or officials is illegal and off-limits. Defenders build a culture where **checking authority is normal and rewarded**, and where saying 'let me verify' is never insubordination."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Obedience: agentic state vs engaged followership",
+      "analogy": "Milgram's view: people become like a tool in someone else's hand. The newer view: people are more like fans of a cause, who keep going because they believe in what the leader says the project is for.",
+      "how": [
+        "Milgram proposed an **agentic state**: people see themselves as the instrument of an authority, so responsibility shifts upward.",
+        "Small incremental steps (15 volts at a time) made stopping harder: each step was only slightly worse than the last.",
+        "Haslam and Reicher's **engaged followership** account notes that the prod 'you have no other choice, you must go on' produced the least obedience; people continued when they identified with the science, not when ordered.",
+        "Gina Perry's archival research (2012) showed deviations from the script and that many participants doubted the shocks were real, so the 65% figure needs caution."
+      ],
+      "thinking": "An expert asks: 'Who does this person identify with in this moment, and how has the request been broken into small steps?' Fraudsters build identification ('we are on the same team, helping the company') and escalate gradually.",
+      "risks": "Using Milgram to say 'anyone would commit atrocities' ignores the large minority who refused and the conditions that cut obedience. Replications are partial for ethical reasons: Burger (2009) stopped at 150 volts, finding about 70% continued past that point, similar to Milgram's rate at that point.",
+      "best": "Design organisations where dissent is safe: escalation paths, the right to stop work (as in oil and gas 'stop work authority'), two-person rules, and leaders who thank people for challenging them."
+    },
+    {
+      "name": "Authority cues in attacks and defences",
+      "analogy": "An authority cue is like a costume: the uniform, title or tone sets off our 'obey' reflex before we check who is actually wearing it.",
+      "how": [
+        "Cues include titles, uniforms, confident tone, jargon, official logos, and urgency from 'above'.",
+        "Hofling and colleagues (1966) found 21 of 22 nurses began to give an overdose of an unfamiliar drug on a phone order from an unknown 'doctor' (stopped before reaching the patient). A 1977 replication with a familiar drug and colleagues to consult found far less compliance: context matters.",
+        "In attacks: 'This is the CFO, I am in a board meeting, wire the payment now.' Deepfake voice and video now strengthen the cue (Arup, Hong Kong, 2024).",
+        "In defence: verify through a known channel, require a second approver, and make process the authority, not the person."
+      ],
+      "thinking": "Defenders ask: 'If the real CEO asked this, would our process still require verification?' If yes, the attacker's authority is useless. Ethical testers ask: 'Is this pretext in scope, and could it cause real harm or distress?'",
+      "risks": "Training that only says 'be suspicious' can make staff afraid to help genuine executives. Tests that humiliate staff damage trust. Impersonating law enforcement, emergency services or using pretexts about bereavement or medical crises is unethical and often illegal.",
+      "best": "Leaders publicly endorse verification ('I will never be offended if you call me back'). Authorised tests are scoped in writing, results are reported as process gaps, and individuals are never named and shamed."
+    }
+  ],
+  "story": {
+    "title": "Milgram's obedience studies and what the archives revealed (1961-2012)",
+    "body": "Milgram began his studies in 1961, months after the trial of Nazi official Adolf Eichmann began, asking whether ordinary people would harm others on command. His 1963 paper reported 65% full obedience and shocked the world. It also sparked ethics reforms: deception and distress led to stronger research ethics review. In 2012 Gina Perry's book 'Behind the Shock Machine' used archives to show the experimenter improvised prods, debriefs were often incomplete, and many participants suspected the set-up. Lesson: the core finding, that situations strongly shape obedience, holds up in partial replications, but the story is about identification and gradual steps, not blind robots."
+  },
+  "hunt": "A security awareness trainer tells staff: 'The Stanford Prison Experiment proved that anyone given power becomes a sadist, and Kitty Genovese died because 38 people watched and did nothing. So you cannot trust anyone, and if you see something wrong in a crowd, no one will act.' What is the problem?\n\nAnswer: Both examples are outdated legends. The Stanford Prison Experiment had coached guards and demand characteristics (Le Texier, 2018), and the BBC Prison Study did not replicate spontaneous tyranny. The Genovese '38 witnesses' story was exaggerated by the press (Manning, Levine and Collins, 2007), and real CCTV research shows bystanders usually intervene. The message also teaches helplessness. A better message: situations and leadership strongly shape behaviour, so build clear processes and encourage people to be the first to speak up.",
+  "lab": {
+    "title": "Read Milgram's variations like a risk analyst",
+    "goal": "Use the variation data to identify which conditions increase or decrease obedience, and map them to workplace controls.",
+    "steps": [
+      "Look at the approximate full-obedience rates (to 450 volts) from Milgram's variations below.",
+      "For each, name the factor that changed: closeness to the victim, presence of authority, prestige of setting, or peer behaviour.",
+      "Rank factors by how much they reduced obedience.",
+      "Translate the strongest factors into controls an organisation can use against authority-based fraud."
+    ],
+    "numbers": [
+      {
+        "label": "Baseline vs proximity",
+        "calc": "Learner in another room (voice feedback): 65%\nLearner in same room: 40%\nParticipant must press learner's hand to plate: 30%",
+        "explain": "The closer and more visible the harm, the less people obey."
+      },
+      {
+        "label": "Authority presence and prestige",
+        "calc": "Experimenter gives orders by phone: about 20-23% (sources differ)\nRun-down office in Bridgeport instead of Yale: about 48%",
+        "explain": "Physical presence of authority matters greatly; institutional prestige matters somewhat."
+      },
+      {
+        "label": "Peer dissent",
+        "calc": "Two fellow 'teachers' refuse to continue: 10%",
+        "explain": "The single biggest drop: seeing others resist gives permission to resist."
+      }
+    ],
+    "answer": "Peer dissent and distance of authority had the strongest effects, then visibility of harm. Workplace controls: (1) **make dissent visible and normal** - a culture where colleagues say 'let us verify' together; (2) **remove remote-authority shortcuts** - a phone or email instruction from 'the boss' never bypasses process; (3) **make harm visible** - show staff real cases of BEC losses so the victim is not abstract; (4) **two-person rules** so no single person faces the pressure alone. Caveat: these figures come from small samples (often 40 people) and archival critiques, so treat them as directional."
+  },
+  "tech": {
+    "title": "Skill drill: be the first dissenter, safely",
+    "why": "Asch and Milgram both show that one person speaking up frees others to do the same. Whether it is a doubtful payment request, an unsafe shortcut on site, a colleague being harassed or a clinical decision that seems wrong, the ability to dissent respectfully, without wrecking relationships, is a core professional skill. It is also the most powerful human defence against social engineering.",
+    "lang": "drill",
+    "code": "PART A - Challenging an authority request (e.g. urgent payment from 'the CFO')\n1. Acknowledge: 'I understand this is urgent and I want to help.'\n2. State the process: 'Our policy is to verify payment changes by call-back.'\n3. Act: 'I am calling you on the number in the directory now.'\n4. Hold the line under pressure: 'I would get in trouble with you if I skipped it.'\n5. Escalate if needed: 'I will loop in my manager so we can move fast and safely.'\n\nPART B - Breaking group conformity in a meeting\n6. 'Can I offer a different view before we decide?'\n7. 'I might be missing something, but the data shows ___.'\n8. 'What would have to be true for us to be wrong?'\n\nPART C - Bystander in public (the 5 Ds, choose what is safe)\n9. Distract: interrupt casually ('Excuse me, do you know the time?').\n10. Delegate: get security, staff or call emergency services.\n11. Document: record only if safe and give it to the person harmed.\n12. Delay: check on the person afterwards.\n13. Direct: speak up briefly if safe ('Leave her alone').",
+    "explain": "Rehearse Part A out loud twice, then role-play it with a friend playing an angry executive. Good looks like: calm tone, no apology for following process, and verification through a channel you chose, not one the caller gave. In public, your own safety comes first; delegating to police or staff is a valid, brave choice."
+  },
+  "terms": [
+    {
+      "term": "Normative social influence",
+      "def": "Conforming in order to be accepted or avoid rejection, even when you privately disagree.",
+      "use": "\"Nobody questioned the vendor's bank change because of normative social influence: the whole team seemed fine with it.\""
+    },
+    {
+      "term": "Agentic state",
+      "def": "Milgram's term for a mindset in which a person sees themselves as carrying out another's wishes, so they feel less personally responsible.",
+      "use": "\"The clerk slipped into an agentic state: 'the director told me to, so it is on him'.\""
+    },
+    {
+      "term": "Engaged followership",
+      "def": "Haslam and Reicher's reinterpretation of obedience: people follow harmful instructions when they identify with the leader and believe in the cause, not simply because they are ordered.",
+      "use": "\"From an engaged followership view, the fraudster's 'we are saving the company' story mattered more than his title.\""
+    },
+    {
+      "term": "Diffusion of responsibility",
+      "def": "Feeling less personally responsible to act when other people are present, because responsibility seems shared.",
+      "use": "\"Everyone saw the suspicious email in the group chat; diffusion of responsibility meant nobody reported it.\""
+    },
+    {
+      "term": "Pluralistic ignorance",
+      "def": "When most people privately doubt something but assume others accept it, so everyone stays quiet and the false norm continues.",
+      "use": "\"The safety audit found pluralistic ignorance: each worker thought the shortcut was fine because no one else objected.\""
+    },
+    {
+      "term": "Deindividuation",
+      "def": "Reduced self-awareness and individual identity in crowds, uniforms or anonymity, which strengthens conformity to the group's norms.",
+      "use": "\"Anonymous accounts in the pile-on show deindividuation; people follow the group's hostile norm.\""
+    },
+    {
+      "term": "Authority cue",
+      "def": "A signal, such as a title, uniform, logo or confident tone, that triggers automatic deference before the claim is checked.",
+      "use": "\"The fake invoice relied on authority cues: the CFO's name, the logo and a formal tone.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In Asch's line studies, what most reduced conformity?",
+      "options": [
+        "Making the lines harder to tell apart",
+        "Having one other person give the correct answer",
+        "Increasing the majority from 7 to 15 people",
+        "Paying participants more"
+      ],
+      "answer": 1,
+      "why": "A single ally breaks unanimity and dramatically reduces conformity. Harder tasks typically increase conformity, and larger majorities add little beyond about 3-4 people."
+    },
+    {
+      "q": "Which statement about the Stanford Prison Experiment is most accurate today?",
+      "options": [
+        "It proved roles alone make people cruel and has been replicated many times",
+        "It showed prisoners always rebel",
+        "It was a large randomised controlled trial with 1,000 participants",
+        "Archival work showed guards were encouraged to be tough and demand characteristics were strong, so it is weak evidence that roles alone cause abuse"
+      ],
+      "answer": 3,
+      "why": "Le Texier (2018) and others documented coaching and acting. The BBC Prison Study did not find spontaneous tyranny. The SPE is now used to teach research critique as much as social influence."
+    },
+    {
+      "q": "An attacker calls the help desk claiming to be a senior executive travelling abroad and demands a password reset immediately. Which defence best counters the authority lever?",
+      "options": [
+        "A required identity verification process that applies to everyone, endorsed publicly by leadership",
+        "Reset only if the caller sounds confident",
+        "Train staff to be rude to all executives",
+        "Ask the caller for their employee ID number and proceed if they give it"
+      ],
+      "answer": 0,
+      "why": "When process is the authority and leaders support it, impersonated status loses its power. Employee IDs and confidence are easy to obtain or fake through OSINT."
+    },
+    {
+      "q": "What did Philpot and colleagues' 2020 analysis of real CCTV footage find?",
+      "options": [
+        "Nobody ever intervenes in public conflicts",
+        "Someone intervened in about 9 of 10 conflicts, and larger groups made it more likely that at least one person helped",
+        "Bystanders only intervene in the UK",
+        "Intervention made conflicts much worse"
+      ],
+      "answer": 1,
+      "why": "Across the UK, the Netherlands and South Africa, intervention was the norm. The lab bystander effect is real for individuals, but the 'crowds never help' legend is wrong."
+    },
+    {
+      "q": "A red-team consultant proposes impersonating a police officer during an authorised physical test because it would be 'very realistic'. What is the right call?",
+      "options": [
+        "Approve it, since the client signed a contract",
+        "Approve it if the consultant wears a real uniform",
+        "Reject it: impersonating police is illegal in most countries and beyond ethical limits even in an authorised engagement",
+        "Approve it, but only at night"
+      ],
+      "answer": 2,
+      "why": "A client cannot authorise breaking the law against impersonating public officials. Professional rules of engagement exclude such pretexts and anything likely to cause real harm or distress."
+    }
+  ],
+  "talk": {
+    "scenario": "A CISO asks you: 'Why do smart employees fall for CEO-fraud calls, and what should we change?'",
+    "model": "It is less about intelligence and more about situation: authority cues, urgency and isolation push people into an agentic state where responsibility feels like it belongs to the boss. Milgram's variations show obedience drops sharply when authority is remote and when peers dissent, and Asch shows one ally breaks conformity. So I would make process the authority: mandatory call-back on a known number for payments and resets, two-person approval, and visible leadership statements that verification is always welcome. We can test it with an authorised, scoped vishing exercise and report process gaps rather than naming individuals."
+  },
+  "reflect": "Recall a time you went along with a group or a boss when you privately disagreed. Was the pressure normative or informational? What would 'being the first dissenter' have looked like, and what would make it easier next time?"
+}

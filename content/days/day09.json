@@ -1,0 +1,205 @@
+{
+  "day": 9,
+  "week": 2,
+  "title": "Who we are: personality & intelligence",
+  "theme": "Personality & intelligence",
+  "minutes": 45,
+  "mindset": "Personality and intelligence are measurable differences on continuous scales, not boxes or destiny, and every test is only as good as its reliability and validity.",
+  "cards": [
+    {
+      "title": "The trait approach: describing people with dimensions",
+      "body": "A **trait** is a fairly stable tendency to think, feel and act in certain ways across situations, like a default setting. In 1936 Gordon Allport and Henry Odbert combed an English dictionary and found about 18,000 words describing people. The **lexical hypothesis** says important differences get words in every language. Researchers then used **factor analysis**, a statistical method that groups words that tend to go together, like sorting a messy drawer into a few compartments. The result, refined over decades, is a handful of broad dimensions instead of thousands of adjectives."
+    },
+    {
+      "title": "The Big Five: OCEAN",
+      "body": "**Openness** (curious, imaginative vs conventional), **Conscientiousness** (organised, dependable vs spontaneous, careless), **Extraversion** (sociable, energetic vs quiet, reserved), **Agreeableness** (warm, cooperative vs critical, competitive) and **Neuroticism** (prone to worry and low mood vs calm). Developed by Lewis Goldberg, Paul Costa, Robert McCrae and others. Each is a sliding scale where most people sit near the middle, like height. Twin studies suggest roughly 40-50% of differences are linked to genes. Conscientiousness modestly predicts job performance across many roles."
+    },
+    {
+      "title": "HEXACO and the Dark Triad",
+      "body": "Kibeom Lee and Michael Ashton's **HEXACO** model adds a sixth factor: **Honesty-Humility** (sincere, fair, modest vs manipulative, greedy, entitled). Low Honesty-Humility overlaps heavily with the **Dark Triad** (Paulhus and Williams, 2002): **narcissism** (grandiose, needs admiration), **Machiavellianism** (cynical, strategic manipulation) and subclinical **psychopathy** (callous, impulsive, low remorse). Some researchers add sadism to make a 'Dark Tetrad'. These are traits everyone has to some degree, not diagnoses. High scorers are overrepresented among workplace bullies, fraudsters and manipulators."
+    },
+    {
+      "title": "MBTI: popular but weak",
+      "body": "The **Myers-Briggs Type Indicator** was developed by Katharine Briggs and Isabel Briggs Myers from the 1940s, based on Carl Jung's ideas. It sorts people into 16 types using four either/or splits. Problems: most traits are bell-shaped, so splitting at the middle puts very similar people in opposite boxes; many people get a different type when retested weeks later; and it predicts job performance poorly. It lacks a neuroticism dimension. It can start conversations, but professionals do not use it for hiring or diagnosis. The Big Five does the same job with far better evidence."
+    },
+    {
+      "title": "Does personality change?",
+      "body": "Yes, slowly. Rank-order stability rises with age: your position relative to peers becomes more consistent into midlife (Roberts and DelVecchio, 2000). But average levels shift too. The **maturity principle** (Roberts, Walton and Viechtbauer, 2006): most people become more conscientious, more agreeable and less neurotic from their twenties to their sixties. Roles such as a first job or parenthood, therapy and deliberate practice can nudge traits. Think of personality as a riverbed: stable in shape, but slowly carved by what flows through it."
+    },
+    {
+      "title": "Intelligence and g",
+      "body": "In 1904 Charles Spearman noticed that people who do well on one type of mental test tend to do well on others. He called this shared factor **g** (general intelligence). Modern IQ tests such as the Wechsler scales measure verbal comprehension, reasoning, working memory and processing speed, scored so the average is 100 and the standard deviation 15: about 68% of people score 85-115 and about 95% score 70-130. IQ predicts school results, job training success and even health, but it is not a measure of a person's worth, wisdom or character."
+    },
+    {
+      "title": "Myths: multiple intelligences and 'learning styles'",
+      "body": "Howard Gardner's **multiple intelligences** (1983), such as musical, bodily and interpersonal, inspired teachers, but there is little evidence that these are separate intelligences rather than talents plus g. Lynn Waterhouse (2006) and others reviewed the lack of empirical support. Similarly, teaching to a student's preferred 'learning style' (visual, auditory, kinesthetic) has repeatedly failed proper tests (Pashler and colleagues, 2008). Real skills and interests vary, of course. But when a theory is wildly popular yet poorly tested, a professional says so politely."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Psychometrics: reliability and validity",
+      "analogy": "A bathroom scale is **reliable** if it gives the same number when you step on twice, and **valid** if that number is your real weight. A scale stuck at 70 kg is perfectly reliable and totally invalid.",
+      "how": [
+        "**Reliability** types: test-retest (same score over time), internal consistency (items agree, often measured with Cronbach's alpha) and inter-rater (two scorers agree).",
+        "Every score has measurement error, summarised by the **standard error of measurement (SEM)**; good reports give a range, not a single number.",
+        "**Validity** types: content (covers the right ground), construct (measures the idea it claims), criterion or predictive (relates to real outcomes such as job performance).",
+        "Tests need **norms**: a comparison group that matches the person being tested in age, language and culture."
+      ],
+      "thinking": "A psychometrician's first questions about any test are: 'Reliable for whom? Valid for what decision? Normed on which population?' They trust tests with published technical manuals and independent research, and distrust ones with only testimonials.",
+      "risks": "Using a test for something it was not validated for; using norms from another culture (a Western test translated word-for-word for Nigerian candidates can be biased); treating a single score as exact; free online quizzes with no reliability data; the **Barnum effect** making vague feedback feel accurate.",
+      "best": "Use validated instruments, report confidence ranges, combine tests with structured interviews and work samples, respect test security and data protection, and leave clinical or high-stakes testing to qualified, registered professionals."
+    },
+    {
+      "name": "The Dark Triad as a defender's lens",
+      "analogy": "Dark Triad traits are like a weather forecast for manipulation risk: they tell you which conditions to watch, not who will definitely cause a storm.",
+      "how": [
+        "Narcissism shows up as entitlement, need for admiration and rage when criticised.",
+        "Machiavellianism shows up as calculated flattery, information hoarding and 'the ends justify the means'.",
+        "Psychopathic traits show up as charm, boldness, impulsivity, blame-shifting and lack of remorse.",
+        "Short research scales such as the Short Dark Triad (Jones and Paulhus, 2014) measure them in the general population; clinical psychopathy is assessed differently, with tools such as the PCL-R by trained clinicians."
+      ],
+      "thinking": "Security and HR professionals focus on **behaviour and controls**, not armchair diagnosis. They ask: 'What pattern of conduct have we documented, and which processes would stop one person causing harm?' Insider-threat programmes look for behavioural indicators plus access risk.",
+      "risks": "Labelling an ex or a boss a 'psychopath' from a few behaviours is unethical and usually inaccurate. Self-report scales can be faked. Trait scores correlate only modestly with specific bad acts, so they cannot be used to screen out 'bad people'.",
+      "best": "Know the traits so you recognise manipulation patterns (flattery followed by pressure, blame reversal). Respond with boundaries, documentation and process: dual approval for payments, separation of duties, and clear reporting routes."
+    }
+  ],
+  "story": {
+    "title": "Binet's test and its misuse (1905-1927)",
+    "body": "In 1905 Alfred Binet and Theodore Simon built a test to identify French children who needed extra school support. Binet insisted it did not measure a fixed, inborn quantity. In the US, Henry Goddard, Lewis Terman and others adapted it and promoted it as proof of hereditary intelligence. Tests in English were given to new immigrants at Ellis Island and to army recruits, and results were used to support restrictive immigration laws and eugenic sterilisation; in Buck v. Bell (1927) the US Supreme Court upheld forced sterilisation. Lesson: a useful measuring tool becomes harmful when its limits, culture and purpose are ignored."
+  },
+  "hunt": "A recruiter at an energy company says: 'We give every graduate applicant a free 16-type personality test from a website. We only hire extraverted Thinking-Judging types for engineering because our best engineer is that type. It is 95% accurate according to the site.' What is the problem?\n\nAnswer: Many problems. Type tests like this have weak test-retest reliability and poor predictive validity for job performance, and a website's '95% accurate' claim has no published evidence. Hiring based on one star employee's type is an anecdote, not a validated criterion. Excluding introverts and others can be discriminatory and wastes talent. Better: use validated tools (structured interviews, work samples, cognitive ability tests, and if personality is used, a Big Five or HEXACO measure linked to a job analysis), with norms that fit the applicant pool.",
+  "lab": {
+    "title": "Interpret an IQ score like a professional",
+    "goal": "Turn a raw IQ number into an honest statement with a confidence range and a percentile, and see why single scores mislead.",
+    "steps": [
+      "A 24-year-old candidate scores 112 on a well-normed test with mean 100 and SD 15.",
+      "Convert the score to a z-score and find the approximate percentile.",
+      "The test manual gives a standard error of measurement (SEM) of about 3 points. Build a 95% confidence interval.",
+      "Compare with a second candidate who scored 108. Decide whether the difference is meaningful."
+    ],
+    "numbers": [
+      {
+        "label": "z-score and percentile",
+        "calc": "z = (112 - 100) / 15 = 0.8 -> about the 79th percentile",
+        "explain": "The candidate scored higher than about 79 out of 100 people in the norm group."
+      },
+      {
+        "label": "95% confidence interval",
+        "calc": "112 +/- 1.96 x 3 = 112 +/- 6 -> about 106 to 118",
+        "explain": "We are fairly confident the true score lies between about 106 and 118. Reporting just '112' hides this uncertainty."
+      },
+      {
+        "label": "Comparing two candidates",
+        "calc": "Candidate B: 108 -> interval about 102 to 114; overlaps heavily with 106 to 118",
+        "explain": "A 4-point gap is within measurement error. Treating 112 as clearly 'smarter' than 108 is not justified."
+      }
+    ],
+    "answer": "Report: 'Score 112 (about the 79th percentile; 95% confidence range about 106-118), in the above-average range.' The two candidates cannot be meaningfully separated on this test alone, so decisions should rely on several sources: structured interview, work sample and references. Always check the test was normed on a comparable population and that conditions (language, anxiety, disability adjustments) were fair."
+  },
+  "tech": {
+    "title": "Skill drill: describe behaviour, not boxes",
+    "why": "Professionals who read people well talk about **observable behaviour and tendencies**, not types or diagnoses. This makes your judgements more accurate, fairer and safer to share, whether you are giving feedback, writing a reference, assessing a candidate or reporting worrying conduct to HR or security. It also protects you from the Barnum effect, when vague statements feel personally true.",
+    "lang": "drill",
+    "code": "PART A - Translate labels into behaviour (do 5 of these)\n  Label: 'He is a narcissist.'\n  Behaviour: 'In three meetings he interrupted others and took credit for Ada's analysis.'\n  Label: 'She is lazy.'\n  Behaviour: 'Two reports were late this month; she mentioned caring for a sick parent.'\n\nPART B - Big Five feedback frame\n1. Strength: 'You are very organised; the handover checklist saved us hours.' (Conscientiousness)\n2. Stretch: 'In debates you tend to concede quickly. Try stating your view first.' (Agreeableness)\n3. Ask: 'Does that match how you see yourself?'\n\nPART C - Barnum test\nRead this: 'You have a great need for others to like you, yet you are critical of yourself.\n  At times you are extraverted, at other times reserved.'\nAsk: would this fit almost anyone? If yes, it tells you nothing.\n\nPART D - Worrying conduct (security/HR)\n'On [date] [person] asked me to bypass the payment approval, saying the CEO had\n  agreed. I could not verify it. I am reporting the behaviour, not judging the person.'",
+    "explain": "Practise Part A on three people you know today, in writing only. Good looks like: dates, actions and impact replace adjectives; your statements could be checked by someone else. Never diagnose colleagues or partners; if you are worried about someone's safety or conduct, use the proper reporting route."
+  },
+  "terms": [
+    {
+      "term": "Big Five (OCEAN)",
+      "def": "The best-supported trait model of personality: Openness, Conscientiousness, Extraversion, Agreeableness and Neuroticism, each a continuous scale.",
+      "use": "\"For selection research we use a Big Five measure, not a type test.\""
+    },
+    {
+      "term": "HEXACO",
+      "def": "A six-factor personality model by Lee and Ashton that adds Honesty-Humility to the Big Five-style dimensions.",
+      "use": "\"Low HEXACO Honesty-Humility scores relate to higher rates of workplace cheating in research samples.\""
+    },
+    {
+      "term": "Dark Triad",
+      "def": "Three overlapping, socially aversive traits: narcissism, Machiavellianism and subclinical psychopathy. Present in everyone to varying degrees; not a diagnosis.",
+      "use": "\"The fraud pattern fits Dark Triad tactics, but our report describes conduct, not personality.\""
+    },
+    {
+      "term": "Barnum effect",
+      "def": "The tendency to accept vague, general personality descriptions as uniquely true of you. Also called the Forer effect after Bertram Forer's 1949 demonstration.",
+      "use": "\"That horoscope-style profile works through the Barnum effect, not accuracy.\""
+    },
+    {
+      "term": "General intelligence (g)",
+      "def": "The common factor behind performance on many different mental tests, first described by Charles Spearman in 1904.",
+      "use": "\"Most cognitive ability tests in graduate assessment centres largely tap general intelligence (g).\""
+    },
+    {
+      "term": "Test-retest reliability",
+      "def": "How consistent a test's results are when the same people take it again later. Low test-retest reliability means the score is unstable.",
+      "use": "\"With such low test-retest reliability, half your 'types' would change by next month.\""
+    },
+    {
+      "term": "Flynn effect",
+      "def": "The rise in average IQ test scores across generations in many countries during the 20th century, roughly 3 points per decade, now stalling or reversing in some places.",
+      "use": "\"Because of the Flynn effect, IQ tests must be re-normed regularly.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A personality test gives you the same score every time you take it, but scores do not relate to anything in real life. The test is:",
+      "options": [
+        "Valid but not reliable",
+        "Reliable but not valid",
+        "Both reliable and valid",
+        "Neither, because reliability and validity are the same thing"
+      ],
+      "answer": 1,
+      "why": "Consistency is reliability. Meaning and prediction are validity. A stuck bathroom scale is reliable but invalid."
+    },
+    {
+      "q": "Why do professional psychologists criticise using MBTI types for hiring?",
+      "options": [
+        "Because Jung opposed all personality testing",
+        "Because it measures intelligence, not personality",
+        "Because its either/or types split continuous traits, many people change type on retest, and it predicts job performance poorly",
+        "Because it is too expensive"
+      ],
+      "answer": 2,
+      "why": "The type dichotomies and weak test-retest reliability undermine it, and its predictive validity for jobs is poor. Big Five and HEXACO measures have stronger evidence."
+    },
+    {
+      "q": "Which change across adulthood best fits the maturity principle?",
+      "options": [
+        "Neuroticism increases steadily with age",
+        "Openness doubles after retirement for everyone",
+        "Personality is completely fixed after age 7",
+        "Conscientiousness and agreeableness tend to rise and neuroticism tends to fall"
+      ],
+      "answer": 3,
+      "why": "Roberts and colleagues (2006) found average increases in conscientiousness and agreeableness and decreases in neuroticism from young adulthood to midlife and beyond."
+    },
+    {
+      "q": "A colleague with charm, constant flattery of senior staff and a habit of blaming others asks you to skip a payment approval 'just this once'. What is the best professional response?",
+      "options": [
+        "Decline politely, follow the approval process, and report the request factually if pressure continues",
+        "Comply, because they are senior and likeable",
+        "Diagnose them as a psychopath to HR",
+        "Confront them publicly about their personality"
+      ],
+      "answer": 0,
+      "why": "Knowing manipulation-linked traits helps you spot patterns, but professionals respond with process and factual reporting of behaviour, not labels."
+    },
+    {
+      "q": "Two applicants score 110 and 114 on an IQ test with an SEM of 3. What is the best conclusion?",
+      "options": [
+        "The 114 applicant is clearly more intelligent",
+        "The 110 applicant should be rejected",
+        "The difference is within measurement error; use other evidence to decide",
+        "IQ tests cannot measure anything"
+      ],
+      "answer": 2,
+      "why": "95% confidence intervals of about +/-6 overlap substantially. Small differences between individuals are not meaningful on their own."
+    }
+  ],
+  "talk": {
+    "scenario": "A hiring manager asks you: 'Should we use personality tests for our graduate scheme, and which one?'",
+    "model": "Personality tests can add modest value if they are validated and tied to the job. I would avoid type instruments like the MBTI for selection, because of weak test-retest reliability and predictive validity. A Big Five or HEXACO measure, especially Conscientiousness and Honesty-Humility, has better evidence, but its validity is modest, so it should sit alongside structured interviews, work samples and possibly a cognitive ability test. We would check norms fit our applicant pool, report score ranges rather than single numbers, and review adverse impact on different groups."
+  },
+  "reflect": "Estimate where you sit on each Big Five dimension (low, middle, high), then ask someone who knows you well to do the same for you. Where do you disagree, and what behaviours might explain the difference? Which trait would most help your career if it shifted slightly, and what small habit could nudge it?"
+}

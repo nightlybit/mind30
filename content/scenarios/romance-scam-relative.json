@@ -1,0 +1,74 @@
+{
+  "id": "romance-scam-relative",
+  "title": "Uncle Emeka's new friend",
+  "area": "Scam defence",
+  "after": 27,
+  "days": [27, 12],
+  "minutes": 6,
+  "role": "You are the tech-savvy niece or nephew in the family. You are not a professional; you want to help without damaging the relationship.",
+  "setting": "Your Uncle Emeka, 67, a retired civil servant and widower, has been chatting for four months with 'Grace', a woman he met on Facebook who says she is a Singapore-based businesswoman. She has never been on video ('my camera is broken'). Lately she has introduced him to a crypto trading app that shows his small investments growing fast. Your cousin mentions he plans to sell land in the village to 'put in more before the window closes'. He is proud, a bit lonely, and sensitive about being treated as old.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Opening the conversation",
+      "text": "You visit him on Sunday. He's cheerful and shows you the app: his balance says he has turned ₦4 million into ₦11 million. He says Grace is teaching him, and that they may meet in person after one more 'big trade'.",
+      "choices": [
+        { "label": "Show real interest: 'You seem happier lately. Tell me about her and how the trading works.' Listen before raising concerns.", "next": "n2", "points": 10, "feedback": "Good start. Shame makes people defend the scammer. Curiosity keeps him talking, and listening first shows him you respect him. You'll learn the details you need." },
+        { "label": "Tell him straight away: 'Uncle, this is a scam. Grace isn't real. How could you fall for this?'", "next": "n1b", "points": 2, "feedback": "Probably true, but blunt correction plus 'how could you' triggers defensiveness. Scammers prepare victims for this: 'your family will be jealous and try to stop us'. You've just proved her right." },
+        { "label": "Say nothing to him, but secretly report his account to the bank.", "next": "n1b", "points": 4, "feedback": "Reporting can be right, but doing it behind his back can damage trust and his independence. Start with him, unless there's urgent risk of losing everything today." }
+      ]
+    },
+    "n1b": {
+      "title": "He shuts down",
+      "text": "Your uncle's face hardens. 'Grace warned me my family wouldn't understand. You think I'm a foolish old man.' He puts the phone away.",
+      "choices": [
+        { "label": "Apologise sincerely: 'I'm sorry. I said that badly. I worry because I love you. Can you show me how it works?'", "next": "n2", "points": 7, "feedback": "Repair is powerful. Owning your mistake lowers his defences and reopens the conversation. You're showing you're on his side, not against him." },
+        { "label": "Double down with articles about romance scams and insist he read them now.", "next": "end-bad", "points": 2, "feedback": "Pushing harder after a rupture usually deepens the commitment to the scammer. He needs to feel respected before he can look at evidence." }
+      ]
+    },
+    "n2": {
+      "title": "Testing together",
+      "text": "He shows you the app and messages. You notice: the app isn't in any official app store; Grace always has a reason not to video call; and there is a 'withdrawal fee' of 20% he would need to pay before he can take money out.",
+      "choices": [
+        { "label": "Suggest a simple test together: 'Let's try withdrawing a small amount, the original ₦4 million, without paying any new fee.'", "next": "n3", "points": 10, "feedback": "This lets him discover the truth himself. Legitimate platforms let you withdraw your own money without new upfront fees. Pig-butchering platforms invent fees, taxes and 'verification' to extract more." },
+        { "label": "Tell him to pay the 20% fee so he can at least get the ₦11 million out.", "next": "end-bad", "points": 0, "feedback": "This is the trap. Withdrawal fees are a classic pig-butchering tactic; paying leads to more fees, never to the money. The balance on screen is fiction." }
+      ]
+    },
+    "n3": {
+      "title": "The withdrawal fails",
+      "text": "The withdrawal is 'blocked pending tax clearance'. Grace messages: 'Darling, just pay the tax, then everything is free. Trust me.' Your uncle goes quiet. He looks embarrassed.",
+      "choices": [
+        { "label": "Reassure him: 'These people are professionals who do this to doctors and bankers too. This isn't about you being foolish.' Then suggest next steps together.", "next": "n4", "points": 10, "feedback": "Removing shame is essential. Victims who feel stupid often hide further losses or go back to the scammer. Normalising it keeps him talking to you." },
+        { "label": "Say 'See, I told you' and take his phone to block her.", "next": "end-ok", "points": 3, "feedback": "Taking control removes his dignity and agency. He may secretly contact her again. Ask permission and do the steps together." }
+      ]
+    },
+    "n4": {
+      "title": "What now?",
+      "text": "He agrees it's a scam but is shaken. He asks, 'Is there any way to get my money back?' Your cousin suggests a 'recovery expert' she saw advertised online.",
+      "choices": [
+        { "label": "Help him contact his bank, report to the police (in Nigeria, the EFCC or police cybercrime unit), save the evidence, and warn him that 'recovery experts' are often a second scam.", "next": "end-best", "points": 10, "feedback": "Right. Official reports create a record and sometimes help freeze funds. Recovery scams target people who've just been scammed, promising to get money back for a fee. Also check in on his mood: loss and loneliness can hit hard." },
+        { "label": "Contact the recovery expert: it's worth a try.", "next": "end-ok", "points": 2, "feedback": "Recovery scams are well documented: the 'expert' takes a fee and disappears. Only use banks, police and official agencies." }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Land kept, dignity kept",
+      "text": "The ₦4 million is gone, but the land isn't sold. The bank flags his account, and the police take a report. You keep visiting, and he joins a church group for widowers. Months later he warns a friend in his group about a 'trading lady' on Facebook. He says the thing that helped most was that you never made him feel stupid.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Out, but bruised",
+      "text": "The scam stops, but he loses a little more money to a 'recovery' contact or feels humiliated by how it was handled. He avoids talking about it and is quieter with the family for months. The land is safe, but the relationship needs repair.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "The land is sold",
+      "text": "Feeling attacked, he cuts contact with you and trusts Grace more. He pays the 'fees', then sells the land to make one last deposit. The app disappears. He loses ₦40 million in total and sinks into depression. The family now has to support him, and the trust between you takes years to rebuild.",
+      "choices": []
+    }
+  },
+  "debrief": "Romance and pig-butchering scams work by building a real emotional bond, then using it to drive money into a fake platform. Victims are often lonely, not stupid. The best path is curiosity before correction, letting the person test the claims themselves (try to withdraw without fees) and removing shame when the truth lands. Then act together: bank, police, evidence, and a warning about 'recovery' scams. Keep checking in, because the emotional loss can be bigger than the financial one. You are a family member, not a counsellor: if mood drops badly, help him reach professional support.",
+  "real": "The FBI's 2025 Internet Crime Report (April 2026) recorded about US$7.2 billion in cryptocurrency investment fraud losses, the costliest category, with adults over 60 reporting about US$7.7 billion in losses overall. 'Pig butchering' scams, often run from scam compounds in Southeast Asia, combine romance or friendship with fake trading platforms that show fake profits and demand withdrawal fees."
+}

@@ -1,0 +1,221 @@
+{
+  "day": 33,
+  "week": 5,
+  "title": "Interview mastery: security, counselling, psychology and people roles",
+  "theme": "Careers & Interviews",
+  "minutes": 50,
+  "mindset": "An interview is not an exam you pass by sounding clever - it is a structured sample of how you think, behave and stay ethical under mild pressure, so give them clear evidence.",
+  "cards": [
+    {
+      "title": "What interviewers are really measuring",
+      "body": "Good employers use structured interviews (Day 29): the same questions for every candidate, scored against a **competency framework** - what 'good' looks like for skills such as communication, judgement, ethics, teamwork and technical knowledge. Each answer you give is evidence for or against one competency. Analogy: you are a lawyer presenting evidence to a judge who has a checklist. Charm and confidence help a little; specific, relevant examples help far more. Before any interview, find the job description and list the 5-6 competencies it implies."
+    },
+    {
+      "title": "STAR: the backbone of behavioural answers",
+      "body": "For 'Tell me about a time when...' questions, use **STAR**: **Situation** (brief context), **Task** (your responsibility), **Action** (what YOU did, step by step - the longest part), **Result** (outcome, ideally measured, plus what you learned). Aim for about 2 minutes. Say 'I', not 'we', for your actions. Analogy: a short film with a beginning, a plot and an ending - not a trailer and not a three-hour director's cut. Prepare 6-8 stories you can adapt to many questions."
+    },
+    {
+      "title": "Security and SE interviews",
+      "body": "Expect: 'How would you scope a social engineering engagement?', 'How do you measure an awareness programme?', 'Explain MFA fatigue to a non-technical manager', 'What would you do if a pretext call upset an employee?' They test technical knowledge, communication and above all **ethics and judgement**. Mention authorisation, rules of engagement, root causes over blame, report rate over click rate, and real cases (MGM 2023, Uber 2022, Arup 2024). Never boast about unauthorised hacking or tricking people - it is a red flag that ends interviews."
+    },
+    {
+      "title": "Counselling and clinical interviews",
+      "body": "Training programmes and services (for example UK DClinPsy courses, NHS Talking Therapies roles, counselling placements, US graduate programmes) often use **clinical vignette questions**: 'A client says X - what would you do?', plus questions on reflective practice, diversity and research. They look for warmth, boundaries, knowing your limits and safety. Any mention of suicide or self-harm should trigger: take it seriously, ask directly, assess with supervision, follow risk policy, involve appropriate services. Saying 'I would discuss with my supervisor' is a strength, not a weakness."
+    },
+    {
+      "title": "People-role and HR interviews",
+      "body": "HR, learning and development, people analytics and I-O roles ask about handling conflict, giving feedback, fair selection, data privacy and change. Many UK public bodies, including the NHS, use **values-based recruitment**: questions that test whether you share organisational values like compassion and respect. Use evidence vocabulary: 'structured interviews', 'adverse impact', 'psychological safety', 'job demands-resources'. Case questions are common: 'Engagement dropped 15% in one team - what do you do?' Answer with hypotheses, data and a plan."
+    },
+    {
+      "title": "Case questions and ethical dilemmas",
+      "body": "For cases, think aloud with a structure: **clarify** the goal, **list** hypotheses, say what **data** you would collect, **prioritise**, **recommend** and say how you would measure success. For ethical dilemmas ('Your manager asks you to name staff who failed the phishing test', 'A friend asks you to counsel her brother'), use a simple frame: identify the principle at stake (confidentiality, harm, consent, competence), the people affected, options, the professional code (BPS, APA, ACA, CASSON, organisational policy) and who you would consult. There is rarely one perfect answer; reasoning is what is scored."
+    },
+    {
+      "title": "Staying calm when it counts",
+      "body": "Nerves are normal and usually invisible to the panel. Evidence-informed tools: prepare and rehearse out loud (the biggest factor); slow breathing with a longer out-breath before you go in; **anxiety reappraisal** - telling yourself 'I'm excited' rather than 'calm down' (Brooks 2014 found benefits, though effects in later studies are mixed). If you blank: 'Can I take a moment to think?' is fine. Do not trust power poses; the hormone effects failed to replicate. End with two thoughtful questions of your own."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Building a STAR story bank",
+      "analogy": "Like a chef's prep station: ingredients chopped in advance, so any dish ordered can be assembled quickly.",
+      "how": [
+        "List the competencies from the job description (e.g. communication, ethics, teamwork, problem-solving, resilience, learning from failure).",
+        "Mine your life for 6-8 stories: work, study, volunteering, projects, even family responsibilities. Include one failure and one conflict.",
+        "Write each in STAR with numbers in the Result ('report rate rose from 18% to 41% in 3 months').",
+        "Tag each story with the 2-3 competencies it can prove, so one story can answer several questions.",
+        "Rehearse aloud and time yourself: about 2 minutes, with Action taking about half."
+      ],
+      "thinking": "Interviewers listen for ownership ('I decided...'), judgement (why you chose that action), and learning. Their rule of thumb: past behaviour in similar situations is one of the better predictors of future behaviour - so a vague hypothetical answer scores lower than a real story.",
+      "risks": "Memorised scripts that sound robotic; 'we' answers that hide your role; long Situation sections; fake or exaggerated stories that collapse under follow-up questions; choosing a 'failure' that is really a disguised boast ('I work too hard').",
+      "best": "Be honest and specific, keep context short, show reflection ('Next time I would...'), and match each story to the question actually asked. Keep a portfolio of evidence to back stories up."
+    },
+    {
+      "name": "Answering clinical vignette questions safely",
+      "analogy": "Like a junior pilot's emergency checklist: they do not need to fly like an ace, they need to show they follow safe procedures and call the captain.",
+      "how": [
+        "Acknowledge the person and the feeling first: 'I'd want to respond with empathy and make sure they feel heard.'",
+        "Assess: what do I need to know (risk to self or others, safeguarding of children or vulnerable adults, context, strengths)?",
+        "Act within your role: follow service policy, discuss with your supervisor, involve appropriate services if risk is present.",
+        "Explain limits: confidentiality and its limits, competence, boundaries, cultural factors.",
+        "Reflect: how this might affect you, and how you would use supervision."
+      ],
+      "thinking": "Panels score safety first, then empathy and reflective ability. They know trainees are not experts; they want people who know what they do not know and who ask for help early.",
+      "risks": "Trying to sound like a fully qualified therapist; promising confidentiality unconditionally; skipping risk; jumping to diagnosis or techniques before engagement; ignoring culture, faith or family context (important in Nigerian and many other settings).",
+      "best": "Use calm, simple language; name the professional code and supervision; show warmth and humility. Practise with published sample questions from the programme or service you are applying to."
+    },
+    {
+      "name": "Security interview: show judgement, not bravado",
+      "analogy": "Like hiring a locksmith: the best one explains how locks fail and how to fix them, and never brags about breaking into the neighbour's house.",
+      "how": [
+        "Lead with process: objectives, scope, rules of engagement, signed authorisation, emergency contact, stop conditions.",
+        "Show defender empathy: verification procedures, report buttons, just culture, metrics like report rate and time-to-report.",
+        "Use real, documented cases accurately and briefly (e.g. MGM 2023 help-desk vishing; Uber 2022 MFA fatigue; Arup 2024 deepfake video call, about US$25 million).",
+        "Explain human factors in plain language: authority, urgency, reciprocity, liking, and how stress narrows attention.",
+        "Mention relevant learning: Security+, SANS SEC467 or SSAP, OSINT CTFs such as Trace Labs, write-ups of authorised labs."
+      ],
+      "thinking": "Security hiring managers worry about two things in SE candidates: can they get results, and can they be trusted with that power? They probe ethics with follow-ups like 'What would you do if you found the CEO's personal social media during OSINT?'",
+      "risks": "Stories of 'testing' an ex-employer or friends without permission; showing real credentials you captured; mocking 'stupid users'; claiming tools or certifications you do not have. Any of these can end the interview - or worse, raise legal questions.",
+      "best": "Talk about people with respect, prove authorised experience, show how you would measure and report improvement, and ask good questions about their scope, legal review and culture."
+    }
+  ],
+  "story": {
+    "title": "Google drops the brainteasers (about 2013)",
+    "body": "For years, Google was famous for puzzle questions such as estimating how many golf balls fit in a plane. In a 2013 New York Times interview, Laszlo Bock, then Google's head of people operations, said its own analysis found brainteasers did not predict job performance and mainly made interviewers feel clever. Google moved toward structured behavioural interviews scored with consistent rubrics, in line with decades of I-O research. Lesson for candidates: expect 'Tell me about a time...' and job-relevant cases, not trick puzzles. Lesson for interviewers: if you cannot show a method predicts performance, drop it."
+  },
+  "hunt": "Interviewer: 'Tell me about your social engineering experience.' Candidate: 'Loads! To prove our training was useless, I called the help desk pretending to be the finance director and got her password reset. I didn't tell anyone first - that would ruin the test. Then I emailed screenshots to the whole department so people would wake up. Clicks went right down.' What is the problem?\n\nAnswer: There was no authorisation, scope or rules of engagement: that can be unauthorised access (potentially a crime) and breaches policy. Emailing screenshots shamed colleagues and exposed sensitive data. Success is measured by clicks, not reporting, and the tone shows contempt for users. A strong candidate describes an authorised engagement, ethical limits, a root-cause report, a kind debrief and better report rates.",
+  "lab": {
+    "title": "Build and time one STAR answer",
+    "goal": "Turn a real experience into a 2-minute, competency-focused STAR answer and check its balance with numbers.",
+    "steps": [
+      "Pick a question: 'Tell me about a time you persuaded people to change a risky habit.'",
+      "Write one or two sentences each for Situation, Task and Result; write 4-6 short steps for Action.",
+      "Count words and time it at your natural speaking pace.",
+      "Check the balance and cut until Action is about half of the answer."
+    ],
+    "numbers": [
+      {
+        "label": "Length target",
+        "calc": "Speaking pace about 130-150 words per minute x 2 minutes = about 260-300 words",
+        "explain": "Over about 300 words you will probably run long. Interviewers can always ask follow-ups for more detail."
+      },
+      {
+        "label": "STAR balance",
+        "calc": "Situation 15% + Task 10% + Action 50% + Result 25% = 100% (about 40 + 30 + 140 + 70 words)",
+        "explain": "Most nervous candidates spend half their time on Situation. Action is where the competency evidence lives."
+      },
+      {
+        "label": "Make the Result measurable",
+        "calc": "Phishing report rate 18% -> 41% in 3 months; first report time 25 min -> 7 min",
+        "explain": "Numbers make the result believable and memorable. If you have no numbers, use concrete outcomes ('the team adopted my checklist')."
+      }
+    ],
+    "answer": "Example (about 280 words when spoken in full): S - 'At a 120-person firm, staff rarely reported suspicious emails.' T - 'As the junior IT officer, I was asked to improve reporting.' A - 'I found the report process took five clicks, so I proposed a one-click button; I replaced the annual video with five-minute monthly sessions using real (anonymised) lures; I asked managers to thank reporters publicly; and I stopped naming clickers.' R - 'In three months the report rate rose from 18% to 41% and first reports came in about 7 minutes. I learned that making the right action easy beats lecturing.'"
+  },
+  "tech": {
+    "title": "Skill drill: a 20-minute mock interview",
+    "why": "Interview skill is a performance skill: reading about STAR is not the same as saying it under mild stress. A short, timed mock - recorded and scored against a simple rubric - is the fastest way to find your habits (rambling, 'we' answers, skipping ethics) and fix them. Rehearsal is consistently one of the most useful things candidates can do, and it also reduces anxiety because the real thing feels familiar.",
+    "lang": "drill",
+    "code": "SETUP: Phone recording on. A friend reads the questions (or read them yourself).\n2 minutes max per answer. Score each 1-5 afterwards.\n\nWARM-UP (1 min): 'Tell me about yourself.'\n  -> Present (current role) - Past (relevant experience) - Future (why this role)\n\nQ1 BEHAVIOURAL: 'Tell me about a time you made a mistake at work.'   (use STAR)\nQ2 SECURITY:    'How would you measure whether our awareness training works?'\n  -> report rate, time-to-report, repeat clicks, real incident reports; avoid shaming\nQ3 CLINICAL:    'A peer-support caller says they don't see the point in going on.\n                 What do you do?'\n  -> empathy, ask directly about suicide, stay with them, follow risk policy,\n     involve supervisor and crisis services, don't promise secrecy\nQ4 PEOPLE CASE: 'Engagement fell 15% in one team. Where do you start?'\n  -> clarify, hypotheses (workload, manager, change), data, quick listening sessions,\n     action plan, re-measure\nQ5 ETHICS:      'Your manager asks for the names of everyone who clicked the phish.'\n  -> principle (just culture, privacy), offer team-level data, escalate politely\nCLOSE: 'What questions do you have for us?'\n  -> 'How do you measure success in this role in the first 6 months?'\n\nRUBRIC (1-5 each): structure | specific evidence | ethics/limits | clarity | calm pace",
+    "explain": "Do one full mock today and one each week until your interview. Watch the recording once at normal speed and score it honestly; pick ONE habit to fix next time. Good looks like: answers under 2 minutes, 'I' for your actions, at least one number in each result, ethics raised before being asked, and a steady pace with pauses. Never practise SE skills on real people or organisations without written authorisation."
+  },
+  "terms": [
+    {
+      "term": "STAR method",
+      "def": "A structure for behavioural interview answers: Situation, Task, Action, Result. Action should be the longest part and Result ideally measured.",
+      "use": "\"Your story was great, but use the STAR method - you spent a minute on the Situation and ten seconds on what you actually did.\""
+    },
+    {
+      "term": "Competency-based question",
+      "def": "An interview question designed to collect evidence of a specific skill or behaviour the role needs, usually starting 'Tell me about a time when...'.",
+      "use": "\"That's a competency-based question about influence, so pick a story where you changed someone's mind.\""
+    },
+    {
+      "term": "Case interview",
+      "def": "An interview task where you work through a realistic problem aloud (a team issue, a security programme, a business question), showing structure, use of data and judgement rather than one 'right' answer.",
+      "use": "\"In the case interview, I clarified the goal and listed hypotheses before suggesting any fix.\""
+    },
+    {
+      "term": "Clinical vignette question",
+      "def": "An interview question that presents a short fictional client situation and asks how you would respond, testing empathy, safety, boundaries and use of supervision.",
+      "use": "\"The clinical vignette question had a hidden risk cue - they wanted to see if I'd ask about self-harm directly.\""
+    },
+    {
+      "term": "Values-based recruitment",
+      "def": "A hiring approach, used widely in the NHS, that assesses whether candidates' values and behaviours match the organisation's values (such as compassion, respect, integrity), alongside skills.",
+      "use": "\"Because they use values-based recruitment, I prepared a story about respecting a patient's choice I disagreed with.\""
+    },
+    {
+      "term": "Anxiety reappraisal",
+      "def": "Relabelling pre-performance nerves as excitement or useful energy rather than trying to calm down. Brooks (2014) reported performance benefits; later evidence is mixed but the technique is low-risk.",
+      "use": "\"Before the panel I used anxiety reappraisal - 'my heart's racing because I care about this' - and it felt like energy, not panic.\""
+    },
+    {
+      "term": "Red-flag answer",
+      "def": "An interview answer that reveals a serious concern about ethics, judgement or safety (e.g. boasting about unauthorised hacking, promising a client total secrecy), which can outweigh strong technical skill.",
+      "use": "\"His technical answers were excellent, but bragging about phishing his old employer without sign-off was a red-flag answer.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In a STAR answer, which part should usually take the most time?",
+      "options": [
+        "Situation - so they understand the full background",
+        "Task - so they know your job title",
+        "Action - the specific steps you personally took",
+        "Result - so they know it worked"
+      ],
+      "answer": 2,
+      "why": "Action is where the evidence of your competency lives. Situation and Task should be brief; Result should be clear and preferably measured."
+    },
+    {
+      "q": "In a security interview you are asked about your SE experience. Which answer is strongest?",
+      "options": [
+        "Describing an authorised engagement with scope, rules of engagement, a root-cause report and improved report rates",
+        "Describing how you secretly tested your friends' bank logins to practise",
+        "Saying users are the weakest link and should be punished",
+        "Listing every tool you have downloaded"
+      ],
+      "answer": 0,
+      "why": "Interviewers want results AND trustworthiness. Authorisation, ethics and measurable defensive improvement show both. Unauthorised testing is a red flag and may be illegal."
+    },
+    {
+      "q": "A counselling-course panel asks what you'd do if a client hinted at suicide. Which answer shows the safest judgement?",
+      "options": [
+        "Promise total confidentiality so the client keeps talking",
+        "Avoid the topic so you don't make it worse",
+        "Refer them away immediately without exploring anything",
+        "Respond with empathy, ask directly about suicide, follow the service's risk policy and involve your supervisor and appropriate crisis services"
+      ],
+      "answer": 3,
+      "why": "Safe practice means taking it seriously, asking directly, staying with the person and acting within policy with supervision. Confidentiality has limits when life is at risk."
+    },
+    {
+      "q": "Why did Google move away from brainteaser interview questions (around 2013)?",
+      "options": [
+        "They were too difficult for candidates",
+        "Its own analysis found they did not predict job performance",
+        "They were banned by law",
+        "Candidates found the answers online"
+      ],
+      "answer": 1,
+      "why": "Laszlo Bock reported that brainteasers did not predict performance. Structured behavioural interviews have much stronger evidence."
+    },
+    {
+      "q": "Your manager asks you to send HR the names of everyone who clicked a simulated phish. What is the best interview answer?",
+      "options": [
+        "Send the names immediately - the manager is senior",
+        "Refuse and report the manager to the police",
+        "Explain the risk to reporting culture and privacy, offer team-level data and root causes instead, and escalate through the agreed rules of engagement if pressed",
+        "Delete all the data so nobody can see it"
+      ],
+      "answer": 2,
+      "why": "It shows the principle (just culture, privacy, agreed scope), offers a constructive alternative and uses proper escalation rather than blind obedience or overreaction."
+    }
+  ],
+  "talk": {
+    "scenario": "At the end of a people-analytics interview, the panel chair says: 'Last question - why should we hire you over someone with an HR degree?'",
+    "model": "I bring a mix that's unusual: technical skills from cybersecurity - data handling, analysis, privacy - and a grounding in psychology, from structured interviewing and psychological safety to how biases shape decisions. For example, I'd design people metrics the way I'd design security metrics: measure behaviours that matter, avoid ones that encourage hiding problems, and protect personal data. I've practised competency-based questions and case interviews to show my thinking clearly. And I'm honest about limits: where specialist HR or legal knowledge is needed, I'll consult, learn fast and follow the evidence."
+  },
+  "reflect": "Write the first line of each of your 6-8 STAR stories. Which competency does each prove, which competency has no story yet, and what could you do in the next month to create one honestly?"
+}

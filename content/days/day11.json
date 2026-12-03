@@ -1,0 +1,200 @@
+{
+  "day": 11,
+  "week": 2,
+  "title": "Us, them and why: attitudes, attribution & prejudice",
+  "theme": "Social",
+  "minutes": 45,
+  "mindset": "We explain other people's behaviour with their character and our own with circumstances, and that one bias fuels everything from office conflict to ethnic prejudice.",
+  "cards": [
+    {
+      "title": "Attitudes: the ABC of what we think about things",
+      "body": "An **attitude** is a lasting evaluation of something: a person, group, brand or idea. Psychologists describe it with ABC: **Affect** (how you feel: 'I love this phone'), **Behaviour** (what you do: buying it) and **Cognition** (what you believe: 'it has the best camera'). The three do not always line up. You can believe smoking is harmful and still smoke. The **theory of planned behaviour** (Icek Ajzen, 1991) says behaviour is better predicted by intentions, which depend on attitudes, perceived social norms and how much control you feel you have."
+    },
+    {
+      "title": "Cognitive dissonance: the brain hates contradiction",
+      "body": "Leon Festinger (1957) proposed that holding two conflicting thoughts ('I am a smart person' and 'I just paid for a scam course') creates an unpleasant tension called **cognitive dissonance**. Like a stone in your shoe, you must do something: change the behaviour, change a belief ('the course was actually useful'), or add new beliefs ('everyone gets fooled sometimes'). We often choose the easiest option, which is rarely admitting we were wrong. This is why people defend bad decisions, stay in failing projects and keep paying scammers."
+    },
+    {
+      "title": "Attribution: explaining why people do things",
+      "body": "When someone cuts you off in traffic, you decide why: a **dispositional** cause (they are a selfish person) or a **situational** cause (they are rushing to hospital). The **fundamental attribution error** (named by Lee Ross, 1977) is our tendency to overweight personality and underweight the situation when judging others. Jones and Harris (1967) found people assumed essay writers believed their pro-Castro essays even when told the writers had been assigned the position. Cultural studies (e.g. Morris and Peng, 1994) suggest the error is weaker in some East Asian samples."
+    },
+    {
+      "title": "The self-serving bias and the just-world belief",
+      "body": "With ourselves, we flip the rule. The **self-serving bias** means we credit our successes to ability ('I aced it because I am good') and blame failures on circumstances ('the questions were unfair'). It protects self-esteem, like an airbag for the ego. A related idea is Melvin Lerner's **just-world belief**: the need to think people get what they deserve. It can lead to **victim-blaming**: 'she should not have trusted him', said about fraud, assault or illness victims. Professionals in therapy and security work hard to drop this reflex."
+    },
+    {
+      "title": "Stereotypes, prejudice, discrimination",
+      "body": "A **stereotype** is a belief about a group ('engineers are antisocial'). **Prejudice** is a feeling towards a group, usually negative. **Discrimination** is behaviour: treating people unfairly because of their group. Stereotypes are mental shortcuts, like folders the brain uses to sort a busy world, but they are often inaccurate, exaggerated, or applied to individuals they do not fit. In Nigeria, ethnic stereotypes between Hausa, Igbo, Yoruba and other groups appear in jokes, hiring and politics; similar patterns appear everywhere. Knowing the mechanism helps you catch it in yourself."
+    },
+    {
+      "title": "In-groups and out-groups: Tajfel's discovery",
+      "body": "In the early 1970s Henri Tajfel, a Polish-Jewish survivor of the Second World War, assigned schoolboys to groups on trivial grounds, such as preferring paintings by Klee or Kandinsky. Even with strangers and no history, boys gave more money to their own group and often chose to maximise the difference over the out-group, even at a cost to their own group. This **minimal group paradigm** led to **social identity theory** (Tajfel and Turner, 1979): our self-esteem partly comes from our groups, so we are motivated to see them as better. Football fans, company rivalries and ethnic politics all show it."
+    },
+    {
+      "title": "Reducing prejudice: what the evidence says",
+      "body": "Gordon Allport's **contact hypothesis** (1954) says contact reduces prejudice when groups have equal status, common goals, cooperation and support from authorities. A big meta-analysis by Pettigrew and Tropp (2006) of over 500 studies found contact reliably reduces prejudice, with modest effects. Later reviews (Paluck, Green and Green, 2019) noted few rigorous randomised studies. In Rwanda, Elizabeth Levy Paluck's 2009 field experiment found a reconciliation radio soap opera changed listeners' perceived social norms about intermarriage and dissent, more than their personal beliefs. Changing norms and structures often beats lecturing individuals."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Cognitive dissonance in scams, cults and sales",
+      "analogy": "Dissonance is like a sunk ship you have already paid for: the more you have invested, the harder you bail water rather than admit it is sinking.",
+      "how": [
+        "Festinger and Carlsmith (1959) paid students $1 or $20 to tell the next person a boring task was fun. The $1 group later rated the task as more enjoyable: with little external justification, they changed their attitude to match their behaviour.",
+        "**Effort justification** (Aronson and Mills, 1959): people who went through an embarrassing initiation valued a dull discussion group more.",
+        "Scammers and high-control groups exploit this: small initial commitments, costly 'fees' and public declarations make it painful to admit the truth.",
+        "Victims of romance and investment scams often send more money after warnings, because stopping means admitting the loss."
+      ],
+      "thinking": "A therapist or fraud investigator asks: 'What would this person have to admit about themselves to change their mind?' Then they lower that cost: no blame, no 'how could you', and a face-saving story ('these are professional criminals who fool doctors and bankers').",
+      "risks": "Arguing harder often backfires because it increases the threat to self-image. Some classic dissonance studies have small samples, and the effect sizes vary, but the core idea is among the most replicated in social psychology.",
+      "best": "Help people change their minds with dignity: affirm their values first, ask questions rather than lecture, and give them a way out that keeps their self-respect. Use the same awareness on yourself when you are defending a costly decision."
+    },
+    {
+      "name": "Implicit bias and the IAT debate",
+      "analogy": "The Implicit Association Test is like timing how fast you can sort a deck of cards when two categories share a pile. Slower sorting suggests the pairing feels less natural to your brain, but it is a noisy stopwatch.",
+      "how": [
+        "Greenwald, McGhee and Schwartz (1998) introduced the **IAT**: people sort words and faces using two keys, and reaction-time differences are taken as implicit associations.",
+        "Millions have taken it online (Project Implicit), and average results show associations favouring socially advantaged groups.",
+        "But individual scores are unstable: test-retest reliability is about 0.5, too low for judging a single person.",
+        "Meta-analyses (Oswald and colleagues, 2013; Forscher and colleagues, 2019) found IAT scores weakly predict discriminatory behaviour, and changing IAT scores does not reliably change behaviour."
+      ],
+      "thinking": "A careful psychologist separates two questions: 'Do automatic associations exist?' (probably, at group level) and 'Does this test diagnose an individual or predict their actions?' (no). They focus on reducing discrimination through structure.",
+      "risks": "Using an IAT score to label someone 'racist', or one-off unconscious-bias trainings sold as a fix, which research shows rarely change behaviour long-term. The opposite error is concluding bias does not exist: audit studies with identical CVs show real discrimination.",
+      "best": "Reduce the room for bias in decisions: structured interviews, clear criteria set in advance, blind CV screening where possible, diverse panels, and tracking outcomes by group. Combine with real contact and inclusive leadership."
+    }
+  ],
+  "story": {
+    "title": "When Prophecy Fails: the Chicago UFO group (1954)",
+    "body": "In 1954 a Chicago-area woman, Dorothy Martin, announced that aliens had warned her a flood would destroy the world on 21 December, but true believers would be rescued by flying saucer. Some followers quit jobs and gave away possessions. Leon Festinger and colleagues joined the group undercover. When midnight passed with no saucer and no flood, the most committed members did not give up: Martin received a new message that their faith had saved the world, and the group began actively recruiting. The 1956 book helped launch dissonance theory. Critique: the researchers' presence may have influenced the group, and it is one case, not an experiment."
+  },
+  "hunt": "A new team lead writes in a performance review: 'Emeka missed two deadlines this quarter because he is lazy and not committed. When I missed my own deadline, it was because the client kept changing the brief.' HR also notes Emeka was moved to a new project mid-quarter and was covering for a colleague on leave. What is the problem?\n\nAnswer: Classic fundamental attribution error plus self-serving bias. The lead explains Emeka's behaviour by his character ('lazy') while ignoring strong situational causes (a mid-quarter move and extra cover), and explains their own similar failure by circumstances. A professional review describes specific behaviour and context, asks the employee for their account, and applies the same standard to everyone. It should also check whether stereotypes about a group are shaping the judgement.",
+  "lab": {
+    "title": "Read the Festinger and Carlsmith data",
+    "goal": "Understand the logic of a classic dissonance experiment and why less payment produced more attitude change.",
+    "steps": [
+      "Participants spent an hour on dull tasks such as turning pegs on a board.",
+      "Some were then paid $1, others $20 (a lot of money in 1959), to tell the next participant the task was enjoyable. A control group was not asked to lie.",
+      "Afterwards, they rated how enjoyable the task was on a scale from -5 (very dull) to +5 (very enjoyable).",
+      "Compare the average ratings and explain the result with dissonance theory, then name one modern application."
+    ],
+    "numbers": [
+      {
+        "label": "Average enjoyment ratings",
+        "calc": "Control (no lie): about -0.45\n$20 paid to lie: about -0.05\n$1 paid to lie: about +1.35",
+        "explain": "Those paid only $1 rated the boring task as the most enjoyable."
+      },
+      {
+        "label": "Justification logic",
+        "calc": "$20: 'I lied for good money' -> low dissonance\n$1: 'I lied for almost nothing' -> high dissonance -> 'maybe it was fun'",
+        "explain": "When outside reasons for behaviour are weak, people change their inner attitude to match what they did."
+      }
+    ],
+    "answer": "Dissonance was highest in the $1 group because they could not justify lying by the money, so they reduced the tension by believing the task was not so bad. Modern application: small, freely chosen commitments shift attitudes more than big bribes, which is why ethical behaviour-change programmes ask people to choose a small action themselves, and why scammers and cult recruiters ask for small, voluntary steps first. Caveats: about 70 male students, one university, 1950s, and a sample of the kind we now call WEIRD."
+  },
+  "tech": {
+    "title": "Skill drill: the charitable attribution reflex",
+    "why": "Before judging someone's character, professionals check the situation. This one habit improves management, counselling, conflict resolution and incident investigation (where 'human error' is usually a symptom of a bad system). It also helps you notice when stereotypes are filling the gap in your information, and it lowers defensiveness when you need someone to change their mind.",
+    "lang": "drill",
+    "code": "PART A - When someone annoys or disappoints you\n1. Notice the label you just gave them: '___ is careless / rude / lazy.'\n2. Ask three situation questions:\n   a. What pressures might they be under that I cannot see?\n   b. If I did exactly this, what reason would I give?\n   c. Would I judge someone from my own group the same way?\n3. Find out before deciding: 'I noticed ___. What was going on for you?'\n4. Then address the behaviour, not the person.\n\nPART B - Helping someone change their mind without dissonance backlash\n5. Affirm first: 'You clearly care about your family's future.'\n6. Ask, do not attack: 'What do you know about how this investment pays you?'\n7. Offer a face-saving frame: 'These schemes fool doctors and bankers every week.'\n8. Leave a door open: 'Whatever you decide, I am here.'\n\nPART C - Catching a stereotype in a meeting\n9. 'Are we judging this candidate on the criteria we agreed, or on a first impression?'",
+    "explain": "Use Part A the next time someone irritates you today, even silently. Good looks like: you can name at least one plausible situational cause before you act, and your opening line is a question. Use Part B with anyone stuck in a costly belief; expect gradual change, not instant conversion."
+  },
+  "terms": [
+    {
+      "term": "Cognitive dissonance",
+      "def": "The uncomfortable tension from holding conflicting beliefs or acting against your beliefs, which people reduce by changing behaviour or beliefs.",
+      "use": "\"He keeps defending the investment because admitting the loss would create too much cognitive dissonance.\""
+    },
+    {
+      "term": "Effort justification",
+      "def": "Valuing something more because you suffered or worked hard to get it; a form of dissonance reduction.",
+      "use": "\"The harsh initiation creates effort justification, so new members defend the group fiercely.\""
+    },
+    {
+      "term": "Fundamental attribution error",
+      "def": "The tendency to explain other people's behaviour by their personality while underestimating the situation.",
+      "use": "\"Calling the analyst careless is a fundamental attribution error; the alert dashboard was confusing.\""
+    },
+    {
+      "term": "Self-serving bias",
+      "def": "Taking credit for successes and blaming failures on outside factors, which protects self-esteem.",
+      "use": "\"Our post-incident review avoids self-serving bias by applying the same questions to every team.\""
+    },
+    {
+      "term": "Minimal group paradigm",
+      "def": "Tajfel's experimental method showing that people favour their own group even when groups are based on trivial, meaningless differences.",
+      "use": "\"The minimal group paradigm shows how quickly 'red team' and 'blue team' can start to resent each other.\""
+    },
+    {
+      "term": "Contact hypothesis",
+      "def": "Allport's idea that contact between groups reduces prejudice when they have equal status, shared goals, cooperation and institutional support.",
+      "use": "\"Mixed project teams with shared targets apply the contact hypothesis better than diversity posters do.\""
+    },
+    {
+      "term": "Implicit Association Test (IAT)",
+      "def": "A reaction-time test intended to measure automatic associations between groups and evaluations; useful for research, but unreliable for diagnosing individuals.",
+      "use": "\"We use the IAT as a teaching demo, never as a hiring or disciplinary measure.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In Festinger and Carlsmith's study, why did people paid $1 rate the boring task as more enjoyable than those paid $20?",
+      "options": [
+        "They were more honest people",
+        "$1 gave too little justification for lying, so they reduced dissonance by changing their attitude",
+        "$20 participants did a harder task",
+        "The $1 group was told the task would be fun beforehand"
+      ],
+      "answer": 1,
+      "why": "With insufficient external justification, the gap between behaviour (saying it was fun) and belief (it was dull) was resolved by shifting the belief."
+    },
+    {
+      "q": "A manager says a junior engineer's error was 'because she is careless', while their own error last month was 'because the procedure was unclear'. Which two biases are shown?",
+      "options": [
+        "Fundamental attribution error and self-serving bias",
+        "Anchoring and the Barnum effect",
+        "Contact hypothesis and effort justification",
+        "Diffusion of responsibility and deindividuation"
+      ],
+      "answer": 0,
+      "why": "Character explanations for others' failures (FAE) plus situational excuses for one's own (self-serving bias)."
+    },
+    {
+      "q": "What is the most accurate conclusion about the Implicit Association Test?",
+      "options": [
+        "It accurately diagnoses whether an individual is racist",
+        "It has no research value at all",
+        "Changing IAT scores reliably eliminates discrimination",
+        "It reveals group-level associations but has low reliability for individuals and weakly predicts behaviour"
+      ],
+      "answer": 3,
+      "why": "Test-retest reliability around 0.5 and weak behavioural prediction (Oswald et al., 2013; Forscher et al., 2019) mean it should not be used to judge individuals."
+    },
+    {
+      "q": "Which intergroup programme best fits the conditions of Allport's contact hypothesis?",
+      "options": [
+        "A one-hour lecture on why prejudice is wrong",
+        "Putting rival groups in the same room with no shared task",
+        "Mixed teams of equal status working toward a shared goal with visible support from leadership",
+        "Separating the groups to avoid any conflict"
+      ],
+      "answer": 2,
+      "why": "Equal status, common goals, cooperation and institutional support are the conditions under which contact most reliably reduces prejudice."
+    },
+    {
+      "q": "A friend has sent money three times to an online 'investment manager' and gets angry when you call it a scam. What approach is most likely to help?",
+      "options": [
+        "Affirm their good intentions, ask questions, and offer a face-saving frame, while encouraging them to stop payments and report it",
+        "Present more evidence more forcefully until they admit it",
+        "Tell them they were stupid so the lesson sticks",
+        "Stop talking to them until they agree"
+      ],
+      "answer": 0,
+      "why": "Attacking increases dissonance and defensiveness. Lowering the self-image cost of changing their mind makes it easier to accept the truth and act."
+    }
+  ],
+  "talk": {
+    "scenario": "In an interview for an HR or people-analytics role you are asked: 'Should we run unconscious bias training for all managers?'",
+    "model": "The evidence suggests one-off unconscious-bias sessions raise awareness but rarely change behaviour, and the IAT is not reliable enough to judge individuals. I would put most effort into structural fixes that limit the room for bias: structured interviews with pre-agreed criteria, diverse panels, blind screening where possible, and tracking hiring and promotion outcomes by group. Training can support that if it teaches concrete skills, such as spotting the fundamental attribution error in performance reviews. I would also build real contact through mixed teams with shared goals, because contact under the right conditions has solid meta-analytic support."
+  },
+  "reflect": "Think of a group you belong to and a group you feel slightly negative about. What stereotype do you hold, and where did it come from? Then recall a decision you defended hard even though doubts grew: what would you have had to admit to change your mind?"
+}

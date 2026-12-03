@@ -1,0 +1,6 @@
+data/
+android/build/
+*.apk
+*.idsig
+public/
+__pycache__/

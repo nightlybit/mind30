@@ -1,0 +1,76 @@
+{
+  "id": "crisis-negotiation",
+  "title": "The man on the third floor",
+  "area": "Crisis negotiation",
+  "after": 32,
+  "days": [32, 21],
+  "minutes": 8,
+  "role": "You are a police negotiator-in-training, on the phone as primary negotiator, with your supervising negotiator sitting beside you as coach.",
+  "setting": "Saturday afternoon. Daniel, 41, has barricaded himself in his third-floor flat after an argument with his estranged wife. He told a neighbour he has a knife and 'nothing left'. No one else is in the flat. Armed police have contained the building. The incident commander has asked the negotiation team to make contact. Your coach has briefed you: slow down, listen, no promises you can't keep, and pass her any note you need. Your aim is a peaceful resolution where Daniel comes out safely.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "First contact",
+      "text": "Daniel answers on the sixth ring. He's breathing hard. 'What do you want? Tell those police to get away from my door or I'll do something stupid.'",
+      "choices": [
+        { "label": "'My name is Sam, I'm with the police negotiation team. I'm not here to rush you. It sounds like today has been really hard. What's going on?'", "next": "n2", "points": 10, "feedback": "Strong opening: introduce yourself, slow the pace, label the emotion and ask an open question. In the Behavioral Change Stairway Model, active listening is the first step; everything else is built on it." },
+        { "label": "'Daniel, you need to put down the knife and come out now. Nobody wants this to get worse.'", "next": "n1b", "points": 2, "feedback": "Demands this early raise his defences. He doesn't trust you yet. Influence comes after rapport, not before; the stairway model is a sequence for a reason." },
+        { "label": "'Okay, I'll get them to move away right now.'", "next": "n1b", "points": 3, "feedback": "Never promise what you don't control; the incident commander decides tactical positions. Broken promises destroy trust. You can say you'll pass his concern on." }
+      ]
+    },
+    "n1b": {
+      "title": "He's angrier",
+      "text": "Daniel shouts, 'You're all the same! Nobody listens!' Your coach passes you a note: 'Slow down. Label. Listen.'",
+      "choices": [
+        { "label": "'You're right, I jumped in. It sounds like nobody's been listening to you for a long time. I'm listening now.'", "next": "n2", "points": 7, "feedback": "Good recovery. Owning your misstep and labelling his feeling tells him you heard him. Taking supervision in the moment is part of training." },
+        { "label": "'Calm down, Daniel. Shouting won't help.'", "next": "end-ok", "points": 1, "feedback": "'Calm down' almost never calms anyone down; it sounds dismissive. Lower your own voice and slow your pace instead. People tend to match the tone they hear." }
+      ]
+    },
+    "n2": {
+      "title": "His story",
+      "text": "Daniel starts talking. His wife left with their two children last month. Today she told him he can't see them this weekend. He lost his job in March. 'I've failed them. They'd be better off without me.'",
+      "choices": [
+        { "label": "Reflect and ask directly: 'You feel you've failed your kids, and you're saying they'd be better off without you. Are you thinking about killing yourself today?'", "next": "n3", "points": 10, "feedback": "Correct. Asking directly about suicide does not plant the idea; evidence shows it can reduce distress and is the only way to know the risk. Reflection first shows you heard the pain behind the words." },
+        { "label": "'Don't say that. Your kids need you. Think about them.'", "next": "n3", "points": 4, "feedback": "Well meant, but it argues with his feelings and can sound like guilt. Reflect first, then ask directly about suicide. Children can become a reason to live later, when he raises them himself." },
+        { "label": "Change the subject to something positive, like his favourite football team, to lift his mood.", "next": "end-ok", "points": 2, "feedback": "Distraction tells him his pain is too much for you. Stay with the hard topic; the stairway model builds empathy by going towards feelings, not away from them." }
+      ]
+    },
+    "n3": {
+      "title": "The honest answer",
+      "text": "Long silence. Then quietly: 'Yeah. I've thought about it all day. I've got the knife here.' His voice cracks. Your coach nods at you to keep going.",
+      "choices": [
+        { "label": "Stay with it: 'Thank you for telling me that. That took courage. It sounds like you've been carrying this alone.' Then allow silence.", "next": "n4", "points": 10, "feedback": "Right. Thanking him for honesty and using an effective pause gives him space. Empathy, not problem-solving, is the step now. Meanwhile your coach passes the risk update to the commander." },
+        { "label": "Immediately start listing reasons to live and services he could call.", "next": "n4", "points": 5, "feedback": "Help matters, but rushing to solutions now can feel like you've stopped listening. Make sure he feels heard first; resources land better once there's rapport." }
+      ]
+    },
+    "n4": {
+      "title": "Hours later",
+      "text": "Two hours in, Daniel is calmer. He talks about his kids' football matches. He says, 'If I come out, I'm going to jail and I'll never see them again.' He asks what will happen.",
+      "choices": [
+        { "label": "Be honest: 'I can't promise what happens with the law. I can tell you what I know: the priority now is your safety, and you'll be seen by people who can help. Coming out safely gives you a chance to be there for your kids.'", "next": "end-best", "points": 10, "feedback": "Honesty keeps trust, and you link coming out to his own reason to live, which he raised himself. That's the influence step of the stairway: built on listening, empathy and rapport." },
+        { "label": "'Don't worry, nothing will happen to you. You'll be home tonight.'", "next": "end-ok", "points": 1, "feedback": "A false promise might get him out, but it's dishonest, and when he discovers it he may never trust police or services again, which matters if he's ever in crisis again." },
+        { "label": "Use the momentum: 'Daniel, the commander's patience is running out. You've got five minutes to come out.'", "next": "end-bad", "points": 0, "feedback": "Ultimatums undo hours of rapport and can push a suicidal person to act. Deadlines are tactical decisions, not negotiator threats, and pressure at this point raises risk sharply." }
+      ]
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "The rapport breaks",
+      "text": "Daniel hangs up and stops answering. After a tense silence the commander orders an entry. Daniel has hurt himself and is rushed to hospital; he survives, but the review finds that an ultimatum broke two hours of rapport at the moment he was close to coming out. You are taken off primary duty until further training, and you are offered support for the stress of the incident.",
+      "choices": []
+    },
+    "end-best": {
+      "end": "best",
+      "title": "He walks out",
+      "text": "Daniel agrees to leave the knife on the kitchen table and walk out with his hands visible. You talk him through each step. He comes out safely and is taken for a mental-health assessment. In the debrief your supervisor praises your direct question about suicide and your honesty about what you couldn't promise. You're reminded to use the team's support process yourself: crisis work affects negotiators too.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Safe, but fragile",
+      "text": "Daniel eventually comes out after a long stand-off, but trust is thin; at points the commander considered a tactical entry. Your supervisor takes over for a period. Daniel is safe, but the debrief focuses on how early demands, false promises or avoiding the hard topic made the job harder.",
+      "choices": []
+    }
+  },
+  "debrief": "The FBI's Behavioral Change Stairway Model describes a sequence: active listening, empathy, rapport, influence, then behavioural change. Skipping steps, for example demanding surrender in the first minute, usually fails. Core skills include emotional labelling, paraphrasing, open questions, minimal encouragers and effective pauses. When suicide is possible, ask directly and calmly, stay with the person, and connect them to professional help. Never make promises you can't keep. And remember this is team work under supervision: no one should manage a crisis alone, including in everyday life, where the right move is to stay with the person and contact emergency or crisis services.",
+  "real": "The Behavioral Change Stairway Model was set out by Vecchi, Van Hasselt and Romano (2005), building on FBI Crisis Negotiation Unit practice. Most police negotiation incidents involve people in personal crisis rather than criminal hostage-taking. Research reviewed in suicide-prevention literature finds that asking directly about suicidal thoughts does not increase risk."
+}

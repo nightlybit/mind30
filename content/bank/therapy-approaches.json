@@ -1,0 +1,1366 @@
+{
+  "category": "therapy-approaches",
+  "title": "Therapy approaches and what works",
+  "group": "Knowledge",
+  "about": "Covers how therapy works (alliance, common factors, evidence-based practice, stepped care, formulation), CBT techniques, exposure/ERP, behavioural activation, and the other major therapies (person-centred, psychodynamic, DBT, ACT, schema, EMDR, MI, systemic, group), plus which therapy has the best evidence for which problem. Tested in psychology degrees, counselling courses, licensing exams and clinical interviews. Knowing about therapies is not a licence to practise them.",
+  "tips": [
+    "Link each therapy to its founder and its signature tool: Beck (thought record), Rogers (core conditions), Linehan (DBT skills modules), Hayes (defusion), Miller & Rollnick (OARS, change talk), Young (schemas, modes), Shapiro (EMDR), Minuchin (boundaries).",
+    "For 'best evidence' questions, remember the front-runners: ERP for OCD, exposure for phobias, CBT with interoceptive exposure for panic, trauma-focused CBT or EMDR for PTSD, DBT for BPD with self-harm, CBT-E for bulimia/BED, FBT for adolescent anorexia, CBT-I for insomnia.",
+    "Options that confront, reassure, advise or avoid are usually wrong in MI, exposure and person-centred questions.",
+    "Watch for discredited or harmful options: compulsory debriefing, Scared Straight, conversion therapy, confrontational 'denial-breaking'.",
+    "Common factors (alliance, empathy, expectations) matter for every therapy; specific techniques matter most where the mechanism is clear (avoidance, compulsions)."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "thp-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which factor shows one of the most consistent links with therapy outcome across many types of therapy?",
+      "options": [
+        "The number of different techniques the therapist uses in each session",
+        "The colour and layout of the therapy room",
+        "Whether the therapist has a PhD rather than a master's",
+        "The therapeutic alliance: shared goals, tasks and a trusting bond"
+      ],
+      "answer": 3,
+      "why": "Meta-analyses (e.g. Flückiger et al., 2018, over 30,000 clients) find a moderate, reliable link between **alliance** and outcome (about r = .28). Bordin (1979) defined it as agreement on **goals**, **tasks** and a **bond**. Therapist qualification level predicts outcome surprisingly weakly.",
+      "day": 18
+    },
+    {
+      "id": "thp-002",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is the 'Dodo bird verdict' in psychotherapy research?",
+      "options": [
+        "A screening test used to check whether clients are ready for therapy",
+        "The rule that only CBT has been shown to work for every problem",
+        "The finding that therapy produces no better outcomes than receiving no treatment at all",
+        "The claim that bona fide therapies give broadly similar average outcomes"
+      ],
+      "answer": 3,
+      "why": "Rosenzweig (1936) and Luborsky et al. (1975) borrowed the line from Alice in Wonderland. Wampold and others argue **common factors** explain much of the benefit. Critics note specific treatments clearly win for some problems (e.g. exposure for OCD and phobias), so the verdict is not universal.",
+      "day": 18
+    },
+    {
+      "id": "thp-003",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which definition of evidence-based practice in psychology matches the APA (2006) statement?",
+      "options": [
+        "Integrating research evidence, clinical expertise and the client's values",
+        "Following the therapist's own intuition and experience above published research",
+        "Using only treatments tested in randomised trials, whatever the client prefers",
+        "Choosing the newest therapy available, since it builds on all earlier research"
+      ],
+      "answer": 0,
+      "why": "The APA's **three-legged stool**: research evidence, clinical expertise, and client characteristics/values. It is not 'trials only' (that ignores the person) and not 'intuition only' (that ignores evidence). Newness is no guarantee of effectiveness.",
+      "day": 18
+    },
+    {
+      "id": "thp-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "In the UK's stepped-care model (NHS Talking Therapies, formerly IAPT), what does a person with mild-to-moderate depression usually get first?",
+      "options": [
+        "Long-term psychoanalysis delivered several times a week from the start",
+        "Low-intensity help such as guided self-help, with monitoring",
+        "No help until the symptoms become severe",
+        "Immediate inpatient admission for close round-the-clock observation"
+      ],
+      "answer": 1,
+      "why": "**Stepped care** offers the least intrusive effective option first and steps up if progress stalls, using routine outcome measures (PHQ-9, GAD-7). Severe presentations or risk can go straight to higher steps. It aims to spread limited resources widely.",
+      "day": 18
+    },
+    {
+      "id": "thp-005",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which finding about routine outcome monitoring (feedback-informed treatment, e.g. Lambert's OQ-45 system) is best supported?",
+      "options": [
+        "Feedback helps only clients who are already improving well",
+        "Therapists reliably spot deteriorating clients without any measures",
+        "Measuring outcomes harms the alliance and should be avoided",
+        "Feedback alerts about not-on-track clients reduce deterioration"
+      ],
+      "answer": 3,
+      "why": "Studies by **Lambert** and colleagues show therapists are poor at predicting who will deteriorate, and feedback alerts help most for **not-on-track** clients. Most clients accept measures when they are explained and used collaboratively.",
+      "day": 18
+    },
+    {
+      "id": "thp-006",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client snaps, 'You're just like everyone else - you don't get it.' According to Safran and Muran, what is the most helpful next move?",
+      "options": [
+        "Acknowledge the rupture non-defensively and explore it together",
+        "End therapy straight away, because the alliance is clearly broken now",
+        "Ignore it and continue calmly with the planned technique",
+        "Explain clearly why the client is wrong about you"
+      ],
+      "answer": 0,
+      "why": "**Rupture and repair**: ruptures are common and, when repaired, are linked to better outcomes. Metacommunication ('It sounds like I missed something important just now - can we look at that?') works better than defending or pushing on.",
+      "day": 18
+    },
+    {
+      "id": "thp-007",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about medication and talking therapy for moderate-to-severe depression is best supported?",
+      "options": [
+        "Medication is the only effective option once depression is severe",
+        "Therapy adds nothing once someone is taking antidepressant medication",
+        "Both work, and combining them often works better than either alone",
+        "Medication always works better than therapy, at every level of severity"
+      ],
+      "answer": 2,
+      "why": "Meta-analyses (e.g. Cuijpers et al.) find **combined treatment** often outperforms either alone. Hollon et al. (2005) found cognitive therapy had an enduring effect after it ended, compared with stopping medication. Choices depend on preference, severity and history, and medication decisions belong to prescribers.",
+      "day": 18
+    },
+    {
+      "id": "thp-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a first therapy session, which item is essential before assessment goes deep?",
+      "options": [
+        "Giving the client a firm DSM diagnosis within the first ten minutes",
+        "Telling the client which technique will definitely cure their problem",
+        "Promising the client that everything said will stay secret, no matter what",
+        "Explaining the limits of confidentiality and getting informed consent"
+      ],
+      "answer": 3,
+      "why": "**Informed consent** includes what therapy involves, fees, cancellation, and **limits of confidentiality** (risk of serious harm, safeguarding children, court orders). Promising absolute secrecy is false and unethical. Guarantees of cure are also unethical.",
+      "day": 18
+    },
+    {
+      "id": "thp-009",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about Lambert's often-cited 'pie chart' (40% extratherapeutic, 30% relationship, 15% expectancy, 15% technique) is most accurate?",
+      "options": [
+        "It proves that specific techniques do not matter at all in therapy",
+        "It is the official APA formula used for planning treatment",
+        "It came from a large randomised trial comparing many therapies",
+        "It was an informal estimate, not an established finding"
+      ],
+      "answer": 3,
+      "why": "Lambert (1992) offered the percentages as a rough illustration. Later work (e.g. Wampold & Imel, 2015) estimates factors differently. The general message, that client factors and relationship matter a lot, holds; the precise numbers do not.",
+      "day": 18
+    },
+    {
+      "id": "thp-010",
+      "type": "mcq",
+      "level": 2,
+      "q": "A therapist writes: 'Because Ada learned early that mistakes led to criticism, she believes she must be perfect. When her new boss criticised a report, she felt worthless and began overworking, which exhausted her and confirmed she is failing.' What is this?",
+      "options": [
+        "A treatment contract",
+        "A DSM-5-TR diagnosis",
+        "A risk assessment",
+        "A case formulation"
+      ],
+      "answer": 3,
+      "why": "A **formulation** links history, beliefs, triggers and maintaining cycles into a hypothesis that guides treatment and is revised with the client. A diagnosis names a category; formulation explains this person. Persons and Kuyken describe it as collaborative and evidence-informed.",
+      "day": 18
+    },
+    {
+      "id": "thp-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about how effective psychotherapy is overall is best supported?",
+      "options": [
+        "Therapy has no measurable effect beyond the natural passage of time",
+        "On average, treated people do clearly better than untreated people",
+        "Therapy works for everyone who tries it, provided they attend regularly",
+        "Therapy helps only people with mild problems, not moderate or severe ones"
+      ],
+      "answer": 1,
+      "why": "Smith and Glass (1977) pioneered meta-analysis and found the average treated client better off than most untreated controls, answering Eysenck's 1952 challenge. Later work supports a large average effect, while also showing that some clients (about 5-10%) get worse and many need more than one approach.",
+      "day": 18
+    },
+    {
+      "id": "thp-012",
+      "type": "mcq",
+      "level": 3,
+      "q": "A therapy works in tightly controlled trials but less well in a busy community clinic. Which distinction describes this?",
+      "options": [
+        "Cohort study versus case study",
+        "Sensitivity versus specificity",
+        "Efficacy versus effectiveness",
+        "Reliability versus validity"
+      ],
+      "answer": 2,
+      "why": "**Efficacy** trials select clients carefully and train therapists closely; **effectiveness** studies test real-world delivery with comorbid clients and busy staff. Both matter: a therapy that only works in the lab has limited value.",
+      "day": 18
+    },
+    {
+      "id": "thp-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which question is typical of a first-session assessment rather than later therapy?",
+      "options": [
+        "'Let's challenge that automatic thought with evidence for and against.'",
+        "'What brings you here now, and what would you like to change?'",
+        "'Today we'll do the next step on your exposure ladder.'",
+        "'Let's review how we'll keep these gains after our last session.'"
+      ],
+      "answer": 1,
+      "why": "Early sessions focus on **engagement**, the presenting problem, history, risk, goals and the client's own theory of change. Challenging thoughts and exposure steps come once a formulation exists; relapse prevention comes near the end.",
+      "day": 18
+    },
+    {
+      "id": "thp-014",
+      "type": "mcq",
+      "level": 1,
+      "q": "Who can legally practise as a psychologist or psychotherapist in places like the UK or US?",
+      "options": [
+        "Anyone who has read widely in psychology and counselling books",
+        "People with supervised training and a registration or licence",
+        "Anyone who has completed a weekend online certificate course",
+        "Anyone with a warm manner and a natural gift for listening"
+      ],
+      "answer": 1,
+      "why": "Practitioner titles are protected in many countries (e.g. 'clinical psychologist' via HCPC in the UK; state licensure in the US; in Nigeria, regulation through relevant professional bodies). Learning skills is valuable for everyday conversations and peer support, but treating disorders requires training, supervision and a licence.",
+      "day": 18
+    },
+    {
+      "id": "thp-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Beck's cognitive model, what is the main idea?",
+      "options": [
+        "Behaviour is shaped only by rewards and punishments in the environment",
+        "Mood is caused only by imbalances in brain chemistry, whatever the situation",
+        "Our interpretation of events, not events alone, shapes feelings and actions",
+        "Feelings come only from unconscious conflicts left over from childhood"
+      ],
+      "answer": 2,
+      "why": "Beck's model: situation → **automatic thoughts** → emotions, body and behaviour. Changing unhelpful interpretations, and testing them through behaviour, changes how we feel. It does not deny biology or past experience; it targets the part we can examine now.",
+      "day": 19
+    },
+    {
+      "id": "thp-016",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement is an example of the distortion 'mind reading'?",
+      "options": [
+        "'She didn't reply quickly, so she must think I'm boring.'",
+        "'I should never make a single mistake in front of other people.'",
+        "'If I fail this test, my life is over and I'll never recover.'",
+        "'I always mess everything up, and nothing ever goes right for me.'"
+      ],
+      "answer": 0,
+      "why": "**Mind reading** = assuming you know what others think without evidence. The others are **catastrophising** (life is over), **overgeneralisation** (always), and **should statements** (rigid rules).",
+      "day": 19
+    },
+    {
+      "id": "thp-017",
+      "type": "mcq",
+      "level": 1,
+      "q": "'I feel like a failure, so I must be a failure.' Which cognitive distortion is this?",
+      "options": [
+        "Fortune telling",
+        "Personalisation",
+        "Emotional reasoning",
+        "Discounting the positive"
+      ],
+      "answer": 2,
+      "why": "**Emotional reasoning** treats feelings as facts. **Personalisation** is blaming yourself for events outside your control; **fortune telling** predicts a bad future as fact; **discounting the positive** dismisses successes ('that doesn't count').",
+      "day": 19
+    },
+    {
+      "id": "thp-018",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client's thought record shows: Situation - boss frowned in meeting; Emotion - anxiety 80%; Thought - 'I'm going to be fired.' What comes next in a standard 7-column thought record?",
+      "options": [
+        "Writing a list of everything wrong with the boss's behaviour",
+        "Weighing evidence for and against, then a balanced thought",
+        "Telling the client straight away that the thought is irrational",
+        "Recording the client's childhood memories in detail"
+      ],
+      "answer": 1,
+      "why": "Columns typically run: situation, emotions (rated), automatic thoughts (identify the **hot thought**), evidence for, evidence against, **balanced thought**, and re-rated emotion. The client weighs evidence; the therapist does not simply declare thoughts wrong.",
+      "day": 19
+    },
+    {
+      "id": "thp-019",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which therapist statement best reflects Socratic questioning?",
+      "options": [
+        "'I'm certain he likes you, so there's really no need to worry.'",
+        "'You're catastrophising again - that's an irrational thought, so drop it.'",
+        "'Just try to think positively and it'll all be fine.'",
+        "'What makes you think he'll reject you? Has it ever gone differently?'"
+      ],
+      "answer": 3,
+      "why": "**Socratic questioning** (guided discovery) helps the client examine evidence and reach their own conclusions. Labelling thoughts irrational, cheerleading or reassuring may bring brief relief but do not build the client's skill, and reassurance can maintain anxiety.",
+      "day": 19
+    },
+    {
+      "id": "thp-020",
+      "type": "mcq",
+      "level": 3,
+      "q": "Beck's model has levels of cognition. Which is an intermediate belief (rule or assumption)?",
+      "options": [
+        "'I feel anxious right now.'",
+        "'If I don't do everything perfectly, people will reject me.'",
+        "'He's looking at his phone again - I must be boring him to death.'",
+        "'I am unlovable.'"
+      ],
+      "answer": 1,
+      "why": "**Core beliefs** are absolute statements about self, others or world ('I am unlovable'). **Intermediate beliefs** are conditional rules and assumptions ('If... then...', 'I must...'). **Automatic thoughts** are situation-specific ('he's bored'). 'I feel anxious' is an emotion, not a cognition level.",
+      "day": 19
+    },
+    {
+      "id": "thp-021",
+      "type": "mcq",
+      "level": 1,
+      "q": "Beck's 'cognitive triad' in depression refers to negative views of which three things?",
+      "options": [
+        "Parents, partners, friends and other close family members",
+        "The self, the world (including others) and the future",
+        "Thoughts, feelings, body sensations and behaviour",
+        "The past, the present and the future of the person's life"
+      ],
+      "answer": 1,
+      "why": "The **cognitive triad**: 'I'm worthless' (self), 'Everyone is against me' (world), 'It will never get better' (future). Hopelessness about the future is especially linked to suicide risk, which is why therapists ask about it.",
+      "day": 19
+    },
+    {
+      "id": "thp-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Ellis's REBT 'ABC' model, what does 'B' stand for and why does it matter?",
+      "options": [
+        "Behaviour, which Ellis saw as the only thing therapy should target",
+        "Beliefs about the event, which Ellis saw as the main cause of the feeling",
+        "Background history, which Ellis said must be explored for years before change",
+        "Body sensations, which Ellis saw as the cause of all emotions"
+      ],
+      "answer": 1,
+      "why": "**A** = activating event, **B** = beliefs (especially rigid 'musts'), **C** = consequences. Then **D** = disputing irrational beliefs, **E** = effective new beliefs. REBT (1955 onwards) is more directly confrontational than Beck's collaborative style.",
+      "day": 19
+    },
+    {
+      "id": "thp-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which describes a behavioural experiment in CBT?",
+      "options": [
+        "Measuring the client's brain waves while they discuss a problem in session",
+        "Testing a feared prediction in real life, then reviewing what happened",
+        "Repeating a positive affirmation 20 times a day to change beliefs",
+        "Giving the client a reward chart for completing household chores"
+      ],
+      "answer": 1,
+      "why": "**Behavioural experiments** (Bennett-Levy et al., 2004) turn beliefs into testable predictions. They often shift belief more than verbal discussion, because experience is more convincing than argument.",
+      "day": 19
+    },
+    {
+      "id": "thp-024",
+      "type": "mcq",
+      "level": 1,
+      "q": "Why do CBT therapists usually set homework between sessions?",
+      "options": [
+        "Because sessions are too short for the client to say everything",
+        "Practising skills in real life is linked to better outcomes",
+        "To test whether the client will follow instructions",
+        "To collect data the therapist can use for research"
+      ],
+      "answer": 1,
+      "why": "Meta-analyses (e.g. Kazantzis et al.) link **homework** completion to better outcomes. It is agreed collaboratively, named something like 'between-session practice' if 'homework' feels like school, and always reviewed next session.",
+      "day": 19
+    },
+    {
+      "id": "thp-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "A depressed client has stopped seeing friends, stays in bed and says, 'I'll go out when I feel like it.' What is the core logic of behavioural activation (BA)?",
+      "options": [
+        "Uncover the childhood cause of the withdrawal before changing behaviour",
+        "Wait until mood lifts, then gradually add activity back in",
+        "Act on a plan first; mood often follows the activity",
+        "Challenge each negative thought before attempting any activity"
+      ],
+      "answer": 2,
+      "why": "**BA** works 'outside-in': scheduling meaningful and pleasurable activity breaks the loop of withdrawal → less reward → lower mood. Waiting for motivation is the trap. It does not require analysing childhood or disputing thoughts first.",
+      "day": 19
+    },
+    {
+      "id": "thp-026",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which study is best known for showing that the behavioural component of cognitive therapy for depression worked about as well as the full package?",
+      "options": [
+        "Jacobson et al. (1996) component analysis",
+        "Rosenhan (1973) pseudopatient study",
+        "Milgram (1963) obedience study",
+        "Smith and Glass (1977) meta-analysis"
+      ],
+      "answer": 0,
+      "why": "**Jacobson et al. (1996)** found BA alone performed similarly to full cognitive therapy. Later, Dimidjian et al. (2006) found BA comparable to antidepressants for severe depression, and the **COBRA** trial (Richards et al., 2016) found BA by junior mental health workers was not inferior to CBT and cheaper.",
+      "day": 19
+    },
+    {
+      "id": "thp-027",
+      "type": "mcq",
+      "level": 2,
+      "q": "In BA, the 'TRAP' acronym describes a pattern a client learns to spot. What is it?",
+      "options": [
+        "Thought, Reason, Action, Plan",
+        "Time, Reward, Activity, Pleasure",
+        "Therapist, Relationship, Alliance, Progress",
+        "Trigger, Response, Avoidance Pattern"
+      ],
+      "answer": 3,
+      "why": "In Martell and colleagues' BA, **TRAP** maps how a trigger and emotional response lead to avoidance, which brings short-term relief but long-term cost. **TRAC** swaps avoidance for alternative coping (approach).",
+      "day": 19
+    },
+    {
+      "id": "thp-028",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is a fear hierarchy in exposure therapy?",
+      "options": [
+        "The client's fears listed in date order from earliest childhood onwards",
+        "A ranking of how objectively dangerous each feared situation really is",
+        "Feared situations ranked by expected distress, to plan graded exposure",
+        "A list of anxiety medications ranked by strength and side effects"
+      ],
+      "answer": 2,
+      "why": "A **hierarchy** (or ladder) ranks situations by **SUDS** (Subjective Units of Distress). Exposure usually starts with moderate items and moves upwards. Modern approaches also vary the order and context to strengthen learning.",
+      "day": 19
+    },
+    {
+      "id": "thp-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an exposure task, a client's anxiety jumps to 90 and he wants to leave immediately. Assuming he is safe, what does exposure theory suggest?",
+      "options": [
+        "Leave immediately, because staying at that level risks traumatising him for good",
+        "Reassure him nothing bad will happen and keep reassuring until it drops",
+        "Encourage him to stay if he can, since escaping at the peak reinforces fear",
+        "Distract him with a phone game until the anxiety passes on its own"
+      ],
+      "answer": 2,
+      "why": "Escaping at the peak teaches 'I got away just in time'. Staying lets the client learn the feared outcome does not happen or that they can tolerate anxiety. Reassurance and distraction can act as **safety behaviours** that weaken learning. Exposure is consented, planned and done with a trained clinician.",
+      "day": 19
+    },
+    {
+      "id": "thp-030",
+      "type": "mcq",
+      "level": 3,
+      "q": "Craske and colleagues' (2014) 'inhibitory learning' approach to exposure emphasises which goal over simply waiting for anxiety to drop (habituation)?",
+      "options": [
+        "Always practising in the same room so that the new learning stays stable and predictable",
+        "Keeping each exposure session as short as possible to limit distress",
+        "Using relaxation training before every exposure to keep anxiety low",
+        "Violating expectancies: maximising surprise against the feared prediction"
+      ],
+      "answer": 3,
+      "why": "Inhibitory learning holds that the old fear memory remains but a new **safety memory** competes with it. Strategies: **expectancy violation**, varying contexts, dropping safety behaviours, and combining fear cues. Fear reduction within a session predicts long-term outcome less than once thought.",
+      "day": 19
+    },
+    {
+      "id": "thp-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is the key difference between Wolpe's systematic desensitisation (1958) and flooding?",
+      "options": [
+        "Desensitisation is gradual with relaxation; flooding starts at high intensity",
+        "Systematic desensitisation can only be delivered in virtual reality",
+        "Flooding uses relaxation first, while systematic desensitisation does not use it at all",
+        "Flooding is another name for cognitive restructuring of fears"
+      ],
+      "answer": 0,
+      "why": "Wolpe used **reciprocal inhibition**: relaxation is incompatible with anxiety. **Flooding** throws the person into the most feared situation at once. Graded in vivo exposure is the most common modern approach because it is more acceptable to clients.",
+      "day": 19
+    },
+    {
+      "id": "thp-032",
+      "type": "mcq",
+      "level": 1,
+      "q": "A client with contamination OCD touches a 'dirty' door handle in a session. Which part makes this ERP rather than just exposure?",
+      "options": [
+        "Being reassured by the therapist that the handle is actually clean",
+        "Keeping a written list of contaminated objects to avoid in future",
+        "Washing her hands only twice afterwards instead of ten times",
+        "Response prevention: not washing or neutralising afterwards"
+      ],
+      "answer": 3,
+      "why": "**ERP** (Meyer, 1966; Foa and colleagues) combines exposure with **response prevention**: dropping compulsions so the person learns that anxiety and uncertainty are tolerable and the feared outcome does not follow. Reassurance and avoidance lists are compulsions or avoidance in disguise.",
+      "day": 19
+    },
+    {
+      "id": "thp-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is interoceptive exposure and for which problem is it especially used?",
+      "options": [
+        "Gradually approaching real spiders in a graded hierarchy, for spider phobia",
+        "Imagining a traumatic memory in detail, for PTSD",
+        "Writing out a worst-case worry script, for GAD",
+        "Bringing on feared body sensations on purpose, for panic disorder"
+      ],
+      "answer": 3,
+      "why": "**Interoceptive** = sensations from inside the body. Panic is maintained by fear of sensations, so exercises like hyperventilation or spinning in a chair let clients learn that dizziness and a racing heart are not dangerous. It is done with medical clearance and a trained clinician.",
+      "day": 19
+    },
+    {
+      "id": "thp-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says, 'I'm worried I'll freeze in the presentation.' Which therapist response is most consistent with CBT's collaborative empiricism?",
+      "options": [
+        "'Shall we check past presentations and plan a small test of what happens?'",
+        "'That fear probably comes from your relationship with your mother.'",
+        "'You won't freeze. You're a great speaker, so there is no need to worry about it.'",
+        "'Let's avoid presentations for now, until you feel more ready.'"
+      ],
+      "answer": 0,
+      "why": "**Collaborative empiricism**: therapist and client work as a team of scientists, treating beliefs as hypotheses to test. Reassurance and avoidance maintain anxiety; jumping to childhood interpretations belongs to other models and is not tested evidence here.",
+      "day": 19
+    },
+    {
+      "id": "thp-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which component is typically part of CBT for insomnia (CBT-I), the recommended first-line treatment for chronic insomnia?",
+      "options": [
+        "Taking a long nap during the day",
+        "Sleep restriction and stimulus control",
+        "Watching TV in bed to wind down",
+        "Spending longer in bed to catch up"
+      ],
+      "answer": 1,
+      "why": "**CBT-I** includes stimulus control (re-associating bed with sleep), **sleep restriction** (compressing time in bed to build sleep pressure), cognitive work on sleep worries, and sleep hygiene. Guidelines (e.g. American College of Physicians, 2016) recommend it as first-line, ahead of sleeping pills.",
+      "day": 19
+    },
+    {
+      "id": "thp-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "In CBT for GAD, Dugas and colleagues focus on which key maintaining factor?",
+      "options": [
+        "Traumatic memories",
+        "Intolerance of uncertainty",
+        "Fear of physical sensations",
+        "Lack of pleasant activities"
+      ],
+      "answer": 1,
+      "why": "Dugas's model sees GAD as fuelled by **intolerance of uncertainty**: worry is an attempt to make the future certain. Treatment includes uncertainty-exposure experiments. Wells's metacognitive model adds beliefs about worry (e.g. 'worrying keeps me safe', 'worry is uncontrollable').",
+      "day": 19
+    },
+    {
+      "id": "thp-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about CBT for psychosis (CBTp) is most accurate?",
+      "options": [
+        "It replaces antipsychotic medication completely in all cases where symptoms persist",
+        "It aims to argue clients out of their delusions in the first session",
+        "It is not recommended by any national guideline for psychosis",
+        "It is recommended alongside medication and family work, with modest effects"
+      ],
+      "answer": 3,
+      "why": "NICE recommends **CBTp** for people with psychosis, together with family intervention and medication. Effects are modest on average. It works collaboratively, normalising experiences and testing beliefs gently, never by confrontation.",
+      "day": 19
+    },
+    {
+      "id": "thp-038",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which trauma-focused CBT approach centres on identifying and challenging 'stuck points' such as 'It was my fault' after trauma?",
+      "options": [
+        "Cognitive processing therapy (CPT, Resick)",
+        "Interpersonal therapy (IPT)",
+        "Systematic desensitisation (Wolpe)",
+        "Prolonged exposure (PE, Foa)"
+      ],
+      "answer": 0,
+      "why": "**CPT** focuses on beliefs about safety, trust, power, esteem and intimacy, using worksheets on stuck points. **Prolonged exposure** focuses on imaginal and in vivo exposure to the trauma memory and reminders. Both are first-line for PTSD; IPT is mainly for depression.",
+      "day": 19
+    },
+    {
+      "id": "thp-039",
+      "type": "mcq",
+      "level": 1,
+      "q": "In CBT, what is a 'safety behaviour'?",
+      "options": [
+        "Any sensible precaution, such as wearing a seatbelt every time you drive a car",
+        "An action meant to prevent a feared outcome that blocks disconfirmation",
+        "A rule that a therapy session must end if the client is upset",
+        "A behaviour therapists use to keep themselves safe in sessions"
+      ],
+      "answer": 1,
+      "why": "Examples: carrying water in case of fainting, sitting near exits, over-preparing. They bring short-term comfort but **maintain** anxiety, because the person credits the safety behaviour for nothing bad happening. Ordinary sensible precautions (seatbelts) are not what CBT means here.",
+      "day": 19
+    },
+    {
+      "id": "thp-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says 'Every time I go out, I panic, so I've stopped going out.' Using a hot cross bun (Padesky & Mooney) diagram, what is the therapist mapping?",
+      "options": [
+        "The client's DSM diagnosis and its current severity rating",
+        "A timeline of key events from the client's childhood and adolescence",
+        "The client's family tree across three generations",
+        "How thoughts, feelings, body and behaviour keep each other going"
+      ],
+      "answer": 3,
+      "why": "The **hot cross bun** (five-areas) diagram places thoughts, feelings, physical sensations and behaviour in four linked quadrants inside the environment. It shows how each part feeds the others and where to intervene. A three-generation family tree is a **genogram** (systemic therapy).",
+      "day": 19
+    },
+    {
+      "id": "thp-041",
+      "type": "mcq",
+      "level": 3,
+      "q": "For social anxiety disorder, which therapy has particularly strong evidence and uses video feedback and dropping safety behaviours?",
+      "options": [
+        "Cognitive therapy for social anxiety (Clark & Wells)",
+        "Eye movement desensitisation and reprocessing",
+        "Behavioural activation for social withdrawal",
+        "Classical psychoanalysis of early conflicts"
+      ],
+      "answer": 0,
+      "why": "Clark and colleagues' **CT-SAD** includes self-focused attention training, behavioural experiments without safety behaviours, and **video feedback** to correct distorted self-image. A large network meta-analysis (Mayo-Wilson et al., 2014) found individual CBT, especially Clark's model, among the most effective options.",
+      "day": 19
+    },
+    {
+      "id": "thp-042",
+      "type": "mcq",
+      "level": 1,
+      "q": "Carl Rogers proposed three core conditions offered by the therapist. Which list is correct?",
+      "options": [
+        "Interpretation, transference, resistance and free association",
+        "Exposure, homework and agenda setting",
+        "Empathy, unconditional positive regard, congruence",
+        "Reward, punishment and extinction"
+      ],
+      "answer": 2,
+      "why": "Rogers (1957) described **empathy**, **unconditional positive regard** and **congruence**. Interpretation and transference are psychodynamic; exposure and homework are CBT; reward/punishment is operant conditioning.",
+      "day": 20
+    },
+    {
+      "id": "thp-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says, 'My parents only loved me when I got top marks.' In Rogers' theory, this describes:",
+      "options": [
+        "Conditions of worth",
+        "An entitlement schema",
+        "Labelling distortion",
+        "Transference"
+      ],
+      "answer": 0,
+      "why": "Rogers argued that **conditions of worth** teach people to value themselves only when they meet others' standards, producing **incongruence**. Therapy offers unconditional positive regard so the client can accept all of their experience. Transference is a psychodynamic idea.",
+      "day": 20
+    },
+    {
+      "id": "thp-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which therapist response best shows accurate empathy in the person-centred sense?",
+      "options": [
+        "'It sounds like you're exhausted and a bit ashamed you can't keep up.'",
+        "'Don't worry, everyone feels like that sometimes, so it will pass.'",
+        "'You should try going to bed earlier.'",
+        "'I know exactly how you feel - the same thing happened to me last year.'"
+      ],
+      "answer": 0,
+      "why": "**Empathy** is understanding the client's inner world and checking it back, including feelings below the surface. 'I know exactly how you feel' shifts focus to the therapist; quick reassurance minimises; advice-giving skips understanding. Meta-analysis links empathy with outcome (Elliott et al., 2018, about r = .28).",
+      "day": 20
+    },
+    {
+      "id": "thp-045",
+      "type": "mcq",
+      "level": 1,
+      "q": "In psychodynamic therapy, a client keeps reacting to the female therapist as if she were his critical mother. What is this called?",
+      "options": [
+        "Projection onto the world",
+        "Countertransference",
+        "Transference",
+        "Reaction formation"
+      ],
+      "answer": 2,
+      "why": "**Transference**: feelings and patterns from earlier relationships are redirected onto the therapist. **Countertransference** is the therapist's emotional reaction to the client. Exploring transference in the here and now is a core psychodynamic tool.",
+      "day": 20
+    },
+    {
+      "id": "thp-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "A man who is attracted to a colleague becomes aggressively critical of her and insists he dislikes her. Which defence mechanism best fits?",
+      "options": [
+        "Intellectualisation",
+        "Reaction formation",
+        "Displacement",
+        "Sublimation"
+      ],
+      "answer": 1,
+      "why": "**Reaction formation** = turning an unacceptable feeling into its opposite. **Sublimation** channels impulses into acceptable activities (aggression into sport); **displacement** redirects feelings to a safer target (shouting at the dog after a bad day); **intellectualisation** retreats into abstract thinking to avoid feeling.",
+      "day": 20
+    },
+    {
+      "id": "thp-047",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about the evidence for psychodynamic therapy is fairest?",
+      "options": [
+        "There has been no research at all on the outcomes of psychodynamic therapy",
+        "Psychodynamic therapy has been proven harmful in controlled trials",
+        "Psychodynamic therapy has been proven clearly superior to every other kind of therapy",
+        "Short-term psychodynamic therapy has trial support but less evidence than CBT"
+      ],
+      "answer": 3,
+      "why": "Meta-analyses (e.g. Leichsenring and colleagues; Shedler, 2010) show **short-term psychodynamic psychotherapy** outperforms controls and is broadly comparable with other therapies for depression in several trials. The overall evidence base is smaller and more variable than CBT's. Old classical psychoanalysis has little controlled trial evidence.",
+      "day": 20
+    },
+    {
+      "id": "thp-048",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dialectical behaviour therapy (DBT) was developed by Marsha Linehan mainly for which group?",
+      "options": [
+        "People with specific phobias of animals, insects or other small creatures",
+        "People with mild seasonal low mood in winter",
+        "People with BPD and recurrent suicidal or self-harming behaviour",
+        "Children with ADHD and their parents"
+      ],
+      "answer": 2,
+      "why": "**DBT** (Linehan, 1993) was designed for chronically suicidal people meeting BPD criteria. Trials (e.g. Linehan et al., 2006) show reduced suicide attempts and hospital use. It has been adapted for eating disorders, adolescents and substance use.",
+      "day": 20
+    },
+    {
+      "id": "thp-049",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which list matches the four DBT skills modules?",
+      "options": [
+        "Mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness",
+        "Exposure, response prevention, relapse prevention, homework and behavioural experiments",
+        "Engaging, focusing, evoking, planning, and resolving ambivalence",
+        "Acceptance, defusion, values, committed action, self-as-context, contact with the present"
+      ],
+      "answer": 0,
+      "why": "DBT skills: **mindfulness**, **distress tolerance** (surviving crises, e.g. TIPP, radical acceptance), **emotion regulation** (e.g. opposite action), **interpersonal effectiveness** (e.g. DEAR MAN). 'Engaging, focusing, evoking, planning' are MI's four processes; the ACT list is part of the hexaflex.",
+      "day": 20
+    },
+    {
+      "id": "thp-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "What does 'dialectical' mean in DBT?",
+      "options": [
+        "Balancing acceptance and change",
+        "Analysing dialects and language use",
+        "Arguing until the client agrees",
+        "Using acceptance alone, never change"
+      ],
+      "answer": 0,
+      "why": "The central **dialectic** is acceptance AND change. Pure change-focused CBT felt invalidating to many clients; pure acceptance did not reduce risky behaviour. DBT holds both: 'You are doing the best you can, AND you need to do better.'",
+      "day": 20
+    },
+    {
+      "id": "thp-051",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which description matches Linehan's biosocial theory of BPD?",
+      "options": [
+        "An unconscious wish to be punished for forbidden childhood desires and fantasies",
+        "A single traumatic event occurring in early adulthood",
+        "Emotional vulnerability interacting with an invalidating environment",
+        "A chemical imbalance that requires medication only"
+      ],
+      "answer": 2,
+      "why": "Linehan proposed that **emotional vulnerability** plus an **invalidating environment** (emotions dismissed, punished or oversimplified) prevents a child learning to name and regulate emotions. DBT therefore teaches skills and uses validation heavily.",
+      "day": 20
+    },
+    {
+      "id": "thp-052",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which list describes the components of standard comprehensive DBT?",
+      "options": [
+        "Daily psychoanalysis on the couch for around five years, with a single analyst",
+        "Medication reviews and monthly check-ins with a nurse only",
+        "Individual therapy, skills group, phone coaching and a consultation team",
+        "A one-off psychoeducation session followed by self-help books"
+      ],
+      "answer": 2,
+      "why": "Standard DBT has four modes: **individual therapy**, **skills training group**, **phone coaching** for applying skills in real time, and a **consultation team** to support therapists. 'DBT-informed' services often offer skills groups only, which is not the full model.",
+      "day": 20
+    },
+    {
+      "id": "thp-053",
+      "type": "mcq",
+      "level": 2,
+      "q": "In DBT individual sessions, what is the priority order of treatment targets?",
+      "options": [
+        "Whatever the client brings that day, with no fixed order of priority between targets",
+        "Childhood history first, then current behaviour patterns",
+        "Life-threatening, then therapy-interfering, then quality-of-life",
+        "Quality-of-life issues first, then life-threatening ones"
+      ],
+      "answer": 2,
+      "why": "DBT's **target hierarchy** makes safety the top priority, then behaviours that disrupt therapy (missing sessions, by client or therapist), then quality of life (housing, work, relationships). The **diary card** tracks these, and **chain analysis** examines the steps leading to a target behaviour.",
+      "day": 20
+    },
+    {
+      "id": "thp-054",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the main goal of acceptance and commitment therapy (ACT)?",
+      "options": [
+        "Psychological flexibility: openness plus values-based action",
+        "Replacing every negative thought with a positive one",
+        "Uncovering repressed childhood memories",
+        "Eliminating all negative thoughts and feelings"
+      ],
+      "answer": 0,
+      "why": "ACT (Hayes and colleagues) targets **psychological flexibility**. Rather than disputing thoughts, it changes our relationship with them. The hexaflex: acceptance, cognitive defusion, present-moment contact, self-as-context, values, committed action.",
+      "day": 20
+    },
+    {
+      "id": "thp-055",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says 'I'm a failure.' An ACT therapist suggests: 'Try saying: I'm having the thought that I'm a failure.' Which process is this?",
+      "options": [
+        "Systematic desensitisation",
+        "Cognitive defusion",
+        "Cognitive restructuring",
+        "Free association"
+      ],
+      "answer": 1,
+      "why": "**Defusion** creates distance from thoughts so they are seen as words passing through the mind, not facts. **Cognitive restructuring** (CBT) tests and changes the content of thoughts. ACT does not argue with content; it reduces the thought's grip.",
+      "day": 20
+    },
+    {
+      "id": "thp-056",
+      "type": "mcq",
+      "level": 3,
+      "q": "In ACT, what is 'creative hopelessness'?",
+      "options": [
+        "Noticing that efforts to control painful feelings have not worked",
+        "A creative arts exercise often used in ACT group therapy",
+        "Telling the client honestly that their situation is hopeless and will not change",
+        "Encouraging the client to give up on goals that feel too hard"
+      ],
+      "answer": 0,
+      "why": "**Creative hopelessness** reviews the costs of the control agenda (drinking, avoiding, suppressing). The 'hopelessness' is about the strategy, not the person. It sets up acceptance as a workable alternative.",
+      "day": 20
+    },
+    {
+      "id": "thp-057",
+      "type": "mcq",
+      "level": 2,
+      "q": "Schema therapy (Jeffrey Young) was developed mainly for which kind of difficulty?",
+      "options": [
+        "Single-episode mild anxiety that started recently",
+        "Acute stress reactions in the first week after trauma",
+        "Long-standing personality-related patterns, such as BPD",
+        "Short-term exam stress in otherwise well students"
+      ],
+      "answer": 2,
+      "why": "**Schema therapy** integrates CBT, attachment and experiential techniques to target **early maladaptive schemas** (e.g. abandonment, defectiveness) and **modes** (e.g. vulnerable child, punitive parent, healthy adult). Giesen-Bloo et al. (2006) found it outperformed transference-focused psychotherapy for BPD.",
+      "day": 20
+    },
+    {
+      "id": "thp-058",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which technique is characteristic of schema therapy?",
+      "options": [
+        "Bilateral eye movements while recalling trauma",
+        "Strict silence by the therapist for 50 minutes",
+        "Medication alone to change long-held schemas",
+        "Imagery rescripting and limited reparenting"
+      ],
+      "answer": 3,
+      "why": "**Limited reparenting**: the therapist partially meets core emotional needs (safety, warmth, limits) within professional boundaries. **Imagery rescripting** revisits painful memories and changes what happens in the image (e.g. an adult protector intervenes). Bilateral eye movements belong to EMDR.",
+      "day": 20
+    },
+    {
+      "id": "thp-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about EMDR (Shapiro, 1989) for PTSD is fairest?",
+      "options": [
+        "It has no evidence and is not recommended in any guideline",
+        "It works mainly by putting the client into a deep hypnotic trance state",
+        "It is proven that eye movements on their own cure trauma",
+        "Guidelines recommend it, but the eye movements may add little"
+      ],
+      "answer": 3,
+      "why": "**EMDR** has good trial evidence for PTSD and is in major guidelines. Dismantling studies (e.g. Davidson & Parker, 2001) found the eye movements themselves may not be necessary, which suggests the active ingredients overlap with trauma-focused exposure and cognitive processing.",
+      "day": 20
+    },
+    {
+      "id": "thp-060",
+      "type": "mcq",
+      "level": 1,
+      "q": "Motivational interviewing (MI) was developed by Miller and Rollnick. What is its main purpose?",
+      "options": [
+        "Confronting people firmly until they admit that they have a serious problem",
+        "Teaching job interviewers how to select the best staff",
+        "Giving clear expert advice and warnings about consequences",
+        "Strengthening a person's own motivation by resolving ambivalence"
+      ],
+      "answer": 3,
+      "why": "**MI** is a collaborative, person-centred method. Confrontation tends to increase resistance (Miller et al., 1993 found a confrontational style led to more drinking). MI evokes the client's own reasons for change.",
+      "day": 20
+    },
+    {
+      "id": "thp-061",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says, 'I know I drink too much, but it's the only way I relax.' Which response best fits MI?",
+      "options": [
+        "'You need to stop drinking right now, before it gets any worse.'",
+        "'Part of you is worried, and part of you values how it helps you unwind.'",
+        "'Do you realise alcohol is slowly destroying your liver?'",
+        "'Why don't you just take up yoga to relax instead?'"
+      ],
+      "answer": 1,
+      "why": "A **double-sided reflection** captures both sides of **ambivalence** without pushing. Commands, scare facts and quick advice trigger the **righting reflex** problem: the client defends the other side (sustain talk).",
+      "day": 20
+    },
+    {
+      "id": "thp-062",
+      "type": "mcq",
+      "level": 2,
+      "q": "In MI, which client statement is an example of 'change talk'?",
+      "options": [
+        "'My wife nags me about it, but she's overreacting.'",
+        "'I want to be there for my kids, and I can't do that if I keep drinking.'",
+        "'I've always been a drinker - it's who I am.'",
+        "'Drinking is the only thing that gets me through the week.'"
+      ],
+      "answer": 1,
+      "why": "**Change talk** = statements favouring change: Desire, Ability, Reasons, Need (DARN), then Commitment, Activation, Taking steps (CAT). The others are **sustain talk** (arguments for staying the same). MI practitioners selectively evoke and reflect change talk.",
+      "day": 20
+    },
+    {
+      "id": "thp-063",
+      "type": "mcq",
+      "level": 3,
+      "q": "An MI practitioner asks, 'On a scale of 0 to 10, how important is it for you to cut down?' The client says 4. What is the best next question?",
+      "options": [
+        "'Why a 4 and not a 1?'",
+        "'That's too low - you need to take this more seriously.'",
+        "'Why only a 4 and not a 10?'",
+        "'So you don't care about your health?'"
+      ],
+      "answer": 0,
+      "why": "Asking **'Why not lower?'** invites the client to voice reasons for change (change talk). Asking 'Why not higher?' invites them to defend the status quo (sustain talk). Judgemental responses damage engagement.",
+      "day": 20
+    },
+    {
+      "id": "thp-064",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which list matches the four processes of motivational interviewing (Miller & Rollnick, 3rd edition, 2013)?",
+      "options": [
+        "Precontemplation, contemplation, action, maintenance",
+        "Engaging, focusing, evoking, planning",
+        "Forming, storming, norming, performing",
+        "Assessing, diagnosing, prescribing, discharging"
+      ],
+      "answer": 1,
+      "why": "MI's four processes build on each other: **engaging** (relationship), **focusing** (agreeing direction), **evoking** (drawing out motivation), **planning** (commitment and plan). Forming-storming is Tuckman's group development; precontemplation etc. are the stages of change (a separate model often paired with MI).",
+      "day": 20
+    },
+    {
+      "id": "thp-065",
+      "type": "mcq",
+      "level": 2,
+      "q": "A family therapist describes a teenage girl's self-harm as part of family patterns, rather than as a problem inside her alone. What is the girl sometimes called in systemic thinking?",
+      "options": [
+        "The 'primary transference object'",
+        "The 'identified patient'",
+        "The 'index offender'",
+        "The 'core schema'"
+      ],
+      "answer": 1,
+      "why": "Systemic therapy sees symptoms as embedded in relationships. The **identified patient** is the person the family brings as 'the problem', while therapy explores how family interactions maintain it. This is not blaming the family; it widens the lens.",
+      "day": 20
+    },
+    {
+      "id": "thp-066",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which concept is associated with Salvador Minuchin's structural family therapy?",
+      "options": [
+        "Externalising the problem story",
+        "Differentiation of self, genograms",
+        "Boundaries, subsystems, enmeshment",
+        "The miracle question and scaling"
+      ],
+      "answer": 2,
+      "why": "**Minuchin** focused on family structure: boundaries that are too diffuse (**enmeshed**) or too rigid (**disengaged**). The miracle question belongs to solution-focused therapy (de Shazer, Berg); externalising to narrative therapy (White & Epston); differentiation of self to Bowen.",
+      "day": 20
+    },
+    {
+      "id": "thp-067",
+      "type": "mcq",
+      "level": 1,
+      "q": "A therapist asks, 'Suppose tonight, while you sleep, a miracle happens and the problem is solved. What would be the first thing you'd notice tomorrow?' Which approach is this?",
+      "options": [
+        "Solution-focused brief therapy",
+        "Exposure and response prevention",
+        "Schema therapy",
+        "Psychoanalysis"
+      ],
+      "answer": 0,
+      "why": "The **miracle question** (de Shazer and Insoo Kim Berg) helps clients describe a preferred future. Solution-focused therapy also uses **scaling questions** and searches for **exceptions** (times the problem is less).",
+      "day": 20
+    },
+    {
+      "id": "thp-068",
+      "type": "mcq",
+      "level": 3,
+      "q": "In narrative therapy, a therapist says to a child, 'How does Sneaky Poo trick you into hiding?' What technique is this?",
+      "options": [
+        "Externalising the problem",
+        "Transference interpretation",
+        "Paradoxical intention",
+        "Cognitive restructuring"
+      ],
+      "answer": 0,
+      "why": "Michael **White and David Epston** described **externalisation** (White's 'Sneaky Poo' work with soiling is a classic example). Separating identity from the problem reduces shame and blame and lets the family team up against it.",
+      "day": 20
+    },
+    {
+      "id": "thp-069",
+      "type": "mcq",
+      "level": 3,
+      "q": "Research on 'expressed emotion' (Brown; Vaughn & Leff, 1976) in families of people with schizophrenia found what, and what did it lead to?",
+      "options": [
+        "Only medication affects relapse, so family climate was found to be irrelevant",
+        "Critical or over-involved home climates predicted relapse, leading to family interventions",
+        "Families were shown to cause schizophrenia, so contact should be cut",
+        "Expressed emotion had no link with relapse in any of the studies"
+      ],
+      "answer": 1,
+      "why": "High **expressed emotion** predicts relapse. This led to **family interventions** (psychoeducation, communication, problem-solving), now recommended by NICE, which lower relapse rates. It does not mean families cause schizophrenia; it shows the home climate affects the course.",
+      "day": 20
+    },
+    {
+      "id": "thp-070",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is one of Irvin Yalom's therapeutic factors in group therapy?",
+      "options": [
+        "Universality",
+        "Unconditional surrender",
+        "Transference neurosis",
+        "Systematic desensitisation"
+      ],
+      "answer": 0,
+      "why": "Yalom's factors include **universality**, instillation of hope, altruism, imparting information, interpersonal learning, group cohesiveness, catharsis, imitative behaviour, socialising techniques, corrective recapitulation of the family group, and existential factors. Universality reduces shame and isolation.",
+      "day": 20
+    },
+    {
+      "id": "thp-071",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which factor in group therapy is considered the rough equivalent of the therapeutic alliance in individual therapy?",
+      "options": [
+        "Group size",
+        "Having a co-therapist",
+        "Group cohesion",
+        "The length of each session"
+      ],
+      "answer": 2,
+      "why": "**Cohesion**, the sense of belonging and acceptance, is linked with outcome in group therapy (Burlingame et al., 2018). It is built by the leader through safety, norms and linking members' experiences.",
+      "day": 20
+    },
+    {
+      "id": "thp-072",
+      "type": "mcq",
+      "level": 2,
+      "q": "In interpersonal psychotherapy (IPT; Klerman & Weissman) for depression, which four problem areas are commonly the focus?",
+      "options": [
+        "Thoughts, feelings, behaviours, body sensations and environment",
+        "Grief, role disputes, role transitions, interpersonal deficits",
+        "Trigger, response, avoidance, pattern and consequence",
+        "Id, ego, superego, reality principle, defence mechanisms"
+      ],
+      "answer": 1,
+      "why": "**IPT** links depression to current relationships and life events. It is time-limited (about 12-16 sessions) and recommended for depression in guidelines, with a good evidence base, including group IPT trials in Uganda (Bolton et al., 2003).",
+      "day": 20
+    },
+    {
+      "id": "thp-073",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which therapy is recommended in guidelines as a first-line approach for adolescents with anorexia nervosa?",
+      "options": [
+        "Motivational interviewing alone",
+        "Family-based treatment (FBT, the 'Maudsley approach')",
+        "Individual psychoanalysis without family involvement",
+        "Hypnotherapy"
+      ],
+      "answer": 1,
+      "why": "**FBT** temporarily puts parents in charge of re-feeding, then returns control to the young person, while externalising the illness. It has the strongest evidence for adolescent AN. For adults, options include CBT-ED, MANTRA and SSCM (NICE, 2017).",
+      "day": 20
+    },
+    {
+      "id": "thp-074",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which pairing of problem and best-evidenced psychological treatment is correct?",
+      "options": [
+        "OCD: general supportive counselling",
+        "Specific phobia: long-term psychoanalysis",
+        "Panic disorder: dream analysis",
+        "Bulimia and binge eating disorder: CBT-E"
+      ],
+      "answer": 3,
+      "why": "**CBT-E** (Fairburn) has the strongest evidence for bulimia and BED. Specific phobia responds best to exposure; OCD to **ERP**; panic disorder to CBT with interoceptive exposure. Supportive counselling and dream analysis lack strong evidence for these.",
+      "day": 20
+    },
+    {
+      "id": "thp-075",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which treatments are recommended first-line for PTSD in guidelines such as NICE (2018) and APA (2017)?",
+      "options": [
+        "Single-session psychological debriefing for everyone after trauma",
+        "Relaxation training on its own as the main treatment",
+        "Trauma-focused therapies such as CPT, PE and (in NICE) EMDR",
+        "Benzodiazepines as the main long-term treatment for symptoms"
+      ],
+      "answer": 2,
+      "why": "**Trauma-focused** therapies have the strongest evidence. Psychological debriefing for all is not recommended and may harm. Benzodiazepines are not recommended for PTSD. Relaxation alone is a weaker option.",
+      "day": 20
+    },
+    {
+      "id": "thp-076",
+      "type": "mcq",
+      "level": 3,
+      "q": "An organisation wants to hold compulsory group sessions where every staff member recounts a traumatic incident the day after it happened. What does the evidence suggest instead?",
+      "options": [
+        "Start all affected staff on antidepressants as a preventive measure",
+        "No support at all, because talking about trauma always makes it worse",
+        "Psychological first aid and monitoring, with therapy for persisting symptoms",
+        "Keep the compulsory debriefing, as it is the gold standard for preventing PTSD"
+      ],
+      "answer": 2,
+      "why": "Cochrane reviews (e.g. Rose et al., 2002) found single-session **psychological debriefing** did not prevent PTSD and some studies (Mayou et al., 2000) found worse outcomes. **Psychological first aid** (listen, protect, connect) and watchful waiting are preferred; screen and refer those with persisting symptoms.",
+      "day": 20
+    },
+    {
+      "id": "thp-077",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which treatment has the strongest evidence for OCD?",
+      "options": [
+        "Relaxation training alone",
+        "Reassurance from family whenever doubts arise",
+        "Talking about the origin of the obsessions without changing behaviour",
+        "Exposure and response prevention (ERP), often alongside SSRI medication"
+      ],
+      "answer": 3,
+      "why": "**ERP** is the first-line psychological treatment for OCD (NICE, APA), and SSRIs (sometimes at higher doses) also help. Reassurance maintains OCD. Insight into origins alone rarely shifts compulsions.",
+      "day": 20
+    },
+    {
+      "id": "thp-078",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which treatment is generally recommended for children with conduct problems and aggressive behaviour?",
+      "options": [
+        "Scared Straight prison visits to deter future offending",
+        "Parent management training, and multisystemic therapy for older youth",
+        "Military-style boot camps to instil discipline and respect",
+        "Individual psychoanalysis for the child, without the parents"
+      ],
+      "answer": 1,
+      "why": "**Parent training** programmes based on social learning theory have strong evidence. **Multisystemic therapy** works across family, school and peers. **Scared Straight** programmes increased offending (Petrosino et al., Cochrane review), and boot camps show little benefit.",
+      "day": 20
+    },
+    {
+      "id": "thp-079",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about 'conversion therapy' (attempts to change sexual orientation or gender identity) is correct?",
+      "options": [
+        "It is a recognised form of CBT approved for adolescents",
+        "It works reliably if the client is motivated enough",
+        "Professional bodies consider it ineffective and harmful",
+        "It is an evidence-based treatment recommended by guidelines"
+      ],
+      "answer": 2,
+      "why": "There is no good evidence it changes orientation, and it is linked to depression and suicidality. Professional bodies condemn it, and several jurisdictions ban it. This contrasts with affirmative, client-led exploration.",
+      "day": 20
+    },
+    {
+      "id": "thp-080",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which pairing of family/systemic therapist and idea is correct?",
+      "options": [
+        "Minuchin: externalising the problem story",
+        "de Shazer: enmeshment and disengagement",
+        "Bowen: differentiation of self, triangles, genograms",
+        "Bowen: the miracle question and scaling"
+      ],
+      "answer": 2,
+      "why": "**Bowen** emphasised differentiation (holding your own position while staying connected), triangles (two people pulling in a third to manage tension) and genograms. The miracle question is de Shazer/Berg; enmeshment is Minuchin; externalising is White/Epston.",
+      "day": 20
+    },
+    {
+      "id": "thp-081",
+      "type": "mcq",
+      "level": 1,
+      "q": "John Gottman's research on couples identified 'four horsemen' that predict relationship breakdown. Which list is correct?",
+      "options": [
+        "Criticism, contempt, defensiveness, stonewalling",
+        "Jealousy, boredom, money, in-laws",
+        "Anger, sadness, fear, disgust",
+        "Avoidance, anxiety, attachment, abandonment"
+      ],
+      "answer": 0,
+      "why": "Gottman found **contempt** (mockery, eye-rolling, superiority) especially toxic. Antidotes include a gentle start-up, building appreciation, taking responsibility and self-soothing. His prediction claims have been questioned on statistical grounds, but the patterns are widely used clinically.",
+      "day": 20
+    },
+    {
+      "id": "thp-082",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which therapy was developed specifically to target experiential avoidance using metaphors like 'passengers on the bus'?",
+      "options": [
+        "Psychoanalysis",
+        "Structural family therapy",
+        "Acceptance and commitment therapy (ACT)",
+        "Rational emotive behaviour therapy"
+      ],
+      "answer": 2,
+      "why": "In the **passengers on the bus** metaphor, the client is the driver and difficult thoughts are noisy passengers; you can keep driving towards your values without throwing them off. It illustrates ACT's acceptance and committed action.",
+      "day": 20
+    },
+    {
+      "id": "thp-083",
+      "type": "mcq",
+      "level": 2,
+      "q": "A DBT therapist teaches a client 'DEAR MAN'. What is this skill for?",
+      "options": [
+        "Surviving a crisis without making it any worse",
+        "Observing the breath mindfully in the moment",
+        "Changing an emotion by acting opposite to its urge",
+        "Asking for what you need or saying no effectively"
+      ],
+      "answer": 3,
+      "why": "**DEAR MAN**: Describe, Express, Assert, Reinforce; stay Mindful, Appear confident, Negotiate. Crisis survival belongs to distress tolerance (e.g. TIPP); **opposite action** belongs to emotion regulation; observing breath is mindfulness.",
+      "day": 20
+    },
+    {
+      "id": "thp-084",
+      "type": "mcq",
+      "level": 3,
+      "q": "Mentalization-based treatment (MBT; Bateman & Fonagy) for BPD aims mainly to improve what?",
+      "options": [
+        "Understanding behaviour in terms of mental states, even under stress",
+        "Physical fitness and energy through regular structured exercise",
+        "The ability to memorise and complete therapy worksheets accurately",
+        "Accepting a psychiatric diagnosis without questioning it"
+      ],
+      "answer": 0,
+      "why": "**Mentalizing** is reading minds in the everyday sense: 'Why might she have done that?' It tends to collapse under attachment stress in BPD. MBT trials (Bateman & Fonagy, 1999, 2009) showed reduced self-harm and hospitalisation; it has psychodynamic and attachment roots.",
+      "day": 20
+    },
+    {
+      "id": "thp-085",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client with alcohol problems is unsure about changing. Which brief approach has good evidence for increasing readiness to change?",
+      "options": [
+        "Motivational interviewing or motivational enhancement therapy",
+        "Telling the client repeatedly that they are in denial about drinking",
+        "Refusing any help until they have been sober for a full month",
+        "Confrontational 'tough love' interventions with family and friends"
+      ],
+      "answer": 0,
+      "why": "**MI/MET** has solid evidence for alcohol problems (e.g. Project MATCH found MET comparable to longer CBT and 12-step facilitation). Confrontational styles tend to increase resistance and drinking. Twelve-step facilitation and AA also have supportive evidence (Kelly et al., Cochrane, 2020).",
+      "day": 20
+    },
+    {
+      "id": "thp-086",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the fairest summary of 'which therapy is best'?",
+      "options": [
+        "It depends on the problem: some have clear front-runners, others tie",
+        "CBT is the best therapy for every problem, without exception",
+        "All therapies are identical in effect for every problem",
+        "Medication always beats therapy, whatever the problem is"
+      ],
+      "answer": 0,
+      "why": "Matching matters most where a **specific mechanism** is clear (avoidance and compulsions). For depression, many bona fide therapies perform similarly. Client preference, therapist skill and alliance shape results too.",
+      "day": 20
+    },
+    {
+      "id": "thp-087",
+      "type": "mcq",
+      "level": 2,
+      "q": "A friend asks you, after reading about DBT and EMDR, whether you could 'do some therapy' on her trauma. What is the responsible answer?",
+      "options": [
+        "Ask her to describe every detail of the trauma to you so she can process it",
+        "Try EMDR with her by following a good-quality online video course",
+        "Tell her she doesn't need therapy as long as she has your support",
+        "Listen supportively, but help her find a trained, licensed clinician"
+      ],
+      "answer": 3,
+      "why": "Skills like listening and validation are great for friends. **Trauma processing** without training can overwhelm someone and damage the friendship. Signpost to qualified help, and if she mentions suicide or self-harm, ask directly, stay with her and connect her to crisis services.",
+      "day": 20
+    },
+    {
+      "id": "thp-088",
+      "type": "mcq",
+      "level": 3,
+      "q": "Mindfulness-based cognitive therapy (MBCT) has its best evidence for which use?",
+      "options": [
+        "Curing ADHD in school-age children",
+        "Treating acute mania in hospital",
+        "Preventing relapse in recurrent depression",
+        "Treating psychosis without medication"
+      ],
+      "answer": 2,
+      "why": "Trials and meta-analysis (Kuyken et al., 2016) show **MBCT** reduces depressive relapse, comparable to maintenance antidepressants in some trials. It is recommended by NICE for recurrent depression when the person is currently well.",
+      "day": 20
+    },
+    {
+      "id": "thp-089",
+      "type": "mcq",
+      "level": 1,
+      "q": "In emotion-focused therapy and Gestalt therapy, which technique asks a client to speak to an imagined person in an empty chair?",
+      "options": [
+        "Empty-chair work",
+        "Exposure hierarchy",
+        "Free association on the couch",
+        "Thought records"
+      ],
+      "answer": 0,
+      "why": "**Empty-chair** (and two-chair) work helps clients express unfinished feelings or resolve self-criticism. Greenberg's emotion-focused therapy uses it with evidence for depression and unresolved interpersonal hurt.",
+      "day": 20
+    },
+    {
+      "id": "thp-090",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which approach is recommended alongside medication for bipolar disorder to reduce relapse?",
+      "options": [
+        "Stopping medication once mood is stable",
+        "Avoiding fixed sleep and wake routines",
+        "Exposure therapy targeting manic urges",
+        "Psychoeducation and family-focused therapy"
+      ],
+      "answer": 3,
+      "why": "Structured **psychoeducation** (e.g. Colom et al., 2003) and **family-focused therapy** (Miklowitz) reduce relapse. Regular sleep and routine (interpersonal and social rhythm therapy) also help. Stopping medication without a prescriber raises relapse risk.",
+      "day": 20
+    }
+  ]
+}

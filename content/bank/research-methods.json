@@ -1,0 +1,1067 @@
+{
+  "category": "research-methods",
+  "title": "Research methods and statistics",
+  "group": "Knowledge",
+  "about": "How psychologists know what they know: designs, sampling, reliability and validity, research ethics, p-values, effect sizes, confidence intervals, base rates, power, the replication crisis and open science, and reading papers critically. Heavily tested in psychology degrees, licensing exams and evidence-based security and HR roles.",
+  "tips": [
+    "Causal claims need manipulation plus random assignment; anything else shows association at best.",
+    "Ask 'compared with what?' for every claim: no control group usually means placebo, natural recovery or regression to the mean could explain it.",
+    "A p-value is not the chance the hypothesis is true, and 'significant' does not mean big: always look for the effect size and confidence interval.",
+    "Turn base-rate problems into counts (per 1,000 or 10,000 people) and the answer usually becomes obvious.",
+    "Reliability is consistency and validity is accuracy: a measure can be reliable but invalid, never valid but unreliable.",
+    "Small samples, surprising results and p just under .05 are warning signs; pre-registered, replicated findings are the strongest."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "res-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "A study finds that people who drink more coffee report less depression. What can the researchers conclude?",
+      "options": [
+        "Coffee reduces depression, so doctors should recommend it",
+        "They are associated, but cause cannot be shown",
+        "Depression causes people to stop drinking coffee",
+        "Nothing at all, because correlations are meaningless"
+      ],
+      "answer": 1,
+      "why": "Correlation is not causation: depression could reduce coffee drinking (reverse causation), or a third variable (e.g. employment, sleep) could drive both. Correlations still carry information; they just cannot settle direction.",
+      "day": 28
+    },
+    {
+      "id": "res-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "What feature makes a study a true experiment?",
+      "options": [
+        "A laboratory setting with special equipment",
+        "A large, nationally representative sample",
+        "Many variables measured and correlated at once",
+        "A manipulated variable plus random assignment"
+      ],
+      "answer": 3,
+      "why": "Manipulation plus **random assignment** lets you infer cause, because groups differ only by chance apart from the manipulation. A lab or a big sample alone does not make an experiment.",
+      "day": 28
+    },
+    {
+      "id": "res-003",
+      "type": "mcq",
+      "level": 2,
+      "q": "Researchers compare stress levels of employees who chose to join a mindfulness programme with those who did not. The mindfulness group reports less stress. What is the biggest threat?",
+      "options": [
+        "Self-selection: those who chose it may differ from those who did not",
+        "The sample was not large enough to compute a meaningful average",
+        "Stress cannot be measured with questionnaires",
+        "Mindfulness has already been proven to work, so no study is needed"
+      ],
+      "answer": 0,
+      "why": "Without random assignment, groups may differ in motivation, workload or baseline stress. This is a quasi-experiment; conclusions about cause are weaker.",
+      "day": 28
+    },
+    {
+      "id": "res-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "A team wants to know whether a new phishing-training module reduces click rates. Which design gives the strongest causal evidence?",
+      "options": [
+        "Train everyone, then compare click rates with last year's campaign results",
+        "Ask staff whether they feel the module helped them",
+        "Randomly assign staff to new or old module, then test with the same phish",
+        "Compare departments that requested the module with departments that did not"
+      ],
+      "answer": 2,
+      "why": "A randomised controlled comparison with an identical outcome test controls for time trends, campaign difficulty and self-selection. Before-after comparisons confound training with changes in the lure or season.",
+      "day": 28
+    },
+    {
+      "id": "res-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "In an experiment on sleep and memory, the hours of sleep allowed is the:",
+      "options": [
+        "Independent variable",
+        "Dependent variable",
+        "Confounding variable",
+        "Control group"
+      ],
+      "answer": 0,
+      "why": "The independent variable (IV) is what the researcher manipulates. The dependent variable (DV) is what is measured (memory score).",
+      "day": 28
+    },
+    {
+      "id": "res-006",
+      "type": "mcq",
+      "level": 1,
+      "q": "A study follows the same 500 people from age 5 to age 40, measuring them every five years. This is a:",
+      "options": [
+        "Cross-sectional study",
+        "Case study",
+        "Randomised controlled trial",
+        "Longitudinal study"
+      ],
+      "answer": 3,
+      "why": "Longitudinal designs track the same people over time (e.g. the Dunedin study, from 1972). Cross-sectional designs compare different age groups at one time point and can confuse age with generation (cohort effects).",
+      "day": 28
+    },
+    {
+      "id": "res-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "A cross-sectional study finds people aged 70 score lower on a computer-skills test than people aged 25. Why might this not show that ageing reduces computer skills?",
+      "options": [
+        "The older group must have been tested by a different researcher",
+        "Cohort effects: the groups grew up with different technology",
+        "Cross-sectional studies cannot compare averages",
+        "Ageing is not a variable that psychology can study"
+      ],
+      "answer": 1,
+      "why": "Different generations differ in experience. Only longitudinal (or cohort-sequential) designs separate ageing from generation.",
+      "day": 28
+    },
+    {
+      "id": "res-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a within-subjects experiment, every participant tries Task A and then Task B. Scores on B are higher. What is the main concern and fix?",
+      "options": [
+        "Individual differences; fix by using different people in each condition only",
+        "Demand characteristics; fix by paying participants more",
+        "Order effects (practice or fatigue); fix by counterbalancing the order",
+        "Low sample size; fix by testing each person three times"
+      ],
+      "answer": 2,
+      "why": "Within-subjects designs control individual differences but introduce order effects. Counterbalancing (half do A then B, half B then A) spreads them evenly.",
+      "day": 28
+    },
+    {
+      "id": "res-009",
+      "type": "mcq",
+      "level": 2,
+      "q": "A drug trial gives patients either the drug or a sugar pill. Neither patients nor the doctors rating improvement know who got which. What do these features control?",
+      "options": [
+        "The placebo controls side effects; blinding controls the final sample size",
+        "Placebo controls expectations; blinding controls patient and rater bias",
+        "Both features ensure the sample represents the population",
+        "They control regression to the mean only"
+      ],
+      "answer": 1,
+      "why": "Placebos give both groups the same expectation. Blinding stops raters from seeing what they hope to see (experimenter bias) and stops patients behaving differently.",
+      "day": 28
+    },
+    {
+      "id": "res-010",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which situation best suits a case study?",
+      "options": [
+        "Testing whether a therapy works better than a waiting list control",
+        "Estimating the prevalence of anxiety in a country",
+        "Comparing two training methods in a large company",
+        "A rare condition, such as a person with an unusual brain injury"
+      ],
+      "answer": 3,
+      "why": "Case studies give rich detail on rare cases (HM, Phineas Gage) and generate hypotheses, but cannot establish prevalence or cause in general.",
+      "day": 28
+    },
+    {
+      "id": "res-011",
+      "type": "mcq",
+      "level": 3,
+      "q": "A study finds children who play more violent video games are more aggressive. The researchers then control statistically for age, gender and parental conflict, and the link shrinks a lot. What does this best suggest?",
+      "options": [
+        "Some of the original link was due to confounding variables",
+        "Video games definitely have no effect on anyone",
+        "The games cause aggression, but only in older children and teenagers",
+        "Statistical control has now proven a causal effect"
+      ],
+      "answer": 0,
+      "why": "When controlling for third variables shrinks an association, confounding explained part of it. Statistical control cannot prove causation, because unmeasured confounders may remain.",
+      "day": 28
+    },
+    {
+      "id": "res-012",
+      "type": "mcq",
+      "level": 1,
+      "q": "Observing children's playground behaviour without interfering is called:",
+      "options": [
+        "A field experiment",
+        "A controlled laboratory study",
+        "Naturalistic observation",
+        "A structured interview"
+      ],
+      "answer": 2,
+      "why": "Naturalistic observation records behaviour in its usual setting without manipulation. It has high ecological validity but low control.",
+      "day": 28
+    },
+    {
+      "id": "res-013",
+      "type": "mcq",
+      "level": 3,
+      "q": "Two neighbouring towns get the same water-safety campaign one year apart. Researchers compare accident rates before and after in each town. What is the main strength of this staggered design?",
+      "options": [
+        "It achieves random assignment of individuals to either campaign",
+        "It removes the need to measure any outcome in either town",
+        "It guarantees the two towns are identical in every important way",
+        "Each town is the other's comparison, ruling out general trends"
+      ],
+      "answer": 3,
+      "why": "This is like a difference-in-differences or stepped-wedge logic: if accidents drop only after the campaign starts in each town, a general trend is less likely. Without randomisation, other local differences remain possible.",
+      "day": 28
+    },
+    {
+      "id": "res-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "A university runs a field experiment in which some hotel rooms get a card saying 'most guests reuse towels' (Goldstein, Cialdini & Griskevicius 2008). What is a key advantage of a field experiment over a lab experiment?",
+      "options": [
+        "Higher ecological validity",
+        "Complete control over extraneous variables",
+        "No need for ethical review or consent",
+        "Automatically larger samples than lab studies"
+      ],
+      "answer": 0,
+      "why": "Field experiments keep manipulation and (ideally) random assignment but in real life, so findings generalise better. The trade-off is less control.",
+      "day": 28
+    },
+    {
+      "id": "res-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "A researcher recruits participants by posting on their university's psychology department page. This is:",
+      "options": [
+        "A simple random sample of all students",
+        "A convenience (opportunity) sample",
+        "A stratified sample by year group",
+        "A census of all students"
+      ],
+      "answer": 1,
+      "why": "Convenience samples use whoever is easy to reach. Cheap and common, but may not represent the wider population.",
+      "day": 28
+    },
+    {
+      "id": "res-016",
+      "type": "mcq",
+      "level": 2,
+      "q": "Henrich, Heine & Norenzayan (2010) argued that much psychology research relies on 'WEIRD' samples. What does WEIRD stand for?",
+      "options": [
+        "Wealthy, Experienced, Intelligent, Rational, Developed",
+        "Western, Elite, Individualist, Religious, Dominant",
+        "Western, Educated, Industrialised, Rich, Democratic",
+        "White, European, Industrial, Rural, Democratic"
+      ],
+      "answer": 2,
+      "why": "They noted most participants came from WEIRD societies, often US undergraduates, yet WEIRD populations are unusual on some measures (e.g. some visual illusions, fairness norms). Generalising to all humans is risky.",
+      "day": 28
+    },
+    {
+      "id": "res-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "A survey of anxiety in Nigeria needs equal accuracy for urban and rural residents and men and women. Which method fits best?",
+      "options": [
+        "Stratified random sampling within each group",
+        "Snowball sampling from the researcher's friends",
+        "Volunteer sampling via a national radio advert",
+        "Convenience sampling in one Lagos market"
+      ],
+      "answer": 0,
+      "why": "Stratified sampling divides the population into strata (e.g. urban/rural x sex) and samples randomly within each, ensuring every subgroup is represented.",
+      "day": 28
+    },
+    {
+      "id": "res-018",
+      "type": "mcq",
+      "level": 2,
+      "q": "An online poll on a news site asks 'Is therapy a waste of money?' and 70% say yes. What is the main problem?",
+      "options": [
+        "70% is too high a figure to be believable for any opinion poll",
+        "Online polls cannot record simple yes/no answers from the public",
+        "The question is too short to measure an attitude",
+        "Self-selected respondents are unlikely to represent the public"
+      ],
+      "answer": 3,
+      "why": "Volunteer (self-selection) bias: people with strong views are more likely to answer. A huge self-selected sample is still biased; size does not fix bias.",
+      "day": 28
+    },
+    {
+      "id": "res-019",
+      "type": "mcq",
+      "level": 3,
+      "q": "Researchers studying hidden populations, such as people involved in online romance scams, ask each participant to refer others. What is the main trade-off?",
+      "options": [
+        "It produces a perfectly random sample of the whole hidden group",
+        "It removes all ethical concerns about consent",
+        "It reaches hidden people but over-samples connected, similar ones",
+        "It only works with very large populations of students"
+      ],
+      "answer": 2,
+      "why": "Snowball sampling is useful for hidden or stigmatised groups but over-represents well-connected people and those like the first recruits.",
+      "day": 28
+    },
+    {
+      "id": "res-020",
+      "type": "mcq",
+      "level": 1,
+      "q": "In general, a larger random sample gives:",
+      "options": [
+        "Exactly the true population value",
+        "More precise estimates (smaller margin of error)",
+        "Less need for random selection",
+        "A biased estimate whenever the population is also large"
+      ],
+      "answer": 1,
+      "why": "Precision grows with sample size (standard error falls with the square root of n). But bias from non-random sampling does not shrink with size.",
+      "day": 28
+    },
+    {
+      "id": "res-021",
+      "type": "mcq",
+      "level": 3,
+      "q": "A security team surveys staff about password habits by email, and only 15% reply. Which concern is most serious?",
+      "options": [
+        "15% is always too small a response to calculate any percentage at all",
+        "Non-response bias: replies may come from the more security-conscious staff",
+        "Email surveys can never be made anonymous, whatever safeguards are used",
+        "Self-report cannot measure password habits at all, only the actual logs can"
+      ],
+      "answer": 1,
+      "why": "When response rates are low, responders may differ systematically from non-responders. Here, careless staff might be less likely to answer, so habits look better than they are. Self-report also adds social desirability bias.",
+      "day": 28
+    },
+    {
+      "id": "res-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "The 1936 Literary Digest poll predicted Alf Landon would beat Roosevelt, using about 2.4 million responses drawn heavily from telephone and car owner lists. Why was it wrong?",
+      "options": [
+        "The sample was too small to detect the winner",
+        "Polls cannot predict elections",
+        "Its sampling frame favoured wealthier voters, plus non-response",
+        "Roosevelt's voters lied to the pollsters on purpose to mislead them"
+      ],
+      "answer": 2,
+      "why": "A classic lesson: a huge biased sample loses to a small representative one (Gallup's much smaller sample called it correctly). Selection bias plus non-response bias.",
+      "day": 28
+    },
+    {
+      "id": "res-023",
+      "type": "mcq",
+      "level": 1,
+      "q": "A bathroom scale shows 70 kg every time, but your true weight is 75 kg. The scale is:",
+      "options": [
+        "Valid but not reliable",
+        "Both reliable and valid",
+        "Neither reliable nor valid",
+        "Reliable but not valid"
+      ],
+      "answer": 3,
+      "why": "Reliability is consistency; validity is accuracy (measuring what it claims to). A measure can be consistently wrong. Validity requires reliability, but not the other way round.",
+      "day": 9
+    },
+    {
+      "id": "res-024",
+      "type": "mcq",
+      "level": 2,
+      "q": "People take a personality test twice, four weeks apart, and get very different results. Which property is weak?",
+      "options": [
+        "Test-retest reliability",
+        "Face validity",
+        "Inter-rater reliability",
+        "Predictive validity only"
+      ],
+      "answer": 0,
+      "why": "Stable traits should give similar scores over short periods. MBTI has been criticised partly because many people get a different type on retest (often cited as up to about half, depending on the study).",
+      "day": 9
+    },
+    {
+      "id": "res-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two clinicians independently rate the same videotaped sessions and often disagree. Which statistic would best quantify this?",
+      "options": [
+        "Cronbach's alpha for internal consistency",
+        "A test-retest correlation",
+        "Inter-rater reliability (e.g. Cohen's kappa)",
+        "The study's p-value"
+      ],
+      "answer": 2,
+      "why": "Inter-rater reliability measures agreement between raters; kappa corrects for chance agreement. Cronbach's alpha measures whether items in one scale hang together.",
+      "day": 9
+    },
+    {
+      "id": "res-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "A new 'job resilience' test predicts which new hires stay in post for two years. This is evidence of:",
+      "options": [
+        "Predictive (criterion) validity",
+        "Face validity (the test looks relevant)",
+        "Internal consistency (items agree with each other)",
+        "Test-retest reliability (stable over time)"
+      ],
+      "answer": 0,
+      "why": "Criterion validity: scores relate to a real-world outcome. Predictive validity specifically involves a future outcome.",
+      "day": 9
+    },
+    {
+      "id": "res-027",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 'grit' scale correlates about .8 with an existing conscientiousness scale. Critics say grit is 'old wine in a new bottle'. Which validity concern is this?",
+      "options": [
+        "Face validity: the items do not look as if they measure grit at all",
+        "Discriminant validity: it may not be distinct from conscientiousness",
+        "Test-retest reliability: grit scores change a lot from day to day",
+        "Inter-rater reliability: different raters disagree about someone's grit"
+      ],
+      "answer": 1,
+      "why": "Credé, Tynan & Harms (2017) meta-analysis found grit overlapped heavily with conscientiousness and predicted performance only modestly. A new construct should show it is distinct (discriminant validity) and adds prediction.",
+      "day": 9
+    },
+    {
+      "id": "res-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "A lab study shows people obey a researcher in a white coat. Critics argue real-world obedience might differ. This concern is about:",
+      "options": [
+        "Internal validity",
+        "Inter-rater reliability",
+        "Statistical power (sample size)",
+        "External (ecological) validity"
+      ],
+      "answer": 3,
+      "why": "External validity asks whether results generalise to other people, places and times. Internal validity asks whether the design supports the causal claim within the study.",
+      "day": 28
+    },
+    {
+      "id": "res-029",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a training study, the trainer also scores the trainees' final performance and knows who got the new method. Which threat does this create?",
+      "options": [
+        "Sampling bias in recruitment, a threat to external validity",
+        "Low test-retest reliability of the scoring, a threat to measurement",
+        "Experimenter (observer) bias, a threat to internal validity",
+        "A ceiling effect on the performance test, hiding differences"
+      ],
+      "answer": 2,
+      "why": "Knowing the condition can subtly shape scoring. Fix: blind scorers to condition. Rosenthal's work on experimenter expectancy shows the effect is real.",
+      "day": 28
+    },
+    {
+      "id": "res-030",
+      "type": "mcq",
+      "level": 1,
+      "q": "Participants guess what the researcher hopes to find and try to behave accordingly. This is:",
+      "options": [
+        "Demand characteristics",
+        "Regression to the mean",
+        "Attrition",
+        "Response-scale anchoring"
+      ],
+      "answer": 0,
+      "why": "Orne (1962) described cues that tell participants what is expected. Cover stories, deception (with ethical approval and debriefing) and blinding reduce it.",
+      "day": 28
+    },
+    {
+      "id": "res-031",
+      "type": "mcq",
+      "level": 1,
+      "q": "Workers at a plant became more productive whenever any change was made and they knew they were being studied. This is often called:",
+      "options": [
+        "The placebo effect",
+        "The Hawthorne effect",
+        "The halo effect",
+        "The Barnum effect"
+      ],
+      "answer": 1,
+      "why": "Named after Western Electric's Hawthorne works studies (1924-1932). Later reanalyses questioned how strong the original effect was, but reactivity to being observed is a real concern.",
+      "day": 28
+    },
+    {
+      "id": "res-032",
+      "type": "mcq",
+      "level": 3,
+      "q": "An anxiety questionnaire has a Cronbach's alpha of .95 with 40 nearly identical items. Why might a psychometrician not be fully pleased?",
+      "options": [
+        "Alpha above .70 means the scale is invalid",
+        "Alpha measures predictive validity, which is therefore too high",
+        "Alpha can only be computed for 10 items or fewer",
+        "Very high alpha can mean redundant, overly narrow items"
+      ],
+      "answer": 3,
+      "why": "Alpha rises with the number of items and their similarity. Extremely high values can indicate redundancy and a narrow construct. Alpha is internal consistency, not validity.",
+      "day": 9
+    },
+    {
+      "id": "res-033",
+      "type": "mcq",
+      "level": 1,
+      "q": "A test of mathematical ability that contains only spelling questions lacks:",
+      "options": [
+        "Inter-rater reliability",
+        "Test-retest reliability",
+        "Content validity",
+        "Statistical significance"
+      ],
+      "answer": 2,
+      "why": "Content validity asks whether the items cover the full domain the test claims to measure.",
+      "day": 9
+    },
+    {
+      "id": "res-034",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 'learning styles' questionnaire reliably sorts students into visual and auditory learners. Teaching matched to style does not improve results. What does this show?",
+      "options": [
+        "Teaching must be matched more precisely to each style",
+        "The questionnaire must be unreliable after all",
+        "Learning styles are proven, but students misreported their own style",
+        "A measure can be reliable without being valid for its claimed use"
+      ],
+      "answer": 3,
+      "why": "Pashler et al. (2008) found no good evidence for the 'meshing' hypothesis. Consistent sorting (reliability) does not show the categories predict learning (validity).",
+      "day": 28
+    },
+    {
+      "id": "res-035",
+      "type": "mcq",
+      "level": 1,
+      "q": "Before a psychology study begins, participants are told what it involves and agree to take part. This is:",
+      "options": [
+        "Informed consent",
+        "Debriefing",
+        "Confidentiality",
+        "Deception"
+      ],
+      "answer": 0,
+      "why": "Informed consent means participants know what they are agreeing to, and that they may withdraw. Debriefing happens afterwards.",
+      "day": 28
+    },
+    {
+      "id": "res-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "A study uses mild deception about its true aim. What do ethics codes (e.g. BPS, APA) generally require?",
+      "options": [
+        "Deception is always banned in psychology, whatever the justification",
+        "Only if justified and unavoidable, with a full debrief",
+        "Deception is fine if participants are paid",
+        "No debrief, so the true aim stays secret"
+      ],
+      "answer": 1,
+      "why": "Codes allow deception when the research value is significant, no non-deceptive method works, and it does not cause serious distress, followed by prompt debriefing.",
+      "day": 28
+    },
+    {
+      "id": "res-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "Milgram's obedience studies (1963) are often used to teach ethics. Which concern is most commonly raised?",
+      "options": [
+        "Participants were paid far too much to be objective",
+        "The sample was made up entirely of young children",
+        "No usable data were collected in the end",
+        "Severe distress and pressure not to withdraw"
+      ],
+      "answer": 3,
+      "why": "Participants showed visible stress and the experimenter used prods ('the experiment requires that you continue'), undermining the right to withdraw. Perry (2012) also found debriefing was less thorough than reported.",
+      "day": 28
+    },
+    {
+      "id": "res-038",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which body reviews a research proposal to protect participants before it starts?",
+      "options": [
+        "A research ethics committee (IRB)",
+        "The journal that will publish it",
+        "The participants' employer",
+        "The university statistics team"
+      ],
+      "answer": 0,
+      "why": "Ethics committees / IRBs weigh risks and benefits, consent procedures and safeguards for vulnerable groups before approval.",
+      "day": 28
+    },
+    {
+      "id": "res-039",
+      "type": "mcq",
+      "level": 2,
+      "q": "In the US Tuskegee study (1932-1972), Black men with syphilis were observed without treatment even after penicillin became standard. Which principle was most violated?",
+      "options": [
+        "Adequate statistical power and a large sample size",
+        "Random sampling of participants",
+        "Informed consent and protection from harm",
+        "Inter-rater reliability of diagnoses"
+      ],
+      "answer": 2,
+      "why": "The men were not told they had syphilis or offered effective treatment. The scandal led to the Belmont Report (1979) principles: respect for persons, beneficence, justice.",
+      "day": 28
+    },
+    {
+      "id": "res-040",
+      "type": "mcq",
+      "level": 3,
+      "q": "A company wants to run a phishing simulation and publish a 'wall of shame' naming staff who clicked. From a research-ethics and practice view, what is the best response?",
+      "options": [
+        "Naming is fine as long as staff signed the IT acceptable-use policy when they joined",
+        "Report anonymised, aggregate results and use clicks for learning",
+        "Naming people makes the click data more accurate",
+        "Name only the staff who clicked more than twice"
+      ],
+      "answer": 1,
+      "why": "Shaming harms trust and reporting, and treats staff as targets rather than partners. Good practice (and many authorised SE rules of engagement) uses anonymised, aggregate data and supportive follow-up.",
+      "day": 28
+    },
+    {
+      "id": "res-041",
+      "type": "mcq",
+      "level": 1,
+      "q": "After a study, participants are told its true purpose and any questions are answered. This is:",
+      "options": [
+        "Debriefing",
+        "Informed consent",
+        "Counterbalancing",
+        "Random assignment"
+      ],
+      "answer": 0,
+      "why": "Debriefing explains the study, corrects any deception and checks participants leave in no worse state.",
+      "day": 28
+    },
+    {
+      "id": "res-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "A participant in an online stress survey writes that they are thinking of ending their life. What should a well-designed study have in place?",
+      "options": [
+        "Nothing, because the survey is anonymous and responses are confidential",
+        "A pre-planned protocol to check safety and refer to crisis help",
+        "Delete the response so it does not distort the data quality",
+        "Wait until data collection ends, then email them a helpline list"
+      ],
+      "answer": 1,
+      "why": "Studies touching on mental health should have a risk protocol: support information on every page, and for identifiable data a procedure to follow up and refer to professional or crisis help. Risk is never managed alone.",
+      "day": 28
+    },
+    {
+      "id": "res-043",
+      "type": "mcq",
+      "level": 1,
+      "q": "A study reports p = .03. What does this mean?",
+      "options": [
+        "There is a 3% chance that the hypothesis is false, given these data",
+        "There is a 97% chance that the effect is real and will replicate",
+        "The effect is large and practically important for real-world decisions",
+        "With no true effect, data this extreme occur about 3% of the time"
+      ],
+      "answer": 3,
+      "why": "The p-value is the probability of data at least this extreme **assuming the null hypothesis is true**. It is not the probability the hypothesis is true, and it says nothing about effect size (ASA statement 2016).",
+      "day": 28
+    },
+    {
+      "id": "res-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "Study A (n = 10,000) finds a significant difference with Cohen's d = 0.05. Study B (n = 40) finds d = 0.6 with p = .07. Which statement is most accurate?",
+      "options": [
+        "A's effect is more important because it is statistically significant",
+        "B shows no effect at all, because its p-value is above .05",
+        "A's effect is tiny though significant; B's is moderate but imprecise",
+        "Both effects are identical in size"
+      ],
+      "answer": 2,
+      "why": "Huge samples make trivial effects significant. Small samples can miss real effects. Effect size tells you how big; p tells you about surprise under the null; precision depends on n.",
+      "day": 28
+    },
+    {
+      "id": "res-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "Group A averages 24 on a test and Group B averages 20, with a pooled standard deviation of 8. What is Cohen's d?",
+      "options": [
+        "0.5",
+        "4.0",
+        "0.33",
+        "2.0"
+      ],
+      "answer": 0,
+      "why": "d = (24 - 20) / 8 = 0.5. Cohen's rough benchmarks: 0.2 small, 0.5 medium, 0.8 large, though context matters more than labels.",
+      "day": 28
+    },
+    {
+      "id": "res-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "Exam scores and hours of study correlate at r = .30. What proportion of variance in scores do hours 'account for'?",
+      "options": [
+        "30%",
+        "9%",
+        "3%",
+        "60%"
+      ],
+      "answer": 1,
+      "why": "Variance explained is r squared: .30 x .30 = .09, or 9%. Even so, an r of .30 can matter a lot in practice.",
+      "day": 28
+    },
+    {
+      "id": "res-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "A sample of 100 people has a mean score of 50 and a standard deviation of 10. What is the approximate 95% confidence interval for the mean?",
+      "options": [
+        "About 30 to 70",
+        "About 40 to 60",
+        "About 49.9 to 50.1",
+        "About 48 to 52"
+      ],
+      "answer": 3,
+      "why": "Standard error = 10 / sqrt(100) = 1. The 95% CI is about mean +/- 1.96 x SE = 48.04 to 51.96. The 30-70 range describes individuals (mean +/- 2 SD), not the mean.",
+      "day": 28
+    },
+    {
+      "id": "res-048",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which interpretation of a 95% confidence interval is most accurate?",
+      "options": [
+        "There is a 95% chance this sample's mean is exactly right",
+        "95% of individual scores fall inside the interval",
+        "Across repeats, about 95% of such intervals contain the true value",
+        "The result has a 95% chance of replicating exactly in a new sample"
+      ],
+      "answer": 2,
+      "why": "The 95% refers to the long-run behaviour of the method. In practice, a CI shows the range of values compatible with the data: narrow = precise.",
+      "day": 28
+    },
+    {
+      "id": "res-049",
+      "type": "mcq",
+      "level": 2,
+      "q": "A screening test for a condition is 95% sensitive and 90% specific. The condition affects 2% of people tested. If someone tests positive, roughly what is the chance they have it?",
+      "options": [
+        "About 95%",
+        "About 90%",
+        "About 16%",
+        "About 2%"
+      ],
+      "answer": 2,
+      "why": "Per 1,000 people: 20 have it, 19 test positive. Of 980 without it, 10% (98) test positive. 19 / (19 + 98) is about 16%. Low base rates make most positives false: base-rate neglect is a classic error.",
+      "day": 28
+    },
+    {
+      "id": "res-050",
+      "type": "mcq",
+      "level": 3,
+      "q": "An insider-threat tool flags 'risky employees' with 99% accuracy. Real insiders are about 1 in 10,000 staff. What is the main implication?",
+      "options": [
+        "About 99% of flagged staff are real insiders",
+        "The tool is useless because 99% is too low",
+        "Base rates do not matter when accuracy is this high",
+        "Nearly all flagged people will be innocent"
+      ],
+      "answer": 3,
+      "why": "With 10,000 staff: about 1 insider (likely flagged) and about 100 false flags (1% of 9,999). So roughly 1 in 100 flags is a real insider. Rare events plus imperfect tests = many false positives.",
+      "day": 28
+    },
+    {
+      "id": "res-051",
+      "type": "mcq",
+      "level": 3,
+      "q": "A researcher runs 20 independent tests at alpha = .05 when no real effects exist. What is the chance of at least one 'significant' result?",
+      "options": [
+        "About 5%",
+        "About 64%",
+        "About 20%",
+        "About 100%"
+      ],
+      "answer": 1,
+      "why": "1 - 0.95^20 = 0.64. Testing many outcomes without correction inflates false positives. Fixes: pre-registration of the main outcome, corrections (Bonferroni, Holm, false-discovery rate).",
+      "day": 28
+    },
+    {
+      "id": "res-052",
+      "type": "mcq",
+      "level": 2,
+      "q": "A small study (20 per group) looks for a medium effect (d = 0.5). Its power is about one in three. What does this mean?",
+      "options": [
+        "A real effect that size would be found only about a third of the time",
+        "There is a one-in-three chance that the observed effect is genuinely real",
+        "About one in three of the participants will show the effect at all",
+        "The study has a one-in-three false-positive rate for null effects"
+      ],
+      "answer": 0,
+      "why": "Power is the probability of detecting a true effect of a given size. Detecting d = 0.5 with 80% power needs about 64 per group (two-tailed, alpha .05). Low power also inflates the size of effects that do reach significance.",
+      "day": 28
+    },
+    {
+      "id": "res-053",
+      "type": "mcq",
+      "level": 1,
+      "q": "Rejecting the null hypothesis when it is actually true is a:",
+      "options": [
+        "Type I error (false positive)",
+        "Type II error (false negative)",
+        "Sampling error",
+        "Power error"
+      ],
+      "answer": 0,
+      "why": "Type I = false alarm (alpha). Type II = missing a real effect (beta). Power = 1 - beta.",
+      "day": 28
+    },
+    {
+      "id": "res-054",
+      "type": "mcq",
+      "level": 2,
+      "q": "A news story says a food 'raises cancer risk by 50%'. The risk goes from 2 in 1,000 to 3 in 1,000. What is the absolute increase?",
+      "options": [
+        "50 in 1,000 (5 percentage points)",
+        "1 in 1,000 (0.1 percentage points)",
+        "5 in 1,000 (0.5 percentage points)",
+        "1 in 2 (50 percentage points)"
+      ],
+      "answer": 1,
+      "why": "A 50% relative increase can be a tiny absolute change. Gigerenzer recommends reporting absolute risks and natural frequencies to avoid misleading people.",
+      "day": 28
+    },
+    {
+      "id": "res-055",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a trial, 30% of the control group recover and 50% of the therapy group recover. What is the number needed to treat (NNT)?",
+      "options": [
+        "2",
+        "20",
+        "5",
+        "50"
+      ],
+      "answer": 2,
+      "why": "Absolute risk difference = 50% - 30% = 20% = 0.2. NNT = 1 / 0.2 = 5. On average, five people need the therapy for one extra recovery.",
+      "day": 28
+    },
+    {
+      "id": "res-056",
+      "type": "mcq",
+      "level": 3,
+      "q": "Patients start a new therapy when their symptoms are at their worst, and most improve over the next month. What alternative explanation should a researcher rule out?",
+      "options": [
+        "Demand characteristics of the therapist",
+        "The Barnum effect in symptom reports",
+        "Ceiling effects on the symptom measure",
+        "Regression to the mean (plus natural recovery)"
+      ],
+      "answer": 3,
+      "why": "Extreme scores tend to move toward the average on re-measurement. Without a control group, this can look like a treatment effect. This is why waiting-list or placebo controls matter.",
+      "day": 28
+    },
+    {
+      "id": "res-057",
+      "type": "mcq",
+      "level": 1,
+      "q": "In a set of salaries where a few people earn enormous amounts, which average best represents a 'typical' person?",
+      "options": [
+        "The mean",
+        "The range",
+        "The standard deviation",
+        "The median"
+      ],
+      "answer": 3,
+      "why": "The median is the middle value and resists outliers. The mean is pulled up by extremes. Range and SD measure spread, not centre.",
+      "day": 28
+    },
+    {
+      "id": "res-058",
+      "type": "mcq",
+      "level": 1,
+      "q": "What did the Open Science Collaboration (2015) find when it repeated 100 psychology studies?",
+      "options": [
+        "Almost all replicated, often with larger effects than the originals",
+        "None of the 100 studies replicated at all",
+        "Only about 36-39% clearly reproduced the original result",
+        "Close to 90% replicated with similar effects"
+      ],
+      "answer": 2,
+      "why": "About 36% had significant results versus 97% originally, and effect sizes were about half as large on average. This fuelled the replication crisis and open science reforms.",
+      "day": 28
+    },
+    {
+      "id": "res-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is 'p-hacking'?",
+      "options": [
+        "Trying many analyses until p < .05 and reporting only that one",
+        "Hacking into journal databases to alter published p-values and results",
+        "Using a stricter threshold such as p < .005",
+        "Reporting effect sizes instead of p-values"
+      ],
+      "answer": 0,
+      "why": "Simmons, Nelson & Simonsohn (2011) showed flexible choices ('researcher degrees of freedom') can make false findings significant most of the time. Pre-registration limits this.",
+      "day": 28
+    },
+    {
+      "id": "res-060",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is pre-registration?",
+      "options": [
+        "Registering participants with the university before they give consent",
+        "Publicly logging hypotheses and analysis plans before collecting data",
+        "Sending a draft paper to a journal before analysing any of the data",
+        "Publishing the data only after the paper has passed peer review"
+      ],
+      "answer": 1,
+      "why": "Pre-registration separates planned (confirmatory) from exploratory analysis. Registered Reports go further: the journal accepts the paper based on methods, before results exist.",
+      "day": 28
+    },
+    {
+      "id": "res-061",
+      "type": "mcq",
+      "level": 1,
+      "q": "Journals historically published mainly 'positive' results. What is the consequence called?",
+      "options": [
+        "Regression to the mean",
+        "Publication bias (the file-drawer problem)",
+        "The Hawthorne effect",
+        "Demand characteristics in journals"
+      ],
+      "answer": 1,
+      "why": "Null results sit in file drawers (Rosenthal 1979), so the published literature overstates effects. Meta-analysts use funnel plots and other checks to detect it.",
+      "day": 28
+    },
+    {
+      "id": "res-062",
+      "type": "mcq",
+      "level": 3,
+      "q": "A researcher looks at the data, finds an unexpected pattern, and then writes the paper as if this had been the hypothesis all along. This is called:",
+      "options": [
+        "HARKing (hypothesising after the results are known)",
+        "Pre-registration of the hypotheses before looking at any data",
+        "Exploratory analysis honestly labelled as exploratory in the paper",
+        "A registered report accepted before the data were collected"
+      ],
+      "answer": 0,
+      "why": "Kerr (1998) named HARKing. Exploration is fine when labelled as exploratory; presenting it as confirmatory misleads readers about evidential strength.",
+      "day": 28
+    },
+    {
+      "id": "res-063",
+      "type": "mcq",
+      "level": 3,
+      "q": "Power posing (Carney, Cuddy & Yap 2010) claimed two minutes of expansive posture raised testosterone and risk taking. What happened later?",
+      "options": [
+        "It replicated strongly and is now a standard therapy",
+        "It was confirmed for testosterone but not for risk",
+        "It has never been tested again since 2010",
+        "Larger replications did not find the hormone effects"
+      ],
+      "answer": 3,
+      "why": "Ranehill et al. (2015) failed to replicate the hormonal and behavioural effects; Dana Carney stated in 2016 she no longer believed the effects were real. Small effects on self-reported feelings of power remain debated.",
+      "day": 28
+    },
+    {
+      "id": "res-064",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which situation should make you most sceptical of a published finding?",
+      "options": [
+        "A modest effect replicated in several pre-registered studies",
+        "A meta-analysis of many large trials showing a small effect",
+        "A surprising effect from one small study with p = .049",
+        "A large registered report with a null result"
+      ],
+      "answer": 2,
+      "why": "Small samples, surprising claims and p-values just under .05 are warning signs (Ioannidis 2005, 'Why most published research findings are false'). Replicated, pre-registered evidence is stronger.",
+      "day": 28
+    },
+    {
+      "id": "res-065",
+      "type": "mcq",
+      "level": 2,
+      "q": "Suppose 10% of hypotheses tested in a field are true, studies have 80% power and alpha is .05. Out of all 'significant' results, roughly what share are true positives?",
+      "options": [
+        "About 95%",
+        "About 64%",
+        "About 80%",
+        "About 10%"
+      ],
+      "answer": 1,
+      "why": "Per 1,000 hypotheses: 100 true x 0.8 = 80 true positives; 900 false x 0.05 = 45 false positives. 80 / 125 = 64%. With lower power or rarer true effects, it gets worse.",
+      "day": 28
+    },
+    {
+      "id": "res-066",
+      "type": "mcq",
+      "level": 1,
+      "q": "A 'meta-analysis' is:",
+      "options": [
+        "A single very large, multi-site experiment",
+        "A review of a researcher's own past papers",
+        "A statistical combination of results from many studies",
+        "An analysis of a study's ethical approval"
+      ],
+      "answer": 2,
+      "why": "Meta-analysis pools effect sizes across studies for a more precise overall estimate. It is only as good as the studies included (garbage in, garbage out; publication bias).",
+      "day": 28
+    },
+    {
+      "id": "res-067",
+      "type": "mcq",
+      "level": 2,
+      "q": "A headline says 'Study proves social media causes depression in teens.' The paper is a one-time survey of 2,000 teens. What is the most accurate reading?",
+      "options": [
+        "It proves causation because the sample is large",
+        "It proves depression causes social-media use",
+        "It is worthless because all surveys are always biased and unreliable",
+        "It shows an association; a survey cannot establish cause"
+      ],
+      "answer": 3,
+      "why": "Cross-sectional surveys show association. Direction and confounding remain open; Orben & Przybylski (2019) found the average association between screen use and wellbeing was small in large datasets.",
+      "day": 28
+    },
+    {
+      "id": "res-068",
+      "type": "mcq",
+      "level": 2,
+      "q": "When skim-reading a paper to judge its strength, which section tells you most about whether the conclusions are justified?",
+      "options": [
+        "The method: design, sample, measures and analysis",
+        "The title and its key claim",
+        "The abstract's final sentence",
+        "The list of authors and their affiliations"
+      ],
+      "answer": 0,
+      "why": "Titles and abstracts often overstate. The method shows whether the design can support the claim; then check results (effect sizes, CIs) and limitations.",
+      "day": 28
+    },
+    {
+      "id": "res-069",
+      "type": "mcq",
+      "level": 3,
+      "q": "A wellbeing app's marketing says 'clinically proven: reduces stress by 40%'. Which question would best test this claim?",
+      "options": [
+        "How many downloads and five-star ratings does it have on the app stores?",
+        "Does the app use a calming, clinical colour scheme?",
+        "Compared with what control, in how many people, and replicated?",
+        "Is the founder a qualified psychologist?"
+      ],
+      "answer": 2,
+      "why": "'Clinically proven' claims need a control group, a decent sample, a stated outcome measure, and ideally independent peer-reviewed replication. Popularity and credentials are not evidence.",
+      "day": 28
+    },
+    {
+      "id": "res-070",
+      "type": "mcq",
+      "level": 3,
+      "q": "A study of a staff security-awareness programme reports a 60% drop in phishing clicks, but the second test email was much easier to spot than the first. What is the flaw?",
+      "options": [
+        "Phishing clicks cannot be measured reliably",
+        "The easier second lure may explain the drop",
+        "A 60% drop is too large to be real",
+        "Report rates are what really matter, not clicks"
+      ],
+      "answer": 1,
+      "why": "Comparisons need equivalent measurement. Click rates vary hugely with lure difficulty (the NIST Phish Scale was developed to rate this). Track report rates and use matched-difficulty tests or a control group.",
+      "day": 28
+    }
+  ]
+}

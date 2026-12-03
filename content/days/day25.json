@@ -1,0 +1,188 @@
+{
+  "day": 25,
+  "week": 4,
+  "title": "Physical social engineering",
+  "theme": "Social engineering",
+  "minutes": 45,
+  "mindset": "The strongest lock in the building is useless if a polite person will hold the door open - physical security is a social habit before it is a piece of hardware.",
+  "cards": [
+    {
+      "title": "Why walk in when you can hack?",
+      "body": "Physical access beats many digital defences. Someone inside a building can plug a device into a network port, photograph a whiteboard, read papers on desks, or sit at an unlocked computer. That is why serious organisations (banks, data centres, oil terminals, hospitals) commission **physical penetration tests**: authorised attempts to get in, so weaknesses are found by friends before criminals. The psychology is the same as phishing, only face to face: authority, urgency, helpfulness and the deep social discomfort of saying \"no\" to someone standing in front of you."
+    },
+    {
+      "title": "Tailgating and piggybacking",
+      "body": "**Tailgating** means following an authorised person through a secured door without them noticing or before it closes. **Piggybacking** usually means they *knowingly* let you in, often out of courtesy (definitions vary slightly between organisations). Both exploit the same norm: holding the door is polite, and challenging a stranger feels rude. Carrying two coffees, a heavy box or a phone at your ear makes it even harder to refuse. Think of a crowded bus: nobody checks who paid if everyone just keeps moving. Defenders fix this with door design and, more importantly, a culture where checking is normal."
+    },
+    {
+      "title": "Uniforms, props and the authority costume",
+      "body": "People judge \"do you belong here?\" in about a second, using cues: a hi-vis vest, a lanyard, a clipboard, a branded polo, a ladder, a confident walk. Psychologists call this **heuristic processing**: a mental shortcut instead of careful checking. Bickman's 1974 field study found people in New York were more likely to obey a stranger's small requests when he wore a guard-style uniform. In authorised tests, props are approved in advance, never impersonate police or emergency services, and must not create real danger. Defenders teach one rule: a costume is not an identity; a verified visit is."
+    },
+    {
+      "title": "The legal line is very sharp",
+      "body": "Walking into a building without permission can be **trespass** or even **burglary** (entering with intent to commit an offence). A computer-crime contract does not protect you on its own. Testers need written authorisation from someone who actually has authority over *that* property, a precise scope (which buildings, which doors, what hours, whether forcing locks is allowed), and emergency contacts reachable 24/7. In Nigeria, the UK, the US and most countries, \"I was just testing\" is not a defence if the person who hired you could not legally permit the entry."
+    },
+    {
+      "title": "Reading the room: what testers notice",
+      "body": "Authorised testers start with observation, not action: smoking areas where doors are propped open, delivery entrances, shift changes when crowds pour through, reception desks that sign people in without calling the host, badges worn visibly in photos. Each is a **control**, a safeguard that either works or fails. The tester's report says \"the loading bay door was propped open during the 07:00 delivery\", not \"the guard is lazy\". Good testers treat people as the strongest defence, and their findings as gaps in training, design or staffing."
+    },
+    {
+      "title": "What good physical security culture looks like",
+      "body": "Strong sites make the right behaviour easy and polite. Visitors are always escorted. Badges are worn and checked, and a missing badge is challenged kindly: \"Hi, can I help you find someone?\" Doors that should stay closed alarm when propped. **Security vestibules** (small two-door chambers, sometimes called mantraps) and turnstiles allow one person per badge. Staff know who to call and are thanked for false alarms. Leaders model it: when the CEO happily shows a badge at the door, everyone learns that challenging is normal, not insulting."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The polite challenge",
+      "analogy": "A polite challenge is like a shop assistant asking \"Can I help you find anything?\": friendly on the surface, but it also tells a shoplifter that someone is paying attention.",
+      "how": [
+        "Notice: someone without a visible badge, someone following closely through a secure door, or someone in an area that does not fit their story.",
+        "Engage warmly: \"Hi, I don't think we've met. Who are you here to see?\" A real visitor appreciates help; an intruder now has to improvise.",
+        "Verify, do not judge: offer to walk them to reception or call their host using the internal directory, not a number they give you.",
+        "Escalate if it does not add up: call security, keep a safe distance, and do not physically block or confront anyone.",
+        "Report afterwards, even if the person was genuine: patterns of near misses help security fix doors and procedures."
+      ],
+      "thinking": "A security professional knows the challenge is not about catching criminals one by one; it is about raising the cost of every attempt. Their rule of thumb: \"Verification is a service, not an accusation.\" They also know people do not challenge when they fear embarrassment, so they design scripts that let staff challenge without sounding rude.",
+      "risks": "Challenges can slide into profiling: questioning people because of race, dress, disability or accent, while waving through anyone who looks like an executive. That is both unfair and bad security, because skilled intruders dress like executives. Staff should never be expected to physically confront someone.",
+      "best": "Teach a short, friendly script, apply it to everyone equally (including senior staff), give a single number to call, thank people for challenges and reports, and test the culture periodically with authorised exercises."
+    },
+    {
+      "name": "Planning an authorised physical test",
+      "analogy": "It is like a film stunt: it looks risky and spontaneous on screen, but it was planned, insured, rehearsed and supervised, with a safety officer ready to shout \"cut\".",
+      "how": [
+        "Confirm authority: the client must own or control the premises, or obtain written permission from whoever does (landlords, shared buildings, government bodies).",
+        "Define scope in writing: sites, entrances, areas off-limits, hours, whether lock manipulation or after-hours entry is allowed, and objectives (for example, 'reach the server room door and photograph it').",
+        "Carry the authorisation letter and verified 24/7 emergency contacts; agree a code word and what happens if police or guards are called.",
+        "Run with safety rules: no impersonating police or emergency services, no damage, no weapons or anything resembling one, stop if anyone could be hurt or frightened.",
+        "Record evidence (time-stamped photos of the objective, not of people's faces where avoidable) and report control failures, not individual names."
+      ],
+      "thinking": "Experienced testers ask one question before anything else: \"If police arrive at 2am, who answers the phone, and do they have the legal power to say this is allowed?\" They assume every ambiguity in a contract will be read against them.",
+      "risks": "Unclear jurisdiction, verbal-only permission, emergency contacts who do not answer, and scope creep ('the door was open, so I went upstairs'). Physical tests can also frighten staff; a bad one can traumatise a receptionist or start a real security incident.",
+      "best": "Get signatures from the right authority, walk the scope with the client, inform a small trusted group, carry documents, de-escalate immediately with guards or police, and debrief staff kindly so the test builds confidence instead of fear."
+    }
+  ],
+  "story": {
+    "title": "Coalfire testers arrested at the Dallas County courthouse, Iowa (2019)",
+    "body": "In September 2019, two Coalfire penetration testers, Gary DeMercurio and Justin Wynn, were hired by Iowa's State Court Administration to test court buildings. Shortly after midnight they entered the Dallas County courthouse in Adel. When deputies arrived, the pair showed their authorisation, but the county sheriff argued that the state had no authority over a county-owned building. They were jailed and charged with burglary; charges were later reduced and then dropped in early 2020. The lesson every tester now repeats: a contract is only as good as the signer's authority over the property, and the scope (after hours? forcing doors?) must be crystal clear in writing."
+  },
+  "hunt": "A receptionist at a fictional oil-services firm says: \"A man in a hi-vis jacket with the lift company's logo said he was here for an urgent inspection. He said his manager would kill him if he missed the slot and showed me a work order on his phone. Facilities wasn't answering, so I gave him a visitor badge and pointed him to the plant room.\" What is the problem?\n\nAnswer: Every cue was a costume or pressure: uniform and logo (authority), the angry manager (urgency, sympathy), and proof supplied on his own phone. Nothing was verified, yet he got a badge and unescorted access. Rule: no verified host, no access. Verify via your own records and keep him in reception.",
+  "lab": {
+    "title": "Scoring an authorised tailgating assessment",
+    "goal": "Turn observations from a physical test into fair, process-focused findings a client can act on.",
+    "steps": [
+      "A client authorised 40 tailgating attempts across three secured doors over two days, with signed scope and emergency contacts.",
+      "Results: 26 attempts succeeded (the tester got through without a badge), 11 were politely challenged, 3 were reported to security.",
+      "Break down by door: Main lobby 15 attempts, 4 successes; Side door near smoking area 15 attempts, 13 successes; Loading bay 10 attempts, 9 successes.",
+      "Calculate overall success, challenge and report rates, then the success rate per door.",
+      "Write the top finding as a control failure, not a people failure."
+    ],
+    "numbers": [
+      {
+        "label": "Overall tailgating success rate",
+        "calc": "26 / 40 = 0.65 = 65%",
+        "explain": "In about two attempts out of three, an unauthorised person got in. That is a serious exposure, but the total hides where the problem actually is."
+      },
+      {
+        "label": "Challenge and report rates",
+        "calc": "Challenged 11 / 40 = 27.5%; Reported 3 / 40 = 7.5%",
+        "explain": "Some staff did challenge, which is a strength to praise. Few told security, so even near-misses rarely reached the people who could fix doors."
+      },
+      {
+        "label": "Success rate by door",
+        "calc": "Lobby 4/15 = 27%; Side door 13/15 = 87%; Loading bay 9/10 = 90%",
+        "explain": "The staffed lobby with turnstiles performs far better. The side door and loading bay are the real weak points: design and habit, not individual carelessness."
+      }
+    ],
+    "answer": "Top finding: \"Unstaffed secondary entrances (side door, loading bay) allowed entry in about 9 out of 10 attempts; the staffed lobby allowed about 1 in 4.\" Recommendations: door-held-open alarms on the side door, a delivery check-in process at the loading bay, a friendly challenge script with a single security number, and recognition for staff who challenged. No names in the report; the 11 people who challenged should be thanked through their managers."
+  },
+  "tech": {
+    "title": "Skill drill: the friendly challenge",
+    "why": "Most people never challenge a stranger because it feels rude or risky. Yet a single kind question stops many intrusions, from office thefts to corporate espionage. Learning a script that is warm, equal for everyone and safe gives you the confidence to protect your workplace, and it is exactly the behaviour physical testers hope (and fear) to meet. It also transfers to everyday life: estate gates, school pick-ups, shared apartment blocks.",
+    "lang": "drill",
+    "code": "SCRIPT A - Someone follows you to a secure door:\n  \"Hi! Sorry, our doors are one-badge-one-person. Could you tap in?\"\n  If no badge: \"No problem, reception's just round there, they'll sort you out.\"\n\nSCRIPT B - Unfamiliar person in a restricted area:\n  \"Hello, I don't think we've met. Who are you here to see?\"\n  \"Great, let me call them for you\" (use the internal directory).\n\nSCRIPT C - Pressure ('I'm late, my boss will kill me'):\n  \"I understand, I'd hate that too. It'll take one minute to confirm.\"\n\nIF IT DOESN'T ADD UP:\n  Step back, stay polite, call security on the known number.\n  Do NOT block, grab or follow the person.\n\nAFTERWARDS (even if they were genuine):\n  \"Quick note for security: contractor at side door 10:15, no badge,\n   host confirmed after 5 minutes.\"\n\nPRACTICE: say each script aloud 3 times, smiling. Then role-play\nwith a friend who plays a rushed contractor and pushes back.",
+    "explain": "Rehearse the scripts aloud until they feel natural; tone matters more than words. Good looks like this: friendly, brief, identical for every person regardless of seniority or appearance, and always handing verification to a system (reception, directory, security) rather than your own judgement. Safety first: you never physically confront anyone."
+  },
+  "terms": [
+    {
+      "term": "Tailgating",
+      "def": "Following an authorised person through a secured door without them noticing or before it closes, to avoid using your own badge.",
+      "use": "\"The loading bay is our worst tailgating point; the door stays open for every delivery.\""
+    },
+    {
+      "term": "Piggybacking",
+      "def": "Getting through a secure entrance because an authorised person knowingly lets you in, often out of politeness.",
+      "use": "\"It wasn't a break-in, it was piggybacking: someone held the door for a man carrying boxes.\""
+    },
+    {
+      "term": "Security vestibule",
+      "def": "A small entry chamber with two doors that cannot both be open at once, so only one person passes per badge. Older name: mantrap.",
+      "use": "\"For the server hall, a security vestibule removes the awkward moment of refusing to hold the door.\""
+    },
+    {
+      "term": "Physical penetration test",
+      "def": "An authorised, scoped attempt to gain physical access to a site in order to find weaknesses in doors, procedures and staff habits before criminals do.",
+      "use": "\"The physical penetration test needs the landlord's signature too, because we don't own the building.\""
+    },
+    {
+      "term": "Challenge culture",
+      "def": "A workplace norm where politely questioning unfamiliar people or unbadged visitors is expected, equal for everyone, and thanked rather than seen as rude.",
+      "use": "\"We'll know challenge culture has landed when people happily ask the CEO to tap in.\""
+    },
+    {
+      "term": "Property authority",
+      "def": "The legal right to permit entry to a specific building or area. A physical test is only lawful if the person authorising it actually holds this right.",
+      "use": "\"After Coalfire in Iowa, check property authority before anything else: who owns the building?\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the central lesson of the 2019 Coalfire courthouse arrests in Iowa?",
+      "options": [
+        "Testers should run faster when guards arrive",
+        "Physical testing is always illegal in the United States",
+        "Testers must avoid carrying any paperwork",
+        "Authorisation must come from someone with authority over that specific property, with an unambiguous written scope"
+      ],
+      "answer": 3,
+      "why": "The testers had a contract with the state court administration, but the county sheriff disputed the state's authority over the county building, and the contract's scope was ambiguous. Clear property authority and written scope are the foundation of lawful testing."
+    },
+    {
+      "q": "A tester's tailgating success rate is 90% at the loading bay but 27% at the staffed lobby. What is the most useful conclusion?",
+      "options": [
+        "The loading bay staff are careless and should be disciplined",
+        "The secondary entrance lacks design and process controls; fix the door and delivery procedure",
+        "The lobby result is a fluke and should be ignored",
+        "Tailgating cannot be reduced, so accept the risk"
+      ],
+      "answer": 1,
+      "why": "Big differences between entrances point to design and process (staffing, alarms, delivery check-ins), not to bad individuals. Professional reports target controls."
+    },
+    {
+      "q": "Why do props like hi-vis vests and clipboards work so well?",
+      "options": [
+        "People use quick cues (heuristics) to judge belonging and authority instead of verifying identity",
+        "They make the wearer physically intimidating",
+        "Most staff are trained to obey anyone in a uniform",
+        "They contain hidden technology that unlocks doors"
+      ],
+      "answer": 0,
+      "why": "Busy people make fast judgements from cues. Research such as Bickman (1974) shows uniforms increase compliance. The defence is verifying the visit, not judging the outfit."
+    },
+    {
+      "q": "A staff member sees an unbadged stranger near the server room who gives a vague answer. What should they do?",
+      "options": [
+        "Block the doorway and refuse to move until security arrives",
+        "Ignore it, since challenging people is rude",
+        "Stay polite, offer to call the host through the internal directory, step back and call security if it does not add up",
+        "Ask for the stranger's phone number and call that to verify"
+      ],
+      "answer": 2,
+      "why": "Verification through your own channel (directory, reception, security) is safe and effective. Never physically confront anyone, and never verify using a number the person supplies."
+    }
+  ],
+  "talk": {
+    "scenario": "A facilities director at an oil terminal asks: \"Why should I pay for a physical penetration test? We have badges, cameras and guards.\"",
+    "model": "Badges, cameras and guards are controls, and a physical penetration test tells you whether they work under real social pressure, like a contractor with a hi-vis vest and an urgent story at the loading bay. We'd agree a written scope, confirm property authority for every site, and carry authorisation with 24/7 contacts, so it is lawful and safe. The output is a control-level report, for example which entrances allow tailgating and why, not a list of people to blame. Most fixes are cheap: door alarms, a delivery check-in and a challenge culture that staff are thanked for."
+  },
+  "reflect": "Think about the buildings you enter every week: office, estate, church, gym. When did you last hold a secure door for a stranger, or see someone wander in unchallenged? Write the exact friendly sentence you would use to challenge someone, and notice what feeling makes it hard to say. What would make it easier for you?"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "first-session",
+  "title": "The first session",
+  "area": "Counselling",
+  "after": 21,
+  "days": [
+    18,
+    21
+  ],
+  "minutes": 7,
+  "role": "You are a trainee counsellor on placement at a university counselling service, seeing clients under weekly supervision.",
+  "setting": "Tuesday, 2pm, a small counselling room with two chairs, a box of tissues and a clock the client can't see. Your first ever client is Amaka, 20, a second-year engineering student. Her referral form says: 'Panic before exams, can't sleep, worried about failing.' She is ten minutes early, sitting very upright, phone gripped in both hands. You have 50 minutes. Your supervisor, Dr Bello, is in the building and you meet her on Thursday. Your training has drilled one idea into you: the relationship comes first.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "The first five minutes",
+      "text": "Amaka sits down, glances at the door and says, 'I've never done this before. I don't really know what I'm supposed to say.' She laughs nervously. You can feel your own nerves too: you want to be helpful, quickly. How do you open the session?",
+      "choices": [
+        {
+          "label": "Welcome her, then explain the basics: 50 minutes, what counselling is, that what she says stays private except where someone's safety is at risk, and that you are a trainee who discusses work with a supervisor. Then: 'What brings you here today?'",
+          "next": "n2",
+          "points": 10,
+          "feedback": "This is called contracting. Explaining time, confidentiality and its limits, and your trainee status up front is honest and makes the room feel safe. An open question then hands her the steering wheel. Nervous clients relax when they know the rules."
+        },
+        {
+          "label": "Skip the admin to save time and ask, 'So, what's wrong?'",
+          "next": "n2",
+          "points": 4,
+          "feedback": "Friendly, but two problems. 'What's wrong' frames her as broken. And skipping confidentiality limits means that if she later discloses a risk, she may feel betrayed. Contracting isn't admin; it's part of building trust."
+        },
+        {
+          "label": "Reassure her straight away: 'Don't worry, everyone gets exam stress. You'll be absolutely fine.'",
+          "next": "n2",
+          "points": 2,
+          "feedback": "Kind intention, but it's sympathy, not empathy. It tells her that her feelings are ordinary and maybe a bit silly before you know anything. Premature reassurance often makes clients stop talking about what really frightens them."
+        }
+      ]
+    },
+    "n2": {
+      "title": "What's underneath",
+      "text": "Amaka starts talking. Before exams her chest gets tight and she feels she can't breathe; last semester she walked out of a test halfway through. Then she says something more, and goes quiet, looking at the floor. The silence stretches. You feel the urge to fill it.",
+      "data": "AMAKA: My parents sold land to pay my fees. My dad tells everyone at church I'll be the first engineer in the family. If I fail... (long pause) ...I don't know. I just can't fail.",
+      "choices": [
+        {
+          "label": "Let the silence sit a moment, then reflect: 'So it's not just the exam. It's what failing would mean for your family, and everything they've given up.'",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Excellent. You allowed silence, then used a complex reflection: you named the meaning beneath her words, not just the words. That is the R in OARS, and it is how clients feel deeply understood. Watch for her nod or tears as confirmation."
+        },
+        {
+          "label": "Ask a run of closed questions: 'How many hours do you sleep? Do you get palpitations? How many exams do you have?'",
+          "next": "n3",
+          "points": 5,
+          "feedback": "Some of this information matters for assessment, but firing closed questions right after an emotional moment turns the session into an interrogation. Gather facts later; follow the feeling now."
+        },
+        {
+          "label": "Teach her a breathing technique right now, then suggest a study timetable.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "The fixing reflex. Breathing skills can help later, but jumping to solutions just as she opened up tells her the heavy part was too much for you. Understanding comes before techniques."
+        }
+      ]
+    },
+    "n3": {
+      "title": "A request",
+      "text": "The session is going well. Amaka is more relaxed. Then she says, 'You're really easy to talk to. Could I have your WhatsApp number? The worst is at night, around 2am. It would help so much just to message you.' She looks hopeful. Saying no feels cold.",
+      "choices": [
+        {
+          "label": "Warmly decline and explain why: 'I'm glad this feels helpful. I can't give out my personal number; our work happens here, which keeps it safe and consistent. Let's look at what you can do at 2am, and I'll give you the service's out-of-hours and crisis contacts.'",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Right. A clear, kind boundary protects her and the therapy. You can't be available 24/7, and a personal line creates a dual relationship. You turned the request into useful work: planning for 2am, with proper out-of-hours support."
+        },
+        {
+          "label": "Give her your number. She's distressed and it's a compassionate thing to do.",
+          "next": "n3b",
+          "points": 1,
+          "feedback": "Compassionate impulse, poor boundary. You've promised availability you can't sustain, blurred the professional relationship, and stepped outside your service's policy. When it goes wrong, she will experience it as rejection."
+        },
+        {
+          "label": "Say, 'Let me think about it and get back to you.'",
+          "next": "n4",
+          "points": 4,
+          "feedback": "Buys time, but leaves her hoping for a yes that should never come, and avoids the useful conversation. Boundaries are kindest when they're clear in the moment. You can still say 'I'll check with my supervisor' about genuinely uncertain things."
+        }
+      ]
+    },
+    "n3b": {
+      "title": "1:14am",
+      "text": "Six days later your phone lights up at 1:14am. Then again. Eleven messages from Amaka in an hour: she's panicking, then apologising for messaging, then asking why you haven't replied. You feel anxious and guilty. You haven't told Dr Bello you gave out your number.",
+      "choices": [
+        {
+          "label": "Reply once with the crisis and out-of-hours contacts, call Dr Bello first thing in the morning, tell her everything, and plan with her how to repair the boundary in the next session.",
+          "next": "end-ok",
+          "points": 6,
+          "feedback": "Good recovery. Pointing her to proper out-of-hours help, then taking the mistake straight to supervision, is what professionals do. Supervision exists exactly for moments when you've got it wrong. Hiding it would make it worse."
+        },
+        {
+          "label": "Keep chatting until she calms down, and keep it between you two. It seems to be helping.",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "Now you are her unofficial, untrained night-time support, outside supervision and policy. If she were at risk you couldn't respond properly, and secrecy from your supervisor is a serious ethical breach."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Ending well",
+      "text": "There are six minutes left. Amaka is mid-story about a lecturer who embarrassed her in class, and she's more animated than at any point today. You'd love to hear more, and you know the next client is due at 3pm. How do you close?",
+      "choices": [
+        {
+          "label": "Signal the time, summarise the key themes in her words, ask what was useful and what wasn't, agree to meet next week with a focus she chooses, and note what to take to supervision.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "A model ending. A summary (the S in OARS) shows you listened and ties the session together. Asking for feedback invites honesty and strengthens the alliance. Ending on time models the reliability anxious clients need."
+        },
+        {
+          "label": "Let her keep going. She's finally opening up; the next client can wait 20 minutes.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "Running over feels generous but teaches her the frame is flexible, rushes your next client and leaves no time to close safely. Clients often open up near the end; you note it and return to it next time."
+        },
+        {
+          "label": "Sum it up with a label: 'It sounds like you have generalised anxiety disorder.'",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "Diagnosis is outside a trainee counsellor's role and one session isn't an assessment. A label at the door can frighten or stick. Describe what you've heard instead, and leave diagnosis to qualified clinicians."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "She comes back",
+      "text": "Amaka leaves saying, 'That was less scary than I thought.' She returns the next week, on time, and starts with the thing she didn't say last week: she has been hiding a failed module from her parents. On Thursday you take the session to Dr Bello, including the WhatsApp request and your own urge to rescue her. Dr Bello's verdict: 'You built a safe frame and a real connection. That's the foundation for everything else.'"
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Wobbly, but recoverable",
+      "text": "Amaka keeps coming, but the frame is shaky: sessions run over or the boundary around contact had to be repaired, and she seemed hurt by it. In supervision, Dr Bello is supportive but direct: good intentions aren't enough; clear structure is a form of care. You and Amaka talk openly about what happened, which actually deepens trust. The lesson lands: the frame protects the client more than it restricts her."
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Out of your depth",
+      "text": "Over two weeks the late-night messages escalate. You are exhausted and dreading your phone. When you finally pull back, Amaka feels abandoned and stops attending. The service learns about the messages when she complains. You are paused from client work while the placement reviews what happened. Nobody doubts you cared. The problem is that caring without boundaries or supervision left a vulnerable student with less support, not more."
+    }
+  },
+  "debrief": "First sessions are about the therapeutic alliance: agreement on goals and tasks, plus a trusting bond. Across thousands of studies, alliance quality is one of the most consistent predictors of how well therapy goes, whatever the model. You build it with contracting (time, confidentiality and its limits, trainee status), with OARS microskills (open questions, affirmations, reflections, summaries), by tolerating silence, and by resisting the fixing reflex. Boundaries are not coldness; they make the relationship reliable and safe. A personal number, running over, or secrets from your supervisor all feel kind in the moment and usually harm later. When you slip, and every trainee does, take it straight to supervision. That's what it's for.",
+  "real": "Based on standard counselling training (e.g. BACP and HCPC-regulated courses in the UK, CACREP programmes in the US). Bordin (1979) defined the alliance as goals, tasks and bond; meta-analyses by Flückiger and colleagues (2018) link alliance to outcome across therapies. OARS comes from Miller and Rollnick's motivational interviewing. Professional codes such as the BACP Ethical Framework require clear contracting, managed boundaries and regular supervision."
+}

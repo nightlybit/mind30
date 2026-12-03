@@ -1,0 +1,201 @@
+{
+  "day": 5,
+  "week": 1,
+  "title": "Memory: the unreliable narrator",
+  "theme": "Cognitive",
+  "minutes": 45,
+  "mindset": "Memory is not a recording - it is a reconstruction you rebuild every time you remember, and confidence is not proof of accuracy.",
+  "cards": [
+    {
+      "title": "Three stores, one pipeline",
+      "body": "The classic model (Atkinson & Shiffrin, 1968) has three stages. **Sensory memory** holds a split-second snapshot of everything you see and hear (Sperling, 1960, showed a visual 'afterimage' lasting under a second). **Short-term memory** holds what you are thinking about right now, for seconds. **Long-term memory** stores knowledge and experiences for years. Analogy: camera buffer, RAM and hard drive. The model is simplified - real memory is messier - but it is a useful map."
+    },
+    {
+      "title": "Working memory: your mental desk",
+      "body": "Baddeley and Hitch (1974) upgraded short-term memory to **working memory**: a small workspace where you hold AND manipulate information, like doing sums in your head. Its capacity is tiny. George Miller's famous 'seven plus or minus two' (1956) is now thought too generous; Nelson Cowan (2001) estimated about four chunks. **Chunking** helps: '0803 555 1234' is easier than eleven loose digits. Stress, multitasking and sleep loss shrink the desk - another reason complex instructions under pressure go wrong."
+    },
+    {
+      "title": "Encoding: getting it in",
+      "body": "**Encoding** is turning experience into a memory trace. Not everything is encoded - mostly what you attend to. Craik and Lockhart (1972) showed depth matters: thinking about a word's *meaning* leads to better memory than noticing its *font*. Linking new information to what you know, to images, or to yourself makes it stickier. This is why you remember an embarrassing moment from school but not what you had for lunch last Tuesday. Emotion and meaning tell the brain 'save this'."
+    },
+    {
+      "title": "Forgetting and the curve",
+      "body": "In 1885, Hermann Ebbinghaus memorised lists of nonsense syllables and tested himself over time. He found the **forgetting curve**: most loss happens quickly, within the first day, then forgetting slows down. Each review flattens the curve. Forgetting is not a fault - it is filtering. We forget because of decay, interference from similar memories (new passwords blocking old ones), and failed retrieval: the memory exists but the cue is wrong, like the 'tip of the tongue' feeling."
+    },
+    {
+      "title": "Study smarter: spacing and testing",
+      "body": "Dunlosky et al. (2013) reviewed ten study techniques. Rated most useful: **practice testing** (retrieving from memory) and **distributed practice** (spacing reviews over days). Rated low: highlighting and rereading, which feel productive but create an illusion of knowing. Roediger and Karpicke (2006) found students who tested themselves remembered much more a week later than those who restudied, even though restudiers felt more confident. This app uses spaced Recall for exactly this reason. Learning should feel slightly effortful."
+    },
+    {
+      "title": "Memory is rebuilt, not replayed",
+      "body": "Frederic Bartlett (1932) had British students retell a Native American folk story, 'The War of the Ghosts'. Over retellings it became shorter and more familiar to their culture - unusual details were dropped or changed. Remembering is **reconstruction**: the brain rebuilds an event from fragments plus expectations, and every recall can subtly edit it. This is why siblings remember the same childhood event differently, and both feel certain. Confidence grows with retelling; accuracy does not."
+    },
+    {
+      "title": "Trauma and memory: the honest picture",
+      "body": "After trauma, the common problem is remembering *too much*: intrusive memories and flashbacks are core PTSD symptoms. Memories can still be fragmented or have gaps, especially around extreme fear, head injury or intoxication. The 1990s 'memory wars' arose when some therapists used hypnosis, suggestion and 'recovered memory' techniques; some clients developed false memories of abuse, causing real harm. Both truths matter: abuse is common and survivors must be believed and supported, AND suggestive techniques can create false memories. Good therapists do not dig with leading questions."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The misinformation effect (Loftus)",
+      "analogy": "Like editing a shared Google Doc: anyone who talks to you after the event can quietly add a sentence, and the edit history is not saved.",
+      "how": [
+        "Loftus and Palmer (1974) showed people a film of a car crash, then asked how fast the cars were going when they 'smashed' or 'hit' or 'contacted' each other. 'Smashed' produced average estimates of about 41 mph; 'contacted' about 32 mph.",
+        "A week later, people in the 'smashed' group were more than twice as likely to falsely report seeing broken glass (about 32% vs 14% for 'hit') - there was none.",
+        "Later work showed misleading details introduced after an event (by questions, news, other witnesses) get blended into the memory.",
+        "Loftus and Pickrell (1995): about a quarter of participants came to remember, partly or fully, being lost in a shopping mall as a child - an event that never happened, suggested by a relative's 'account'."
+      ],
+      "thinking": "An expert treats every memory report as evidence with a history: who talked to this person, what words were used, how many times has it been retold? They separate the content from the confidence.",
+      "risks": "Leading questions in police interviews, workplace investigations and therapy; social media 'discussion' of an incident before witnesses are interviewed; repeated questioning of children. Critics note lab false memories are usually for mild events, so the size of the effect for real trauma is debated - but the risk is real.",
+      "best": "Interview witnesses early and separately, start with free recall ('Tell me everything, in your own words'), use open questions, avoid feeding details, record the interview, and never use hypnosis or guided imagery to 'recover' memories."
+    },
+    {
+      "name": "Retrieval practice and spacing",
+      "analogy": "A memory is like a path through a forest: walking it again (retrieving) wears it deeper; reading a map of the path (rereading) does not.",
+      "how": [
+        "Retrieving information strengthens it and makes it easier to retrieve next time - the **testing effect**.",
+        "Spacing reviews out (1 day, 3 days, 1 week, 3 weeks) beats cramming the same total time - the **spacing effect**.",
+        "Slight difficulty helps: Robert Bjork calls these 'desirable difficulties'.",
+        "Mixing topics (interleaving) often helps you choose the right method, at least in maths and category learning."
+      ],
+      "thinking": "Good learners judge study by what they can retrieve without notes, not by how familiar the page feels. Familiarity is the most common illusion of learning.",
+      "risks": "Feeling of fluency fools learners into rereading; cramming works for tomorrow's test but fades fast. 'Learning styles' (visual/auditory learners) is a myth: matching teaching to a style does not improve results (Pashler et al., 2008).",
+      "best": "Close the book and recall, then check; spread sessions over days; explain ideas out loud as if teaching; use flashcards with spaced intervals. In security training, short repeated refreshers beat one long annual course."
+    }
+  ],
+  "story": {
+    "title": "Jennifer Thompson and Ronald Cotton (North Carolina, 1984)",
+    "body": "Jennifer Thompson, a college student, was raped. She deliberately studied her attacker's face to identify him later. She picked Ronald Cotton from a photo line-up and a live line-up, and testified with total confidence. Cotton was convicted. In 1995, DNA evidence proved the attacker was another man, Bobby Poole; Cotton had spent about 10 years in prison. Feedback after her first choice ('we thought that might be the guy') had boosted her certainty. Thompson and Cotton later became friends and co-wrote *Picking Cotton* (2009). **Lesson**: honest, confident witnesses can be wrong; procedure protects them and the accused."
+  },
+  "hunt": "An internal investigator interviews a staff member about a data leak: 'So you saw Musa at the printer around 6 pm with the client files, right? Several people told us he was acting strangely that week. Take your time - did he look nervous when he saw you?' The staff member, unsure at first, ends the interview saying she clearly remembers Musa looking nervous with the files. What is the problem?\n\nAnswer: Classic misinformation and leading questions. The investigator supplied the name, the time, the files and the 'nervous' detail, and added social pressure ('several people told us'). Her memory may now include details she never saw, and her confidence grew during the interview - confidence is not accuracy. This could wrongly ruin Musa's career. Better: start with free recall ('Tell me everything you remember about that evening'), use open questions, never name suspects first, interview witnesses separately and early, and record the interview.",
+  "lab": {
+    "title": "Case lab: plan a forgetting-proof study schedule and a clean witness interview",
+    "goal": "Use spacing and retrieval to remember this course, and spot the steps that protect memory evidence.",
+    "steps": [
+      "Take the 7 terms from Days 1-5 that you find hardest.",
+      "Schedule retrieval sessions (no notes first, then check) using expanding intervals: Day +1, +3, +7, +21.",
+      "Predict your recall score before each session, then compare: are you over- or under-confident?",
+      "Now switch roles: list four rules you would follow to interview a witness to a security incident without contaminating their memory.",
+      "Compare with the answer below."
+    ],
+    "numbers": [
+      {
+        "label": "Testing beats rereading",
+        "calc": "Roediger & Karpicke (2006): after one week, students who practised retrieval recalled about 61% of a text vs about 40% for repeated studying. Restudiers predicted they would do better.",
+        "explain": "Retrieval feels harder but works better. Your feeling of knowing is a poor guide to what you will remember."
+      },
+      {
+        "label": "Eyewitness error in wrongful convictions",
+        "calc": "The Innocence Project (US) reports eyewitness misidentification played a role in about 69% of more than 375 convictions later overturned by DNA evidence.",
+        "explain": "Mistaken memory is the leading contributing factor in these DNA exonerations - not because witnesses lie, but because memory reconstructs."
+      }
+    ],
+    "answer": "Study: a schedule like Mon (learn), Tue (+1), Thu (+3), next Mon (+7), then +21 days, always recalling before checking. Most people overestimate recall at first. Witness interview rules: (1) interview early and separately, before people discuss it; (2) start with free recall and open questions, no names or details from you; (3) record exactly what was said; (4) record the witness's confidence at first account, before any feedback, and do not confirm or reject their answers. These echo the cognitive interview developed by Fisher and Geiselman (1992) and current line-up guidance."
+  },
+  "tech": {
+    "title": "Skill drill: the clean recall interview",
+    "why": "Therapists, HR investigators, security incident responders and managers all ask people what happened. The words you use can change what people remember. Learning to ask clean, open questions protects the truth, the witness and the person accused. The same skill makes you a better listener with friends and family when they tell you about something that upset them.",
+    "lang": "drill",
+    "code": "Setting: a colleague saw something odd (e.g. a stranger at a server room).\n\n1. SETTLE: 'Thanks for coming. There is no right answer -\n   I only want what you actually remember.'\n2. PERMISSION TO NOT KNOW: 'If you don't know or are not sure,\n   just say so. That's really useful too.'\n3. CONTEXT: 'Picture where you were. What were you doing just before?'\n4. FREE RECALL: 'Tell me everything you remember, in any order,\n   even small things.'  (Do not interrupt. Use silence.)\n5. OPEN FOLLOW-UPS: 'You mentioned a man. Tell me more about him.'\n   NOT: 'Was he tall with a blue jacket?'\n6. DIFFERENT ORDER: 'Can you go through it starting from the end?'\n7. CONFIDENCE: 'How sure are you about that part?'  (write it down)\n8. CLOSE: 'Is there anything I didn't ask that matters?'\n\nRewrite these leading questions as open ones:\n a) 'He ran out the back door, didn't he?'\n b) 'Was it Musa?'\n c) 'Did the email look suspicious to you?'",
+    "explain": "Ask a friend to describe a recent outing using steps 1-8, and notice how hard it is not to suggest details. Good rewrites: (a) 'Where did he go next?', (b) 'Who did you see?', (c) 'What did you think when you first saw the email?'. Good looks like: the witness talks 80% of the time and you introduce no facts. For formal investigations, follow your organisation's legal process; for anyone describing abuse or trauma, listen, believe and refer - do not probe for details."
+  },
+  "terms": [
+    {
+      "term": "Working memory",
+      "def": "The small mental workspace that holds and manipulates information for seconds - roughly four chunks at a time.",
+      "use": "Seven-step verbal instructions overload working memory; give them a written checklist instead."
+    },
+    {
+      "term": "Encoding",
+      "def": "The process of turning an experience or information into a stored memory trace; deeper, meaningful processing encodes better.",
+      "use": "If they never noticed the sender address, it was never encoded - you cannot remember what you did not attend to."
+    },
+    {
+      "term": "Forgetting curve",
+      "def": "Ebbinghaus's finding (1885) that memory loss is fastest soon after learning and slows over time, flattening with each review.",
+      "use": "The forgetting curve is why a one-off annual training session fades within weeks."
+    },
+    {
+      "term": "Spacing effect",
+      "def": "Spreading study or practice over time leads to better long-term memory than cramming the same total amount.",
+      "use": "Thanks to the spacing effect, five minutes of review a week beats a two-hour refresher once a year."
+    },
+    {
+      "term": "Testing effect",
+      "def": "Actively retrieving information from memory (self-testing) strengthens learning more than rereading it; also called retrieval practice.",
+      "use": "Use the testing effect - close your notes and write what you remember before checking."
+    },
+    {
+      "term": "Misinformation effect",
+      "def": "When misleading information received after an event gets blended into a person's memory of it (Loftus).",
+      "use": "The whole team discussed the incident on Slack first, so there is a real risk of the misinformation effect in their statements."
+    },
+    {
+      "term": "Reconstructive memory",
+      "def": "The idea that remembering rebuilds an event from fragments, knowledge and expectations, so memories can change each time.",
+      "use": "Because memory is reconstructive, her certainty years later does not prove the details are accurate."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In Loftus and Palmer (1974), what happened when the question used the word 'smashed' instead of 'hit'?",
+      "options": [
+        "People gave higher speed estimates and later more often falsely remembered broken glass",
+        "People remembered the film more accurately",
+        "Nothing - word choice had no measurable effect",
+        "People refused to answer the question"
+      ],
+      "answer": 0,
+      "why": "The verb changed speed estimates and, a week later, false reports of broken glass. Post-event wording can alter memory."
+    },
+    {
+      "q": "A learner rereads and highlights notes three times and feels confident. What does the evidence predict?",
+      "options": [
+        "Excellent long-term memory, because familiarity equals learning",
+        "Weaker long-term memory than retrieval practice, despite feeling confident",
+        "Perfect results if they are a visual learner",
+        "The same result as spaced self-testing"
+      ],
+      "answer": 1,
+      "why": "Rereading builds fluency (a feeling of knowing) but weaker retention. Self-testing and spacing work better (Dunlosky et al., 2013)."
+    },
+    {
+      "q": "What does the Jennifer Thompson and Ronald Cotton case best illustrate?",
+      "options": [
+        "Victims of crime usually lie",
+        "Line-ups are perfectly reliable if the witness is confident",
+        "A sincere, highly confident eyewitness can be completely wrong, and feedback can inflate confidence",
+        "DNA evidence is less reliable than eyewitness memory"
+      ],
+      "answer": 2,
+      "why": "Thompson was honest and careful, yet memory reconstruction and confirming feedback led to a wrongful conviction later overturned by DNA."
+    },
+    {
+      "q": "What is the most accurate summary of trauma and memory?",
+      "options": [
+        "Traumatic memories are always perfectly accurate",
+        "Most traumatic events are completely forgotten and must be recovered in therapy",
+        "Hypnosis is the best way to retrieve trauma memories",
+        "Intrusive remembering is common after trauma; memories can be fragmented, and suggestive techniques can create false memories"
+      ],
+      "answer": 3,
+      "why": "PTSD typically involves too much remembering. Gaps can occur, but 'recovered memory' techniques like hypnosis and leading questions risk creating false memories."
+    },
+    {
+      "q": "Which question is best for opening an interview with a witness to a security incident?",
+      "options": [
+        "'Tell me everything you remember about that evening, in your own words.'",
+        "'Did you see the contractor take the laptop?'",
+        "'Everyone says he looked nervous - did you notice that too?'",
+        "'Was it around 6 pm or 7 pm?'"
+      ],
+      "answer": 0,
+      "why": "Free recall with an open question introduces no details. The others suggest names, events, social pressure or forced choices."
+    }
+  ],
+  "talk": {
+    "scenario": "An HR director asks: 'A witness is 100% sure she saw the employee take confidential files. Isn't that enough to dismiss him?'",
+    "model": "Her confidence is worth recording, but on its own it is not proof - memory is reconstructive, and confidence often grows with retelling and feedback. The key questions are how the account was gathered: was she interviewed early and alone, with open questions, before colleagues discussed it, and was her confidence noted at the first account? If anyone suggested the name or details, the misinformation effect is a real risk. I would look for corroboration such as access logs, print logs or CCTV, and give the employee a fair chance to respond before any decision."
+  },
+  "reflect": "Pick a vivid memory from your childhood that you have retold many times. Ask a family member who was there to describe it before you share yours. Where do the versions differ, and how sure were you before you compared?"
+}

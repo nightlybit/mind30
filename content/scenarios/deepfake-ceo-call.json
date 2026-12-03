@@ -1,0 +1,68 @@
+{
+  "id": "deepfake-ceo-call",
+  "title": "The CFO on video",
+  "area": "Social engineering defence",
+  "after": 24,
+  "days": [24, 27],
+  "minutes": 6,
+  "role": "You are the finance manager at a regional office of an engineering firm, with authority to release payments.",
+  "setting": "Thursday, 4:40pm. You got an email from the group CFO, based abroad, about a 'confidential acquisition' needing urgent payments. You were suspicious, so he invited you to a video call. On screen are the CFO and two colleagues you recognise. The faces and voices look and sound right. The CFO says the deal closes tomorrow and the transfers must go out tonight, split across five accounts. Your company policy says payments over US$50,000 need a second approver and a call-back to a known number.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "The ask",
+      "text": "The CFO explains: 'This is under NDA. Don't involve anyone else in finance; leaks would kill the deal. Total is US$4.2 million. I need confirmation within the hour.' The colleagues nod. One says, 'We've already signed off on our side.'",
+      "data": "Red flags so far:\n- Urgency: tonight, one hour\n- Secrecy: 'don't involve anyone else'\n- Unusual: split across five new accounts\n- Channel: started with email, moved to a call they set up",
+      "choices": [
+        { "label": "Say you'll follow the payment policy, end the call, and phone the CFO on the number in the company directory.", "next": "n2", "points": 10, "feedback": "Exactly right. Out-of-band verification means checking through a channel you choose, not one the requester gives you. Deepfakes can fake a face and voice; they can't easily answer a phone number you already had." },
+        { "label": "Ask a personal question only the real CFO would know, like the name of his first project.", "next": "n1b", "points": 4, "feedback": "Better than nothing, but much of that is findable online, and a live attacker can dodge ('I'm not doing quiz games with a deal closing'). Personal challenge questions are weak verification." },
+        { "label": "Agree: you can see him and two colleagues, so it's clearly real.", "next": "end-bad", "points": 0, "feedback": "Seeing is no longer proof. In the 2024 Arup case, a finance worker was reportedly reassured by a video call where every other participant was a deepfake. Urgency plus secrecy plus new accounts is the classic fraud pattern." }
+      ]
+    },
+    "n1b": {
+      "title": "He pushes back",
+      "text": "The 'CFO' laughs, answers vaguely, and then gets sharp: 'I don't have time for this. If this deal fails because finance played detective, it's on you.' One colleague adds, 'Come on, he's the CFO.'",
+      "choices": [
+        { "label": "Stay calm: 'I understand. Policy says I verify on a known number. I'll call you back in five minutes.' Then do it.", "next": "n2", "points": 8, "feedback": "Good. Pressure and threats are part of the script. Using policy as your shield takes the personal conflict out: you're not doubting him, you're following the rule he'd want you to follow." },
+        { "label": "Apologise and start the first transfer to show good faith while you check.", "next": "end-bad", "points": 1, "feedback": "Fraudsters move money within minutes, often across many accounts. A 'partial' payment is still a loss. Nothing should leave until verification is complete." }
+      ]
+    },
+    "n2": {
+      "title": "The real CFO",
+      "text": "You call the CFO's directory number. He answers, sounding confused: he's at dinner, and there is no acquisition. You now have the original email, the meeting link and your notes.",
+      "choices": [
+        { "label": "Report immediately to IT security and your manager, preserve the email and meeting details, and don't reply to the attackers.", "next": "n3", "points": 10, "feedback": "Right. Fast reporting lets security block domains, warn other offices and check whether others were targeted. Preserving evidence helps investigators. Engaging the attackers gains nothing and risks more." },
+        { "label": "Reply to the fake CFO telling him you know it's a scam.", "next": "n3", "points": 3, "feedback": "Satisfying but unhelpful: it warns the attackers, who may simply switch to a colleague who hasn't heard. Let security handle it." },
+        { "label": "Delete the email and move on; nothing was lost, so no need to make a fuss.", "next": "end-ok", "points": 2, "feedback": "A near miss is valuable intelligence. If you don't report it, the next target in another office gets no warning. 'No loss' is exactly when reporting is cheapest." }
+      ]
+    },
+    "n3": {
+      "title": "Lessons for the team",
+      "text": "Security confirms other regional finance staff received similar emails that week. Your manager asks what should change.",
+      "choices": [
+        { "label": "Make call-back on a known number mandatory for any urgent or unusual payment, add a second approver with no exceptions for 'secret' deals, and train staff that video is not proof.", "next": "end-best", "points": 10, "feedback": "These are process controls that don't depend on spotting fakes. Detection gets harder every year; verification through independent channels keeps working." },
+        { "label": "Buy deepfake-detection software and rely on it.", "next": "end-ok", "points": 4, "feedback": "Detection tools may help, but they're an arms race and can miss new fakes. Process controls (call-back, dual approval) are the backbone; tools are a supplement." }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Nothing left the bank",
+      "text": "No money moved. The firm adds mandatory call-back and dual approval, and runs a short session using your near miss as the example (with your permission). Two months later a colleague in another office gets a similar call, says 'I'll call you back on the directory number', and the line goes dead. Your report is cited in the board's risk update.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Safe this time",
+      "text": "You didn't lose money, but the attack wasn't fully used to protect others. A colleague in another office receives the same approach the following week and only stops it because the bank questions the new accounts. The firm tightens its controls later than it could have.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "US$4.2 million gone",
+      "text": "The transfers clear overnight and are moved onward within hours through several accounts. By the time the real CFO hears about it, recovery is unlikely. The police are called, insurers investigate, and the firm reviews why one person could release millions on a video call. The lesson costs far more than any training would have.",
+      "choices": []
+    }
+  },
+  "debrief": "Deepfake fraud attacks trust in our senses. The defence is not becoming a better detective; it's refusing to let the requester control the channel. Urgency, secrecy and new payee accounts are the warning pattern, the same as classic Business Email Compromise. The best move is to pause, follow policy and verify out of band, on a number you already had. Use the policy as a shield so it isn't personal. Then report fast, even when nothing was lost, so the organisation can warn others and fix processes.",
+  "real": "In early 2024, Hong Kong police reported that a finance worker at engineering firm Arup made 15 transfers totalling about HK$200 million (about US$25 million) after a video call in which the CFO and other colleagues were deepfakes. The FBI's 2025 Internet Crime Report (April 2026) tracked AI-related complaints for the first time: 22,364 complaints and about US$893 million in reported losses."
+}

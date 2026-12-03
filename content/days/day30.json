@@ -1,0 +1,202 @@
+{
+  "day": 30,
+  "week": 5,
+  "title": "Capstone: formulate a case, design an ethical SE test, nail the interview, plan 90 days",
+  "theme": "Capstone & Career",
+  "minutes": 75,
+  "mindset": "A professional does not collect facts - they build a model of the person or the organisation, test it, act ethically on it, and explain it clearly in two minutes.",
+  "cards": [
+    {
+      "title": "Thinking like a scientist-practitioner",
+      "body": "For 29 days you learned the pieces: brains, biases, groups, disorders, therapies, influence and social engineering. Today you join them. Whether the 'case' is a person or a company, professionals follow the same loop: **gather** information, **formulate** a working explanation, **plan** an intervention, **act** within ethical and legal limits, **review** the results and revise. Analogy: a detective who writes the theory in pencil, not ink, and rubs it out when new evidence arrives."
+    },
+    {
+      "title": "Meet Tunde (fictional vignette)",
+      "body": "Tunde, 27, is a software engineer in Lagos who moved jobs six months ago. He reports poor sleep, low mood, dread before meetings and avoiding colleagues. He says: 'Everyone can see I'm a fraud.' His father was critical and praised only top grades. He has started skipping the gym and staying late to 'over-prepare'. He has a supportive sister and goes to church. He scored 14 on the PHQ-9 (moderate range). No thoughts of suicide when asked directly. Your task: build a formulation and a plan, and know what is outside your role."
+    },
+    {
+      "title": "The 5 Ps applied to Tunde",
+      "body": "**Presenting**: low mood, social anxiety at work, poor sleep. **Predisposing**: critical parenting, a belief that worth depends on performance. **Precipitating**: new job, new team, higher visibility. **Perpetuating**: avoidance (no chance to disconfirm 'fraud' belief), over-preparation (safety behaviour), less exercise, less sleep, rumination. **Protective**: sister, faith community, skills, insight. The perpetuating column is where therapy usually aims, because those are the loops you can change now. Analogy: you cannot change why the fire started, but you can stop feeding it."
+    },
+    {
+      "title": "Designing an ethical SE assessment",
+      "body": "Now the organisation: a mid-sized logistics firm wants to know if its staff and help desk resist social engineering. A professional design: **scope** (email phishing simulation for all staff, 10 authorised vishing calls to the help desk), **rules of engagement** (no threats, no medical or family-emergency pretexts, no personal accounts, no real credential capture), **signed authorisation** from someone with authority, an emergency contact and a stop word. Analogy: a fire drill - announced to leadership, safe for staff, designed to learn, never to humiliate."
+    },
+    {
+      "title": "Reporting: findings, root causes, fixes",
+      "body": "A good SE report is not a list of who failed. It has an **executive summary** for leaders (risk in one page), findings linked to **root causes** (process, training, tooling, culture), evidence handled securely, and prioritised recommendations. Example: '4 of 10 help-desk calls led to a password reset without identity verification. Root cause: no call-back procedure and pressure to close tickets fast.' Fix the process, not the people. Always include what went well, such as staff who reported quickly."
+    },
+    {
+      "title": "The capstone interview: two minutes, four moves",
+      "body": "Expect 'walk me through' questions in every field: 'Formulate this case', 'How would you test our people?', 'How would you build an awareness programme?' Use four moves. **Frame**: restate the question and your approach. **Model**: your formulation or assessment logic, with the key terms. **Ethics and limits**: consent, scope, risk, referral, what you would not do. **Next step**: a clear recommendation and how you would measure it. Speak calmly, use round numbers and admit uncertainty."
+    },
+    {
+      "title": "Your 90-day mastery roadmap",
+      "body": "**Days 1-30**: finish the bonus days (31-33), review flagged terms daily in Recall, practise the OARS and feedback drills with a friend, and read one primary source each week. **Days 31-60**: build two portfolio pieces - a written case formulation from a published vignette, and an SE assessment plan and report for a fictional company; join a community (NPA or BPS student membership, a local OWASP/ISACA chapter, an OSINT CTF such as Trace Labs). **Days 61-90**: mock interviews weekly, apply for roles, and choose a formal training route if you want to practise therapy."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Case formulation from a vignette",
+      "analogy": "Like a mechanic's diagnosis: not just 'the car is broken', but 'this part fails because of that, and the noise gets worse because of this habit'.",
+      "how": [
+        "Read the vignette twice; highlight symptoms, history, triggers, behaviours, beliefs, strengths and any risk information.",
+        "Sort into the 5 Ps (presenting, predisposing, precipitating, perpetuating, protective).",
+        "Draw the maintenance cycle: trigger -> thought ('they'll see I'm a fraud') -> feeling (anxiety) -> behaviour (avoid, over-prepare) -> short-term relief -> belief never tested -> cycle repeats.",
+        "Link to evidence-based options: CBT for social anxiety and depression (behavioural activation, behavioural experiments, dropping safety behaviours), sleep and exercise routines.",
+        "Write it in plain language and check it with the person: 'Does this fit your experience?'"
+      ],
+      "thinking": "Clinicians ask 'what keeps this going right now?' more than 'what caused it?'. They hold the formulation as a hypothesis, check for risk early, and consider culture: in Tunde's case, faith and family can be powerful protective factors, and stigma may affect help-seeking.",
+      "risks": "Diagnosing friends or colleagues from a vignette-style chat; turning a formulation into a label; ignoring risk; missing medical causes (thyroid problems, substance use, medication effects); imposing a Western frame that ignores the person's own explanation. Without training and supervision you formulate for learning, not to treat.",
+      "best": "Make it collaborative, culturally informed, risk-aware and revisable. In real practice, formulation is done by a trained clinician under supervision, and you refer when it goes beyond your role. As a learner, practise on published vignettes and textbook cases only."
+    },
+    {
+      "name": "Ethical SE assessment design",
+      "analogy": "Like a vaccine trial: you expose people to a weakened, controlled version of the threat, with consent at the right level and safety monitors watching, so everyone ends up stronger.",
+      "how": [
+        "Agree objectives with the client: which behaviours and processes are we testing, and why?",
+        "Define scope and rules of engagement in writing: targets (roles, not named vulnerable individuals), channels, dates, forbidden pretexts, data handling, stop conditions.",
+        "Get signed authorisation from someone with legal authority, plus a get-out-of-jail letter for any physical work; confirm third parties (outsourced help desk, building landlord) are covered.",
+        "Run the test with logging, minimal data collection and an emergency contact; stop if anyone is distressed or real harm looms.",
+        "Report root causes and fixes; debrief staff kindly; re-test to measure improvement."
+      ],
+      "thinking": "Experienced testers ask: 'Would I be comfortable if this pretext appeared on the front page, and if the person I called heard the recording?' They choose the minimum deception needed to answer the client's question. They remember Coalfire 2019: unclear authority over a building got two testers arrested.",
+      "risks": "Pretexts that exploit fear (fake bonuses during layoffs, fake medical emergencies), testing people outside scope, collecting real passwords, naming and shaming individuals, legal exposure where consent chains are unclear.",
+      "best": "Scope tightly, document everything, protect participants, report systems not scapegoats, and pair every test with a defence improvement such as a call-back procedure or a one-click report button."
+    }
+  ],
+  "story": {
+    "title": "The Boulder Conference and the scientist-practitioner model (1949)",
+    "body": "In August 1949, psychologists met in Boulder, Colorado, to decide how to train clinical psychologists after the Second World War created huge demand for mental-health care for veterans. They agreed that a clinical psychologist should be both a **scientist** and a **practitioner**: trained in research and in therapy, using evidence to guide practice and practice to raise research questions. In 1973 the Vail Conference endorsed a more practice-focused 'practitioner-scholar' route, leading to the PsyD. The lesson for your capstone: skills without evidence drift into guesswork; evidence without skills helps nobody."
+  },
+  "hunt": "A draft SE report, copied to HR, reads: 'Finding 3: Mary Okafor in Accounts Payable clicked the phishing link within 40 seconds and entered her username. Mary also failed last year. Recommendation: discipline and retrain Mary.' What is the problem?\n\nAnswer: It names and blames an individual, breaking professional SE ethics and usually the rules of engagement. It gives no root cause (was the lure copied from a real supplier workflow? is there no report button? is the team under payment pressure?), invites punishment that kills reporting, and creates privacy and employment-law risk. Rewrite at role level: 'A finance user entered credentials on a simulated page. Root causes: payment urgency, no external-mail banner, no report button. Fixes: banners, a report button, verification for payment changes.'",
+  "lab": {
+    "title": "Write the executive summary for a fictional SE assessment",
+    "goal": "Turn raw test results into risk, root causes and prioritised fixes a board can act on.",
+    "steps": [
+      "Read the (fictional) results below for 'Lagoon Logistics', 400 staff.",
+      "Calculate click, data-entry and report rates, and the help-desk failure rate.",
+      "Decide which finding is highest risk and why.",
+      "Write a three-sentence executive summary: overall risk, top root cause, top fix."
+    ],
+    "numbers": [
+      {
+        "label": "Phishing simulation click and data-entry rates",
+        "calc": "48 clicked / 400 = 12%; 9 entered data on the landing page / 400 = 2.25%",
+        "explain": "Clicks are common in any organisation; data entry is the more serious behaviour. The fake page stored nothing real - only the fact that something was typed."
+      },
+      {
+        "label": "Report rate and speed",
+        "calc": "120 reported / 400 = 30%; first report after 6 minutes",
+        "explain": "A 30% report rate is a strength to celebrate. The first report at 6 minutes means defenders could have blocked a real campaign quickly - if reports are triaged fast."
+      },
+      {
+        "label": "Help-desk vishing",
+        "calc": "4 password resets without identity checks / 10 authorised calls = 40%",
+        "explain": "This is the highest risk: one reset can hand an attacker a working account, exactly the pattern in the MGM Resorts 2023 attack."
+      }
+    ],
+    "answer": "Example executive summary: 'Overall human-risk exposure is moderate, with one high-risk gap. Staff reporting is a strength (30% reported the simulation, the first within 6 minutes), but 4 of 10 authorised calls to the help desk led to password resets without identity verification, mainly because there is no call-back procedure and ticket-closing targets reward speed. Priority fixes: mandatory call-back verification for resets and MFA changes within 30 days, adjusted help-desk metrics, and a re-test in 90 days.' Note: no individual names, root causes over blame, and a measurable follow-up."
+  },
+  "tech": {
+    "title": "Skill drill: the two-minute capstone answer",
+    "why": "Interviewers in psychology, counselling, security and people roles all test the same thing: can you take a messy case and explain a structured, ethical plan in a short time? This drill rehearses one answer for a clinical-style vignette and one for an SE assessment, using the Frame-Model-Ethics-Next structure. Saying it out loud, timed, is what makes it stick under pressure.",
+    "lang": "drill",
+    "code": "TIMER: 2 minutes per answer. Record yourself on your phone.\n\nANSWER A - 'Formulate Tunde's case.'\nFrame:  'I'd use the 5 Ps to organise what we know, then focus on what keeps it going.'\nModel:  'Predisposing: critical parenting and a belief that worth = performance.\n         Precipitating: the new, visible job. Perpetuating: avoidance and over-preparing,\n         which stop him testing the \"fraud\" belief, plus poor sleep and less exercise.\n         Protective: his sister, faith community and insight.'\nEthics: 'I'd check risk directly - he denies suicidal thoughts, but I'd keep reviewing it -\n         and rule out medical causes. Treatment is for a trained, supervised clinician.'\nNext:   'Evidence-based options: CBT with behavioural experiments and activation;\n         measure with PHQ-9 over time.'\n\nANSWER B - 'How would you test our people against social engineering?'\nFrame:  'First, what decision will the results support?'\nModel:  'Phishing simulation plus authorised help-desk vishing, with written scope,\n         rules of engagement and signed authorisation.'\nEthics: 'No fear-based pretexts, no real credentials, no naming individuals.'\nNext:   'Report root causes and fixes, track report rate, and re-test in 90 days.'\n\nSCORE YOURSELF (1-5): structure / correct terms / ethics stated / clear next step / calm pace",
+    "explain": "Do each answer three times today: once reading, once from notes, once from memory. Good looks like: under 2 minutes, all four moves present, at least one ethical limit stated without being asked, and a measurable next step. If you ramble, cut detail from the Model section, never the Ethics section."
+  },
+  "terms": [
+    {
+      "term": "Practitioner-scholar model",
+      "def": "A training model, endorsed at the 1973 Vail Conference, that puts more weight on clinical practice than research while still using evidence. It led to the PsyD degree.",
+      "use": "\"She chose a PsyD because the practitioner-scholar model fits her plan to work clinically rather than in research.\""
+    },
+    {
+      "term": "Shared formulation",
+      "def": "A case formulation built together with the client and checked with them ('Does this fit?'), rather than handed down by the expert.",
+      "use": "\"We drew the avoidance cycle together - a shared formulation made him far more willing to try the behavioural experiment.\""
+    },
+    {
+      "term": "Root-cause finding",
+      "def": "A finding in an assessment report that explains WHY a failure happened (process, incentives, tools, training gaps), not just who failed.",
+      "use": "\"The root-cause finding isn't 'the agent reset the password' - it's that nothing in the process required a call-back.\""
+    },
+    {
+      "term": "Executive summary",
+      "def": "A one-page opening section of a report that tells decision-makers the overall risk, the most important findings and the priority actions in plain language.",
+      "use": "\"Lead the executive summary with the help-desk reset risk; the board doesn't need click-rate detail on page one.\""
+    },
+    {
+      "term": "Deliberate practice",
+      "def": "Focused practice on specific weaknesses with immediate feedback, often from a coach (Ericsson and colleagues, 1993). It helps, but later meta-analyses (Macnamara et al. 2014) found it explains less of skill differences than popular books claim.",
+      "use": "\"I'm using deliberate practice for my interviews: recording answers, scoring them and redoing only the weak parts.\""
+    },
+    {
+      "term": "Competency framework",
+      "def": "A list of the skills, knowledge and behaviours a role requires, with descriptions of what good looks like. Used for training plans, job adverts and interview questions.",
+      "use": "\"I mapped my 90-day plan to the NHS PWP competency framework so every week builds a skill they'll actually assess.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In Tunde's formulation, which factor belongs in the 'perpetuating' category?",
+      "options": [
+        "His father's critical parenting",
+        "Starting a new, visible job six months ago",
+        "Avoiding colleagues and over-preparing, so his 'fraud' belief is never tested",
+        "His supportive sister"
+      ],
+      "answer": 2,
+      "why": "Perpetuating factors keep the problem going now. Parenting is predisposing, the new job is precipitating, and the sister is protective."
+    },
+    {
+      "q": "Which pretext should be excluded from an ethical, professional SE assessment?",
+      "options": [
+        "An email asking staff to confirm attendance at a generic training session",
+        "A call claiming an employee's child has been in an accident and needs details urgently",
+        "A help-desk call from a 'new starter' who cannot log in",
+        "A fake parcel-delivery notice"
+      ],
+      "answer": 1,
+      "why": "Fear-based family or medical emergency pretexts cause real distress and are commonly banned in rules of engagement. The others test realistic workflows without serious harm."
+    },
+    {
+      "q": "Your SE report found 4 of 10 help-desk calls led to resets without verification. What is the BEST recommendation?",
+      "options": [
+        "Introduce a mandatory call-back verification step and adjust speed-only ticket targets",
+        "Discipline the four agents",
+        "Ban the help desk from resetting passwords at all",
+        "Send all staff an annual awareness video"
+      ],
+      "answer": 0,
+      "why": "It fixes the root cause (no verification step, speed incentives) without blaming individuals and without breaking the business process."
+    },
+    {
+      "q": "What did the 1949 Boulder Conference establish?",
+      "options": [
+        "That psychology should be part of medicine",
+        "The first diagnostic manual (DSM-I)",
+        "The PsyD practitioner-only degree",
+        "The scientist-practitioner model: clinicians trained in both research and practice"
+      ],
+      "answer": 3,
+      "why": "Boulder set the scientist-practitioner model. The PsyD and practitioner-scholar model came later, from the 1973 Vail Conference."
+    },
+    {
+      "q": "In a two-minute capstone answer, which section should you NEVER cut when short of time?",
+      "options": [
+        "Your personal backstory",
+        "The ethics and limits (risk, consent, scope, referral)",
+        "The full history of the theory",
+        "A list of every possible test"
+      ],
+      "answer": 1,
+      "why": "Interviewers in therapy and security roles listen hardest for judgement and ethics. Detail can be trimmed; limits and safety cannot."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer for a security awareness role says: 'Our board wants a social engineering test next quarter. Walk me through how you'd approach it.'",
+    "model": "I'd start with the decision the board needs to make, then agree scope and rules of engagement in writing, with signed authorisation and an emergency contact. I'd likely combine a phishing simulation with a small number of authorised help-desk calls, banning fear-based pretexts and real credential capture. The report would open with an executive summary and give root-cause findings - process, incentives, tooling - rather than naming individuals. Then I'd recommend fixes like call-back verification and a report button, and re-test in 90 days to show measurable improvement."
+  },
+  "reflect": "Write your own 5 Ps for a habit you want to change (for example, procrastination or late-night scrolling). Which perpetuating factor could you change this week, and what would the first 90 days of your learning roadmap look like on one page?"
+}

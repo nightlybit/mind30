@@ -1,0 +1,1067 @@
+{
+  "category": "se-defence",
+  "title": "SE defence: the human firewall, insiders and scams",
+  "group": "Knowledge",
+  "about": "Defending people and organisations against social engineering: awareness that works, useful metrics, call-back and out-of-band verification, help-desk identity checks, just culture, insider-threat psychology, scams on individuals (romance, pig butchering, sextortion, 419) and responding when an attack succeeds. Tested in security awareness, GRC, SOC and fraud-prevention roles.",
+  "tips": [
+    "If an option relies on a channel the requester controls (reply to the email, number they gave you), it is not real verification.",
+    "Prefer answers that make reporting easy and blame-free; shame reduces reporting.",
+    "Process controls (dual approval, call-back on known numbers, phishing-resistant MFA) beat spotting typos or deepfake glitches.",
+    "In scam questions: never pay to unlock money, never share codes, and break the secrecy the scammer demands.",
+    "In incident questions, speed first: report, reset and revoke, recall funds, preserve evidence, then a blameless review.",
+    "Seniority never bypasses verification; leadership must back staff who verify."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "def-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which awareness approach has the best support for changing behaviour?",
+      "options": [
+        "One long annual compliance video",
+        "Scary posters showing hooded hackers",
+        "Short, frequent, relevant training tied to real tasks, with easy reporting",
+        "Punishing anyone who clicks a simulated phish, so the lesson really sticks"
+      ],
+      "answer": 2,
+      "why": "Behaviour change needs repetition, relevance and an easy action (e.g. a report button). Annual box-ticking produces knowledge that fades; fear and punishment reduce reporting.",
+      "day": 27
+    },
+    {
+      "id": "def-002",
+      "type": "mcq",
+      "level": 2,
+      "q": "A company punishes staff who click simulated phishing emails with public 'wall of shame' lists. What is the most likely effect?",
+      "options": [
+        "Clicks drop to zero permanently",
+        "People hide mistakes and stop reporting real incidents quickly, raising risk",
+        "Reporting rises because staff are motivated by the fear of being named publicly",
+        "No effect on behaviour"
+      ],
+      "answer": 1,
+      "why": "Shame drives concealment. With a real attack, the first minutes after a click matter, and you want the person to tell you at once. This is the core of just culture.",
+      "day": 27
+    },
+    {
+      "id": "def-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the **report rate** in phishing simulations?",
+      "options": [
+        "The share who click the link",
+        "The share of recipients who report the suspicious message via the agreed channel",
+        "The number of malicious emails blocked by the spam filter before they reach inboxes",
+        "The share who delete the message"
+      ],
+      "answer": 1,
+      "why": "Report rate measures people acting as sensors. Together with time-to-first-report it shows how fast the organisation can respond.",
+      "day": 27
+    },
+    {
+      "id": "def-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which metric set gives the most useful picture of an awareness programme?",
+      "options": [
+        "Training completion percentage only",
+        "Report rate, time to first report, repeat-clicker trends and real-incident reports",
+        "Number of posters displayed",
+        "Click rate from a single annual test, compared against last year's single test result"
+      ],
+      "answer": 1,
+      "why": "Completion shows compliance, not behaviour. Combining behaviour metrics with difficulty ratings (e.g. NIST Phish Scale) shows real progress.",
+      "day": 27
+    },
+    {
+      "id": "def-005",
+      "type": "mcq",
+      "level": 2,
+      "q": "After a phishing simulation, what is the best moment to deliver training to someone who clicked?",
+      "options": [
+        "At the annual training six months later",
+        "Never, to keep the test realistic",
+        "In a formal disciplinary meeting with their manager, so that the consequences are made clear",
+        "Immediately (just-in-time), with a short non-shaming explanation of the missed cues"
+      ],
+      "answer": 3,
+      "why": "Feedback works best when close to the behaviour. Brief, respectful explanations teach without humiliating.",
+      "day": 27
+    },
+    {
+      "id": "def-006",
+      "type": "mcq",
+      "level": 3,
+      "q": "An organisation's click rate stayed flat over a year, but report rate rose from 8% to 45% and the median time-to-first-report fell to 3 minutes. How should leadership read this?",
+      "options": [
+        "As failure, because clicks did not fall and so the programme did not work at all this year or last",
+        "As significant improvement: attacks are now detected fast enough for the SOC to contain them",
+        "As meaningless because only clicks count",
+        "As a sign the simulations are too easy"
+      ],
+      "answer": 1,
+      "why": "Zero clicks is unrealistic. Fast reports let responders block links and purge mail before most people see it. Defenders design for 'someone will click'.",
+      "day": 27
+    },
+    {
+      "id": "def-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about one-size-fits-all awareness training is most accurate?",
+      "options": [
+        "Everyone should get identical content, because tailoring training by role is unfair to staff and far too costly to maintain",
+        "Only IT staff need training",
+        "Role-based content works better: finance needs BEC checks, the help desk identity verification, executives whaling awareness",
+        "Senior executives should be exempt"
+      ],
+      "answer": 2,
+      "why": "Attackers target roles with specific powers. Training should match the decisions each role makes.",
+      "day": 27
+    },
+    {
+      "id": "def-008",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the main job of a 'report phishing' button in the email client?",
+      "options": [
+        "To make reporting quick and easy so suspicious messages reach security fast",
+        "To delete all future emails from that sender automatically and block the domain",
+        "To punish the sender",
+        "To unsubscribe from newsletters"
+      ],
+      "answer": 0,
+      "why": "Friction kills reporting. A one-click button that thanks the user and routes the message to analysts is one of the highest-value controls.",
+      "day": 27
+    },
+    {
+      "id": "def-009",
+      "type": "mcq",
+      "level": 2,
+      "q": "An employee reports an email that turns out to be harmless marketing. What should the security team do?",
+      "options": [
+        "Tell them to stop wasting the team's time on harmless marketing emails",
+        "Ignore the report",
+        "Report them to their manager",
+        "Thank them, confirm it was safe and encourage them to keep reporting"
+      ],
+      "answer": 3,
+      "why": "False positives are the cost of an alert workforce. Criticising them teaches people to stop reporting. Automation can triage volume.",
+      "day": 27
+    },
+    {
+      "id": "def-010",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why is 'awareness' alone often insufficient to change security behaviour?",
+      "options": [
+        "People can know the right action yet fail under time pressure, habit or poor processes; design must support behaviour",
+        "Because people never learn anything",
+        "Because awareness training is always illegal",
+        "Because human behaviour cannot be changed at all by training, so awareness programmes are a pure waste of money for any company"
+      ],
+      "answer": 0,
+      "why": "The knowing-doing gap is well known in behavioural science. Fogg's model and nudge research stress ability and prompts, not just motivation. Make the secure path the easy path.",
+      "day": 27
+    },
+    {
+      "id": "def-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is a **call-back** verification?",
+      "options": [
+        "Ending the call and phoning back on a number from a trusted record, not one given to you",
+        "Asking the caller to call again tomorrow",
+        "Calling the number in the caller ID",
+        "Asking the caller for their direct callback number and using it to ring them straight back"
+      ],
+      "answer": 0,
+      "why": "Caller ID can be spoofed and numbers given by the caller may be the attacker's. The trusted record (HR system, supplier master file) is the anchor.",
+      "day": 27
+    },
+    {
+      "id": "def-012",
+      "type": "mcq",
+      "level": 3,
+      "q": "A help-desk agent receives a call: \"I'm Chidi in Sales, I've lost my phone and need my MFA reset now — I have a client meeting in 5 minutes.\" Which procedure is strongest?",
+      "options": [
+        "Ask for date of birth and employee ID number, then reset",
+        "Reset because the caller sounds stressed and genuine",
+        "Reset once the caller confirms their manager's name and the story checks out, then send the new MFA code to whatever number the caller supplies",
+        "Verify through a method the attacker cannot easily pass, such as manager confirmation via a known channel or video ID check against HR records"
+      ],
+      "answer": 3,
+      "why": "DOB and staff IDs are often findable or guessable. MGM 2023 and later Scattered Spider attacks used exactly this urgency pattern. Strong help-desk verification is a top recommendation in CISA/FBI advisories (2023).",
+      "day": 27
+    },
+    {
+      "id": "def-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why are **knowledge-based** questions (mother's maiden name, date of birth) weak for help-desk identity checks?",
+      "options": [
+        "They are too hard for real employees to remember when under stress",
+        "They take too long",
+        "They are illegal to ask",
+        "The answers are often public, breached or guessable through OSINT"
+      ],
+      "answer": 3,
+      "why": "Knowledge-based authentication assumes secrets that are not secret. NIST SP 800-63B discourages it for authentication.",
+      "day": 27
+    },
+    {
+      "id": "def-014",
+      "type": "mcq",
+      "level": 3,
+      "q": "A help desk wants to resist voice-cloning attacks on password resets. Which design is best?",
+      "options": [
+        "Use voice biometrics as the only check, since a voice is as unique as a fingerprint and cannot be copied by software tools today",
+        "Let any agent decide based on gut feeling",
+        "Self-service reset with phishing-resistant authenticators; exceptions need verified out-of-band checks and a second approver",
+        "Require callers to speak slowly"
+      ],
+      "answer": 2,
+      "why": "Voice biometrics can be fooled by good clones. Removing humans from routine resets and layering checks for privileged ones reduces both pressure and attack surface.",
+      "day": 27
+    },
+    {
+      "id": "def-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "What does 'out-of-band' verification mean?",
+      "options": [
+        "Verifying during a music concert",
+        "Replying on the same email thread to double-check with the sender that the request is genuine",
+        "Confirming a request through a different, independent channel from the one it arrived on",
+        "Checking only after the payment is sent"
+      ],
+      "answer": 2,
+      "why": "If an email asks for money, confirm by phone on a known number. If a call asks for access, confirm by a known internal message or in person.",
+      "day": 27
+    },
+    {
+      "id": "def-016",
+      "type": "mcq",
+      "level": 2,
+      "q": "A family agrees a secret **code word** to use if someone calls claiming to be a relative in trouble. What threat does this mainly counter?",
+      "options": [
+        "Voice-cloned impersonation calls (e.g. 'grandparent' scams) demanding urgent money",
+        "Malware spreading through the family computer and the shared home Wi-Fi router setup",
+        "Phishing for streaming passwords",
+        "Physical burglary"
+      ],
+      "answer": 0,
+      "why": "AI voice clones can be made from short public clips. A code word nobody posts online is a cheap, strong check. Ask a question only the real person would know, then hang up and call them back.",
+      "day": 27
+    },
+    {
+      "id": "def-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "A finance policy says payments over a threshold need two approvers. What psychological weakness does this help counter?",
+      "options": [
+        "Lack of maths skills",
+        "Laziness in finance teams, who prefer to wave payments through quickly instead of doing any proper checking work at all",
+        "Single-person pressure: one target under urgency and authority can be manipulated; a second person acts as a check",
+        "Too many invoices arriving"
+      ],
+      "answer": 2,
+      "why": "Dual control (four-eyes principle) breaks isolation, which BEC and deepfake scams depend on. Secrecy demands that bypass it are a red flag.",
+      "day": 27
+    },
+    {
+      "id": "def-018",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which supplier-management control most reduces BEC payment diversion?",
+      "options": [
+        "Bank-detail changes accepted only via a verified process (call-back on master-file number, waiting period, second approver)",
+        "Ask suppliers to use stronger email passwords and to turn on two-step sign-in for every one of their mailboxes and staff users",
+        "Pay all invoices faster",
+        "Only use suppliers in your own country"
+      ],
+      "answer": 0,
+      "why": "Supplier mailboxes get compromised. The control must sit in your own process. A short hold on newly changed accounts catches many frauds.",
+      "day": 27
+    },
+    {
+      "id": "def-019",
+      "type": "mcq",
+      "level": 3,
+      "q": "An executive is annoyed at being challenged by the help desk under the verification policy and demands an exception. What should leadership do?",
+      "options": [
+        "Grant executives a standing exemption list so that they are never slowed down by verification steps again",
+        "Discipline the help-desk agent",
+        "Publicly back the help desk: no one is exempt, and executives should model the process",
+        "Remove the policy to avoid friction"
+      ],
+      "answer": 2,
+      "why": "Attackers impersonate executives precisely because staff hesitate to challenge them. Leadership support is what makes the policy real.",
+      "day": 27
+    },
+    {
+      "id": "def-020",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **just culture** in security?",
+      "options": [
+        "A culture where nobody is ever held accountable for any mistake, however reckless, deliberate or repeated it may have been",
+        "Honest mistakes are treated as learning and reported freely, while reckless or malicious behaviour is still addressed",
+        "A legal system for prosecuting hackers",
+        "Punishing every mistake equally"
+      ],
+      "answer": 1,
+      "why": "Just culture (Dekker; from aviation and healthcare safety) separates error, at-risk behaviour and recklessness. It keeps reporting high without abandoning accountability.",
+      "day": 27
+    },
+    {
+      "id": "def-021",
+      "type": "mcq",
+      "level": 2,
+      "q": "An employee says: \"I think I entered my password on a fake page 20 minutes ago.\" What is the best first response?",
+      "options": [
+        "Tell them off in front of the whole team and report them to HR for breaking the acceptable-use policy",
+        "Thank them for reporting fast, reset credentials, revoke sessions and investigate, without blame",
+        "Tell them it's probably fine and do nothing",
+        "Ask them to wait until Monday"
+      ],
+      "answer": 1,
+      "why": "Their fast report is the best possible outcome after a click. Blame now would teach everyone to stay silent next time.",
+      "day": 27
+    },
+    {
+      "id": "def-022",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement best reflects the evidence on fear appeals in security training?",
+      "options": [
+        "More fear always produces more secure behaviour, so the scarier the training is, the better the results will always be for staff",
+        "Fear never has any effect",
+        "Fear can motivate only when paired with clear, doable actions (self-efficacy); fear alone tends to cause avoidance or denial",
+        "Fear works best when no action is suggested"
+      ],
+      "answer": 2,
+      "why": "Research on fear appeals (e.g. Witte's extended parallel process model, 1992) shows threat needs efficacy. 'Here is the danger, here is the one button to press' beats horror stories.",
+      "day": 27
+    },
+    {
+      "id": "def-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "An employee clicked a phishing link in three simulations in a row. What is the best response under just culture?",
+      "options": [
+        "Fire them immediately",
+        "Publicly name them in the company newsletter so that their peers learn from the repeated mistakes they made again and again",
+        "Stop sending them simulations",
+        "Offer supportive coaching, look for causes (workload, role exposure, unclear cues) and add technical safeguards"
+      ],
+      "answer": 3,
+      "why": "Repeat clicking often reflects context (high email volume, role) rather than carelessness. Supportive coaching plus controls is more effective; serious, repeated policy violations can still follow HR processes.",
+      "day": 27
+    },
+    {
+      "id": "def-024",
+      "type": "mcq",
+      "level": 1,
+      "q": "The **MICE** model of why people betray their organisation stands for:",
+      "options": [
+        "Malware, Intrusion, Credentials, Encryption as the attack stages",
+        "Money, Ideology, Coercion (or Compromise), Ego",
+        "Motive, Intent, Capability, Escape",
+        "Management, Incentives, Culture, Ethics"
+      ],
+      "answer": 1,
+      "why": "MICE comes from intelligence recruitment. It helps defenders understand insider motivations; more modern models add grievance and disgruntlement.",
+      "day": 27
+    },
+    {
+      "id": "def-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which pattern is most commonly reported before malicious insider incidents in research such as CERT's insider-threat work?",
+      "options": [
+        "Sudden onset with no warning signs ever",
+        "Observable concerning behaviours, often after a stressor or grievance, that colleagues noticed but did not report",
+        "Only senior executives become insiders",
+        "Insiders are always recruited by foreign intelligence services who approach them online or at conferences abroad or at work"
+      ],
+      "answer": 1,
+      "why": "Shaw and Sellers' 'critical path' (2015) describes predispositions, stressors, concerning behaviours and poor organisational responses. Early, supportive intervention can change the path.",
+      "day": 27
+    },
+    {
+      "id": "def-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "A manager notices a usually reliable engineer is angry about being passed over for promotion and has started downloading large volumes of design files. What is the best action?",
+      "options": [
+        "Ignore it because he has always been reliable",
+        "Raise it through the insider-risk or HR/security process, which can review access and address the grievance",
+        "Accuse him publicly at the team meeting",
+        "Secretly install spyware on his personal phone to monitor what he says about the company and its senior managers"
+      ],
+      "answer": 1,
+      "why": "Combining grievance and unusual data access is a classic concern. Formal processes protect both the organisation and the employee's rights; vigilante surveillance is unlawful.",
+      "day": 27
+    },
+    {
+      "id": "def-027",
+      "type": "mcq",
+      "level": 3,
+      "q": "What is the main risk of an insider-threat programme that relies heavily on blanket surveillance with little transparency?",
+      "options": [
+        "It catches every insider with no downsides at all, so it should replace every other control entirely and permanently",
+        "Surveillance is always illegal everywhere",
+        "It has no effect on culture",
+        "It can damage trust and morale, create grievances and raise privacy and legal issues, increasing the risk"
+      ],
+      "answer": 3,
+      "why": "Effective programmes are transparent and proportionate, include employee support (e.g. assistance programmes) and focus on high-risk access. Perceived unfairness is itself a motive.",
+      "day": 27
+    },
+    {
+      "id": "def-028",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is an example of an **unintentional** insider threat?",
+      "options": [
+        "An employee sells source code to a competitor",
+        "A contractor plants a logic bomb",
+        "An employee emails a customer spreadsheet to the wrong external address by mistake",
+        "An employee deliberately leaks internal documents to a journalist out of revenge and spite"
+      ],
+      "answer": 2,
+      "why": "Most insider incidents are accidental. Good design (data-loss prevention, autocomplete warnings) and blame-free reporting help most.",
+      "day": 27
+    },
+    {
+      "id": "def-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague in money trouble mentions a stranger online offered them ₦2,000,000 to 'just install some software' on a work laptop. What is the right response?",
+      "options": [
+        "Tell them to go ahead, but ask for much more money and a written contract before installing anything on the company network",
+        "Ignore it as a joke",
+        "Install it on a test machine yourself",
+        "Encourage them not to, report it to security as a known recruitment approach, and point them to financial support"
+      ],
+      "answer": 3,
+      "why": "Criminal groups openly recruit insiders, offering cash for access. Financial stress (the Money in MICE) is exploited. Reporting protects the colleague and the organisation.",
+      "day": 27
+    },
+    {
+      "id": "def-030",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is a **romance scam**?",
+      "options": [
+        "A fraud building a fake online romance to win trust, then asking for money",
+        "A dating app's premium subscription",
+        "A real long-distance relationship",
+        "A marketing campaign for Valentine's Day run by dating apps and flower shops"
+      ],
+      "answer": 0,
+      "why": "Romance scammers invest weeks or months building emotional attachment, then invent crises (customs fees, medical bills, travel) that need money.",
+      "day": 27
+    },
+    {
+      "id": "def-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your aunt's online partner of three months has never video-called (camera 'broken'), works on an oil rig abroad, and now needs money for a customs fee. Which response helps most?",
+      "options": [
+        "Calmly talk through the pattern, suggest a reverse-image search and a live video call, and urge no money until verified",
+        "Tell her she is foolish for believing him, that she should have known better by now, and that the family will be embarrassed",
+        "Send the money yourself so she stops worrying",
+        "Contact the scammer and threaten him"
+      ],
+      "answer": 0,
+      "why": "The 'overseas worker who can't video-call and has a fee to pay' is a textbook pattern. Shame pushes victims to defend the scammer. Gentle, evidence-based checks work better.",
+      "day": 27
+    },
+    {
+      "id": "def-032",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is **pig butchering** (sha zhu pan)?",
+      "options": [
+        "A farming fraud in which scammers sell fake livestock, feed and shares in non-existent pig farms to investors through social media posts",
+        "A type of ransomware",
+        "A long con where scammers build a friendship or romance, then guide the victim into a fake investment platform showing false profits",
+        "A phishing email about food delivery"
+      ],
+      "answer": 2,
+      "why": "The name comes from fattening a pig before slaughter. Victims see fake gains and may be allowed small withdrawals to build trust. Many operations run from compounds in Southeast Asia using trafficked workers.",
+      "day": 27
+    },
+    {
+      "id": "def-033",
+      "type": "mcq",
+      "level": 3,
+      "q": "A victim of a fake crypto-investment platform is asked to pay a 'tax' or 'unlock fee' before withdrawing their balance. What does this almost certainly mean?",
+      "options": [
+        "The platform is legitimate but strict",
+        "The balance is fictional and the fee is another extraction step; paying will not release funds",
+        "Paying the fee will release the funds quickly, and the platform will then process the withdrawal",
+        "The victim should borrow money to pay quickly"
+      ],
+      "answer": 1,
+      "why": "Withdrawal fees and 'taxes' are a hallmark of the final stage. Recovery-scam offers often follow. Stop paying, preserve evidence and report.",
+      "day": 27
+    },
+    {
+      "id": "def-034",
+      "type": "mcq",
+      "level": 1,
+      "q": "After losing money to a scam, a victim is contacted by a 'recovery agency' promising to get the money back for an upfront fee. What is this most likely?",
+      "options": [
+        "A real government service for fraud victims",
+        "A standard bank procedure for fraud victims",
+        "A recovery scam aimed at past victims",
+        "An insurance claim"
+      ],
+      "answer": 2,
+      "why": "Victim lists get resold. Legitimate law enforcement does not charge upfront fees to recover funds. Report through official channels (police, bank, national fraud reporting).",
+      "day": 27
+    },
+    {
+      "id": "def-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "A teenage boy is told by someone he met online: \"Pay ₦500,000 or I send your intimate pictures to your family and school.\" What is the best advice?",
+      "options": [
+        "Do not pay, stop replying, keep evidence, tell a trusted adult and report to the platform and police; Take It Down helps minors",
+        "Pay quickly so the threat ends",
+        "Delete everything including the evidence and tell no one, so that the incident cannot be traced back to him or to his family",
+        "Send more pictures to calm the person down"
+      ],
+      "answer": 0,
+      "why": "Payment usually leads to more demands. The FBI has repeatedly warned about financially motivated sextortion targeting teenage boys. The child must hear they are not in trouble; shame and isolation have led to tragedies.",
+      "day": 27
+    },
+    {
+      "id": "def-036",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why is a calm, non-judgemental reaction from parents especially important in sextortion cases?",
+      "options": [
+        "Shame and fear of punishment isolate victims, which extortionists exploit; reassurance makes it more likely they seek help early",
+        "Because parents should hide the incident from police",
+        "Because the young person is always at fault",
+        "Because a calm parental reaction makes the scammer lose interest, delete the images and leave the young person alone for good and for ever"
+      ],
+      "answer": 0,
+      "why": "Sextortion relies on isolation and panic. The protective message is: 'You are not in trouble, we will deal with this together.' Any sign of self-harm risk means urgent professional and crisis help.",
+      "day": 27
+    },
+    {
+      "id": "def-037",
+      "type": "mcq",
+      "level": 1,
+      "q": "Where does the term **'419'** for advance-fee fraud come from?",
+      "options": [
+        "The area code of a US city",
+        "The year the scam was invented",
+        "The routing number of a Nigerian bank that was used in the earliest of these scams in the 1980s",
+        "Section 419 of the Nigerian Criminal Code, which covers obtaining property by false pretences"
+      ],
+      "answer": 3,
+      "why": "419 letters promised a share of a fortune in return for upfront fees. Nigeria's EFCC prosecutes such fraud. The pattern is global, not unique to Nigeria.",
+      "day": 27
+    },
+    {
+      "id": "def-038",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which feature is common to almost all advance-fee scams?",
+      "options": [
+        "They always arrive by post",
+        "They never ask for money",
+        "You pay something small now to unlock something large later",
+        "They only target businesses and never target private individuals"
+      ],
+      "answer": 2,
+      "why": "Lottery 'processing fees', inheritance 'legal costs', job 'training kits': the structure is the same. The rule: you never pay to receive a prize or salary.",
+      "day": 27
+    },
+    {
+      "id": "def-039",
+      "type": "mcq",
+      "level": 2,
+      "q": "A job advert on social media offers remote work for very high pay, and after a 'chat interview' asks you to pay for training materials. What is it most likely?",
+      "options": [
+        "A job (advance-fee) scam",
+        "A normal onboarding process",
+        "A government employment programme",
+        "A legitimate internship"
+      ],
+      "answer": 0,
+      "why": "Real employers do not charge applicants for training kits or equipment. Job scams also harvest ID documents for identity fraud.",
+      "day": 27
+    },
+    {
+      "id": "def-040",
+      "type": "mcq",
+      "level": 3,
+      "q": "A young man is approached to let 'a friend abroad' receive money into his bank account and forward most of it, keeping a commission. What should he understand?",
+      "options": [
+        "It is a legal side hustle",
+        "It is only illegal for the friend abroad",
+        "He would be a money mule laundering fraud proceeds, a crime even if he did not run the scam",
+        "Banks encourage this as a way for customers to grow their accounts and build a credit history quickly"
+      ],
+      "answer": 2,
+      "why": "Mule accounts move stolen money from romance, BEC and other scams. Account holders face prosecution and banking bans. Recruiters target students and the unemployed.",
+      "day": 27
+    },
+    {
+      "id": "def-041",
+      "type": "mcq",
+      "level": 1,
+      "q": "Scammers often ask victims to pay with gift cards, crypto or wire transfers. Why?",
+      "options": [
+        "They are fast and hard to reverse or trace",
+        "They are the safest and most protected payment methods",
+        "Banks require them for official fees",
+        "They earn the victim rewards points"
+      ],
+      "answer": 0,
+      "why": "No legitimate government agency or utility asks for payment in gift cards. Irreversible payment is a strong red flag.",
+      "day": 27
+    },
+    {
+      "id": "def-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "An older relative gets a call: \"This is the police. Your grandson has been arrested; send bail money now and don't tell his parents.\" What should they do?",
+      "options": [
+        "Pay quickly to keep him safe",
+        "Keep it secret as instructed",
+        "Call back on the number the officer gives, to confirm with the police station that the arrest is real",
+        "Hang up and call the grandson or his parents on known numbers, or use the family code word"
+      ],
+      "answer": 3,
+      "why": "Urgency, authority and secrecy together are the signature of impersonation scams, now sometimes with cloned voices. Breaking the secrecy rule exposes the fraud.",
+      "day": 27
+    },
+    {
+      "id": "def-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which psychological factor do romance and pig-butchering scammers exploit most?",
+      "options": [
+        "Fear of computer viruses",
+        "Interest in sports",
+        "Emotional attachment and trust built over time (liking, commitment, a story of a shared future)",
+        "Respect for police authority and a fear of getting into legal trouble if the victim stops paying"
+      ],
+      "answer": 2,
+      "why": "These scams invest in relationships first. Once attachment and sunk-cost thinking set in, victims rationalise red flags. Outside perspectives from trusted people help.",
+      "day": 27
+    },
+    {
+      "id": "def-044",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which single step most protects a family's email and banking accounts?",
+      "options": [
+        "Changing passwords every week",
+        "Using one very long strong password everywhere, so it is easy to remember and never needs to be changed after that point",
+        "Never using online banking",
+        "Turning on strong multi-factor authentication (authenticator app or passkey) and unique passwords via a password manager"
+      ],
+      "answer": 3,
+      "why": "Reused passwords leak in breaches. MFA and unique passwords stop most account takeovers. Frequent forced changes lead to weaker patterns.",
+      "day": 27
+    },
+    {
+      "id": "def-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which online-sharing habit most increases a family's risk of impersonation scams?",
+      "options": [
+        "Using a private profile with known friends",
+        "Sharing photos only after returning from holiday, with places and names tagged on every post",
+        "Turning off location tagging",
+        "Posting real-time travel plans, children's names, schools and voice or video clips publicly"
+      ],
+      "answer": 3,
+      "why": "Public details make pretexts convincing ('I'm with your son at Greenfield School') and provide voice samples for clones. Privacy settings and delayed posting reduce exposure.",
+      "day": 27
+    },
+    {
+      "id": "def-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "An elderly parent keeps being targeted by scam calls. Which support respects their independence while reducing risk?",
+      "options": [
+        "Take over all their finances without asking",
+        "Agree simple rules together (never pay or share codes on unsolicited calls), enable call filtering and set up bank alerts with their consent",
+        "Tell them they are too old to use phones",
+        "Do nothing, because adults are responsible for themselves and would resent any offer of help from their own family or other close friends"
+      ],
+      "answer": 1,
+      "why": "Respecting autonomy keeps the person engaged. Shared rules and technical aids reduce harm without humiliation.",
+      "day": 27
+    },
+    {
+      "id": "def-047",
+      "type": "mcq",
+      "level": 1,
+      "q": "What should you do if a relative sends you an unexpected message asking for money from a new number ('I lost my phone')?",
+      "options": [
+        "Send the money quickly",
+        "Call or voice-chat them on their old known number, or ask a question only they would know",
+        "Reply asking for their new bank details so that you can send the money across to them directly",
+        "Forward the message to all contacts"
+      ],
+      "answer": 1,
+      "why": "'Hi Mum, new number' scams are widespread. A quick independent check costs nothing.",
+      "day": 27
+    },
+    {
+      "id": "def-048",
+      "type": "mcq",
+      "level": 2,
+      "q": "How should parents talk to children about online manipulation?",
+      "options": [
+        "Ban all devices until 18",
+        "Monitor everything they do secretly and never discuss it, so that children cannot hide anything at all from their own parents or carers",
+        "Only talk about it after something goes wrong",
+        "Have ongoing, open conversations about tactics (flattery, secrecy, pressure) and say they can always come to you without punishment"
+      ],
+      "answer": 3,
+      "why": "Open communication is the strongest protective factor. Secret monitoring can break trust; bans tend to push activity out of sight.",
+      "day": 27
+    },
+    {
+      "id": "def-049",
+      "type": "mcq",
+      "level": 3,
+      "q": "A friend says: \"I'm too smart to fall for scams.\" Which reply best reflects the evidence?",
+      "options": [
+        "Anyone can be caught when the lure fits their situation and emotions; overconfidence may even reduce checking",
+        "Correct, only uneducated people ever get scammed, because educated people always spot the warning signs straight away",
+        "Correct, scams only target the elderly",
+        "Correct, if you have antivirus you are safe"
+      ],
+      "answer": 0,
+      "why": "Victims include professionals and security experts. Overconfidence ('it won't happen to me') reduces protective behaviour. Habits like verifying through a second channel beat confidence.",
+      "day": 27
+    },
+    {
+      "id": "def-050",
+      "type": "mcq",
+      "level": 1,
+      "q": "An employee realises they gave their password to a fake IT caller. What is the first priority?",
+      "options": [
+        "Wait to see if anything bad happens",
+        "Change the password quietly and tell no one, so that the IT team and manager never find out",
+        "Report at once so the account can be reset, sessions revoked and activity checked",
+        "Delete their emails to hide the mistake"
+      ],
+      "answer": 2,
+      "why": "Speed limits damage. Security needs to know so they can also check for MFA changes, mailbox rules and lateral movement.",
+      "day": 27
+    },
+    {
+      "id": "def-051",
+      "type": "mcq",
+      "level": 2,
+      "q": "After a BEC payment of US$80,000 to a fraudulent account is discovered within hours, what should finance do first?",
+      "options": [
+        "Contact the bank at once to request a recall/freeze, and report to law enforcement (FBI IC3, Action Fraud, police/EFCC)",
+        "Wait until the end of the month to reconcile the accounts, and then raise the discrepancy with the external auditors next quarter or later",
+        "Email the fraudster asking for a refund",
+        "Send another payment to test the account"
+      ],
+      "answer": 0,
+      "why": "The chance of recovery drops quickly as money is moved. The IC3 Recovery Asset Team has frozen funds when reported fast. Then investigate the mailbox compromise.",
+      "day": 27
+    },
+    {
+      "id": "def-052",
+      "type": "mcq",
+      "level": 2,
+      "q": "After a compromised mailbox is found, which check is most important beyond resetting the password?",
+      "options": [
+        "Increase the mailbox storage quota",
+        "Change the user's display name",
+        "Only scan the user's laptop for viruses, and reinstall the operating system if anything at all is found on it afterwards",
+        "Look for and remove malicious inbox rules, forwarding, OAuth grants and new MFA methods, and revoke active sessions"
+      ],
+      "answer": 3,
+      "why": "Attackers create forwarding rules and persistence so a password reset alone does not evict them. Checking these is standard BEC response.",
+      "day": 27
+    },
+    {
+      "id": "def-053",
+      "type": "mcq",
+      "level": 3,
+      "q": "An SE attack succeeded via the help desk. In the post-incident review, which approach leads to the best improvements?",
+      "options": [
+        "Dismiss the help-desk agent and close the case",
+        "A blameless review of which process, tool and pressure let the reset happen, with concrete control changes",
+        "Blame the user whose identity was stolen",
+        "Keep the incident secret from the wider help-desk team, so that nobody else feels targeted, blamed or worried"
+      ],
+      "answer": 1,
+      "why": "Blameless post-incident reviews (common in safety and site-reliability engineering) surface real causes. Firing one agent leaves the same weakness for the next attacker.",
+      "day": 27
+    },
+    {
+      "id": "def-054",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why should an organisation tell staff (appropriately) about a recent successful SE attack?",
+      "options": [
+        "To identify and shame the victim",
+        "Because data-protection laws require naming the victim in every internal notice",
+        "Communication never helps",
+        "Real examples improve vigilance, and other campaign targets may come forward"
+      ],
+      "answer": 3,
+      "why": "Attackers often target several people. Sharing the pattern, not the person, prompts others to report similar contacts.",
+      "day": 27
+    },
+    {
+      "id": "def-055",
+      "type": "mcq",
+      "level": 3,
+      "q": "An attacker used a deepfake voice of the CEO to get an urgent transfer approved. Which combination of follow-up actions is strongest?",
+      "options": [
+        "Ban the CEO from speaking in public",
+        "Buy deepfake-detection software for the finance team and change nothing else about approvals, call-backs or sign-off rules at all",
+        "Discipline the finance officer and continue as before",
+        "Freeze/recall funds, report to authorities, preserve evidence, then add verified call-backs, dual approval and code phrases"
+      ],
+      "answer": 3,
+      "why": "Detection tools help but are not reliable alone. Process controls make a perfect fake insufficient. Reducing public voice samples is unrealistic for most executives.",
+      "day": 27
+    },
+    {
+      "id": "def-056",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which piece of evidence is most useful to preserve after a phishing email leads to compromise?",
+      "options": [
+        "A screenshot of the email subject line only",
+        "The user's own memory of what happened, written up a week or so later",
+        "The original email with full headers, plus sign-in and action logs",
+        "Nothing, delete it to stop spread"
+      ],
+      "answer": 2,
+      "why": "Full headers and logs let responders trace the source, find other recipients and understand the attacker's actions. Reports can then be shared with providers and law enforcement.",
+      "day": 27
+    },
+    {
+      "id": "def-057",
+      "type": "mcq",
+      "level": 2,
+      "q": "During response to an SE-driven breach, the affected employee is very distressed and blames themselves. What is the best approach?",
+      "options": [
+        "Tell them they will probably be fired, since the breach was a direct result of their own carelessness and poor judgement",
+        "Exclude them from all communication",
+        "Acknowledge the distress, stress that reporting helped, explain next steps and offer support while gathering facts",
+        "Tell them to toughen up"
+      ],
+      "answer": 2,
+      "why": "Victims of manipulation often feel shame. Support keeps them cooperative and protects wellbeing. If someone seems at risk, connect them with professional support.",
+      "day": 27
+    },
+    {
+      "id": "def-058",
+      "type": "mcq",
+      "level": 2,
+      "q": "A receptionist is unsure whether to challenge a confident stranger in a suit walking past without a badge. Which policy design most helps?",
+      "options": [
+        "A rule that only security guards may ever speak to visitors, never reception staff or any other ordinary employees at the site",
+        "A simple, rehearsed script ('Hi, can I help you find someone?') plus clear management backing for challenging anyone",
+        "A poster saying 'Be vigilant'",
+        "A fine for any receptionist who lets someone through"
+      ],
+      "answer": 1,
+      "why": "Scripts lower the social cost of challenging. Management backing removes fear of offending a senior person. Vague slogans give no action.",
+      "day": 27
+    },
+    {
+      "id": "def-059",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about 'the human firewall' metaphor is the most balanced?",
+      "options": [
+        "Accurate: humans should block every attack on their own, so staff alone should be held responsible with no technical controls at all",
+        "Harmful: people cannot help security at all",
+        "Irrelevant: SE attacks do not involve people",
+        "Useful for casting people as defenders, but misleading if all responsibility falls on staff; controls must catch what people miss"
+      ],
+      "answer": 3,
+      "why": "Defence in depth means people, process and technology. Expecting perfect human detection sets staff up to fail; staff reports add a powerful extra layer.",
+      "day": 27
+    },
+    {
+      "id": "def-060",
+      "type": "mcq",
+      "level": 2,
+      "q": "An organisation wants to test the help desk's verification process. Which approach fits just culture?",
+      "options": [
+        "Announce that periodic authorised tests occur, use results to improve scripts and tools, and recognise agents who follow procedure",
+        "Secretly test and fire anyone who fails",
+        "Never test, because it might upset staff",
+        "Test only once a year and publish the failures by name to the whole company, so that everyone learns exactly who needs retraining"
+      ],
+      "answer": 0,
+      "why": "Transparent programmes create learning. Recognising correct refusals reinforces the behaviour under pressure.",
+      "day": 27
+    },
+    {
+      "id": "def-061",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is the best everyday rule to teach for any unexpected request involving money, credentials or data?",
+      "options": [
+        "Act quickly to avoid inconvenience to the sender and any delay in the process",
+        "Stop, check through a separate trusted channel, then act",
+        "Trust it if it uses your name",
+        "Trust it if the logo looks real"
+      ],
+      "answer": 1,
+      "why": "A simple, memorable habit beats long lists of red flags. 'Pause and verify out of band' works against email, phone, text and video.",
+      "day": 27
+    },
+    {
+      "id": "def-062",
+      "type": "mcq",
+      "level": 2,
+      "q": "A Nigerian bank customer receives an SMS: \"Your BVN has been suspended. Click to update now or your account will be blocked.\" What should the customer do?",
+      "options": [
+        "Click and update quickly",
+        "Reply with their BVN to confirm",
+        "Ignore the link and check with the bank through its official app, website or branch",
+        "Forward the SMS to friends to warn them, then click the link yourself to see what it says"
+      ],
+      "answer": 2,
+      "why": "BVN (Bank Verification Number) suspension texts are a common local smishing lure. Banks do not ask you to update BVN through texted links.",
+      "day": 27
+    },
+    {
+      "id": "def-063",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why can tightly scripted verification still fail against skilled vishers?",
+      "options": [
+        "Callers use pressure (anger, urgency, authority) to make agents skip steps; agents need authority to say no and no penalty for slower calls",
+        "Because scripts are always too short",
+        "Because attackers can get hold of the scripts and read them aloud, so they always know exactly what each agent is allowed to say next, word for word",
+        "Because vishers never call help desks"
+      ],
+      "answer": 0,
+      "why": "Metrics like 'average handle time' can push agents to cut corners. Aligning incentives with security is as important as writing the script.",
+      "day": 27
+    },
+    {
+      "id": "def-064",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about deepfake-spotting tips (unnatural blinking, lip-sync errors) is most accurate?",
+      "options": [
+        "They may catch poor fakes but are unreliable as tools improve, so verification procedures matter more",
+        "They detect all deepfakes reliably",
+        "They are the main recommended defence, so staff should rely on visual inspection alone for every video call",
+        "Deepfakes cannot be made of real people"
+      ],
+      "answer": 0,
+      "why": "Detection cues age quickly. Organisations should assume a convincing fake is possible and anchor high-risk actions to independent verification.",
+      "day": 27
+    },
+    {
+      "id": "def-065",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which person in an organisation is most often targeted by help-desk vishing attacks?",
+      "options": [
+        "Any employee who can be convincingly impersonated, especially those with privileged access, like IT admins or executives",
+        "Only interns",
+        "Only the CEO's family members",
+        "Nobody; help desks are never targeted because attackers always prefer to use phishing emails and malware over phone calls"
+      ],
+      "answer": 0,
+      "why": "Attackers pick identities that unlock valuable access. Extra verification for privileged accounts reduces impact.",
+      "day": 27
+    },
+    {
+      "id": "def-066",
+      "type": "mcq",
+      "level": 2,
+      "q": "A sextortion email claims a hacker recorded you via webcam and quotes an old password of yours. What is the best interpretation?",
+      "options": [
+        "The hacker definitely has real video of you, so pay quickly before it is sent to all your family and friends and contacts",
+        "It is almost certainly a mass scam using a password from an old breach; change it where still used and do not pay",
+        "Your webcam must be destroyed",
+        "Reply to negotiate a lower price"
+      ],
+      "answer": 1,
+      "why": "These bulk 'I recorded you' emails use leaked passwords to seem credible. Check breach exposure (e.g. Have I Been Pwned), update reused passwords and ignore the demand.",
+      "day": 27
+    },
+    {
+      "id": "def-067",
+      "type": "mcq",
+      "level": 3,
+      "q": "A security team wants to reduce harm from romance and investment scams among employees (personal life, not work). Which is most appropriate?",
+      "options": [
+        "Monitor employees' dating apps",
+        "Offer optional awareness sessions and confidential support, framed without blame, since personal losses affect wellbeing and insider risk",
+        "Ignore it, because employees' personal lives and finances are not the company's concern and any support would be seen as intrusive or paternalistic",
+        "Ban employees from investing"
+      ],
+      "answer": 1,
+      "why": "Personal-scam education is a low-cost benefit that supports wellbeing and reduces coercion risk. It must respect privacy.",
+      "day": 27
+    },
+    {
+      "id": "def-068",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which payment behaviour best protects an individual from 'authorised push payment' scams?",
+      "options": [
+        "Pausing before paying new payees, using confirmation-of-payee checks and verifying the payee independently",
+        "Paying faster to avoid late fees",
+        "Turning off transaction alerts",
+        "Using cash only for all purchases, including rent and bills, so that no payment can ever be diverted or intercepted"
+      ],
+      "answer": 0,
+      "why": "Authorised push payment fraud tricks you into sending money yourself. Confirmation-of-payee (e.g. in the UK) and cooling-off pauses help; the human check is still key.",
+      "day": 27
+    },
+    {
+      "id": "def-069",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is the main goal of a security awareness programme?",
+      "options": [
+        "To meet compliance requirements only",
+        "To make staff afraid of email",
+        "To catch and punish careless employees who repeatedly fail the simulated tests",
+        "To build lasting secure habits and a reporting culture that cut real risk"
+      ],
+      "answer": 3,
+      "why": "Compliance is a by-product. Programmes should be judged by behaviour change and incident outcomes, not hours of training delivered.",
+      "day": 27
+    },
+    {
+      "id": "def-070",
+      "type": "mcq",
+      "level": 2,
+      "q": "A finance clerk follows the call-back rule and the 'CEO' becomes angry and threatens their job. What should the policy say?",
+      "options": [
+        "Clerks should skip verification when executives get angry, because the delay will cause bigger problems for the company",
+        "Following the verification procedure is always supported, and no one is penalised for delays caused by verifying",
+        "Clerks should apologise and pay",
+        "Clerks should verify only if the amount is small"
+      ],
+      "answer": 1,
+      "why": "Anger and threats are pressure tactics. Explicit protection for staff who verify is what makes the control survive real pressure.",
+      "day": 27
+    }
+  ]
+}

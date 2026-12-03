@@ -1,0 +1,206 @@
+{
+  "day": 12,
+  "week": 2,
+  "title": "The influence toolkit: persuasion vs manipulation",
+  "theme": "Social influence",
+  "minutes": 50,
+  "mindset": "The same psychological levers power good teaching, fair sales and criminal scams; the ethics lie in honesty, the other person's interests and their freedom to say no.",
+  "cards": [
+    {
+      "title": "Influence is everywhere, and neutral",
+      "body": "Every day you influence and are influenced: a doctor persuading a patient to take medicine, a friend recommending a restaurant, an advert, a scammer. Influence itself is like a knife: a surgeon and a robber use the same tool. Psychology studies **how** it works so you can persuade ethically and spot when someone is using the same levers against you. Robert Cialdini's book *Influence* (1984) organised decades of research and his own undercover work in sales jobs into a few principles that are now taught in marketing, negotiation and security."
+    },
+    {
+      "title": "Cialdini's principles, part 1",
+      "body": "**Reciprocity:** we feel obliged to return favours. A free sample makes buying feel fair; Regan (1971) found people bought more raffle tickets from someone who had given them a free Coke. **Commitment and consistency:** once we take a stand, especially publicly or in writing, we act to stay consistent. **Social proof:** when unsure, we copy what others do ('most guests reuse their towels'). **Authority:** we defer to credible experts and their symbols (Day 10). Each is a useful shortcut most of the time, which is exactly why it can be hijacked."
+    },
+    {
+      "title": "Cialdini's principles, part 2",
+      "body": "**Liking:** we say yes to people we like: similar, friendly, complimentary or attractive. **Scarcity:** things seem more valuable when rare or disappearing ('only 2 left', 'offer ends tonight'); Worchel and colleagues (1975) found the same cookies were rated more desirable from a jar of 2 than a jar of 10. **Unity** (added in *Pre-Suasion*, 2016): we favour people who share an identity with us: family, tribe, church, alumni, 'fellow Nigerians abroad'. Together these are the **seven principles**. Note the evidence base varies: some classic studies are small and some field effects replicate inconsistently."
+    },
+    {
+      "title": "Two routes to persuasion",
+      "body": "Richard Petty and John Cacioppo's **elaboration likelihood model** (1980s) says messages persuade through two routes. The **central route**: when people are motivated and able to think, they weigh the arguments; strong arguments win, and the change lasts. The **peripheral route**: when people are rushed, distracted or uninterested, they rely on cues like a celebrity, a logo, a smile or the number of arguments. It is like buying a car after test drives and reviews versus buying a soft drink because of a catchy advert. Scams push targets onto the peripheral route with urgency and emotion."
+    },
+    {
+      "title": "Sequential requests: feet and doors",
+      "body": "**Foot-in-the-door:** start small, then ask big. Freedman and Fraser (1966) found about 76% of residents who had first agreed to display a tiny safe-driving sign later accepted a big ugly billboard in their garden, versus about 17% asked directly. **Door-in-the-face:** ask big, get refused, then ask for what you really wanted; the retreat feels like a concession you should return. Cialdini and colleagues (1975) roughly tripled agreement to chaperone young offenders on a zoo trip this way. **Low-ball:** agree a deal, then add costs. Scams often chain all three."
+    },
+    {
+      "title": "Nudges: designing the choice environment",
+      "body": "Richard Thaler and Cass Sunstein's *Nudge* (2008) argued that how choices are presented, called **choice architecture**, changes behaviour without banning options or changing prices. Examples: automatic enrolment in UK workplace pensions (from 2012) sharply increased participation; HMRC tax letters saying most people pay on time raised payment rates. But evidence is mixed: a 2022 meta-analysis reported a medium average effect, while re-analyses correcting for publication bias found far smaller or no reliable effect, and nudges run by real government units showed much smaller effects than academic studies (DellaVigna and Linos, 2022)."
+    },
+    {
+      "title": "Where persuasion becomes manipulation",
+      "body": "A practical ethics test asks four questions. **Truth:** am I using accurate information? **Transparency:** would it still work if they knew exactly what I was doing? **Interest:** does it serve their interests, not only mine? **Freedom:** can they easily say no or change their mind? Persuasion passes all four. **Manipulation** hides intent, exploits weakness, and removes real choice. For social engineers, the extra line is legal: influence techniques are used only inside a signed, authorised scope, against the organisation's processes, never to harm or humiliate individuals."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Mapping the seven principles to attacks and defences",
+      "analogy": "The principles are like master keys cut from human nature. Attackers copy them; defenders change the locks so a key alone never opens the door.",
+      "how": [
+        "**Authority:** 'This is IT security / the CEO / your bank.' Defence: verify through a known channel; process outranks titles.",
+        "**Scarcity and urgency:** 'Your account closes in 30 minutes.' Defence: a rule that urgent requests involving money, credentials or data always get a pause.",
+        "**Social proof:** 'Everyone in finance has already updated their details.' Defence: check with a colleague directly, not via the message.",
+        "**Reciprocity and liking:** a friendly caller who 'fixed' your issue then asks a favour. Defence: separate gratitude from access decisions.",
+        "**Commitment:** small requests escalating to big ones (classic in romance and pig-butchering scams). **Unity:** 'as a fellow alumnus / church member'. Defence: rules that apply regardless of relationship."
+      ],
+      "thinking": "An SE professional reads any lure by asking: 'Which principles are stacked here, and what emotion is it trying to create?' Defenders ask: 'Which single process control would make all of these levers irrelevant?' The answer is usually independent verification.",
+      "risks": "Teaching staff only to 'spot the principles' is weak if processes still let one person act alone. In authorised tests, pretexts that exploit fear of job loss, family emergencies, health or bereavement cause real harm and are typically excluded from rules of engagement.",
+      "best": "Authorised testers use these principles only within written scope and report results as process findings. Organisations reward reporting, run blameless debriefs, and teach a simple habit: 'feel the push, pause, verify'."
+    },
+    {
+      "name": "Recognising manipulation: gaslighting, love-bombing, DARVO",
+      "analogy": "Manipulation tactics are like a magician's misdirection: they keep your attention on the wrong hand while the real move happens elsewhere.",
+      "how": [
+        "**Gaslighting** (named after the 1938 play *Gas Light*): repeatedly denying or distorting reality so the target doubts their own memory and judgement.",
+        "**Love-bombing:** overwhelming affection, attention and gifts early on to create fast attachment and obligation; used by cults, abusive partners and romance scammers.",
+        "**DARVO** (Jennifer Freyd, 1997): when confronted, the person **D**enies, **A**ttacks the accuser, and **R**everses **V**ictim and **O**ffender ('I am the one being bullied here').",
+        "**Coercive control** (Evan Stark): a pattern of isolation, monitoring, restricting money and degrading someone; a criminal offence in England and Wales since 2015."
+      ],
+      "thinking": "Professionals look for **patterns over time**, not single incidents: everyone sometimes misremembers or is affectionate. Key warning signs are isolation from friends, fear of the person's reaction, and the target constantly apologising.",
+      "risks": "These terms are now used loosely online for any disagreement, which can trivialise real abuse or wrongly accuse someone. Do not diagnose a partner or colleague from one argument. Never coach someone to confront a dangerous abuser alone.",
+      "best": "If you or someone you know is in a controlling or abusive relationship, prioritise safety, keep a private record, talk to trusted people and contact specialist services (domestic-abuse helplines, police in an emergency). If suicide or self-harm is mentioned, ask directly, stay with them and connect them to professional or crisis help."
+    }
+  ],
+  "story": {
+    "title": "The Petrified Forest signs: social proof backfires (published 2003)",
+    "body": "Arizona's Petrified Forest National Park was losing tons of fossilised wood to visitors. A sign warned that many past visitors had removed wood, changing the forest. Cialdini and colleagues tested signs along paths seeded with marked pieces. The sign stressing that many visitors stole (a **descriptive norm**: 'lots of people do this') led to about 7.9% of pieces being stolen, while a sign simply asking people not to remove wood (an **injunctive norm**) led to about 1.7%. Lesson: telling people 'everyone is doing the bad thing' can normalise it. Security campaigns saying 'most staff click phishing links' risk the same backfire."
+  },
+  "hunt": "A WhatsApp message from a new number reads: 'Hi Ngozi, it is Mr Adeyemi (MD). I am in a closed meeting and cannot talk. Please quietly buy 5 Apple gift cards for a client, I will refund you today. You are one of the few people I trust. Be quick, the meeting ends in 20 minutes. Send photos of the codes here.' What is the problem?\n\nAnswer: A classic gift-card impersonation scam stacking influence principles: authority (MD), liking and unity ('few people I trust'), scarcity (20 minutes), a reciprocity promise (refund), and secrecy that blocks verification ('cannot talk', 'quietly'). Correct action: buy nothing, verify via the MD's known number, and report to security. An authorised test would need this pretext approved in scope and would never make staff spend their own money.",
+  "lab": {
+    "title": "Dissect a lure and design ethical counter-messages",
+    "goal": "Identify which influence principles a message uses, rate its manipulation level with the four-question ethics test, and write a defensive version of the same principles.",
+    "steps": [
+      "Take the WhatsApp message from today's hunt.",
+      "List each phrase and the principle it uses.",
+      "Run the four-question ethics test (truth, transparency, interest, freedom).",
+      "Write a security awareness message that uses the same principles ethically to encourage reporting."
+    ],
+    "numbers": [
+      {
+        "label": "Principle map",
+        "calc": "'Mr Adeyemi (MD)' -> Authority\n'one of the few people I trust' -> Liking / Unity\n'meeting ends in 20 minutes' -> Scarcity (time)\n'I will refund you today' -> Reciprocity promise\n'quietly' + 'cannot talk' -> blocks verification",
+        "explain": "Five levers in under 60 words. The secrecy element is the giveaway: legitimate requests survive verification."
+      },
+      {
+        "label": "Ethics test score",
+        "calc": "Truth: fails | Transparency: fails | Interest: fails | Freedom: fails (pressure + secrecy)",
+        "explain": "0 of 4: textbook manipulation."
+      },
+      {
+        "label": "Measuring a defensive campaign (illustrative numbers)",
+        "calc": "Report rate = reports / recipients; e.g. 180 / 600 = 30%\nClick rate alone hides whether people are actively defending",
+        "explain": "Professionals track reporting, and how fast reports arrive, more than clicks."
+      }
+    ],
+    "answer": "Ethical counter-message using the same principles honestly: **Authority** - 'Our MD has asked: please verify any unusual request from him by calling his office on 0X0X (from the intranet). He will never ask for gift cards.' **Social proof (positive descriptive norm)** - 'Last month, 30% of colleagues reported test messages within an hour - join them.' **Reciprocity** - 'Security will thank every reporter within the day.' **Commitment** - 'Pledge: I always verify money requests by call-back.' This passes truth, transparency, interest and freedom, and avoids the Petrified Forest backfire by highlighting good behaviour, not how many people fail."
+  },
+  "tech": {
+    "title": "Skill drill: persuade ethically, refuse gracefully",
+    "why": "You will need to persuade people every week: a manager to fund a project, a friend to see a doctor, a team to adopt call-back verification. You will also face pressure tactics from salespeople, scammers and occasionally people you love. Practising both sides, ethical persuasion and calm refusal, makes you more effective and much harder to manipulate.",
+    "lang": "drill",
+    "code": "PART A - Ethical persuasion (convince a colleague to use MFA)\n1. Ask first: 'How do you log in to email from your phone at the moment?'\n2. Find their goal: 'What would be worst for you if someone got into your account?'\n3. Central route, strong reasons: 'Most account takeovers we see start with a stolen password. MFA blocks most of those.'\n4. Honest social proof: 'The rest of the finance team turned it on last week.'\n5. Small first step: 'Can we set it up together now? Two minutes.'\n6. Freedom: 'If it is annoying after a week, tell me and we will look at options.'\n\nPART B - Refusing pressure (the 'pause, verify, decide' script)\n7. Pause: 'I do not make decisions like this on the spot.'\n8. Name the pressure (to yourself): urgency? flattery? guilt? secrecy?\n9. Verify: 'I will call you back on the number I have for you.'\n10. Broken record if pushed: 'I understand. I still need to verify first.'\n11. Decide later, away from the person.\n\nPART C - Ethics check before you send any persuasive message\n12. Truthful? Would it still work if they saw my strategy? Good for them? Easy to say no?",
+    "explain": "Do Part A for real this week with something good for the other person. Do Part B out loud with a friend playing a pushy caller. Good looks like: you ask more than you tell in Part A, and in Part B you repeat the same calm line without explaining or apologising. Never use these skills to pressure someone into something against their interests."
+  },
+  "terms": [
+    {
+      "term": "Elaboration likelihood model",
+      "def": "Petty and Cacioppo's model in which persuasion happens through a central route (careful thought about arguments) or a peripheral route (shortcuts and surface cues), depending on motivation and ability to think.",
+      "use": "\"The lure uses urgency to block central processing, so it wins on the peripheral route of the elaboration likelihood model.\""
+    },
+    {
+      "term": "Foot-in-the-door technique",
+      "def": "Getting agreement to a small request first, which makes agreement to a larger request more likely.",
+      "use": "\"The romance scammer used a foot-in-the-door technique: a $20 'phone credit' request before the $5,000 'emergency'.\""
+    },
+    {
+      "term": "Door-in-the-face technique",
+      "def": "Starting with a large request likely to be refused, then retreating to a smaller one, which feels like a concession that should be returned.",
+      "use": "\"Asking for a full day of training, then settling for 30 minutes, is a door-in-the-face technique.\""
+    },
+    {
+      "term": "Unity principle",
+      "def": "Cialdini's seventh principle: we are more easily influenced by people we see as part of 'us' (family, ethnic group, faith, school, profession).",
+      "use": "\"The investment pitch played on the unity principle by targeting members of one diaspora church.\""
+    },
+    {
+      "term": "Choice architecture",
+      "def": "The way options are presented (defaults, order, framing), which changes decisions without removing choices.",
+      "use": "\"Making call-back verification the default step in the payment form is choice architecture for security.\""
+    },
+    {
+      "term": "DARVO",
+      "def": "Deny, Attack, Reverse Victim and Offender: a pattern identified by Jennifer Freyd in which a person confronted about wrongdoing flips the blame onto the accuser.",
+      "use": "\"When the complaint was raised, he responded with DARVO, claiming he was the one being harassed.\""
+    },
+    {
+      "term": "Love-bombing",
+      "def": "Overwhelming someone with early attention, flattery and affection to create rapid attachment and obligation; a common tactic in cults, abuse and romance scams.",
+      "use": "\"Daily gifts and 'you are my soulmate' messages after one week looked like love-bombing.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A charity asks you to donate N50,000 a month. You refuse. They immediately ask for a one-off N5,000 instead, and you agree. Which technique was used?",
+      "options": [
+        "Foot-in-the-door",
+        "Low-ball",
+        "Door-in-the-face",
+        "Social proof"
+      ],
+      "answer": 2,
+      "why": "A large request that is refused, followed by a smaller target request, is door-in-the-face. The retreat feels like a concession you should reciprocate."
+    },
+    {
+      "q": "According to the elaboration likelihood model, when are strong arguments most important for lasting attitude change?",
+      "options": [
+        "When people are rushed and distracted",
+        "When people are motivated and able to think carefully about the message",
+        "When the message is delivered by a celebrity",
+        "When the message is very short"
+      ],
+      "answer": 1,
+      "why": "On the central route, people scrutinise arguments, so argument quality drives change, and the change tends to last."
+    },
+    {
+      "q": "A security team plans a poster: '78% of staff clicked our last phishing test!' What does the Petrified Forest study suggest?",
+      "options": [
+        "Great idea: shock always improves behaviour",
+        "Only the number matters, not how it is framed",
+        "Posters never influence behaviour",
+        "It risks normalising clicking as a descriptive norm; highlighting good behaviour (reporting) is safer"
+      ],
+      "answer": 3,
+      "why": "Messages that emphasise how many people do the wrong thing can backfire. Positive descriptive norms ('most colleagues report') support the behaviour you want."
+    },
+    {
+      "q": "Which request best passes the four-question ethics test (truth, transparency, interest, freedom)?",
+      "options": [
+        "A doctor explaining honestly why a vaccine reduces your risk, answering questions, and accepting if you decline",
+        "A salesperson telling you 'only 1 left' when the warehouse is full",
+        "A manager telling staff that refusing unpaid overtime will be 'remembered'",
+        "A romance contact asking for money and to keep it secret from family"
+      ],
+      "answer": 0,
+      "why": "Accurate information, an open strategy, benefit to the person and a real choice. The others use deception, threat or secrecy."
+    },
+    {
+      "q": "During an authorised vishing engagement, a tester proposes telling staff their child has been injured to get them to reveal a code quickly. What is the right decision?",
+      "options": [
+        "Approve: realistic attackers would do it",
+        "Reject: it causes real distress and harm, and professional rules of engagement exclude such pretexts",
+        "Approve if the client agrees verbally",
+        "Approve but only for junior staff"
+      ],
+      "answer": 1,
+      "why": "Ethical SE work avoids pretexts involving family emergencies, health, bereavement or job loss. Testing must not cause real harm, and findings should target processes, not people's vulnerabilities."
+    }
+  ],
+  "talk": {
+    "scenario": "In a security-awareness role interview, you are asked: 'How would you use psychology to reduce our losses from CEO-fraud and gift-card scams?'",
+    "model": "These scams stack Cialdini's principles, mainly authority, scarcity and liking, and push staff onto the peripheral route of the elaboration likelihood model through urgency and secrecy. So the main fix is process: call-back verification on known numbers and a clear rule that leaders never ask for gift cards, made the default through choice architecture in payment workflows. Then I would use the same principles ethically: leaders endorsing verification, positive social proof about reporting rather than shaming click rates, and fast thanks for reporters. I would measure report rate and time-to-report in authorised, scoped simulations, avoiding distressing pretexts."
+  },
+  "reflect": "Think of the last time you bought something or agreed to a favour you later regretted. Which influence principles were used on you? Then think of one person you want to persuade about something good for them: how will you make your approach pass the four-question ethics test?"
+}

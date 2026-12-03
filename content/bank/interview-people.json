@@ -1,0 +1,496 @@
+{
+ "category": "interview-people",
+ "title": "People, HR and organisational psychology interview",
+ "group": "Interview",
+ "about": "Questions for HR, organisational psychology, people analytics, learning and development and leadership roles: employee relations, fair selection, engagement, wellbeing, culture change, evaluation and the ethics of people data.",
+ "tips": [
+  "Ground answers in evidence: structured interviews, Kirkpatrick, psychological safety, burnout research. Name researchers only when you are sure.",
+  "Show you balance employee wellbeing with organisational and legal requirements.",
+  "For people data, always mention privacy, fairness, transparency and acting on the findings.",
+  "Use STAR for experience questions and a clear structure (diagnose, design, deliver, evaluate) for design questions.",
+  "Draw on your tech and security background for analytics, HR systems and confidentiality, without overselling it."
+ ],
+ "seconds": 180,
+ "questions": [
+  {
+   "id": "ipp-001",
+   "type": "open",
+   "level": 1,
+   "q": "Why are you interested in a people or HR role after working in tech and security?",
+   "asks": "Coherent career motivation and transferable value.",
+   "points": [
+    "Specific trigger for the interest",
+    "Transferable skills (data, systems, problem-solving)",
+    "Relevant experience with people issues",
+    "Realistic view of the role",
+    "What you'd bring that is distinctive"
+   ],
+   "model": "In security I learned that most problems were really people problems: unclear processes, stressed teams, poor onboarding, fear of reporting mistakes. I found I enjoyed working on those far more than configuring tools. I've since studied psychology and organisational behaviour, and in my last role I designed onboarding improvements and an awareness programme that relied on understanding motivation and culture. I know HR isn't just 'being a people person'; it involves employment law, difficult conversations and balancing employee and organisational interests. What I bring is comfort with data and systems, so I can help with people analytics and HR technology, alongside an understanding of trust, privacy and behaviour change.",
+   "avoid": "Saying 'I just love people' without substance."
+  },
+  {
+   "id": "ipp-002",
+   "type": "open",
+   "level": 1,
+   "q": "What does organisational psychology study, and how is it useful to a business?",
+   "asks": "Basic understanding of the field.",
+   "points": [
+    "Behaviour and wellbeing at work: selection, motivation, teams, leadership, culture",
+    "Evidence-based approach",
+    "Examples of practical application",
+    "Benefits: performance, retention, wellbeing",
+    "Professional context (e.g. BPS Division of Occupational Psychology, SIOP)"
+   ],
+   "model": "Organisational or occupational psychology studies how people think, feel and behave at work, covering areas like selection and assessment, motivation, teams, leadership, wellbeing and organisational change. Its value comes from applying evidence rather than fashion. For example, research shows structured interviews predict job performance better than unstructured ones, so redesigning interviews can improve hiring quality and fairness. Understanding motivation and job design helps reduce burnout and turnover. In the UK the BPS Division of Occupational Psychology and in the US the Society for Industrial and Organizational Psychology set standards for practitioners. For a business, it means better decisions about people based on data and research, not gut feeling.",
+   "avoid": "Describing it as 'psychology about work' with no examples."
+  },
+  {
+   "id": "ipp-003",
+   "type": "open",
+   "level": 1,
+   "q": "How would you handle an employee who comes to you upset about their manager?",
+   "asks": "Listening skills, neutrality and process knowledge.",
+   "points": [
+    "Listen and acknowledge feelings",
+    "Clarify facts and what they want",
+    "Explain options (informal, formal grievance) and confidentiality limits",
+    "Don't take sides prematurely",
+    "Signpost support (EAP) and follow up"
+   ],
+   "model": "I'd find a private space and listen first, acknowledging their feelings without taking sides: \"It sounds like this has been really stressful.\" I'd ask questions to understand what happened, how long it's been going on and what they'd like to happen. I'd be clear about confidentiality: I'd keep it as private as possible, but if there were serious concerns like harassment or safety risks, I might need to act. I'd explain their options, from an informal conversation or mediation to a formal grievance, and the support available, such as the employee assistance programme. I'd agree next steps and follow up. If the issue suggested a wider pattern, I'd consider that carefully while protecting the individual.",
+   "avoid": "Promising total confidentiality or immediately siding with the employee or manager."
+  },
+  {
+   "id": "ipp-004",
+   "type": "open",
+   "level": 1,
+   "q": "What makes a good onboarding experience?",
+   "asks": "Understanding of practical people processes and their impact.",
+   "points": [
+    "Preparation before day one (access, equipment)",
+    "Clear role expectations and early goals",
+    "Social connection (buddy, team introductions)",
+    "Culture and values, not just paperwork",
+    "Check-ins and feedback over first months"
+   ],
+   "model": "Good onboarding starts before day one: equipment and system access ready, a welcome message and clear practical information. In my security work I saw new starters wait two weeks for access, which wastes time and damages first impressions. On day one, they should meet their manager, have a buddy, and understand their role and early goals. It should include culture and how things actually work, not just policies. Regular check-ins at, say, one week, one month and three months help catch problems early. I'd also collect feedback from new starters to keep improving the process. Effective onboarding improves productivity, engagement and retention, because people decide early whether they belong.",
+   "avoid": "Focusing only on paperwork and compliance training."
+  },
+  {
+   "id": "ipp-005",
+   "type": "open",
+   "level": 1,
+   "q": "What is people analytics, and what is one question it could answer?",
+   "asks": "Understanding of HR data use and practical value.",
+   "points": [
+    "Using data about people and work to inform decisions",
+    "Examples: turnover drivers, hiring quality, engagement",
+    "Data quality and privacy",
+    "Combining data with qualitative insight",
+    "Turning insight into action"
+   ],
+   "model": "People analytics means using data about employees and work to inform decisions, for example about hiring, retention, performance or wellbeing. One question it could answer is: \"Why are we losing new graduates within their first year?\" I'd combine HR data, such as tenure, team, manager and pay band, with exit interview themes and engagement survey results. We might find that turnover is concentrated in particular teams or linked to delayed promotions. I'd treat findings carefully, because correlation isn't causation, and I'd protect privacy by aggregating data. Most importantly, analysis is only useful if it leads to action, like improving manager training or clarifying career paths, and then measuring whether it helped.",
+   "avoid": "Talking about dashboards without decisions or privacy."
+  },
+  {
+   "id": "ipp-006",
+   "type": "open",
+   "level": 1,
+   "q": "How would you design a short training session for managers on having wellbeing conversations?",
+   "asks": "L&D design skills and understanding of manager role boundaries.",
+   "points": [
+    "Clear learning objectives",
+    "Practical skills: open questions, listening, signposting",
+    "Role-play or practice",
+    "Boundaries: managers aren't therapists; when to refer",
+    "Follow-up resources and evaluation"
+   ],
+   "model": "I'd set clear objectives: by the end, managers can start a wellbeing conversation, listen well and signpost support. I'd keep theory short, perhaps explaining why early conversations matter, then focus on practice. I'd teach simple skills, like asking open questions such as \"How are you finding things at the moment?\", listening without fixing, and agreeing practical adjustments. Managers would practise in pairs with realistic scenarios. I'd be clear about boundaries: managers aren't counsellors, and if someone mentions self-harm or serious distress, they should take it seriously, stay with the person and connect them to professional or crisis support and HR. I'd provide a one-page guide and evaluate by asking managers later whether they've used the skills.",
+   "avoid": "Making it a lecture or implying managers should act as therapists."
+  },
+  {
+   "id": "ipp-007",
+   "type": "open",
+   "level": 1,
+   "q": "How do you build credibility with managers when you're new to HR?",
+   "asks": "Relationship building and business understanding.",
+   "points": [
+    "Learn the business and managers' pressures",
+    "Listen before advising",
+    "Deliver quick, reliable help",
+    "Use data and evidence",
+    "Be honest about what you don't know"
+   ],
+   "model": "I'd start by learning the business: what managers are trying to achieve and what gets in their way. I'd spend time listening rather than immediately advising. Then I'd look for quick, practical help, such as fixing a slow recruitment step or giving clear answers about policies, and I'd be reliable about following up. I'd use data where it helps, because managers respect evidence. I'd also be honest about what I don't know and find out quickly. In my security career, I built trust with operations teams by understanding their work first and solving small frustrations, which made them more open to bigger changes later. I'd take the same approach in HR.",
+   "avoid": "Relying on policy authority or HR title."
+  },
+  {
+   "id": "ipp-008",
+   "type": "open",
+   "level": 1,
+   "q": "What do you understand by employee engagement?",
+   "asks": "Conceptual understanding and practical drivers.",
+   "points": [
+    "Engagement: energy, involvement and commitment to work (e.g. Schaufeli's vigour, dedication, absorption)",
+    "Distinguish from satisfaction",
+    "Key drivers: meaningful work, manager, growth, recognition, fairness",
+    "How to measure and act",
+    "Limitations of surveys"
+   ],
+   "model": "Employee engagement generally means how energised, involved and committed people feel towards their work. Researchers like Schaufeli describe work engagement in terms of vigour, dedication and absorption. It's different from satisfaction: someone can be satisfied but not particularly engaged. Common drivers include meaningful work, a supportive manager, opportunities to grow, recognition and fairness. Surveys can measure engagement, but they're only useful if organisations act on results and communicate what they've changed. I'd also be careful not to treat engagement scores as the whole picture; workload, wellbeing and turnover data matter too. In practice, I'd focus on a few drivers per team rather than generic initiatives.",
+   "avoid": "Equating engagement with perks or happiness."
+  },
+  {
+   "id": "ipp-009",
+   "type": "open",
+   "level": 1,
+   "q": "How would you ensure fairness in a recruitment process?",
+   "asks": "Knowledge of evidence-based, fair selection.",
+   "points": [
+    "Job analysis and clear criteria",
+    "Structured interviews and work samples",
+    "Diverse panels and consistent scoring",
+    "Reasonable adjustments",
+    "Monitor outcomes for adverse impact"
+   ],
+   "model": "I'd start with a clear job analysis: what the role actually requires, then define criteria linked to those requirements. I'd use structured interviews, with the same questions and scoring guides for every candidate, and work samples where possible, because research shows these predict performance better and reduce bias compared with unstructured chats. Panels should be diverse and trained, and candidates should be scored independently before discussion. I'd offer reasonable adjustments, for example for disability. I'd also monitor outcomes at each stage to spot adverse impact on particular groups. If, for instance, women are dropping out at the technical test, I'd investigate whether the test is genuinely job-relevant.",
+   "avoid": "Relying on 'culture fit' or gut feeling."
+  },
+  {
+   "id": "ipp-010",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you used data to understand a people problem.",
+   "asks": "Analytical skill applied to human issues, with caution and action.",
+   "points": [
+    "Clear people problem",
+    "Data gathered and method",
+    "Combined quantitative and qualitative insight",
+    "Careful interpretation (limits, privacy)",
+    "Action and impact"
+   ],
+   "model": "At my last company, the security team had high turnover among junior analysts, and leaders assumed it was pay (Situation and Task). I pulled two years of HR data, anonymised, and found leavers had similar pay to stayers but had worked more night shifts and rarely received training. I then interviewed five former analysts, who described feeling stuck and exhausted (Action). I presented both findings carefully, noting the small sample. Leadership introduced a rotation to limit consecutive night shifts and a training budget for juniors. Over the next year, turnover among junior analysts fell noticeably (Result). I learned that data points to where to look, but conversations explain why, and the combination persuades leaders.",
+   "avoid": "Presenting correlations as proof or ignoring privacy."
+  },
+  {
+   "id": "ipp-011",
+   "type": "open",
+   "level": 2,
+   "q": "How would you handle a grievance between an employee and their manager?",
+   "asks": "Process knowledge, fairness and conflict handling.",
+   "points": [
+    "Follow grievance policy and legal requirements",
+    "Gather facts from both sides impartially",
+    "Consider interim measures and wellbeing",
+    "Document clearly and keep confidential",
+    "Communicate outcome and right of appeal; look for resolution"
+   ],
+   "model": "I'd follow the organisation's grievance policy and relevant law, such as the Acas Code of Practice in the UK. I'd acknowledge the grievance promptly and meet the employee to understand the issues, explaining the process and their right to be accompanied where applicable. I'd gather evidence impartially, speaking to the manager and any witnesses, and keep records. I'd consider interim measures, such as changing reporting lines temporarily if the relationship was very strained, and signpost wellbeing support. After reaching a reasoned decision, I'd communicate it clearly to both parties, with the right to appeal. Beyond the formal outcome, I'd look at whether mediation or manager coaching could repair the working relationship.",
+   "avoid": "Taking sides early or skipping steps in the process."
+  },
+  {
+   "id": "ipp-012",
+   "type": "open",
+   "level": 2,
+   "q": "How would you evaluate whether a training programme worked?",
+   "asks": "Evaluation skills, e.g. Kirkpatrick levels.",
+   "points": [
+    "Kirkpatrick levels: reaction, learning, behaviour, results",
+    "Set objectives and baseline before training",
+    "Measure behaviour change on the job",
+    "Link to business outcomes carefully",
+    "Use findings to improve"
+   ],
+   "model": "I'd use Kirkpatrick's four levels as a framework. Level one is reaction: did participants find it useful? Level two is learning: did they gain knowledge or skills, measured by a short assessment before and after? Level three is behaviour: are they applying it at work, which I'd measure through observation, manager feedback or system data? Level four is results: did business outcomes improve? For example, after phishing-reporting training, I'd look at report rates and time to report. I'd set objectives and collect baseline data before the training, and where possible compare with a group who hadn't been trained yet. Finally, I'd use findings to improve the programme rather than just reporting satisfaction scores.",
+   "avoid": "Relying only on post-course satisfaction forms."
+  },
+  {
+   "id": "ipp-013",
+   "type": "open",
+   "level": 2,
+   "q": "What is psychological safety, and how would you help a team develop it?",
+   "asks": "Understanding of Edmondson's concept and practical application.",
+   "points": [
+    "Definition: belief that it's safe to take interpersonal risks (Edmondson, 1999)",
+    "Link to learning, error reporting and performance",
+    "Leader behaviours: framing work as learning, inviting input, responding well to mistakes",
+    "Practical team practices",
+    "Not the same as being nice or lowering standards"
+   ],
+   "model": "Psychological safety, a concept Amy Edmondson developed in 1999, is a shared belief that a team is safe for interpersonal risk-taking, such as asking questions, admitting mistakes or disagreeing. Teams with high psychological safety tend to learn faster and report problems earlier. To build it, I'd work with leaders on specific behaviours: framing work as learning, explicitly inviting input, and responding to mistakes with curiosity rather than blame. Practices like blameless post-incident reviews, which I used in security, help. It's important to explain that psychological safety isn't about being nice or lowering standards; it's about making it safe to raise issues so high standards can be met.",
+   "avoid": "Equating psychological safety with comfort or avoiding conflict."
+  },
+  {
+   "id": "ipp-014",
+   "type": "open",
+   "level": 2,
+   "q": "How would you support a manager dealing with an underperforming employee?",
+   "asks": "Performance management with fairness and empathy.",
+   "points": [
+    "Clarify expectations and evidence",
+    "Explore causes (skills, workload, health, personal issues)",
+    "Supportive improvement plan with measurable goals",
+    "Document and review regularly",
+    "Follow policy; consider reasonable adjustments and wellbeing"
+   ],
+   "model": "I'd help the manager first clarify what good performance looks like and what evidence shows the gap. Then I'd encourage an open conversation to explore causes: unclear expectations, skill gaps, workload, health or personal difficulties. If there's a health condition, reasonable adjustments may be required. Together, they'd agree a clear improvement plan with specific, measurable goals, support like training or mentoring, and regular review dates. I'd coach the manager on giving specific, behaviour-focused feedback and documenting discussions. If performance didn't improve despite support, I'd ensure any formal process followed policy and law. Throughout, the aim is to help the employee succeed, not build a case.",
+   "avoid": "Jumping straight to formal action."
+  },
+  {
+   "id": "ipp-015",
+   "type": "open",
+   "level": 2,
+   "q": "How would you approach designing a leadership development programme?",
+   "asks": "Needs analysis and evidence-based L&D design.",
+   "points": [
+    "Diagnose needs and link to strategy",
+    "Define specific leadership behaviours",
+    "Blend learning: workshops, coaching, practice, peer groups",
+    "Support transfer to work (managers, projects)",
+    "Evaluate behaviour change and outcomes"
+   ],
+   "model": "I'd start by understanding the organisation's strategy and what leaders need to do differently, using interviews, engagement data and performance information. I'd define a small number of specific behaviours, such as giving regular feedback or leading change, rather than vague competencies. The programme would blend short workshops with real practice: coaching, peer learning groups and stretch projects. Research on training transfer shows that support from the participant's own manager and chances to apply skills quickly matter a lot, so I'd build those in. I'd evaluate using behaviour measures, like 360-degree feedback before and after, and outcomes such as team engagement, then refine the programme based on what we learn.",
+   "avoid": "Proposing a generic course without needs analysis or evaluation."
+  },
+  {
+   "id": "ipp-016",
+   "type": "open",
+   "level": 2,
+   "q": "What ethical issues arise in people analytics?",
+   "asks": "Awareness of privacy, fairness and trust.",
+   "points": [
+    "Privacy and data protection (GDPR, NDPA)",
+    "Transparency and purpose limitation",
+    "Bias in data and algorithms",
+    "Avoid surveillance and misuse",
+    "Governance, consultation and aggregation"
+   ],
+   "model": "People analytics can easily cross into surveillance. Key issues include privacy and data protection, under laws like GDPR or Nigeria's Data Protection Act 2023; employees should know what data is collected and why, and it should be used only for that purpose. Data and algorithms can carry bias, for example a model trained on past promotions may reproduce past discrimination, as the widely reported case of Amazon's abandoned recruiting tool illustrated. I'd use aggregated data wherever possible, set up governance with HR, legal and employee representatives, and test models for adverse impact. My security background makes me strict about access controls and data minimisation. Ultimately, analytics should build trust, not erode it.",
+   "avoid": "Saying more data is always better."
+  },
+  {
+   "id": "ipp-017",
+   "type": "open",
+   "level": 2,
+   "q": "How would you handle a request from a senior leader to quietly access an employee's emails because they suspect misconduct?",
+   "asks": "Ethics, law and process under pressure.",
+   "points": [
+    "Clarify the concern and legal basis",
+    "Follow investigation and monitoring policy",
+    "Involve legal, data protection officer",
+    "Proportionality and documentation",
+    "Protect employee rights while addressing misconduct"
+   ],
+   "model": "I'd take the concern seriously but wouldn't agree to quietly access emails. I'd ask what the suspected misconduct is and whether there's evidence. Accessing someone's emails must follow the organisation's monitoring and investigation policies and relevant law, such as data protection rules, which require a lawful basis and proportionality. I'd involve legal and the data protection officer. If an investigation is justified, it should be authorised, limited to relevant information, and documented. I'd explain to the leader that following the process protects the organisation, because improperly obtained evidence can undermine disciplinary action and create legal risk. This mirrors my security experience, where investigations always need clear authorisation.",
+   "avoid": "Agreeing quietly because the request comes from a senior leader."
+  },
+  {
+   "id": "ipp-018",
+   "type": "open",
+   "level": 2,
+   "q": "How would you support employees through a restructuring?",
+   "asks": "Change management, compassion and legal awareness.",
+   "points": [
+    "Clear, honest and timely communication",
+    "Legal consultation requirements",
+    "Support for those affected (EAP, outplacement)",
+    "Support managers to have conversations",
+    "Attention to remaining employees ('survivor' effects)"
+   ],
+   "model": "I'd focus on honest, timely communication. Uncertainty often causes more anxiety than the news itself, so people should hear what's happening, why and when, even if not every detail is decided. I'd ensure we meet legal requirements around consultation and fair selection. For those affected, I'd provide support such as the employee assistance programme, outplacement help and time for job searching. I'd prepare managers for difficult conversations, with scripts and coaching, because how people are treated matters enormously. I'd also pay attention to remaining employees, who may feel guilt, anxiety or reduced trust, and plan how to rebuild morale and clarify new roles once changes are complete.",
+   "avoid": "Focusing only on the process and not on people's emotions."
+  },
+  {
+   "id": "ipp-019",
+   "type": "open",
+   "level": 2,
+   "q": "What's your view on personality tests like the MBTI in recruitment or development?",
+   "asks": "Critical thinking about psychometrics.",
+   "points": [
+    "MBTI's weak reliability and validity for prediction",
+    "Not appropriate for selection (publisher itself advises against)",
+    "Big Five has stronger evidence base",
+    "Use validated tools appropriately with trained practitioners",
+    "Value as conversation starter only, with caveats"
+   ],
+   "model": "I'd be cautious. The MBTI is popular, but research has criticised its reliability, since people often get different types on retesting, and its validity for predicting job performance is weak. Its own publisher advises against using it for selection. If personality assessment is needed, tools based on the Big Five model, like measures of conscientiousness, have a stronger evidence base, though even then they should be one part of a wider selection process. In development, a type tool might start conversations about working styles, but I'd be clear about its limitations and avoid boxing people in. Any psychometric use should involve trained practitioners, validated tools, and fairness checks.",
+   "avoid": "Endorsing MBTI uncritically or dismissing all personality assessment."
+  },
+  {
+   "id": "ipp-020",
+   "type": "open",
+   "level": 2,
+   "q": "How would you respond if an employee disclosed a mental health condition and asked for adjustments?",
+   "asks": "Supportive, legal and practical response.",
+   "points": [
+    "Thank them and respond supportively",
+    "Explore what would help; focus on functional needs",
+    "Reasonable adjustments duties (e.g. UK Equality Act 2010)",
+    "Confidentiality and consent for sharing",
+    "Review adjustments regularly; signpost support"
+   ],
+   "model": "I'd thank them for telling me and respond supportively, because disclosure can be difficult. I'd focus on what would help them do their job, rather than on diagnosis details. Possible adjustments might include flexible hours, changes to workload, quieter workspace or time off for appointments. In the UK, the Equality Act 2010 places a duty on employers to make reasonable adjustments for disabled employees, which can include mental health conditions, and other countries have similar laws. I'd agree with the employee what information is shared and with whom. I'd document the plan, review it regularly, and signpost support such as the employee assistance programme or occupational health.",
+   "avoid": "Asking intrusive questions or questioning whether the condition is real."
+  },
+  {
+   "id": "ipp-021",
+   "type": "open",
+   "level": 2,
+   "q": "How would you build a business case for an HR initiative?",
+   "asks": "Commercial thinking and evidence.",
+   "points": [
+    "Define the problem in business terms",
+    "Use data and evidence on costs and benefits",
+    "Options with costs and risks",
+    "Pilot and measures of success",
+    "Stakeholder engagement"
+   ],
+   "model": "I'd start by defining the problem in business terms. For example, if I wanted to introduce structured onboarding, I'd show the cost of early turnover and slow productivity, using our own data where possible. I'd outline options, from a light-touch checklist to a full programme, with estimated costs, benefits and risks. I'd reference credible evidence, but I'd be honest about uncertainty rather than overclaiming. I'd propose a pilot in one department with clear measures, such as time to productivity and first-year retention, and a timeline for review. I'd also engage key stakeholders early, like finance and line managers, so the case reflects their concerns and they're invested in its success.",
+   "avoid": "Relying on generic claims without data or a pilot."
+  },
+  {
+   "id": "ipp-022",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you helped someone develop their skills.",
+   "asks": "Coaching and development capability.",
+   "points": [
+    "The person's development need",
+    "Your approach: goals, coaching questions, practice",
+    "Feedback and support",
+    "Their progress",
+    "What you learned about developing others"
+   ],
+   "model": "A junior analyst on my team was technically strong but nervous presenting incidents to managers (Situation and Task). I asked her what she wanted to achieve and what worried her; she feared being asked questions she couldn't answer. We agreed a goal of presenting one incident summary a month. Before each, we practised together, and I asked coaching questions like \"What's the one message you want them to remember?\" rather than writing it for her. After each presentation, I gave specific feedback, starting with what went well (Action). By the fourth month she presented confidently and was later chosen to brief the leadership team (Result). I learned that structured practice and coaching questions build confidence more than doing things for people.",
+   "avoid": "Describing yourself fixing problems instead of developing the person."
+  },
+  {
+   "id": "ipp-023",
+   "type": "open",
+   "level": 2,
+   "q": "How would you approach reducing burnout in a high-pressure team?",
+   "asks": "Systems thinking about wellbeing and work design.",
+   "points": [
+    "Diagnose causes: workload, control, recognition, fairness (e.g. Maslach)",
+    "Work design, not just resilience training",
+    "Manager behaviours and workload planning",
+    "Monitor indicators (sickness, overtime, surveys)",
+    "Involve the team in solutions"
+   ],
+   "model": "I'd start by diagnosing the causes. Research by Christina Maslach and colleagues identifies six areas linked to burnout: workload, control, reward, community, fairness and values. I'd use surveys, conversations and data like overtime and sickness absence to understand which ones matter most here. Then I'd focus on work design, such as realistic workload planning, clearer priorities and protected recovery time, rather than only offering resilience training, which can feel like blaming individuals. I'd coach managers to notice early signs and have supportive conversations. I'd involve the team in designing solutions, because control itself reduces stress. Finally, I'd track indicators over time to see whether changes are working.",
+   "avoid": "Relying on yoga sessions or resilience workshops alone."
+  },
+  {
+   "id": "ipp-024",
+   "type": "open",
+   "level": 3,
+   "q": "A senior leader asks you to design a selection process that ensures candidates 'fit our culture'. How do you respond?",
+   "asks": "Challenging bias while meeting legitimate needs.",
+   "points": [
+    "Explore what 'culture fit' means to them",
+    "Highlight risk of bias and homogeneity",
+    "Translate into job-relevant values and behaviours",
+    "Use structured, evidence-based methods",
+    "Consider 'culture add' and monitoring outcomes"
+   ],
+   "model": "I'd start by asking what they mean by culture fit, because it can mean genuinely important values, like collaboration or integrity, or simply people who are similar to existing staff. I'd explain that unstructured culture-fit judgements often lead to bias and reduce diversity, which can harm innovation and create legal risk. Then I'd translate their legitimate concerns into specific, job-relevant behaviours, such as \"shares information openly\" or \"raises concerns early\", and assess them with structured interview questions and scoring guides. I'd suggest thinking about 'culture add', what new perspectives a candidate brings. Finally, I'd monitor selection outcomes for different groups to check the process is fair.",
+   "avoid": "Agreeing to assess 'fit' informally or dismissing the leader's concern."
+  },
+  {
+   "id": "ipp-025",
+   "type": "open",
+   "level": 3,
+   "q": "How would you lead an organisation-wide culture change, such as building a speak-up culture?",
+   "asks": "Strategic change leadership grounded in evidence.",
+   "points": [
+    "Diagnose current culture and barriers",
+    "Leadership modelling and accountability",
+    "Safe, multiple speak-up channels and protection from retaliation",
+    "Respond visibly to concerns",
+    "Measure and sustain"
+   ],
+   "model": "I'd begin by diagnosing the current culture through surveys, focus groups and data like grievance trends, to understand why people don't speak up, often fear of retaliation or belief that nothing will change. Leaders would need to model the behaviour, by inviting challenge, thanking people for raising concerns and admitting their own mistakes. I'd ensure multiple safe channels, including anonymous options, and strong protection from retaliation. The most important factor is response: people need to see concerns acted on, so I'd publish 'you said, we did' updates. I'd train managers in responding to concerns well. Finally, I'd measure progress, like survey items on psychological safety, and sustain it by building it into leadership evaluation.",
+   "avoid": "Launching a campaign or hotline without changing leadership behaviour."
+  },
+  {
+   "id": "ipp-026",
+   "type": "open",
+   "level": 3,
+   "q": "How would you investigate a complaint of bullying against a high-performing manager?",
+   "asks": "Impartial, robust investigation despite pressure.",
+   "points": [
+    "Treat seriously regardless of performance",
+    "Impartial investigator and clear terms of reference",
+    "Gather evidence from complainant, manager and witnesses",
+    "Protect against retaliation; consider interim measures",
+    "Reasoned outcome and organisational learning"
+   ],
+   "model": "I'd treat it with the same seriousness as any complaint; high performance doesn't excuse bullying, and treating stars differently damages trust. I'd ensure an impartial investigator, possibly external if there were conflicts of interest, with clear terms of reference. Evidence would be gathered from the complainant, the manager and witnesses, with documents like emails where relevant, following policy and law. I'd consider interim measures to protect the complainant, and make clear that retaliation is unacceptable. The investigator would reach a reasoned conclusion based on evidence. Regardless of outcome, I'd look at wider lessons, for example whether our performance system rewarded results while ignoring how they were achieved.",
+   "avoid": "Letting performance influence the investigation."
+  },
+  {
+   "id": "ipp-027",
+   "type": "open",
+   "level": 3,
+   "q": "How would you use AI tools in HR responsibly?",
+   "asks": "Balanced understanding of opportunities and risks.",
+   "points": [
+    "Useful applications (drafting, analysis, answering policy questions)",
+    "Risks: bias, privacy, transparency, errors",
+    "Legal context (e.g. EU AI Act classifies many employment uses as high-risk; NYC Local Law 144 bias audits)",
+    "Human oversight and impact assessments",
+    "Transparency with employees and candidates"
+   ],
+   "model": "AI can help HR with tasks like drafting job descriptions, summarising survey comments or answering routine policy questions. But using it for decisions about people carries serious risks: bias from historical data, privacy problems, unclear reasoning and errors. Regulation is catching up; the EU AI Act treats many employment uses, like recruitment screening, as high-risk, and New York City's Local Law 144 requires bias audits for automated hiring tools. I'd use AI mainly to support people rather than make decisions, conduct impact assessments, test for adverse impact, protect data and keep humans accountable for outcomes. I'd also be transparent with employees and candidates about where AI is used. My technical background helps me ask vendors the right questions.",
+   "avoid": "Being either uncritically enthusiastic or dismissing AI entirely."
+  },
+  {
+   "id": "ipp-028",
+   "type": "open",
+   "level": 3,
+   "q": "A manager wants to use productivity-monitoring software on remote staff. What would you advise?",
+   "asks": "Balancing legitimate needs, privacy, trust and evidence.",
+   "points": [
+    "Understand the underlying concern",
+    "Legal and privacy requirements (necessity, proportionality, transparency)",
+    "Evidence that surveillance can harm trust and wellbeing",
+    "Alternatives: outcome-based management, clear goals",
+    "If used, consult, minimise data and be transparent"
+   ],
+   "model": "I'd first ask what problem they're trying to solve: missed deadlines, unclear workloads or a lack of trust. Often outcome-based management, with clear goals and regular check-ins, addresses the real issue better. I'd explain that monitoring must comply with data protection law, which generally requires necessity, proportionality and transparency, and regulators such as the UK Information Commissioner's Office have published guidance on worker monitoring. Heavy monitoring can damage trust and wellbeing and encourage people to game metrics rather than do good work. If monitoring is justified, for example for security, I'd advise consulting staff, minimising the data collected, being transparent and conducting a data protection impact assessment. My security background helps me separate legitimate security monitoring from productivity surveillance.",
+   "avoid": "Approving or rejecting it without exploring needs and law."
+  },
+  {
+   "id": "ipp-029",
+   "type": "open",
+   "level": 3,
+   "q": "How would you measure the return on investment of a wellbeing programme?",
+   "asks": "Rigorous yet realistic evaluation thinking.",
+   "points": [
+    "Define outcomes and baselines (absence, turnover, engagement, wellbeing)",
+    "Choose suitable comparison or pilot design",
+    "Account for confounders and time lags",
+    "Combine quantitative and qualitative evidence",
+    "Be honest about uncertainty; value beyond money"
+   ],
+   "model": "I'd start by agreeing what the programme is meant to change, such as sickness absence, turnover, engagement or self-reported wellbeing, and collect baseline data. Where possible, I'd use a pilot with comparison groups, or roll it out in stages, to separate the programme's effect from other changes like a new manager or economic conditions. I'd recognise time lags; reductions in burnout may take months. I'd convert some outcomes to financial terms, for example the cost of absence and replacement hiring, but I'd be honest about uncertainty and avoid inflated ROI claims. I'd also include qualitative feedback and participation data. Some benefits, like trust and duty of care, matter even if they're hard to monetise.",
+   "avoid": "Claiming precise ROI figures without a credible design."
+  },
+  {
+   "id": "ipp-030",
+   "type": "open",
+   "level": 3,
+   "q": "How do you balance advocating for employees with representing the organisation's interests?",
+   "asks": "Understanding HR's dual role and integrity.",
+   "points": [
+    "Acknowledge the tension honestly",
+    "Shared interest: fair, healthy workplaces benefit both",
+    "Act with integrity and consistency",
+    "Challenge leaders when needed",
+    "Clarity about your role with employees"
+   ],
+   "model": "There's a real tension, and I think it's important to be honest about it. HR represents the organisation, but the organisation's long-term interests are usually served by fair treatment, trust and healthy working conditions. So I try to find the shared interest: for example, handling a complaint fairly protects the employee and reduces legal and reputational risk. I'd act consistently, following policies and law, and I'd be willing to challenge leaders when decisions were unfair or risky, as I've done in security when asked to cut corners. With employees, I'd be clear about my role, so they don't assume I'm their personal advocate, and I'd point them to other support, like unions or the EAP, when appropriate.",
+   "avoid": "Claiming there's no conflict or presenting HR as purely employee advocacy."
+  }
+ ]
+}

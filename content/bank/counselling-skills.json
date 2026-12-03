@@ -1,0 +1,977 @@
+{
+  "category": "counselling-skills",
+  "title": "Counselling skills: what to say next",
+  "group": "Skills",
+  "about": "A client says something; you pick the most helpful counsellor response. Covers OARS microskills (open questions, affirmations, reflections, summaries), empathy vs sympathy, silence, boundaries, motivational interviewing with sustain talk, rupture repair and suicide/self-harm risk conversations - the kind of judgement tested in counselling courses, placements and interviews.",
+  "tips": [
+    "The best response usually reflects the client's feeling or meaning before doing anything else. Advice, reassurance and 'at least...' are the common wrong answers.",
+    "Prefer open questions ('what', 'how') over closed ones and avoid 'why' questions, which sound like criticism.",
+    "In motivational interviewing, never argue with sustain talk: reflect it, respect autonomy, and draw out the client's own reasons for change.",
+    "When a client hints at suicide or self-harm, the right answer always asks directly and calmly, stays with them, follows protocol and brings in supervision or crisis help. Never keep it secret or handle it alone.",
+    "When the relationship wobbles (a rupture), welcome the feedback and own your part instead of defending yourself.",
+    "These are practice skills for everyday listening and training. Working as a counsellor needs supervised training and registration."
+  ],
+  "seconds": 75,
+  "questions": [
+    {
+      "id": "csk-001",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I've been so tired lately. Work is endless and I come home with nothing left.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"You're running on empty - work is taking everything you've got.\"",
+        "\"Could you ask your boss for a lighter workload until things settle down?\"",
+        "\"Have you tried going to bed earlier? Sleep often helps when work drains you.\"",
+        "\"Everyone feels like that at the end of the year, so please go easy on yourself.\""
+      ],
+      "answer": 0,
+      "why": "A **reflection** mirrors the meaning and feeling back in fresh words, so the client feels heard and keeps talking. Advice (bed earlier, ask your boss) jumps to fixing before understanding; 'everyone feels like that' is normalising that dismisses. Reflection is the R in OARS (Miller & Rollnick).",
+      "day": 21
+    },
+    {
+      "id": "csk-002",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"Things with my sister have been difficult.\"",
+      "q": "Which is the best OPEN question to explore this?",
+      "options": [
+        "\"Could it be that she's a bit jealous of how well you're doing?\"",
+        "\"Have you tried sitting down and talking it through with her?\"",
+        "\"What has been happening between you and your sister?\"",
+        "\"Did the two of you have a fight recently, or has it built up?\""
+      ],
+      "answer": 2,
+      "why": "An open question cannot be answered with yes/no and lets the client choose what matters. The others are closed (yes/no) and the 'jealous' one is also leading - it plants the counsellor's guess in the client's mind.",
+      "day": 21
+    },
+    {
+      "id": "csk-003",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"My dad died last month. I keep expecting him to call on Sundays.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"At least he isn't suffering any more, and you had so many years with him.\"",
+        "\"It does get easier after the first year, I promise - grief softens with time.\"",
+        "\"I know exactly how you feel; I lost my own dad, so I really do understand.\"",
+        "\"Sundays bring his absence right back - you're still listening for that call.\""
+      ],
+      "answer": 3,
+      "why": "**Empathy** stays with the client's experience. 'I know exactly how you feel' shifts focus to the counsellor; 'at least...' is a classic minimising response (Brene Brown calls 'at least' the enemy of empathy); promising it gets easier is reassurance the counsellor cannot guarantee.",
+      "day": 21
+    },
+    {
+      "id": "csk-004",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I'm useless. I failed my driving test again.\"",
+      "q": "Which response shows empathy rather than sympathy?",
+      "options": [
+        "\"Lots of people fail three or four times, so you're in very good company.\"",
+        "\"Failing again really stings, and it's left you feeling useless.\"",
+        "\"You're not useless at all - you're one of the brightest people I've met!\"",
+        "\"Oh, you poor thing, that's awful. I'm so sorry that happened to you.\""
+      ],
+      "answer": 1,
+      "why": "Empathy is feeling *with* someone: naming their experience from their side. Sympathy ('you poor thing') feels *for* them from above. Arguing ('you're brilliant') and statistics both skip over how the client feels, so they often feel unheard.",
+      "day": 21
+    },
+    {
+      "id": "csk-005",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client, after a long pause, eyes filling with tears: \"...I don't know why I'm crying.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "Move gently on to a lighter topic so they don't feel embarrassed about crying",
+        "Offer a tissue and say warmly, \"Don't cry - it's going to be okay, I promise.\"",
+        "Ask straight away, \"Is it about your childhood?\" to help them find the cause",
+        "Stay quiet for a moment, then gently: \"Take your time. Something touched you.\""
+      ],
+      "answer": 3,
+      "why": "**Silence** plus a gentle, permission-giving comment lets emotion land safely. Changing the subject or 'don't cry' tells the client tears are not welcome here. Jumping to an interpretation (childhood) is the counsellor's agenda, not the client's.",
+      "day": 21
+    },
+    {
+      "id": "csk-006",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client, after 20 minutes describing work stress, a messy flat, and arguments with a partner: \"Sorry, I'm all over the place.\"",
+      "q": "Which response is a good SUMMARY?",
+      "options": [
+        "\"So: work is overwhelming, home feels chaotic, and you and your partner keep clashing - and each feeds the others. Did I miss anything?\"",
+        "\"You've covered a lot today. Which of these do you think is the main problem we should work on?\"",
+        "\"It sounds like the common thread is organisation - if you got more organised, the rest might settle down.\"",
+        "\"No need to apologise at all. Let's focus on your partner, since that seems to be what's hurting most.\""
+      ],
+      "answer": 0,
+      "why": "A **summary** gathers several threads, links them, and checks accuracy ('did I miss anything?'). It organises the chaos and shows deep listening. Picking one topic or reducing it to 'get organised' replaces the client's story with the counsellor's conclusion.",
+      "day": 21
+    },
+    {
+      "id": "csk-007",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I finally went to the gym three times this week, even though I didn't feel like it.\"",
+      "q": "Which is the best AFFIRMATION?",
+      "options": [
+        "\"See, I told you it wouldn't be as hard as you thought - you just had to get started.\"",
+        "\"You kept your commitment even on days you didn't feel like it - that took determination.\"",
+        "\"Three times is a good start, but research says you'll need five sessions a week for results.\"",
+        "\"Good job! I'm really proud of you - that's exactly what I hoped you'd manage this week.\""
+      ],
+      "answer": 1,
+      "why": "An **affirmation** recognises a specific strength or effort in the client's own action. 'I'm proud of you' is praise that puts the counsellor in a judging, parental role. Moving the goalposts or 'I told you' undermines the client's ownership.",
+      "day": 21
+    },
+    {
+      "id": "csk-008",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"Can I have your personal number in case I need to talk at the weekend?\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Sure, I can give you my number - but please only text if it's really urgent, so I can protect my own time.\"",
+        "\"I'll give it to you this once, as long as you keep it between us - I don't usually do this for clients.\"",
+        "\"Weekends can feel long. I don't give out my number, but let's plan who you can contact for support between sessions.\"",
+        "\"No, I'm afraid that's not appropriate. Clients aren't allowed to contact counsellors outside session times.\""
+      ],
+      "answer": 2,
+      "why": "A good **boundary** is warm and clear: acknowledge the need, hold the limit, and offer a safe alternative (out-of-hours services, crisis lines, a support plan). Saying yes blurs the professional frame; a flat 'no' feels rejecting; secrecy makes it worse.",
+      "day": 21
+    },
+    {
+      "id": "csk-009",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I don't really want to be here. My GP made me come.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Your GP must have had good reasons to suggest it - maybe give it a chance and see.\"",
+        "\"Coming here wasn't your choice. What would make this time worth your while?\"",
+        "\"Most people feel like that at first - you'll probably get used to it in a few weeks.\"",
+        "\"If you really don't want to be here, there may not be much point in us continuing.\""
+      ],
+      "answer": 1,
+      "why": "Reflecting the reluctance and handing control back respects **autonomy**, a core motivational interviewing (MI) principle. Defending the GP, threatening to end, or brushing the feeling aside all invite resistance.",
+      "day": 21
+    },
+    {
+      "id": "csk-010",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I'm so angry at my manager I could scream.\"",
+      "q": "Which reflection of feeling is most accurate?",
+      "options": [
+        "\"You're furious with your manager.\"",
+        "\"You're a bit annoyed with your manager right now.\"",
+        "\"You're angry, but deep down you're really scared.\"",
+        "\"You're feeling quite sad about how work is going.\""
+      ],
+      "answer": 0,
+      "why": "Match the **intensity** and type of feeling. 'A bit annoyed' undershoots and feels dismissive; 'sad' mislabels it; jumping to a 'deep down' interpretation is premature and can feel presumptuous early on.",
+      "day": 21
+    },
+    {
+      "id": "csk-011",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I keep thinking I should leave my job, but I'm not sure.\"",
+      "q": "Which is the most useful open question?",
+      "options": [
+        "\"Do you really want to leave, if you're completely honest with yourself?\"",
+        "\"What's the real reason you haven't handed in your notice yet?\"",
+        "\"What's pulling you towards leaving, and what's keeping you there?\"",
+        "\"Have you started updating your CV and looking at other jobs?\""
+      ],
+      "answer": 2,
+      "why": "This open question explores both sides of the ambivalence without judgement. 'Do you want to leave?' is closed. The CV question assumes a decision. 'Why haven't you...' sounds critical and puts people on the defensive.",
+      "day": 21
+    },
+    {
+      "id": "csk-012",
+      "type": "mcq",
+      "level": 1,
+      "passage": "In a first session, the client asks: \"Will what I say here stay private?\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Please don't worry about that for now. The most important thing is that you feel free to tell me whatever is on your mind today.\"",
+        "\"It depends on the situation, so let's not get stuck on the rules now - we can talk about privacy later if something comes up.\"",
+        "\"Yes - everything you tell me in this room is completely confidential, whatever it is. You can feel totally safe to say anything at all here.\"",
+        "\"Mostly yes. It stays between us, with limits - if I believed someone was at serious risk of harm, I'd need to share it to keep people safe. I'd try to talk to you first.\""
+      ],
+      "answer": 3,
+      "why": "Clients deserve honest **informed consent** about the limits of confidentiality at the start (risk of serious harm, safeguarding children, some legal orders). Promising total secrecy is false and can break trust later; dodging the question is worse.",
+      "day": 21
+    },
+    {
+      "id": "csk-013",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I've never told anyone this before...\" then stops.",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"You don't have to tell me if it's too hard. We can move on.\"",
+        "\"Is it something to do with drugs or alcohol? You can say.\"",
+        "\"Go on, it's safe here - you can tell me absolutely anything.\"",
+        "\"This sounds big for you. Take your time - I'm listening.\""
+      ],
+      "answer": 3,
+      "why": "Acknowledge the weight, give **pacing control** to the client and signal you are present. Pushing ('go on'), guessing, or quickly rescuing them by moving on all take the moment away from them.",
+      "day": 21
+    },
+    {
+      "id": "csk-014",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"My mum says I'm too sensitive.\"",
+      "q": "Which is a simple reflection?",
+      "options": [
+        "\"How long has your mum been this critical of you?\"",
+        "\"Do you think you are too sensitive?\"",
+        "\"Your mum sees you as too sensitive.\"",
+        "\"Your mum is being unfair to you there.\""
+      ],
+      "answer": 2,
+      "why": "A **simple reflection** restates what was said, close to the client's words. Taking sides about the mum is judging; asking if they are too sensitive is a closed question that may feel critical; the last one assumes the mum is 'critical'.",
+      "day": 21
+    },
+    {
+      "id": "csk-015",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I don't know what to say now.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"That's okay. We can sit with it, or you could tell me what's on your mind right now.\"",
+        "\"It helps to say something, even small, or we won't make much use of our time together.\"",
+        "\"Why do you think you don't know? Let's try to work out what's blocking you today.\"",
+        "\"That's fine - in that case let's pick up where we left off and talk about your relationship.\""
+      ],
+      "answer": 0,
+      "why": "Normalise the pause and offer an open, low-pressure invitation. Choosing a topic for them can feel controlling; pressure and 'why' questions raise anxiety.",
+      "day": 21
+    },
+    {
+      "id": "csk-016",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"Honestly, therapy is probably a waste of time for someone like me.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Therapy works for nearly everyone who puts the effort in, so don't give up yet.\"",
+        "\"You doubt this can help you. What makes you say 'someone like me'?\"",
+        "\"So what made you decide to come, if you think it's a waste of time?\"",
+        "\"Let me show you some research - therapy has strong evidence for most problems.\""
+      ],
+      "answer": 1,
+      "why": "Reflect the doubt and get curious about the self-belief inside it ('someone like me'). Arguing with research or promises creates a debate; 'why did you come' sounds hostile.",
+      "day": 21
+    },
+    {
+      "id": "csk-017",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I've had a good week, actually.\"",
+      "q": "What is the most helpful thing to say next?",
+      "options": [
+        "\"That's good to hear. What made it a good week?\"",
+        "\"Good. Let's get back to the problem we were discussing last time.\"",
+        "\"Great! Since things are better, shall we finish a little early today?\"",
+        "\"That's great, but don't get too comfortable - setbacks do happen.\""
+      ],
+      "answer": 0,
+      "why": "Exploring what went well uncovers the client's own **strengths and strategies**, which they can reuse (a solution-focused idea). Skipping past it or warning about setbacks misses a learning opportunity.",
+      "day": 21
+    },
+    {
+      "id": "csk-018",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Client: \"I feel like nobody listens to me.\"",
+      "q": "Which response best demonstrates active listening?",
+      "options": [
+        "\"That happens to me too sometimes, so I really know how frustrating it feels.\"",
+        "\"You feel unheard - like your words don't land. Who in particular?\"",
+        "\"It might help to speak up more assertively so people can't easily ignore you.\"",
+        "\"I'm sure people listen more than you think - you might be underestimating them.\""
+      ],
+      "answer": 1,
+      "why": "Active listening = reflect the meaning, then invite more. Disagreeing, self-disclosing about yourself, or advising all pull away from the client's experience - exactly what they say happens to them everywhere.",
+      "day": 21
+    },
+    {
+      "id": "csk-019",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client (on alcohol): \"I know I drink too much, but it's the only way I can relax after work.\"",
+      "q": "Which response best follows motivational interviewing?",
+      "options": [
+        "\"You need to cut down before it damages your liver - your health has to come first.\"",
+        "\"Lots of people drink to relax after work; I wouldn't worry about it too much.\"",
+        "\"Have you thought about trying yoga or a walk instead? They help people relax too.\"",
+        "\"Drinking helps you unwind, and you're also aware it's become too much.\""
+      ],
+      "answer": 3,
+      "why": "A **double-sided reflection** captures both sides of ambivalence, ending on the change side ('aware it's too much'). Warnings and instructions trigger the 'righting reflex' that makes clients argue for not changing (Miller & Rollnick). Reassurance ignores the client's own concern.",
+      "day": 20
+    },
+    {
+      "id": "csk-020",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I'm not cutting down. My dad drank all his life and he was fine.\"",
+      "q": "This is 'sustain talk'. Which MI response is best?",
+      "options": [
+        "\"Your dad may have been lucky; most heavy drinkers do end up with liver disease.\"",
+        "\"That's fine, it's your choice. Let's talk about something else you'd like to work on.\"",
+        "\"You don't see a reason to cut down - your dad's example tells you it's okay.\"",
+        "\"It sounds a bit like denial to me - can we look honestly at how much you drink?\""
+      ],
+      "answer": 2,
+      "why": "In MI you **roll with** sustain talk by reflecting it without arguing. Arguing (risk facts) or labelling ('denial') makes the client defend their position harder. Dropping the subject entirely gives up on the client's own possible reasons for change.",
+      "day": 20
+    },
+    {
+      "id": "csk-021",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I want to quit smoking but I've tried five times and failed.\"",
+      "q": "Which MI response best elicits change talk?",
+      "options": [
+        "\"Fifth time lucky! This time try nicotine patches - they really do double your chances of success.\"",
+        "\"Five attempts shows how much this matters. What helped most during your longest stretch without?\"",
+        "\"Maybe now isn't the right time for quitting. It might be better to wait until life is calmer.\"",
+        "\"Most people need many attempts, so please don't worry about it - failing is part of the process.\""
+      ],
+      "answer": 1,
+      "why": "Reframing past attempts as commitment (an affirmation) and asking about what worked draws out the client's **self-efficacy** and own strategies. Prescribing patches is the righting reflex; the others either undermine change or skip the client's experience.",
+      "day": 20
+    },
+    {
+      "id": "csk-022",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I don't know... part of me wants to go back to university.\"",
+      "q": "Which question best strengthens this change talk?",
+      "options": [
+        "\"Could you afford it at the moment?\"",
+        "\"Do you feel you're a bit old for that now?\"",
+        "\"What would going back give you?\"",
+        "\"What's stopping you from going back?\""
+      ],
+      "answer": 2,
+      "why": "In MI, ask questions that elicit **desire, ability, reasons and need** for change (DARN). 'What's stopping you?' and 'can you afford it' pull for sustain talk (reasons not to); the last is judgemental.",
+      "day": 20
+    },
+    {
+      "id": "csk-023",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"On a scale of 0 to 10, my confidence I can stop gambling is about a 3.\"",
+      "q": "Which follow-up is the MI 'scaling question' technique?",
+      "options": [
+        "\"A 3 tells me you're not ready yet.\"",
+        "\"What would bring you down to a 2?\"",
+        "\"Why so low? I'd have guessed higher.\"",
+        "\"Why a 3 and not a 0?\""
+      ],
+      "answer": 3,
+      "why": "Asking 'why not lower?' invites the client to voice their own strengths and reasons ('I stopped for a month once'). Asking why it is so low invites a list of failures; telling them what number they should be is directive.",
+      "day": 20
+    },
+    {
+      "id": "csk-024",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client (angry): \"Last week you said I was 'avoiding' things. That really hurt. I almost didn't come back.\"",
+      "q": "This is a rupture in the therapeutic alliance. What is the best response?",
+      "options": [
+        "\"Thank you for telling me - that took courage. My words felt like criticism, and I'm sorry they hurt. Can we look at what happened?\"",
+        "\"I'm glad you came back. Let's not dwell on last week, though - we have a lot to cover today and I want to make good use of our time.\"",
+        "\"'Avoidance' is a normal clinical term we use for a common pattern - it wasn't a judgement of you as a person, so please don't take it personally.\"",
+        "\"I'm sorry you felt that way, but I didn't mean it like that at all - I think there may have been a misunderstanding about what I said.\""
+      ],
+      "answer": 0,
+      "why": "**Rupture repair** (Safran & Muran) means welcoming the feedback, taking responsibility for your part non-defensively, and exploring it together. Repaired ruptures are linked to better outcomes. Defending, explaining jargon, or moving on repeats the injury.",
+      "day": 21
+    },
+    {
+      "id": "csk-025",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"You probably think I'm pathetic.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Why would you say that? It feels a bit unfair, after all the work we've done.\"",
+        "\"No, of course not! Please don't be silly - you're doing really well in here.\"",
+        "\"Not at all - honestly, lots of the people I see are struggling much more than you.\"",
+        "\"You're worried I'm judging you. I'm not - but what makes you think I might?\""
+      ],
+      "answer": 3,
+      "why": "Reassure honestly and briefly, then explore the client's expectation of judgement - it often reveals core beliefs. 'Don't be silly' dismisses; comparing to other clients is a confidentiality-adjacent and shaming move; making it about your feelings shifts focus.",
+      "day": 21
+    },
+    {
+      "id": "csk-026",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"My wife left, I lost my job, and now my landlord wants me out.\"",
+      "q": "Which response best balances empathy and exploration?",
+      "options": [
+        "\"That's a lot of loss at once. Which feels heaviest right now?\"",
+        "\"They say things come in threes - hopefully it'll start turning around for you now.\"",
+        "\"Right, let's make a plan for the landlord first, since housing is the most urgent.\"",
+        "\"Have you thought about why all of these things seem to be happening to you at once?\""
+      ],
+      "answer": 0,
+      "why": "Name the cumulative impact (empathy), then let the client prioritise (open question). Jumping to problem-solving can feel rushed; clichés minimise; the last option can sound blaming.",
+      "day": 21
+    },
+    {
+      "id": "csk-027",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"Whatever. It doesn't matter anyway.\" (shrugs, looks away)",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Try not to be so negative - it's hard for us to make progress if nothing matters.\"",
+        "\"Okay - if it really doesn't matter to you, let's move on to something that does.\"",
+        "\"You say it doesn't matter, but you looked away. Maybe it matters more than it seems.\"",
+        "\"Could you look at me when we talk? It's hard for us to connect when you shrug things off.\""
+      ],
+      "answer": 2,
+      "why": "Gently noting the gap between words and body language (**immediacy/tentative observation**) invites deeper exploration. Taking 'doesn't matter' at face value can miss something important; criticising the client's manner shuts them down.",
+      "day": 21
+    },
+    {
+      "id": "csk-028",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I think I should break up with him, but what do you think I should do?\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"In the end, you should do whatever makes you happy. Trust your gut - you know him far better than I do.\"",
+        "\"You'd like some certainty. I won't decide for you, but I'll help you think it through. What makes you lean towards leaving?\"",
+        "\"Honestly, from everything you've told me over these weeks, I think you'd be happier if you left him. That's my view.\"",
+        "\"I'm sorry, but counsellors aren't allowed to give opinions about clients' relationships - it's against our rules.\""
+      ],
+      "answer": 1,
+      "why": "Respect **autonomy**: acknowledge the wish for an answer, explain your role, and help the client explore their own reasons. Giving the decision takes ownership away (and the client may blame you later); a rigid rule or a platitude leaves them stuck. (Safety concerns such as abuse would change this - then you would discuss risk directly.)",
+      "day": 21
+    },
+    {
+      "id": "csk-029",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client (11th session): \"Can I add you on Instagram? We get on so well.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"I'm glad our work feels good. I don't connect with clients on social media - it keeps this space about you. What would being connected mean for you?\"",
+        "\"Absolutely not. Asking that is inappropriate, and I'd like you to think about why you would cross a professional boundary like that.\"",
+        "\"Sure, I'd be happy to - as long as you don't comment on my posts or bring them up in our sessions, it shouldn't affect our work.\"",
+        "\"Not while we're working together, but maybe once therapy has finished - then we'd be free to stay in touch if you'd still like to.\""
+      ],
+      "answer": 0,
+      "why": "Avoid **dual relationships**: hold the boundary warmly, explain the reason, and explore the meaning (often connection or fear of the ending). 'Maybe after' promises a future dual relationship; shaming the client damages trust.",
+      "day": 21
+    },
+    {
+      "id": "csk-030",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client (in session 5): \"I bought you a present - it's a designer watch.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "Accept it graciously so the client isn't hurt or embarrassed, since refusing a gift could damage a relationship that is going well.",
+        "Thank them warmly, explain you can't accept an expensive gift under your guidelines, explore what it means, and note it for supervision.",
+        "Accept it quietly but don't mention it to colleagues or your supervisor, so the client's privacy and feelings are both protected.",
+        "Refuse it firmly and tell the client clearly that gifts are inappropriate, so the boundary is not misunderstood again in future."
+      ],
+      "answer": 1,
+      "why": "Most codes (e.g. BACP, APA) allow small token gifts but expensive gifts create obligation and blur the relationship. Decline kindly, explore the meaning, and **document/discuss in supervision**. Accepting secretly is a red flag; a cold refusal shames.",
+      "day": 21
+    },
+    {
+      "id": "csk-031",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I've been feeling really low. Sometimes I think everyone would be better off without me.\"",
+      "q": "What should the counsellor do?",
+      "options": [
+        "Avoid using the word suicide, so as not to put the idea into their head.",
+        "Reassure them warmly that their family loves them and would be devastated.",
+        "Ask calmly and directly: \"Are you having thoughts of ending your life?\"",
+        "Note it carefully, and bring it up next week if it comes up again by then."
+      ],
+      "answer": 2,
+      "why": "'Better off without me' is a recognised **warning sign**. Asking directly about suicide does not plant the idea; research (e.g. Dazzi et al., 2014 review) found asking does not increase risk and may reduce distress. Reassurance and delaying both leave risk unassessed. Then stay with them, follow protocol and connect to help.",
+      "day": 21
+    },
+    {
+      "id": "csk-032",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"Yes... I have thought about killing myself.\"",
+      "q": "What is the most helpful thing to say next?",
+      "options": [
+        "\"That would be devastating for the people who love you - please think about what it would do to them.\"",
+        "\"I don't think you really mean that - you've got so much going for you and so much to live for.\"",
+        "\"Okay. Let's try focusing on something more positive for a while, so you can feel a bit lighter today.\"",
+        "\"Thank you for telling me. Can you tell me more - how often, and have you thought about how?\""
+      ],
+      "answer": 3,
+      "why": "Thank them, stay calm and **assess further**: frequency, plan, means, intent, timeline and protective factors. Then follow your service's risk protocol, make a safety plan, and involve supervision/crisis services as needed. Dismissing, moralising or changing the subject increases isolation and risk.",
+      "day": 21
+    },
+    {
+      "id": "csk-033",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A peer-support volunteer is told: \"I've got pills saved up. I might take them tonight.\"",
+      "q": "What is the most appropriate action?",
+      "options": [
+        "Suggest they try to get some sleep, sleep on the feeling, and call you first thing tomorrow so you can talk it through properly.",
+        "Talk them through it yourself for as long as it takes, without involving anyone else, because a stranger might frighten them.",
+        "Stay with them, take it seriously, and get immediate professional or emergency help following the organisation's protocol.",
+        "Promise to keep it confidential so they keep trusting you and talking, since breaking trust could push them away from help."
+      ],
+      "answer": 2,
+      "why": "A plan, means and a timeline (tonight) indicate **high, imminent risk**. Never manage this alone or keep it secret: stay with them (in person or on the line), reduce access to means if safe, and connect to emergency/crisis services and your supervisor immediately.",
+      "day": 21
+    },
+    {
+      "id": "csk-034",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I want to get fit, but I hate exercise and I've got no time.\"",
+      "q": "Which reflection is most likely to move toward change?",
+      "options": [
+        "\"So it sounds like exercise isn't going to happen for you at the moment, and that's okay.\"",
+        "\"Exercise isn't fun for you and time is tight, and yet getting fit really matters to you.\"",
+        "\"You want to get fit, but you really hate exercise and you just don't have the time.\"",
+        "\"Lots of busy people find twenty minutes a day - you might just need to make the time.\""
+      ],
+      "answer": 1,
+      "why": "Order matters in a double-sided reflection: ending on the **change side** ('matters to you') invites the client to elaborate on it. Ending on the barriers invites more sustain talk. The other two either overstate or advise.",
+      "day": 20
+    },
+    {
+      "id": "csk-035",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I'm fine. Really. Everything's fine.\" (said quickly, after describing a car crash last week)",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"You're saying you're fine, and you also went through something frightening. I'd like to hear how it's really been, when you're ready.\"",
+        "\"I'm glad to hear it. In that case, let's focus on your work goals today, since that's what you originally came in for.\"",
+        "\"Are you sure? Really, really sure? People often say they're fine when they're not, so I want to double-check with you.\"",
+        "\"I don't think you're fine, honestly - a crash like that affects almost everyone, so it's okay to admit it to me.\""
+      ],
+      "answer": 0,
+      "why": "Respect the client's words while gently opening a door. Confronting bluntly ('clearly not fine') or pressing repeatedly can make them defend the 'fine' story. Taking it at face value may miss trauma reactions.",
+      "day": 21
+    },
+    {
+      "id": "csk-036",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"Since my diagnosis, I've decided I'm going to stop all my medication and treat it with prayer.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"I have to be honest: stopping your medication would be dangerous. You need it, and prayer can't replace it for this condition.\"",
+        "\"That's your choice to make, and it isn't my place as a counsellor to comment on your medical or religious decisions.\"",
+        "\"I respect your faith, but the evidence is clear that prayer doesn't treat medical conditions, so I'd advise against this.\"",
+        "\"Your faith is a real strength. I'd like to understand this decision - and please talk it over with your doctor before stopping anything.\""
+      ],
+      "answer": 3,
+      "why": "Respect beliefs (cultural humility - important in many African and religious communities) while staying within **competence**: medication decisions belong with a prescriber. Explore, don't attack, and encourage medical consultation. Saying nothing ignores a health risk; attacking faith ruptures trust.",
+      "day": 21
+    },
+    {
+      "id": "csk-037",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"My counsellor before you just told me what to do all the time.\"",
+      "q": "Which response best builds collaboration?",
+      "options": [
+        "\"Which counsellor was that? I might know them, and it could help me understand.\"",
+        "\"That didn't work for you. How would you like us to work together?\"",
+        "\"Sometimes clients do need clear direction, so it may have been the right call.\"",
+        "\"Don't worry, I work very differently - I'm sure you'll find me much better.\""
+      ],
+      "answer": 1,
+      "why": "Asking how the client wants to work builds the **alliance** (agreement on goals and tasks; Bordin, 1979). Criticising a colleague is unprofessional; dismissing the feedback repeats the problem; probing for the name is irrelevant gossip.",
+      "day": 21
+    },
+    {
+      "id": "csk-038",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client (a teenager): \"If I tell you something, do you have to tell my parents?\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Usually it stays here. But if I'm worried someone could be seriously hurt, I'd need to involve others - and I'd talk with you first.\"",
+        "\"Just tell me what's going on first, and then we can decide together whether your parents need to hear about it.\"",
+        "\"Yes, I'm afraid so. Because you're under 18, your parents have a right to know what we talk about in our sessions.\"",
+        "\"No, never - I promise. Whatever you say in here stays completely between the two of us, so you can tell me anything.\""
+      ],
+      "answer": 0,
+      "why": "Young people need honest **confidentiality limits** before they disclose. Promising total secrecy is a promise you may be required to break (safeguarding). Telling them parents hear everything shuts them down. 'We'll see' tricks them into disclosing without informed consent.",
+      "day": 21
+    },
+    {
+      "id": "csk-039",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I'm such an idiot - I always mess things up.\"",
+      "q": "Which response gently challenges this without arguing?",
+      "options": [
+        "\"Please stop calling yourself an idiot - talking to yourself like that only makes it worse.\"",
+        "\"You're definitely not an idiot - you have a degree and a good job, remember!\"",
+        "\"'Always' - that's a big word. Can you think of a time things went okay?\"",
+        "\"Yes, it does sound like you made a mess of it this time, but we can learn from it.\""
+      ],
+      "answer": 2,
+      "why": "Highlighting an **absolute word** ('always') and inviting exceptions is a gentle Socratic move used in CBT. Commands and counter-arguments rarely shift a self-belief, and agreeing reinforces it.",
+      "day": 21
+    },
+    {
+      "id": "csk-040",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client stops mid-sentence and says, \"Actually, never mind, it's stupid.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"That's fine. What else has been going on for you this week that you'd like to discuss?\"",
+        "\"Nothing is stupid in here, I promise, so please just go ahead and tell me what it is.\"",
+        "\"Okay, no problem - if it feels silly, we can skip it and talk about something else.\"",
+        "\"It sounded important a moment ago. I'd like to hear it, if you're willing.\""
+      ],
+      "answer": 3,
+      "why": "Gently showing interest gives permission without pressure. Agreeing it's stupid confirms the fear; 'tell me' is a demand; moving on loses a potentially important disclosure.",
+      "day": 21
+    },
+    {
+      "id": "csk-041",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I'm getting married next month but I feel nothing. Is that normal?\"",
+      "q": "Which response is most helpful?",
+      "options": [
+        "\"Feeling nothing about your own wedding is a big signal. It may be a sign that you shouldn't be marrying him.\"",
+        "\"Feeling flat before a big event can have different causes. Tell me about this 'nothing' - when did you notice it?\"",
+        "\"Flatness like that can be a symptom of depression. Have you been feeling depressed lately, do you think?\"",
+        "\"That's totally normal - it's just wedding nerves. Lots of people go numb before the big day, so try not to worry.\""
+      ],
+      "answer": 1,
+      "why": "Avoid premature reassurance or interpretation; explore the experience first. Labelling it 'normal', drawing conclusions about the marriage, or jumping to a diagnosis are all guesses without information.",
+      "day": 21
+    },
+    {
+      "id": "csk-042",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I'll be honest, I've only come because my wife says she'll leave if I don't sort out my temper.\"",
+      "q": "Which MI response is best?",
+      "options": [
+        "\"For this to work, you'll need to commit fully to an anger management plan here.\"",
+        "\"So, if I understand you, you don't really think your temper is a problem?\"",
+        "\"It sounds as if your wife can be quite controlling about how you behave.\"",
+        "\"Your marriage matters enough that you came, even though this wasn't your idea.\""
+      ],
+      "answer": 3,
+      "why": "A reflection that highlights the **value** behind attending (the marriage matters) builds motivation. The closed question invites denial; criticising the wife takes sides; the ultimatum provokes resistance.",
+      "day": 20
+    },
+    {
+      "id": "csk-043",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I've been cutting my arm when things get too much.\"",
+      "q": "What is the best first response?",
+      "options": [
+        "Stay calm, thank them, ask about the self-harm and any injuries and whether they have suicidal thoughts, then follow the risk protocol.",
+        "Avoid focusing on it, since paying attention to self-harm can reinforce it, and gently steer the session back to their main goals.",
+        "Ask them to promise they will stop cutting before the next session, so you both have a clear agreement to keep them safe meanwhile.",
+        "Let them see how shocked and worried you are, so they understand how serious this is and how much it affects the people around them."
+      ],
+      "answer": 0,
+      "why": "Self-harm is a serious **risk indicator** and often a way of coping with overwhelming feelings. A calm, curious response keeps the person talking. Ask directly about suicidal thoughts, check medical needs, follow protocol and consult supervision. 'No-harm contracts' have no good evidence; shock and dismissal increase shame.",
+      "day": 21
+    },
+    {
+      "id": "csk-044",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Client: \"I can't stop thinking about the assault. I see it every night.\" (It happened 3 months ago.)",
+      "q": "As a trainee counsellor without trauma training, what is best?",
+      "options": [
+        "Read up on EMDR online this week and start using it in the next session, since it is recommended for trauma.",
+        "Suggest they try to push the memories away and keep busy, so the images have less room to come back each night.",
+        "Respond with empathy, help them feel safe in session, and discuss with your supervisor a referral to a trauma-focused service.",
+        "Encourage them to describe the assault in full detail now, so they can begin to process the memory with you in a safe, calm space."
+      ],
+      "answer": 2,
+      "why": "Intrusive memories for months suggest possible PTSD. Work within **competence**: offer support and stabilisation, then refer for evidence-based trauma treatment (NICE recommends trauma-focused CBT and EMDR). Pushing for detail without training can overwhelm; thought suppression tends to backfire.",
+      "day": 21
+    },
+    {
+      "id": "csk-045",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Session ends in 2 minutes. Client: \"Oh, and by the way, I think my husband might be hitting our son.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "Leave it for now, since she only said 'might', and wait to see whether she brings it up again once she has more information.",
+        "Acknowledge it, ask a few key questions about the child's safety, explain your duty to act, and follow the safeguarding procedure - even if you run over.",
+        "Encourage her to call the police herself as soon as she gets home, since she is the parent and best placed to judge what happened.",
+        "Thank her for raising it, note it carefully, and agree to start the next session with it, so it gets the full time and attention it deserves."
+      ],
+      "answer": 1,
+      "why": "A 'doorknob disclosure' about a child at risk overrides the session clock. **Safeguarding** duties apply; follow your organisation's protocol and consult your supervisor/safeguarding lead the same day. Waiting a week or ignoring a possible child abuse report is never acceptable.",
+      "day": 21
+    },
+    {
+      "id": "csk-046",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client: \"Nothing helps. I've tried everything you suggested and I'm still miserable. Maybe I should just stop coming.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Let's try something different, then. I'll give you some new techniques this week that suit people who haven't responded yet.\"",
+        "\"I respect that. If you feel it isn't helping, it's your decision, and we can end here today and leave the door open for later.\"",
+        "\"It's discouraging to put in effort and still feel this bad. I'm glad you told me. Can we look at what hasn't fitted for you?\"",
+        "\"I wonder if the techniques were given a full chance - they usually work when practised regularly. Shall we look at how you did them?\""
+      ],
+      "answer": 2,
+      "why": "This is a **withdrawal rupture** plus hopelessness. Validate, appreciate the honesty, and invite collaborative review (also gently check hopelessness for risk). Blaming the client, quickly terminating, or adding more homework all ignore the alliance problem.",
+      "day": 21
+    },
+    {
+      "id": "csk-047",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client: \"You're just like my father - you never actually care, you're just paid to be here.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"I think this may be transference - you're putting feelings about your father onto me. Shall we look at that pattern together?\"",
+        "\"It's true that I'm paid, but that's simply how therapy works. It doesn't mean the care I have for my clients isn't real.\"",
+        "\"I can hear you're upset, but that isn't fair - I genuinely care about all my clients, including you, whatever I'm paid.\"",
+        "\"That's a painful thought - that I'm only here for the money, like your father. What just happened that made it feel that way?\""
+      ],
+      "answer": 3,
+      "why": "This is a **confrontation rupture** with possible transference. Don't defend or lecture with jargon; stay curious about the here-and-now trigger and the feeling. Naming 'transference' in a cold interpretive way can feel like dismissal; defensiveness confirms the client's fear.",
+      "day": 21
+    },
+    {
+      "id": "csk-048",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client: \"I've thought about suicide, but I'd never do it because of my kids.\"",
+      "q": "What is the most helpful thing to say next?",
+      "options": [
+        "\"Your kids are a big reason to stay. I'd still like to know more - how often the thoughts come, how strong, and whether you've thought about how.\"",
+        "\"That's a strong protective factor. Let's write your children down as your safety plan, and then move on to what you came in to discuss.\"",
+        "\"I'm really relieved to hear that. It sounds like your children keep you safe, so I don't think we need to worry about that side of things.\"",
+        "\"Your kids need you so much - try to hold on to that, and whenever those thoughts come, push them away by thinking of them instead.\""
+      ],
+      "answer": 0,
+      "why": "A **protective factor** (children) is important but does not cancel risk; thoughts can fluctuate. Continue assessing frequency, intensity, plans, means and past attempts, build a safety plan together, and review it with supervision. Assuming safety on one factor is a common error.",
+      "day": 21
+    },
+    {
+      "id": "csk-049",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client says something homophobic about a colleague. The counsellor feels offended.",
+      "q": "What is the most professional approach?",
+      "options": [
+        "Tell the client calmly that those views are unacceptable in this space, and end the session early if they continue.",
+        "Refer the client to a colleague straight away, because your values clash and you may not be able to work well with them.",
+        "Notice your reaction, stay curious about the client's experience, and take your feelings to supervision rather than lecturing.",
+        "Nod along and let it pass to protect the alliance, since challenging a client's views could damage their trust in you."
+      ],
+      "answer": 2,
+      "why": "Counsellors manage **countertransference** - their own reactions - by noticing them and using supervision. Lecturing makes it about your values; agreeing is dishonest; instant referral can feel punitive. (If the client threatens harm to the colleague, the risk protocol applies.)",
+      "day": 21
+    },
+    {
+      "id": "csk-050",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client (MI session): \"I could cut down to weekends. I suppose. Maybe.\"",
+      "q": "Which response best strengthens this tentative change talk?",
+      "options": [
+        "\"I notice the 'maybe' - it doesn't sound very committed yet. What would make you more certain?\"",
+        "\"Cutting down to weekends is something you could see yourself doing. How might you go about it?\"",
+        "\"That's great. Shall we write it down as an agreement that you'll only drink at weekends from now?\"",
+        "\"Weekends only is a start, but it may not be enough - have you considered stopping completely?\""
+      ],
+      "answer": 1,
+      "why": "Reflect the change talk (dropping the hedges) and ask about **steps** - moving from ability talk toward planning and commitment. Pointing out weak commitment, raising the bar, or forcing a contract ahead of readiness triggers resistance.",
+      "day": 20
+    },
+    {
+      "id": "csk-051",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client (Nigerian, aged 24): \"In my family we don't talk about feelings. If they knew I was here, they'd say I'm being spiritually attacked or I'm weak.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Coming here goes against how your family does things, and you're carrying the fear of how they'd see it. What made it important enough to come?\"",
+        "\"Many African families feel that way - it's a cultural thing, and it's very common. You shouldn't let it stop you getting the help you need.\"",
+        "\"I understand, but your family has it wrong - mental health problems are medical issues, not spiritual attacks or weakness, and you deserve care.\"",
+        "\"Have you thought about telling them? If they understood what counselling really is, they might surprise you and become a source of support.\""
+      ],
+      "answer": 0,
+      "why": "**Cultural humility**: reflect the client's dilemma without judging their family or worldview, and explore their own motivation. Correcting the family, pushing disclosure, or generalising about 'African families' all impose the counsellor's frame.",
+      "day": 21
+    },
+    {
+      "id": "csk-052",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A client who often arrives late says: \"Sorry I'm late again - traffic.\" This is the 6th time.",
+      "q": "Which response is best?",
+      "options": [
+        "Say nothing and start straight away - it's the client's own session time, and raising it could make them feel judged and less likely to keep coming.",
+        "\"I need to be clear: if this happens again, I may have to end our sessions, because other clients are waiting and the time is valuable.\"",
+        "\"I think the lateness may be a sign that part of you is resisting therapy. That's common, and it's something we should look at together.\"",
+        "\"Lateness has happened quite a few times. I'm not criticising - I'm wondering together what it might be about, and what would help us use our full time.\""
+      ],
+      "answer": 3,
+      "why": "Patterns are worth exploring openly and non-judgementally (**immediacy**). They may reflect practical issues, ambivalence or avoidance. Ignoring it loses information; ultimatums and interpretations delivered as accusations damage the relationship.",
+      "day": 21
+    },
+    {
+      "id": "csk-053",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client: \"I need to tell you something but you have to promise not to tell anyone - promise first.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"In that case it's better not to tell me. I can never make promises like that, so please keep it to yourself if you're worried.\"",
+        "\"I can promise as long as it's nothing illegal. If it's against the law, I might have to report it, but otherwise it's safe with me.\"",
+        "\"This matters a lot. I can't promise before I know what it is - if someone's safety were at serious risk I'd have to act, but I'd talk with you first. Most things stay between us.\"",
+        "\"I promise. You can trust me completely - whatever you tell me today won't leave this room, because that's what our relationship is built on.\""
+      ],
+      "answer": 2,
+      "why": "Never make an **unconditional secrecy promise**: you may be legally/ethically required to break it (risk of harm, safeguarding). Explain limits warmly and how you'd handle them. Refusing to listen leaves the client alone; a vague 'if it's not illegal' condition is inaccurate.",
+      "day": 21
+    },
+    {
+      "id": "csk-054",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client in crisis on a peer-support chat: \"I'm on the bridge now. Don't call anyone or I'll jump.\"",
+      "q": "What should the trained volunteer do?",
+      "options": [
+        "Keep talking calmly and stay with them, while immediately alerting the supervisor or emergency services as protocol requires.",
+        "Explain calmly why suicide is wrong and how much it would hurt others, and keep reasoning with them until they climb down.",
+        "Respect their wish and handle it alone, keeping them talking for as long as it takes, so they don't feel betrayed and jump.",
+        "End the chat politely and refer them to a crisis number, because this level of risk is beyond what a volunteer should handle."
+      ],
+      "answer": 0,
+      "why": "**Imminent risk to life** overrides confidentiality. Every reputable helpline protocol says: stay engaged, get help (supervisor, emergency services). Handling it alone or abandoning the person are both dangerous; moral arguments escalate.",
+      "day": 21
+    },
+    {
+      "id": "csk-055",
+      "type": "mcq",
+      "level": 3,
+      "passage": "In session 3 the counsellor says something that makes the client go quiet and give short answers for the rest of the session. The client says nothing directly.",
+      "q": "What is the best way to address this?",
+      "options": [
+        "\"You seem very quiet today. Why is that? Is something on your mind that you'd like to talk about?\"",
+        "\"Things seemed to shift after I said that. I might have got something wrong - how did it land for you?\"",
+        "Leave it - most clients raise things that matter to them, and pointing it out could make them self-conscious.",
+        "Apologise several times for anything you might have said, so the client feels safe again and knows you care."
+      ],
+      "answer": 1,
+      "why": "This is a **withdrawal rupture**. Many clients will not raise it themselves, so the counsellor takes responsibility by naming the shift tentatively and inviting feedback (metacommunication; Safran & Muran). 'Why so quiet' puts the blame on the client; excessive apology makes the counsellor the focus.",
+      "day": 21
+    },
+    {
+      "id": "csk-056",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client: \"I want you to tell my boss I'm too ill to work - write a letter saying I have depression.\" The counsellor has not assessed for depression and is not a clinician.",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "Write the letter, since the client is clearly struggling and you know them well after several sessions together - it may be what helps most.",
+        "Write a cautious letter that only says 'possible depression', so the client gets some protection without you making a formal diagnosis.",
+        "\"I'm sorry, but that would be lying, and I won't do it. I'm not going to put my name to something I haven't assessed.\"",
+        "\"Work feels overwhelming. Diagnosis and sick notes are outside what I can do - your GP is the right person. Let's talk about how to approach them.\""
+      ],
+      "answer": 3,
+      "why": "Stay within your **competence and role**: diagnosis and fitness-to-work notes belong to qualified clinicians. Explain kindly, signpost to the GP, and keep supporting the client. Writing letters you are not qualified to write is an ethics breach even if well-meant.",
+      "day": 21
+    },
+    {
+      "id": "csk-057",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client: \"Yeah, yeah, I know smoking is bad. Everyone lectures me. My lungs, my choice.\"",
+      "q": "Which response best uses MI to reduce discord?",
+      "options": [
+        "\"I'm not trying to lecture you - I'm just giving you the facts so you can choose.\"",
+        "\"It's not only your choice, though - think about what it means for your children.\"",
+        "\"Okay, but you do know it causes cancer and heart disease, don't you? It's serious.\"",
+        "\"You're tired of people telling you what to do, and you're the one who decides.\""
+      ],
+      "answer": 3,
+      "why": "This is **discord** (tension in the relationship), not just sustain talk. Emphasising autonomy and reflecting the frustration de-escalates. The others are more lecturing, which is exactly what the client is pushing back against.",
+      "day": 20
+    },
+    {
+      "id": "csk-058",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client, near the end of a 12-session contract: \"I don't know how I'll cope without these sessions. Can't we just keep going forever?\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "\"Endings can bring up a lot. Let's look at what you've learned and what support you'll have, plan the ending together, and review whether more help makes sense.\"",
+        "\"Of course - if it's helping, we can simply keep going for as long as you like. There's no need to rush an ending when you still feel you need the support.\"",
+        "\"I understand, but our contract is 12 sessions, so continuing isn't possible. We agreed that at the start, and the service has a long waiting list.\"",
+        "\"You'll be absolutely fine - look how far you've come. You really don't need me any more, and you should trust yourself to cope on your own now.\""
+      ],
+      "answer": 0,
+      "why": "Endings are part of therapy. Explore the feelings, consolidate gains, build a relapse-prevention/support plan, and make a **reasoned** decision about further support (with supervision). Open-ended dependence or a rigid, cold ending both fail the client.",
+      "day": 21
+    },
+    {
+      "id": "csk-059",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Client (who has been drinking before session, slurring words): \"I'm fine, let's just do the session.\"",
+      "q": "Which counsellor response is best here?",
+      "options": [
+        "Continue the session as normal so they aren't embarrassed, since pointing out drinking could make them stop coming altogether.",
+        "Use the session to talk through the risks of alcohol in detail, since their drinking is clearly the most pressing issue today.",
+        "Kindly say they seem intoxicated, check their safety (how they're getting home, any risk), and reschedule for when they're sober.",
+        "Tell them firmly that coming in drunk wastes everyone's time, and end the session straight away so the boundary is clear."
+      ],
+      "answer": 2,
+      "why": "Intoxication impairs the work and can raise **risk** (e.g. driving, impulsive self-harm). Name it non-judgementally, attend to safety, and rebook. Carrying on ignores reality; shaming or lecturing damages the alliance. Note it and discuss in supervision.",
+      "day": 21
+    },
+    {
+      "id": "csk-060",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A counsellor realises a new client is the counsellor's child's teacher.",
+      "q": "What is the best course of action?",
+      "options": [
+        "Keep the connection to yourself to avoid awkwardness, and simply try hard to stay objective in sessions with them.",
+        "Discuss the dual relationship openly with the client and supervisor, and in most cases arrange a referral to another counsellor.",
+        "Continue, and use the connection to build rapport, for example by chatting briefly about school and how your child is doing.",
+        "Carry on as normal - it's only a small connection, and in most communities people know each other in some way or other."
+      ],
+      "answer": 1,
+      "why": "This is a **dual relationship** that could affect objectivity and the client's freedom to speak. Codes (BACP, APA) say avoid or carefully manage these; in small communities that may mean transparent discussion, supervision, and usually referral. Secrecy or exploiting the link is a clear breach.",
+      "day": 21
+    }
+  ]
+}

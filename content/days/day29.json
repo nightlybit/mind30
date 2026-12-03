@@ -1,0 +1,218 @@
+{
+  "day": 29,
+  "week": 5,
+  "title": "Psychology at work: teams, leaders, selection and careers",
+  "theme": "Organisational psychology & Careers",
+  "minutes": 50,
+  "mindset": "Workplaces are psychology labs that pay salaries - the same science that explains a phishing click explains why good teams speak up, why bad feedback backfires and who gets hired.",
+  "cards": [
+    {
+      "title": "What organisational psychology is",
+      "body": "**Industrial-organisational (I-O) psychology** (called occupational or work psychology in the UK) applies psychological science to jobs: hiring, training, motivation, leadership, teams, wellbeing and safety. 'Industrial' is the people-to-job side (selection, assessment). 'Organisational' is the people-in-groups side (culture, teams, change). Analogy: if clinical psychology is a doctor for individuals, I-O psychology is an engineer for the system people work inside. It matters to you because oil & gas safety, security awareness and HR all run on it."
+    },
+    {
+      "title": "Motivation at work: goals beat 'do your best'",
+      "body": "Edwin Locke and Gary Latham's **goal-setting theory** (built from hundreds of studies, summarised in 1990 and 2002) is one of the best-supported ideas in work psychology: specific, challenging goals usually beat vague 'do your best' goals, if people accept the goal, get feedback and have the skill. Add self-determination theory (Day 7): autonomy, competence and relatedness keep effort going. Caution: narrow targets can backfire, for example sales quotas that invite cheating, or a 'zero incidents' goal that quietly discourages reporting."
+    },
+    {
+      "title": "Psychological safety: the team's speak-up climate",
+      "body": "Amy Edmondson (Harvard) defined **psychological safety** in 1999 as a shared belief that the team is safe for interpersonal risk-taking: asking questions, admitting errors, challenging the boss. Google's Project Aristotle (published about 2015-2016) found it was the strongest of five factors linked to its effective teams. It is not 'being nice' or lowering standards. Analogy: a smoke detector only helps if nobody removes the battery because it is annoying. In safety-critical work, people who stay silent let small problems become disasters."
+    },
+    {
+      "title": "Feedback: powerful, and often harmful",
+      "body": "Kluger and DeNisi's 1996 meta-analysis of feedback interventions found feedback improved performance on average, but in about a third of cases it made performance **worse**. Feedback that targets the person ('you are careless') pulls attention to self-image; feedback about the task ('the report lacked the root cause') helps. Good formats: describe the specific behaviour, its impact, and what to try next. Analogy: a satnav says 'turn left in 200 m', not 'you are a bad driver'."
+    },
+    {
+      "title": "Teams, leadership and conflict",
+      "body": "Tuckman's 1965 stages (forming, storming, norming, performing) are a handy picture, but real teams loop back and forth. **Transformational leadership** (Burns 1978, Bass 1985) - inspiring a shared purpose and developing people - correlates with engagement, though measures overlap with 'liking the boss'. Conflict about tasks can help if trust is high; conflict about relationships usually hurts. Negotiation basics (Day 32 goes deeper): separate people from the problem, and know your walk-away option. A leader's first job is making it safe to tell them bad news."
+    },
+    {
+      "title": "Selection: what actually predicts job performance",
+      "body": "Big reviews (Schmidt & Hunter 1998, revised by Sackett and colleagues in 2022) rank selection methods by how well they predict performance. Near the top: **structured interviews** (same job-based questions, scored against anchored scales), job knowledge tests and work samples. Cognitive ability tests are useful but less than once claimed. Unstructured 'chat' interviews, handwriting analysis and MBTI types do poorly or should not be used for selection at all. Analogy: a driving test predicts driving better than a pleasant conversation about cars."
+    },
+    {
+      "title": "Careers: the routes and the licences",
+      "body": "**UK**: BPS-accredited degree, then a doctorate (e.g. 3-year DClinPsy) and HCPC registration to use protected titles such as 'clinical psychologist'; counsellors join PSA-accredited registers (BACP, UKCP, NCPS). **US**: doctorate (PhD/PsyD), internship, supervised hours, the EPPP exam and a state licence; master's routes lead to LPC, LMFT or LCSW. **Nigeria**: BSc/MSc psychology, Nigerian Psychological Association, hospital clinical posts; regulation is still developing, so check current law. **Security**: awareness, human-risk and SE testing roles, with certs like SANS SSAP, SEC467 and CompTIA Security+."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Psychological safety in practice",
+      "analogy": "Like a factory's 'stop the line' cord: it is only useful if pulling it is praised, not punished.",
+      "how": [
+        "Leaders frame work as a learning problem: 'This is new and uncertain, so we need everyone's eyes on it.'",
+        "Leaders show fallibility: 'I may be missing something - what do you see?'",
+        "Responses to bad news are productive: thank the messenger, focus on the fix, then the cause.",
+        "Teams measure it with short surveys (e.g. Edmondson's 7-item scale: 'If you make a mistake on this team, it is often held against you') and track trends, not individual scores."
+      ],
+      "thinking": "An expert asks: when someone here makes an error or spots a risk, what happens to them next? They watch meetings for who speaks, who gets interrupted and whether the most junior person ever disagrees with the most senior. They link it to near-miss reporting rates in safety and phishing-report rates in security.",
+      "risks": "Misread as 'no accountability' or 'everyone must be comfortable'. Edmondson stresses high safety plus high standards; safety with low standards gives a comfort zone. Surveys can be gamed if managers punish low scores. Psychological safety does not fix poor skills, bad incentives or overload.",
+      "best": "Pair it with clear standards and a just culture: honest errors are learning events, reckless or malicious acts still have consequences. Reward reporting publicly. In security awareness, never shame phish-clickers; celebrate fast reporters."
+    },
+    {
+      "name": "Structured interviewing (the I-O gold standard)",
+      "analogy": "Like a marking scheme for an exam: every candidate gets the same paper and is graded against the same answers, not the examiner's mood.",
+      "how": [
+        "Job analysis: list the critical tasks and competencies (e.g. 'explains technical risk to non-experts').",
+        "Write questions tied to each competency: past-behaviour ('Tell me about a time...') and situational ('What would you do if...').",
+        "Build behaviourally anchored rating scales: what a 1, 3 and 5 answer sounds like.",
+        "Each interviewer scores independently before discussing; combine scores mechanically, not by gut feel."
+      ],
+      "thinking": "Professionals ask 'what does this method predict, and is it fair?' They know first impressions, similarity ('he went to my school') and halo effects swamp unstructured interviews. Their rule of thumb: decide what good looks like before you meet anyone.",
+      "risks": "Questions not linked to the job; interviewers who ignore the scale; 'culture fit' used as a disguise for bias; illegal or discriminatory questions (marital status, religion, pregnancy plans). Brainteasers and 'personality type' sorting add noise, not signal.",
+      "best": "Train interviewers, use panels, keep notes, audit outcomes for adverse impact across groups, and give candidates a clear, respectful process. Combine with a work sample for technical roles."
+    },
+    {
+      "name": "Career map: psychology, counselling, people and security roles",
+      "analogy": "Like routes up a mountain: several paths reach the summit, but some need ropes (licences) and a guide (supervision), and some are open trails.",
+      "how": [
+        "Regulated clinical routes: clinical/counselling psychologist (UK: BPS degree, doctorate, HCPC; US: doctorate, EPPP, state licence; Nigeria: MSc/clinical training, NPA and hospital pathways).",
+        "Counselling/therapy routes: UK counsellor (diploma + PSA-accredited register), NHS Psychological Wellbeing Practitioner (one-year postgraduate training), US LPC/LMFT/LCSW (master's + supervised hours + exam), Nigeria counsellors (Counselling Association of Nigeria, CASSON).",
+        "Work/people routes: occupational psychologist (HCPC in UK), I-O psychologist (SIOP community in US), HR and people analytics (CIPD in UK), learning and development, coaching (largely unregulated).",
+        "Security human-side routes: security awareness officer, human risk manager, SE tester/red teamer, insider-threat analyst, fraud/scam investigator; useful credentials include SANS SSAP, SANS SEC467, CompTIA Security+, OSINT-focused courses and practical CTFs."
+      ],
+      "thinking": "Experts separate **protected titles** (illegal to use without registration) from unprotected ones ('therapist', 'coach' and even 'psychologist' alone in the UK). They ask: what is the regulator, how many supervised hours, what exam, and does it transfer across borders?",
+      "risks": "Paying for 'certified therapist' online courses that confer no right to practise; calling yourself a psychologist without the qualification; assuming Nigerian, UK and US credentials transfer automatically (they usually need assessment). Rules change, so always check the regulator's current website.",
+      "best": "Pick the role first, then the regulator, then the training. Get supervised experience early (helplines, assistant psychologist posts, security awareness volunteering). Keep a portfolio: case reflections, awareness campaigns you built, an SE report you wrote for an authorised lab."
+    }
+  ],
+  "story": {
+    "title": "Edmondson's 'puzzling' hospital data (study published 1996, concept named 1999)",
+    "body": "In the early 1990s, doctoral student Amy Edmondson studied medication errors in hospital teams, expecting better-led teams to make fewer mistakes. The data showed the opposite: the best teams **reported** more errors. Digging in, she realised they were not making more mistakes; they were more willing to talk about them. In teams where errors were punished, mistakes stayed hidden and could not be fixed. This led to her 1999 paper on psychological safety. Lesson: a low error count can mean a healthy team, or a frightened one. Measure reporting, not just failures."
+  },
+  "hunt": "A security awareness lead posts a monthly 'Phish Wall of Shame' naming staff who clicked simulated phishing links. Six months later: 'Click rate down from 14% to 6%!' But staff reports of suspicious emails fell from 40% of simulations to 12%, and two real incidents were found late because nobody told IT. What is the problem?\n\nAnswer: Shaming destroyed psychological safety. People learned to hide, not report: when they do slip, confessing means public humiliation, so they stay silent. Report rate and time-to-report matter more than clicks, because one fast report lets defenders protect everyone. Fix: stop naming, use just-in-time coaching, thank reporters, and make report rate the headline metric.",
+  "lab": {
+    "title": "Choose a fair, predictive hiring process for a security awareness analyst",
+    "goal": "Compare selection methods by their predictive validity and explain your choice like an I-O psychologist.",
+    "steps": [
+      "Write down three critical competencies for the role: explaining risk simply, designing campaigns, analysing results.",
+      "Look up approximate validities (correlation with job performance, from Sackett et al. 2022): structured interview about .42, job knowledge test about .40, work sample about .33, cognitive ability about .31, unstructured interview about .19.",
+      "Square each correlation to get the share of performance differences it explains.",
+      "Design a process combining the two or three best fits for the job and check it for fairness."
+    ],
+    "numbers": [
+      {
+        "label": "Structured interview: variance explained",
+        "calc": "r = .42 -> r squared = .42 x .42 = about 0.18 (18%)",
+        "explain": "A good structured interview accounts for roughly 18% of the differences in later job performance. That sounds small, but in selection it is strong."
+      },
+      {
+        "label": "Unstructured interview: variance explained",
+        "calc": "r = .19 -> r squared = about 0.04 (4%)",
+        "explain": "The friendly chat explains only about 4%: about a quarter as much as the structured version, from the same hour of time."
+      },
+      {
+        "label": "Why validity numbers keep changing",
+        "calc": "Schmidt & Hunter 1998: cognitive ability about .51; Sackett et al. 2022: about .31",
+        "explain": "Re-analysis of older corrections lowered several estimates. Pros quote validities as approximate and dated, not as fixed laws."
+      }
+    ],
+    "answer": "A strong process: (1) a structured interview with competency questions and anchored scales, (2) a work sample - for example 'draft a 150-word awareness message about MFA-fatigue attacks and say how you would measure its effect', and (3) optionally a short job-knowledge test. Drop the unstructured chat and any personality-type sorting. Check that each step relates to the job, that pass rates do not unfairly differ between groups, and that reasonable adjustments are offered (e.g. extra time for a dyslexic candidate)."
+  },
+  "tech": {
+    "title": "Skill drill: give feedback that improves performance",
+    "why": "Feedback is the everyday tool of managers, counsellors, trainers and security awareness teams. Done badly it lowers performance and trust (about a third of feedback interventions in Kluger & DeNisi's 1996 review made things worse). Done well it builds skill and psychological safety. This drill uses a task-focused structure close to the widely taught Situation-Behaviour-Impact (SBI) model, plus a question that hands ownership back to the other person.",
+    "lang": "drill",
+    "code": "STRUCTURE: Ask - Situation - Behaviour - Impact - Invite - Agree\n\n1. Ask: 'Have you got ten minutes for some feedback on the phishing report?'\n2. Situation: 'In Tuesday's results meeting...'\n3. Behaviour (observable, no labels): '...the slides showed click rates by named department head.'\n4. Impact (on task and people): 'Two managers got defensive and the discussion moved away from fixes.'\n5. Invite: 'How did it look from your side?' (then listen - 70% of the time is theirs)\n6. Reflect back: 'So you wanted to create urgency for action.'\n7. Agree next step: 'What if next time we show trends by team, plus report rate?'\n8. Close: 'Thanks - the data itself was really clear.' (specific, true praise)\n\nAVOID:\n- 'You always...' / 'You never...' (global labels)\n- The praise sandwich used as a trick (people learn to ignore the bread)\n- Feedback by email when emotions are involved\n\nPRACTISE ON POSITIVE FEEDBACK TOO:\n'In the call with the help desk (S), you paused and asked for the ticket number (B) -\nthat is exactly the verification step that stops vishing (I). Keep doing it.'",
+    "explain": "Practise this week on one piece of positive feedback and one improvement point, with a colleague, friend or classmate on a low-stakes topic. Good looks like: one specific behaviour, no adjectives about personality, the other person talks more than you, and you agree a concrete next step together. Afterwards ask them: 'Was that useful or did it feel like criticism?' and adjust."
+  },
+  "terms": [
+    {
+      "term": "Industrial-organisational (I-O) psychology",
+      "def": "The science of people at work: selection, training, motivation, leadership, teams, wellbeing and safety. Called occupational or work psychology in the UK.",
+      "use": "\"Before we buy another awareness platform, let's get an I-O psychology view on what behaviour we actually want to change.\""
+    },
+    {
+      "term": "Psychological safety",
+      "def": "A team's shared belief that it is safe to take interpersonal risks: ask questions, admit mistakes, raise concerns, disagree with seniors (Edmondson 1999).",
+      "use": "\"Near-miss reports dropped after the reorganisation - I suspect psychological safety fell, not risk.\""
+    },
+    {
+      "term": "Goal-setting theory",
+      "def": "Locke and Latham's well-supported finding that specific, challenging, accepted goals with feedback usually raise performance more than 'do your best'.",
+      "use": "\"Using goal-setting theory, let's replace 'be more secure' with 'report suspected phishing within 10 minutes'.\""
+    },
+    {
+      "term": "Hawthorne effect",
+      "def": "The idea that people change behaviour because they know they are being observed, named after Western Electric studies in the 1920s-30s. Later re-analyses (e.g. Levitt & List 2011) found the original evidence much weaker than the legend.",
+      "use": "\"Phishing reports spiked during audit week - could be a Hawthorne effect, so let's see if it lasts.\""
+    },
+    {
+      "term": "Supervised practice hours",
+      "def": "The logged hours of client work under a qualified supervisor that licensing bodies require before independent practice - for example, US states typically require around 2,000-4,000 hours for psychologist or counsellor licences (rules vary by state).",
+      "use": "\"I can't apply for my LPC yet - I still need about 1,500 supervised practice hours and the exam.\""
+    },
+    {
+      "term": "Job demands-resources model",
+      "def": "A model of wellbeing at work (Demerouti, Bakker and colleagues, 2001): high demands drain people toward burnout, while resources such as support, autonomy and feedback protect them and fuel engagement.",
+      "use": "\"Under the job demands-resources model, the SOC's burnout isn't just workload - they also lack autonomy and feedback.\""
+    },
+    {
+      "term": "Human risk management",
+      "def": "The security discipline that measures and reduces risky human behaviour (clicking, password reuse, unverified payments) using behavioural science, data and culture, rather than only annual training.",
+      "use": "\"We're moving from compliance training to human risk management: measuring report rates, MFA adoption and verification habits.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Edmondson found that better-led hospital teams reported MORE medication errors. What was the best explanation?",
+      "options": [
+        "Good leaders took on harder patients, so errors rose",
+        "Those teams were more willing to speak up about errors, so more were reported and fixed",
+        "Good leaders were too relaxed about standards",
+        "Error reporting systems were broken in those wards"
+      ],
+      "answer": 1,
+      "why": "The difference was in reporting, not in error-making. Psychological safety made people willing to surface mistakes, which is what allows learning."
+    },
+    {
+      "q": "Which hiring method has the strongest evidence for predicting job performance among these options?",
+      "options": [
+        "An unstructured conversational interview with a senior manager",
+        "An MBTI type assessment",
+        "Handwriting analysis",
+        "A structured interview with job-based questions and anchored rating scales"
+      ],
+      "answer": 3,
+      "why": "Structured interviews are among the most valid predictors (about .42 in Sackett et al. 2022). MBTI and handwriting analysis are not valid selection tools; unstructured interviews are much weaker."
+    },
+    {
+      "q": "A manager tells an analyst: 'You're sloppy.' Based on Kluger & DeNisi (1996), why is this feedback likely to backfire?",
+      "options": [
+        "It shifts attention to the person's self-image instead of the task",
+        "Feedback never works for technical staff",
+        "It is too specific",
+        "It was not given in writing"
+      ],
+      "answer": 0,
+      "why": "Feedback aimed at the self triggers defensiveness and distraction. Task-focused feedback on a specific behaviour and its impact is much more likely to help."
+    },
+    {
+      "q": "In the UK, someone with a psychology degree but no doctorate or HCPC registration wants to advertise therapy. Which title would be ILLEGAL for them to use?",
+      "options": [
+        "Wellbeing coach",
+        "Psychology graduate",
+        "Clinical psychologist",
+        "Peer supporter"
+      ],
+      "answer": 2,
+      "why": "'Clinical psychologist' is an HCPC protected title. The others are not protected, though ethics still require honesty about training."
+    },
+    {
+      "q": "A security team wants one headline metric for its phishing programme that reflects a healthy culture. Which is best?",
+      "options": [
+        "Number of people named for clicking",
+        "Percentage of staff who completed the annual video",
+        "Lowest possible click rate, whatever it takes",
+        "Report rate and time-to-first-report on simulated and real phishing"
+      ],
+      "answer": 3,
+      "why": "Reporting shows people are engaged and feel safe to speak up, and fast reports let defenders protect everyone. Shaming can lower clicks while killing reports."
+    }
+  ],
+  "talk": {
+    "scenario": "A CISO asks you: 'Our phishing click rate is low, but we keep finding real incidents late. What's going on, and what would you change?'",
+    "model": "A low click rate can hide a silent culture: if people fear blame, they don't report, and late reporting is where the damage happens. I'd measure psychological safety and report rate, not just clicks, and check whether our messaging or managers punish mistakes. Using goal-setting theory, I'd set a clear, specific target like 'report within 10 minutes' and give fast, task-focused feedback. Framed as human risk management, success is a team that speaks up quickly, not one that never slips."
+  },
+  "reflect": "Think of the best team you have ever been part of. Could the most junior person disagree with the leader? What did the leader do, specifically, when someone admitted a mistake - and what would you copy if you led a team tomorrow?"
+}

@@ -1,0 +1,208 @@
+{
+  "day": 21,
+  "week": 3,
+  "title": "Counselling skills, ethics and the hardest conversation",
+  "theme": "Therapy skills",
+  "minutes": 55,
+  "mindset": "Helping is less about having the right answer and more about listening so well that the person hears themselves - and knowing exactly when to bring in more help.",
+  "cards": [
+    {
+      "title": "Microskills: the building blocks",
+      "body": "In the late 1960s Allen Ivey broke counselling into teachable **microskills**, like learning chords before songs. The core set is **OARS**, popularised by motivational interviewing: **O**pen questions (\"What has this week been like?\"), **A**ffirmations (noticing real strengths: \"You kept going despite that\"), **R**eflections (saying back the meaning you heard) and **S**ummaries (gathering several points together). Add **attending**: open posture, eye contact suited to the culture, and a calm voice. These skills are useful in friendship, management, sales calls and incident response, not just therapy."
+    },
+    {
+      "title": "Reflections: the power tool",
+      "body": "A **simple reflection** repeats or rephrases: \"You're exhausted.\" A **complex reflection** adds a guess at meaning or feeling: \"You're exhausted, and it sounds like nobody notices how much you carry.\" Reflections are statements, not questions, so your voice goes down at the end. Why do they work? They prove you listened, let the person correct you, and invite them to go deeper. Skilled MI practitioners aim for about two reflections per question. Beginners ask question after question, which feels like an interrogation."
+    },
+    {
+      "title": "Empathy vs sympathy, and silence",
+      "body": "**Sympathy** is feeling *for* someone from the outside: \"Oh, poor you.\" **Empathy** is understanding *with* them from the inside: \"That sounds lonely.\" Sympathy can create distance; empathy creates connection. Rescuing (\"At least...\", \"You should...\") usually comes from our own discomfort. **Silence** is a skill too: a pause of a few seconds after something heavy gives the person room to continue. Most beginners rush to fill it. Count to five in your head. Often the most important sentence comes after the silence."
+    },
+    {
+      "title": "Boundaries and dual relationships",
+      "body": "A **boundary** is the frame that keeps the helping relationship safe: time, place, role, touch, money, contact outside sessions. A **dual relationship** is when the helper has a second role with the client - friend, employer, landlord, romantic partner, business partner. Codes (APA, BACP, HCPC) prohibit sexual relationships with clients and warn against other dual roles because power and objectivity get muddled. In small communities, villages and churches, some overlap is unavoidable; professionals then discuss it in supervision and set clear limits."
+    },
+    {
+      "title": "Confidentiality and its limits",
+      "body": "Confidentiality is the foundation of trust, but it is **not absolute**. Professionals explain the limits in the first session: serious risk of harm to self or others, child or vulnerable-adult safeguarding concerns, court orders, and some legal duties (for example terrorism in UK law). The landmark US case *Tarasoff* (1976) created a 'duty to protect' identifiable people threatened by a client. Sharing should be the minimum necessary, ideally with the client's knowledge. Never promise a friend 'I won't tell anyone, whatever you say.'"
+    },
+    {
+      "title": "Supervision is not optional",
+      "body": "**Clinical supervision** is regular, structured reflection on your work with an experienced practitioner. It protects clients (a second pair of eyes on risk and blind spots), develops skill, and protects the helper. In the UK, BACP expects counsellors to have supervision throughout their careers, not just in training. Even peer supporters and volunteers on helplines have a supervisor or duty lead. The rule for everyone: you never carry a risk decision alone. 'I'd like to talk this through with my supervisor' is a sign of professionalism, not weakness."
+    },
+    {
+      "title": "Burnout, vicarious trauma and self-care",
+      "body": "Christina **Maslach** described burnout as three parts: emotional exhaustion, cynicism or depersonalisation (seeing people as cases), and reduced sense of accomplishment. ICD-11 lists burnout as an occupational phenomenon, not a medical diagnosis. **Vicarious trauma** is the change in a helper's worldview after repeatedly hearing traumatic stories; **compassion fatigue** is similar. Signs: dread before work, numbness, irritability, intrusive images. What helps: manageable caseloads, supervision, peer support, real breaks, sleep, and organisations that treat staff wellbeing as a safety issue, not a personal failing."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The suicide-risk conversation (for non-specialists)",
+      "analogy": "Like first aid for a bleeding wound: you do not perform surgery, but you act calmly, apply pressure, stay with the person and get them to the people who can treat them.",
+      "how": [
+        "Notice warning signs: talk of being a burden or wanting to die, hopelessness, withdrawal, giving things away, sudden calm after a crisis, increased drinking, a recent loss or shame.",
+        "Ask directly and calmly: 'Sometimes when people feel this bad they think about suicide. Are you thinking about killing yourself?' Use the word. Research (for example Dazzi et al., 2014) finds asking does not plant the idea and often brings relief.",
+        "Listen without judging, arguing or rushing to fix. Reflect: 'It sounds like the pain feels unbearable right now.'",
+        "Ask about immediacy and safety: 'Do you have a plan? Do you have access to anything you could use?' If yes or unsure, it is an emergency.",
+        "Stay with them (in person or on the phone) and connect to help now: emergency services, a crisis line, their GP or mental-health team. Help them make the call or make it together.",
+        "Where possible, help reduce access to means (with their agreement and support from others) and involve trusted people.",
+        "Follow up later, and debrief with your supervisor, manager or someone you trust. Never keep it secret and never handle it alone."
+      ],
+      "thinking": "Professionals hold two truths: you cannot predict suicide reliably (risk scales alone are poor predictors, as NICE 2022 guidance warns), and you can always respond. So they focus less on scoring risk and more on connection, safety planning, reducing access to means and getting the right people involved. Trained clinicians use structured tools like the Columbia scale (C-SSRS) and a collaborative safety plan (Stanley & Brown).",
+      "risks": "Avoiding the word 'suicide' out of fear, promising secrecy, minimising ('you have so much to live for'), arguing about whether life is worth living, leaving the person alone when risk is high, or trying to be their only support. Helpers who are not trained should never try to assess or manage risk on their own.",
+      "best": "Ask, listen, stay, connect. Know your local numbers in advance: in the US call or text 988; in the UK Samaritans 116 123 or NHS 111 (999 if life is at immediate risk); in Nigeria call 112 for emergencies and know a current crisis line from a reputable Nigerian mental-health organisation or findahelpline.com. Then use supervision or support for yourself."
+    },
+    {
+      "name": "A helping conversation in four phases",
+      "analogy": "Like a good doctor's visit: welcome, listen to the story, check you got it right, agree next steps.",
+      "how": [
+        "Contract: agree time, purpose and confidentiality limits ('What we say stays between us unless I'm worried about your safety or someone else's').",
+        "Explore: open questions and reflections to understand their world. Resist solving.",
+        "Focus: summarise and ask what matters most ('Of all that, what feels most important to talk about?').",
+        "Close: agree a small next step or resource, check how they are leaving, and plan follow-up or referral."
+      ],
+      "thinking": "Skilled helpers listen for what is not said, notice their own reactions, and ask themselves 'Whose agenda is this?' every few minutes. They match the depth of the conversation to the time and role available.",
+      "risks": "Opening up deep material with no time to close it safely ('opening a wound and leaving'). Advice-giving too early. Over-promising availability ('call me any time, day or night') which burns out the helper and creates dependency.",
+      "best": "Hold the frame, stay within your role, close carefully, and refer on when the need is beyond your training. Signposting is a skill, not a failure."
+    }
+  ],
+  "story": {
+    "title": "Tarasoff v. Regents of the University of California (1976)",
+    "body": "In 1969 Prosenjit Poddar, a student receiving counselling at the University of California, Berkeley, told his psychologist he intended to kill Tatiana Tarasoff, a young woman who had rejected him. The psychologist alerted campus police; Poddar was briefly detained and released. No one warned Tatiana. Two months later he killed her. Her parents sued. In 1976 the California Supreme Court ruled that therapists have a duty to use reasonable care to protect identifiable people threatened by a client: 'The protective privilege ends where the public peril begins.' Laws now vary by state and country, but the lesson is universal: confidentiality has limits, and clients should hear them upfront."
+  },
+  "hunt": "A peer-support volunteer talks with a colleague after work.\n\nColleague: \"I don't see the point any more. Everyone would be better off without me. Promise you won't tell anyone?\"\nVolunteer: \"I promise. Don't talk like that - you've got a great family! Let's get a drink and take your mind off it.\"\n\nThe volunteer tells no one. What is the problem?\n\nAnswer: 'Better off without me' is a recognised warning sign, yet the volunteer never asked directly about suicide. They promised a secret they cannot ethically keep when life may be at risk, minimised the pain, and suggested alcohol, which can raise risk. Better: 'Thank you for telling me. Are you thinking about suicide?' Then listen, stay, connect them to a GP, crisis line or emergency service, and tell a supervisor.",
+  "lab": {
+    "title": "Score a helping conversation",
+    "goal": "Code a short transcript the way trainers code counselling skills, and calculate a reflection-to-question ratio.",
+    "steps": [
+      "Read the helper's lines in the transcript.",
+      "Code each helper line as Q (question), SR (simple reflection), CR (complex reflection), A (affirmation), S (summary) or ADV (advice).",
+      "Count the codes and calculate reflections divided by questions.",
+      "Rewrite the weakest line."
+    ],
+    "numbers": [
+      {
+        "label": "Transcript (helper lines)",
+        "calc": "1 'What's been going on?' 2 'Why didn't you tell your boss?' 3 'Did you try talking to HR?' 4 'You should just quit.' 5 'So you feel stuck.' 6 'Have you slept?'",
+        "explain": "Codes: 1 Q (open), 2 Q (closed and blaming 'why'), 3 Q (closed), 4 ADV, 5 SR, 6 Q (closed)."
+      },
+      {
+        "label": "Ratio",
+        "calc": "Reflections = 1 (line 5). Questions = 4. Ratio = 1 / 4 = 0.25",
+        "explain": "Far below the roughly 1:1 that MI coding systems (MITI) treat as basic proficiency, and the 2:1 for competence. It feels like an interrogation plus advice."
+      },
+      {
+        "label": "Rewrite of line 4",
+        "calc": "'You should just quit' -> 'Part of you wants out, and part of you is worried about money.' (CR)",
+        "explain": "A complex, double-sided reflection invites them to explore the dilemma rather than defend against advice."
+      }
+    ],
+    "answer": "The helper asked mostly closed questions, used a blaming 'why', gave premature advice and only one reflection. A stronger version: one open question, then two or three reflections, an affirmation of a real strength, a summary, and only then 'What options have you been thinking about?' If sleep loss and hopelessness emerge, ask directly about safety."
+  },
+  "tech": {
+    "title": "Skill drill: ask, listen, stay, connect",
+    "why": "Many people who die by suicide show warning signs or contact someone beforehand (a review by Luoma and colleagues, 2002, found about 45% had seen a primary-care doctor in the month before), and many helpers freeze because they fear saying the wrong thing. Rehearsing the words out loud is what turns knowledge into action. This drill is for everyday helpers and peer supporters; it is not risk assessment or treatment, which belong to trained professionals.",
+    "lang": "drill",
+    "code": "PREPARE (once): Save local crisis/emergency numbers in your phone now.\n  US 988 | UK Samaritans 116 123, NHS 111, 999 | Nigeria 112 + a current\n  crisis line from a reputable Nigerian mental-health organisation.\n\n1. NOTICE: 'You've seemed really low lately, and I'm worried about you.'\n2. ASK DIRECTLY (calm voice, use the word):\n   'Sometimes when people feel this bad, they think about suicide.\n    Are you thinking about killing yourself?'\n3. LISTEN, DON'T FIX:\n   'Thank you for telling me.' / 'It sounds unbearable right now.'\n   (Pause. Count to five. Let them talk.)\n4. CHECK SAFETY NOW:\n   'Are you safe right now? Have you thought about how?\n    Do you have anything with you that you could use?'\n5. STAY + CONNECT:\n   'I'm not going anywhere. Let's call [crisis line / GP / 988] together.'\n   Immediate danger -> emergency services now.\n6. NO SECRETS:\n   'I care about you too much to keep this to myself. Let's decide together\n    who else we tell.'\n7. FOLLOW UP + LOOK AFTER YOU:\n   Check in the next day. Talk it through with a supervisor or someone you trust.",
+    "explain": "Say the step-2 question aloud five times today until your voice stays steady; that is the hardest part. Role-play steps 1-6 with a friend using a made-up character, never by probing a real person's history. Good looks like: direct words, short sentences, more listening than talking, and a call made together. If you are ever in this situation for real, your job is to connect, not to judge risk alone. If these questions apply to you, please contact a crisis line or someone you trust today."
+  },
+  "terms": [
+    {
+      "term": "OARS",
+      "def": "Four core counselling microskills from motivational interviewing: Open questions, Affirmations, Reflections and Summaries.",
+      "use": "\"Your session was mostly questions; use more OARS - especially reflections and a summary.\""
+    },
+    {
+      "term": "Complex reflection",
+      "def": "A reflection that goes beyond repeating words, adding a reasonable guess at the deeper meaning, feeling or unspoken side of what the person said.",
+      "use": "\"A complex reflection like 'You're tired of being the strong one' got her talking far more than another question would.\""
+    },
+    {
+      "term": "Dual relationship",
+      "def": "When a helper holds a second role with a client (friend, employer, business partner, romantic partner), which risks exploitation and loss of objectivity.",
+      "use": "\"Counselling my own staff member would be a dual relationship, so I referred him to the employee assistance programme.\""
+    },
+    {
+      "term": "Duty to protect",
+      "def": "A legal and ethical duty, from the Tarasoff case, for therapists to take reasonable steps to protect an identifiable person threatened by a client. Details vary by jurisdiction.",
+      "use": "\"Given the specific threat against his ex-partner, we need to consider our duty to protect and consult a senior colleague today.\""
+    },
+    {
+      "term": "Clinical supervision",
+      "def": "Regular, structured reflection on one's helping work with an experienced practitioner, to protect clients, develop skill and support the helper.",
+      "use": "\"I'll take the risk question to clinical supervision this afternoon before our next session.\""
+    },
+    {
+      "term": "Vicarious trauma",
+      "def": "Lasting changes in a helper's beliefs and emotions caused by repeated exposure to other people's traumatic stories.",
+      "use": "\"After a year on the abuse helpline, she recognised vicarious trauma: nightmares and seeing danger everywhere.\""
+    },
+    {
+      "term": "Safety plan",
+      "def": "A written, personalised plan made with a trained professional listing warning signs, coping steps, people and places for distraction, contacts and crisis lines, and steps to reduce access to means.",
+      "use": "\"Before discharge, the nurse and the patient completed a safety plan together and shared it with his sister.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A friend hints they 'won't be around much longer'. What does the evidence say about asking directly whether they are thinking about suicide?",
+      "options": [
+        "Asking may plant the idea, so hint gently instead",
+        "Only a psychiatrist is allowed to ask",
+        "Asking directly does not increase risk and often brings relief; it opens the door to help",
+        "Ask only if they bring up suicide first"
+      ],
+      "answer": 2,
+      "why": "Reviews such as Dazzi et al. (2014) found no increase in suicidal thinking from asking. Directness shows you can handle the answer."
+    },
+    {
+      "q": "Which is a complex reflection?",
+      "options": [
+        "\"Why did you do that?\"",
+        "\"It sounds like you're angry, and underneath it you feel let down by someone you trusted.\"",
+        "\"You should talk to your manager.\"",
+        "\"How many hours did you sleep?\""
+      ],
+      "answer": 1,
+      "why": "It is a statement that adds a reasonable guess at deeper meaning. The others are questions or advice."
+    },
+    {
+      "q": "A client asks you to promise never to tell anyone anything they say. What is the professional response?",
+      "options": [
+        "Explain confidentiality and its limits, such as serious risk to them or others, before they share",
+        "Promise, because trust matters most",
+        "Refuse to see them",
+        "Agree, then break the promise if needed without telling them"
+      ],
+      "answer": 0,
+      "why": "Confidentiality is vital but not absolute. Explaining the limits upfront is honest and protects both parties."
+    },
+    {
+      "q": "A counsellor notices numbness, dread before sessions and seeing clients as 'cases'. Which framework best describes this?",
+      "options": [
+        "Transference",
+        "A dual relationship",
+        "Change talk",
+        "Burnout (Maslach): exhaustion, depersonalisation and reduced accomplishment"
+      ],
+      "answer": 3,
+      "why": "These map onto Maslach's three burnout dimensions. Supervision, workload changes and support are the right response."
+    },
+    {
+      "q": "A volunteer learns a caller has a plan and the means to end their life tonight. What is correct?",
+      "options": [
+        "Try to talk them out of it alone and keep it confidential",
+        "Give them a thought record to complete",
+        "Stay with them, involve emergency or crisis services now, and inform the supervisor or duty lead",
+        "End the call and send a follow-up message tomorrow"
+      ],
+      "answer": 2,
+      "why": "A plan plus means is an emergency. The helper's role is to stay connected and bring in professional help immediately, never to manage it alone."
+    }
+  ],
+  "talk": {
+    "scenario": "At an interview for a peer-support coordinator role, the panel asks: \"A volunteer tells you a service user said they're thinking about ending their life. Walk us through what should happen.\"",
+    "model": "First I'd check immediacy: is the person safe right now, and do they have a plan or access to means? If there's immediate danger, emergency services are called and someone stays connected with them. If not immediate, the volunteer should have asked directly, listened, and helped the person connect with their GP, mental-health team or a crisis line, and I'd make sure that happens today with a warm handover. Confidentiality has limits here, so I'd document it and escalate to our clinical lead or duty manager. Then I'd debrief the volunteer in supervision, because nobody should carry a risk conversation alone, and check how they're coping."
+  },
+  "reflect": "Think of the last time someone told you something painful. Did you listen, advise, or change the subject? Write down the exact words you would now use to ask a friend directly about suicide, and save one crisis number for your country in your phone today."
+}

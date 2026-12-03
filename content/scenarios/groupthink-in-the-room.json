@@ -1,0 +1,145 @@
+{
+  "id": "groupthink-in-the-room",
+  "title": "Groupthink in the room",
+  "area": "Social psychology",
+  "after": 10,
+  "days": [10, 29],
+  "minutes": 7,
+  "role": "You are the newest member of the product leadership team at a fast-growing Lagos fintech, three months into the job.",
+  "setting": "Monday, 9am, the glass meeting room. The CEO, Mr Ade, wants to launch a new instant-loan feature on Friday, in time for a big partner bank's announcement. Seven senior people are around the table; most have worked together for years. Over the weekend Chioma, the quality assurance lead, who is not in this meeting, sent you test results: in about 3 percent of test cases, loans were approved for the wrong customer profile. She wrote: 'I flagged it twice. Nobody wants to hear it.'",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "We're all agreed, right?",
+      "text": "Mr Ade finishes an energetic five-minute pitch about the launch. 'This is our moment. The bank is counting on us. We're all agreed, right?' Heads nod around the table. Nobody looks at anyone else. You have Chioma's results open on your laptop. Your stomach tightens: you're new, and everyone here seems sure.",
+      "data": "QA test summary (Chioma, Sunday 22:40)\nTest cases run: 2,000\nLoans approved for wrong customer profile: 61 (about 3%)\nRoot cause: not yet known\nStatus: flagged to engineering twice, no response",
+      "choices": [
+        {
+          "label": "Speak up calmly with the data, framed around the shared goal: 'I want this launch to succeed, so I need to flag something. QA found wrong approvals in about 3 percent of tests, cause unknown. Can we look at it before we commit?'",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Strong. You used evidence, not opinion, and tied dissent to the group's goal, which makes it easier to hear. In Asch's studies a single ally cut conformity sharply. One clear voice often gives quiet doubters permission to speak."
+        },
+        {
+          "label": "Stay quiet now and mention it to Mr Ade privately later in the week.",
+          "next": "n1b",
+          "points": 4,
+          "feedback": "Understandable for a newcomer, but the decision is being made now. Silence in the meeting gets read as agreement, which feeds the illusion of unanimity. Later in the week may be too late to change course."
+        },
+        {
+          "label": "Make a joke: 'Sure, what could possibly go wrong?'",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "Sarcasm signals doubt without giving anyone anything to act on, and it's easy to laugh off. If you have evidence, state it plainly. Hinting lets the group stay comfortable."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "Decision made",
+      "text": "The meeting closes: 'Great. Friday it is.' In the corridor, two colleagues mutter to you that they had worries about the timeline but 'didn't want to be the one'. Chioma messages: 'Did you raise it?' The launch is four days away.",
+      "choices": [
+        {
+          "label": "Go to Mr Ade today with Chioma and the test data, and ask him directly to reopen the decision before launch.",
+          "next": "n3",
+          "points": 7,
+          "feedback": "Good recovery. Notice what you just learned: other people privately disagreed too. That is pluralistic ignorance, everyone thinking they're the only doubter. Bringing evidence and the expert to the decision-maker is the right escalation."
+        },
+        {
+          "label": "Let it go. You're new, and the decision has been made by people with more experience.",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "Seniority doesn't make the bug go away. You hold safety-relevant evidence the decision-makers haven't properly seen. Staying quiet now makes you part of the failure you can see coming."
+        }
+      ]
+    },
+    "n2": {
+      "title": "Are you a team player?",
+      "text": "The room goes still. Mr Tunji, the longest-serving director, sighs: 'Every launch has bugs. We fix them after. We don't have time for negativity this week. Are you a team player or not?' A few people look at the table. Mr Ade says nothing, watching you.",
+      "choices": [
+        {
+          "label": "Stay calm and separate the person from the problem: 'I am, which is why I'm raising it. Can we take ten minutes for a pre-mortem? Imagine it's three months after launch and this has gone badly. What went wrong?'",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Excellent. Mr Tunji is applying direct pressure on a dissenter, a classic groupthink symptom. A pre-mortem turns doubt from disloyalty into a task everyone does together, so others can raise concerns without sticking their necks out."
+        },
+        {
+          "label": "Back down: 'Sorry, you're right. I'm sure engineering can patch it.'",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "Very human: this is exactly the conformity pressure Asch and Janis described. But the data hasn't changed, only the social cost of saying it. Backing down also teaches the room that dissent gets punished."
+        },
+        {
+          "label": "Push back hard: 'With respect, launching a known bug in a loan product is reckless.'",
+          "next": "n1b",
+          "points": 3,
+          "feedback": "Your point is valid, but calling senior colleagues reckless makes them defend their pride instead of examining the evidence. The meeting hardens and Mr Ade shuts it down. Firm on facts, soft on people works better."
+        }
+      ]
+    },
+    "n3": {
+      "title": "The doubts come out",
+      "text": "With the problem on the table, the mood shifts. The head of compliance admits the central bank's consumer lending rules worry her. An engineer says the root cause could be in the credit-scoring service, used elsewhere too. Mr Ade rubs his face: 'Fine. So what are our options? The bank expects something Friday.'",
+      "choices": [
+        {
+          "label": "Lay out options with clear criteria: a short delay to find the root cause, or a limited launch to a small group with a feature flag (an off switch), explicit stop rules and a named owner. Suggest getting Chioma in to brief everyone.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "This is good decision hygiene: several options, agreed criteria, a reversible step, and the expert in the room. You're not blocking the business goal; you're making it safer to reach. Leaders find options much easier to accept than a flat no."
+        },
+        {
+          "label": "Insist the whole launch is cancelled until every bug is fixed.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "Safe, but all-or-nothing positions trigger resistance and ignore real trade-offs. 'Every bug fixed' is never achievable. Proportionate options keep you credible and in the room for future decisions."
+        },
+        {
+          "label": "Suggest a quick show of hands, right after Mr Ade has said what he prefers.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Public votes after the boss speaks are a conformity machine: people follow the leader's signal. If you want honest views, collect them before the leader speaks, or anonymously."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Never again",
+      "text": "The team agrees on a two-week delay and a small pilot with an off switch. Afterwards Mr Ade calls you in. 'That was uncomfortable, and you were right. How do we stop this happening again? Half the room had doubts and nobody said anything.'",
+      "choices": [
+        {
+          "label": "Suggest process changes: the leader speaks last, a rotating devil's advocate or red team, written views collected before meetings, pre-mortems for big decisions, and publicly thanking people who raise problems.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "These are Janis's own remedies plus modern psychological safety practice. They work because they change incentives and structure, not personalities. Thanking dissent in public is the fastest way to show it's safe."
+        },
+        {
+          "label": "Suggest hiring more people with strong, disagreeable personalities.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "Diverse views help, but if the culture still punishes dissent, new people will conform too, just as you nearly did. Structure and safety matter more than personality."
+        },
+        {
+          "label": "Suggest a rule that all major decisions must be unanimous.",
+          "next": "end-ok",
+          "points": 1,
+          "feedback": "This backfires. Requiring unanimity increases pressure to conform, because now one doubter 'blocks' everyone. The goal is to surface disagreement, not to make agreement compulsory."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A safer launch, and a better team",
+      "text": "The root cause turns out to be a data-mapping error that also affected an older product. The pilot launches two weeks later with no wrong approvals. The partner bank is relieved, not annoyed. Mr Ade starts speaking last in meetings and opens each launch review with a pre-mortem. Chioma's team now presents directly to leadership. Six months on, people say the leadership meetings are noisier, and decisions are better."
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Disaster avoided, habits unchanged",
+      "text": "The worst outcome is avoided, but how you got there leaves friction: either an all-or-nothing stand that strained relationships, a vote that followed the boss, or fixes that don't change how the team decides. The underlying pattern is still there: senior voices first, doubts in corridors. Next time, someone else may not have test data in hand. Avoiding one bad decision is good; changing how decisions are made is better."
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Launched on Friday",
+      "text": "The feature launches on schedule. Within a month, hundreds of loans have gone to customers who should have been declined; defaults rise and a regulator asks questions. Social media spreads screenshots. In the post-incident review, the QA warnings are found in email, and several leaders admit they had doubts but assumed everyone else was confident. The company didn't lack information. It lacked a room where it was safe to say it."
+    }
+  },
+  "debrief": "Groupthink happens when a cohesive group values agreement more than accuracy, especially under time pressure with a strong leader. Symptoms include an illusion of unanimity, self-censorship, direct pressure on dissenters and 'mindguards' who keep bad news out. Conformity research (Asch) shows that one ally dramatically reduces pressure to go along, and pluralistic ignorance means many people privately share your doubts. Psychological safety, the shared belief that you won't be punished for speaking up, predicts how well teams learn. Professionals dissent with evidence, link it to shared goals, and propose structures: leader speaks last, pre-mortems, red teams, anonymous input. Note that Janis's model is influential but only partly supported by later research; the remedies are useful regardless.",
+  "real": "Irving Janis coined 'groupthink' in 1972, analysing the Bay of Pigs invasion. Before the 1986 Challenger launch, Morton Thiokol engineers warned about O-rings in cold weather but were overruled. Solomon Asch's line studies (1951) showed conformity and the power of one dissenter. Amy Edmondson (1999) defined team psychological safety; Google's Project Aristotle (2015) found it the strongest factor in effective teams. Gary Klein described the pre-mortem in 2007."
+}

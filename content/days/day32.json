@@ -1,0 +1,221 @@
+{
+  "day": 32,
+  "week": 5,
+  "title": "Negotiation, crisis negotiation and forensic psychology",
+  "theme": "Negotiation & Forensic",
+  "minutes": 50,
+  "mindset": "Whether it is a salary, a hostage or a suspect, the person who listens best usually learns the most - and pressure that forces words out often produces the wrong words.",
+  "cards": [
+    {
+      "title": "Negotiation is joint problem-solving",
+      "body": "In *Getting to Yes* (1981), Roger Fisher and William Ury of the Harvard Negotiation Project set out **principled negotiation**: separate the people from the problem; focus on interests, not positions; invent options for mutual gain; insist on objective criteria. Classic example: two people want one orange. Splitting it in half is a compromise. But one wants the juice and the other the peel for baking - asking 'why?' lets both get 100%. Positions are what people say they want; interests are why they want it."
+    },
+    {
+      "title": "BATNA and ZOPA: your power and your space",
+      "body": "Your **BATNA** (Best Alternative To a Negotiated Agreement) is what you will do if this deal fails - another job offer, another supplier. A strong BATNA is your real power; never accept a deal worse than it. The **ZOPA** (Zone Of Possible Agreement) is the overlap between the lowest you will accept and the most the other side will give. No overlap, no deal. Analogy: when buying a car, the dealer down the road is your BATNA, and the range between your budget and the dealer's minimum is the ZOPA."
+    },
+    {
+      "title": "Anchors, first offers and fairness",
+      "body": "The first number on the table pulls the final outcome toward it (anchoring, Day 6). Studies such as Galinsky and Mussweiler (2001) found that whoever made the first offer often got a better deal, especially when they knew the market. So prepare an ambitious but justifiable anchor using objective criteria (salary surveys, market prices). If the other side anchors absurdly, do not counter-offer straight away; name it ('That's far from market data') and re-anchor. Ethical line: tough is fine, lying about facts is not."
+    },
+    {
+      "title": "Crisis negotiation: slow it down",
+      "body": "Police crisis negotiators handle barricades, suicide attempts, kidnaps and hostage situations. Their main tool is time and listening, not clever tricks. After the 1993 Waco siege, which ended in a fire with about 76 deaths, reviews criticised mixing tactical pressure with negotiation, and the FBI created its Critical Incident Response Group in 1994. Most crisis incidents are actually people in emotional distress, not criminal masterminds. Analogy: a boiling pot - you turn the heat down first, then you cook."
+    },
+    {
+      "title": "Forensic psychology: what it really is",
+      "body": "Forensic psychologists apply psychology to law: assessing risk of reoffending, fitness to stand trial, mental state, treatment in prisons, and witness and suspect interviewing. It is mostly report-writing, assessment and rehabilitation, not chasing killers. **Criminal profiling** as seen on TV has weak scientific support: reviews (e.g. Snook and colleagues, 2007) found little evidence that profilers beat trained detectives or even educated laypeople. Geographic profiling (where offenders live relative to crimes) has better data behind it."
+    },
+    {
+      "title": "Psychopathy: a measured concept, not an insult",
+      "body": "Robert Hare's **PCL-R** (Psychopathy Checklist-Revised; 1991, 2nd edition 2003) scores 20 items (superficial charm, lack of remorse, impulsivity, criminal versatility) from 0-2 each, total 0-40, using an interview plus file records. A score of about 30 is a common research cut-off in North America (often lower, around 25, in UK studies). It predicts reoffending moderately, but only trained clinicians should use it, and labels can follow people for life. 'Psychopath' is not a DSM diagnosis; the nearest is antisocial personality disorder."
+    },
+    {
+      "title": "Interrogation vs investigative interviewing",
+      "body": "Accusatory interrogation (e.g. the US-developed Reid technique) assumes guilt and uses pressure, isolation, 'minimisation' (offering moral excuses) and sometimes lies about evidence. After miscarriages of justice like the Guildford Four, England and Wales moved to the **PEACE model** in the early 1990s: gather information, not confessions. The Innocence Project reports false confessions in about a quarter to a third of US DNA exonerations. The 2021 Méndez Principles now urge rapport-based, non-coercive interviewing worldwide."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The Behavioural Change Stairway Model",
+      "analogy": "Like climbing stairs: you cannot jump to the top step; each step holds you up for the next one.",
+      "how": [
+        "Developed at the FBI Crisis Negotiation Unit (Vecchi, Van Hasselt and Romano, 2005, from earlier FBI work).",
+        "Step 1 Active listening: let them talk; use minimal encouragers ('mm', 'go on'), paraphrasing, emotional labelling, open questions, effective pauses.",
+        "Step 2 Empathy: show you understand how they feel ('It sounds like you feel nobody has listened to you for months').",
+        "Step 3 Rapport: trust builds as they feel understood.",
+        "Step 4 Influence: only now can you suggest options ('What would help you feel safe enough to come out?').",
+        "Step 5 Behavioural change: they act - release a hostage, put down a weapon, accept help."
+      ],
+      "thinking": "Negotiators ask 'What does this person need to feel heard?' before 'How do I get them out?'. They treat time as an ally: emotions peak and fall, and rational thinking returns. Their rule: never rush the lower steps to reach the top.",
+      "risks": "Using it as a script without real empathy; pushing for influence too early; negotiating alone without a team (primary, secondary, coach, intelligence); making promises that cannot be kept. In everyday life, the same steps can be twisted into manipulation by fake empathy.",
+      "best": "Team-based, recorded, supervised, with mental-health professionals advising. Outside policing, the same listening steps help counsellors, managers and help-desk staff calm angry callers - honestly, without deception."
+    },
+    {
+      "name": "Tactical empathy and labelling (Chris Voss)",
+      "analogy": "Like naming a storm: once you say 'that sounds frustrating', the feeling has a name and loses some of its force.",
+      "how": [
+        "Mirroring: repeat the last few key words as a question ('...you can't approve it?') to invite more detail.",
+        "Labelling: 'It seems like...', 'It sounds like...' to name emotions and concerns.",
+        "Accusation audit: name the negatives they may feel about you before they say them ('You probably think this offer is unfair').",
+        "Calibrated questions: 'How am I supposed to do that?' or 'What would make this work for you?' invite problem-solving."
+      ],
+      "thinking": "Voss, a former FBI lead international kidnapping negotiator, popularised these in *Never Split the Difference* (2016). Professionals see 'tactical empathy' as understanding the other side's feelings and perspective, not agreeing with them. Evidence: affect labelling has lab support (Lieberman and colleagues, 2007, found naming feelings reduced amygdala response), but the book is practitioner advice, not controlled trials.",
+      "risks": "Mechanical mirroring sounds fake; labelling can feel patronising across cultures; the same skills are used by scammers and social engineers to build false rapport. Treat claims from best-sellers as useful tips, not proven science.",
+      "best": "Combine with principled negotiation and honest intent. In security, recognise these moves when an attacker uses them on a help-desk agent: warm empathy plus urgency plus a request to skip a step is a red flag."
+    },
+    {
+      "name": "PEACE investigative interviewing",
+      "analogy": "Like an archaeologist versus a bulldozer: you dig carefully to recover what is there, rather than smashing your way to the answer you expected.",
+      "how": [
+        "**P**lanning and preparation: know the evidence, aims and the interviewee's needs (age, vulnerability, language, interpreter).",
+        "**E**ngage and explain: introduce, explain rights and process, build rapport.",
+        "**A**ccount, clarification and challenge: get a free, uninterrupted account, probe with open questions, then challenge inconsistencies with evidence.",
+        "**C**losure: summarise, check understanding, explain what happens next.",
+        "**E**valuate: review what was learned and how well the interview went."
+      ],
+      "thinking": "PEACE interviewers aim for reliable information, accepting that a guilty person may still say nothing. Research comparing approaches (e.g. Meissner and colleagues' 2014 review) found information-gathering methods produced true confessions about as well as accusatory ones while producing fewer false confessions.",
+      "risks": "Drifting back to pressure when frustrated; poor planning; ignoring vulnerability (youth, learning disability, mental illness, intoxication), which strongly raises false confession risk. In many countries, including Nigeria, rights groups have documented forced confessions, so safeguards like recording and legal representation matter.",
+      "best": "Record interviews fully, provide lawyers and appropriate adults for vulnerable people, never lie about evidence to juveniles, and judge success by accurate information, not confessions."
+    }
+  ],
+  "story": {
+    "title": "The Central Park Five false confessions (1989, exonerated 2002)",
+    "body": "In 1989 a woman jogging in New York's Central Park was brutally attacked. Five teenagers aged 14-16 were questioned for many hours, some without parents present, and four gave videotaped confessions that contradicted each other and the crime scene. No DNA linked them. They were convicted in 1990. In 2002, Matias Reyes, a convicted serial rapist, confessed, and DNA confirmed it; the convictions were vacated. New York City settled with the men for about US$41 million in 2014. Lesson: long, pressured interrogations of young people can produce detailed but false confessions."
+  },
+  "hunt": "Hour five of interrogating a 16-year-old, no lawyer present:\nOfficer: 'We have your fingerprints on the window and your friend told us everything. I think it was an accident. Just say it was an accident and you can go home tonight.'\nTeen: 'Maybe I was there. Can I go home if I say that?'\nWhat is the problem?\n\nAnswer: It stacks the known risk factors for a false confession: a juvenile, a long interview, no lawyer or appropriate adult, a possible false-evidence ploy, minimisation ('an accident') and an implied reward ('go home'). The reply shows compliance to escape pressure, not memory: Kassin calls this a coerced-compliant false confession. A PEACE interview would explain rights, involve an appropriate adult and lawyer, get a free account and challenge it only with real evidence.",
+  "lab": {
+    "title": "Map BATNA and ZOPA for a job offer negotiation",
+    "goal": "Use numbers to know your walk-away point, the bargaining space and a justified anchor before you negotiate.",
+    "steps": [
+      "Scenario (fictional): you have an offer of ₦9.0m a year for a security awareness analyst role in Lagos.",
+      "Define your BATNA: your current job pays ₦7.2m and another firm hinted at ₦8.4m.",
+      "Estimate the employer's range from market data and the job band: about ₦8.5m-₦10.8m.",
+      "Set your reservation point (lowest you'd accept), your target and your anchor, each with a reason."
+    ],
+    "numbers": [
+      {
+        "label": "Your reservation point",
+        "calc": "Best alternative ₦8.4m + about ₦0.4m for relocation and longer commute = ₦8.8m",
+        "explain": "Below about ₦8.8m you are better off taking your alternative. Write this down before the conversation so pressure doesn't move it."
+      },
+      {
+        "label": "ZOPA",
+        "calc": "Your minimum ₦8.8m to employer maximum ₦10.8m = ₦2.0m of bargaining space",
+        "explain": "There is a real overlap, so a deal is possible. The current ₦9.0m offer sits near the bottom of the space."
+      },
+      {
+        "label": "Anchor with objective criteria",
+        "calc": "Market data upper quartile about ₦10.5m; ask ₦10.4m, citing two certifications and SE testing experience",
+        "explain": "An ambitious but justified first counter pulls the outcome upward. Expect to land somewhere like ₦9.8m-₦10.2m, or a lower salary plus training budget."
+      }
+    ],
+    "answer": "Reservation point about ₦8.8m (from your BATNA), ZOPA about ₦8.8m-₦10.8m, anchor about ₦10.4m backed by market data. Also negotiate interests, not just salary: a training budget for a SANS course, a 6-month review, hybrid days. A model line: 'I'm excited about the role. Based on market data for this skill set and my SE testing experience, I was expecting around ₦10.4m. How can we get closer to that?' Never invent a competing offer - lying is unethical and easily discovered."
+  },
+  "tech": {
+    "title": "Skill drill: active listening up the Stairway",
+    "why": "The listening skills crisis negotiators use - minimal encouragers, paraphrasing, emotional labelling, open questions and pauses - work just as well with an angry customer, a stressed colleague, a family argument or a salary talk. They lower the other person's emotional temperature so problem-solving can begin. This drill uses an everyday conflict, never a real crisis: if someone is at risk of harming themselves or others, call emergency services and professional help.",
+    "lang": "drill",
+    "code": "SETTING: A colleague storms in: 'IT locked my account AGAIN. I have a client call in\n10 minutes. This security nonsense is ridiculous!'\n\nSTEP 1 - ACTIVE LISTENING\n  Encourager:  'Mm. Go on.'\n  Mirror:      '...locked again?'\n  Pause:       (stay silent 3 seconds - let them fill it)\n  Paraphrase:  'So the lockout hit right before a client call.'\n\nSTEP 2 - EMPATHY (label the feeling)\n  'It sounds really frustrating - like security is getting in the way of your actual job.'\n\nSTEP 3 - RAPPORT (check you got it)\n  'Did I get that right?'   -> wait for 'Yes, exactly.'\n\nSTEP 4 - INFLUENCE (calibrated question)\n  'What would help most in the next 10 minutes?'\n  'How about I call the help desk with you - they'll verify it's you, and we can\n   ask why it keeps locking.'\n\nSTEP 5 - BEHAVIOUR CHANGE\n  They agree to the verified reset and a follow-up on the root cause.\n\nDO NOT: argue the policy at Step 1, say 'calm down', or skip the verification step\n        to be helpful (that is exactly what a vishing attacker hopes for).",
+    "explain": "Practise with a friend playing the angry colleague for 3 minutes, then swap roles. Good looks like: you speak less than 30% of the time, you label at least one emotion, the other person says something like 'exactly' before you offer any solution, and you still follow the security process. Notice how the same warmth, used dishonestly, is what social engineers use - so recognise it when it is aimed at you."
+  },
+  "terms": [
+    {
+      "term": "BATNA",
+      "def": "Best Alternative To a Negotiated Agreement: what you will do if this negotiation fails. It sets your walk-away point and is your real source of power (Fisher & Ury, 1981).",
+      "use": "\"Before we counter the vendor, let's strengthen our BATNA by getting a second quote.\""
+    },
+    {
+      "term": "ZOPA",
+      "def": "Zone Of Possible Agreement: the overlap between the least one side will accept and the most the other will give. If there is no overlap, no deal is possible.",
+      "use": "\"Their ceiling is below our floor, so there's no ZOPA on price - we need to trade on scope instead.\""
+    },
+    {
+      "term": "Principled negotiation",
+      "def": "Fisher and Ury's method: separate people from the problem, focus on interests not positions, invent options for mutual gain, and use objective criteria.",
+      "use": "\"Using principled negotiation, I asked why they wanted the deadline, and found we could phase delivery instead.\""
+    },
+    {
+      "term": "Behavioural Change Stairway Model",
+      "def": "An FBI crisis negotiation model with five steps: active listening, empathy, rapport, influence, behavioural change. Each step must be built before the next.",
+      "use": "\"We were pushing for influence too early - back to step one of the Behavioural Change Stairway Model and just listen.\""
+    },
+    {
+      "term": "PCL-R",
+      "def": "Hare's Psychopathy Checklist-Revised: a 20-item, clinician-rated tool scored 0-40 from interview and records, used in forensic settings to assess psychopathy.",
+      "use": "\"The PCL-R must be scored by a trained forensic clinician using file data - not from a quick chat or social media.\""
+    },
+    {
+      "term": "PEACE model",
+      "def": "The UK's investigative interviewing framework (Planning, Engage and explain, Account, Closure, Evaluate) that seeks accurate information rather than confessions.",
+      "use": "\"The PEACE model gave us a detailed account we could check, instead of a confession we'd have to defend in court.\""
+    },
+    {
+      "term": "Coerced-compliant false confession",
+      "def": "A confession to something the person did not do, given knowingly to escape the stress of interrogation or to gain a promised reward (Kassin's typology).",
+      "use": "\"A 16-year-old after six hours saying 'can I go home if I say that?' is a textbook coerced-compliant false confession risk.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You have a job offer of ₦9m. Another firm will definitely pay ₦8.5m. What is your BATNA?",
+      "options": [
+        "The ₦9m offer",
+        "Taking the ₦8.5m job (your best alternative if this negotiation fails)",
+        "The midpoint, ₦8.75m",
+        "Whatever the employer's budget is"
+      ],
+      "answer": 1,
+      "why": "Your BATNA is your best option outside this deal. It sets your walk-away point, adjusted for any other costs and benefits."
+    },
+    {
+      "q": "In the FBI Behavioural Change Stairway Model, what must come BEFORE trying to influence the person?",
+      "options": [
+        "Active listening, empathy and rapport",
+        "A deadline and a threat",
+        "A tactical team entry plan",
+        "A detailed lie-detection assessment"
+      ],
+      "answer": 0,
+      "why": "Influence works only after the person feels heard and trusts the negotiator. Skipping steps tends to escalate the crisis."
+    },
+    {
+      "q": "What does the evidence say about TV-style criminal profiling?",
+      "options": [
+        "It is accurate in most cases",
+        "It is banned in all courts",
+        "Reviews find weak evidence that profilers outperform trained detectives or even educated laypeople",
+        "It is more reliable than DNA"
+      ],
+      "answer": 2,
+      "why": "Reviews such as Snook et al. (2007) found little scientific support. Geographic profiling has stronger evidence than personality-style profiling."
+    },
+    {
+      "q": "Which combination most increases the risk of a false confession?",
+      "options": [
+        "A recorded interview with a lawyer present",
+        "An adult suspect giving a free account in a 40-minute PEACE interview",
+        "Challenging a suspect with real CCTV footage",
+        "A juvenile, a very long interview, a false-evidence ploy and a promise of going home"
+      ],
+      "answer": 3,
+      "why": "Youth, fatigue, false evidence claims, minimisation and implied rewards are the main known risk factors, all seen in the Central Park Five case."
+    },
+    {
+      "q": "A help-desk caller says: 'It sounds like you're really busy today - I hate to add to it. How am I supposed to join my board meeting if I can't log in?' What should the agent recognise?",
+      "options": [
+        "A caller who deserves a faster reset because they were polite",
+        "Negotiation-style labelling and a calibrated question that may be used to build false rapport and pressure a skipped verification step",
+        "Proof the caller is a real executive",
+        "A crisis that requires police negotiators"
+      ],
+      "answer": 1,
+      "why": "The same tactical empathy negotiators use can be used by vishers. Warmth plus urgency is fine to acknowledge, but verification still happens every time."
+    }
+  ],
+  "talk": {
+    "scenario": "A law-enforcement trainer asks you in an interview: 'Why should we move from accusatory interrogation to an information-gathering approach?'",
+    "model": "Accusatory methods that rely on pressure, minimisation and false evidence ploys raise the risk of a coerced-compliant false confession, especially with young or vulnerable people - the Central Park Five is the classic example. The PEACE model focuses on getting a full account and testing it against real evidence, and research suggests it produces true confessions about as well while producing fewer false ones. It also produces more checkable information and stronger cases in court. Rapport-based skills from crisis negotiation, like the Behavioural Change Stairway Model, fit naturally with it."
+  },
+  "reflect": "Think of a recent disagreement (at work or at home). What was the other person's position, and what might their underlying interest have been? What was your BATNA - and did knowing (or not knowing) it change how you behaved?"
+}

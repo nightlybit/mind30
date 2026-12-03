@@ -1,0 +1,136 @@
+{
+  "id": "stuck-in-cbt",
+  "title": "Stuck in CBT",
+  "area": "Therapy skills",
+  "after": 19,
+  "days": [
+    19,
+    20
+  ],
+  "minutes": 7,
+  "role": "You are a trainee CBT therapist in an NHS Talking Therapies service, with weekly clinical supervision.",
+  "setting": "Session five with David, 45, a former bus depot manager made redundant six months ago. He was referred for depression: low mood, poor sleep, stopped seeing friends, spends most days on the sofa. His PHQ-9 depression questionnaire score was 18 at the start (moderately severe). Each week you've agreed a homework task, starting with an activity diary to see how he spends his time. For the third week running, he hasn't done it. You feel frustrated, and a little anxious that you're failing as a therapist.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Again",
+      "text": "David sits down heavily and doesn't take out the diary sheet. 'I'm sorry. I didn't do it again. I meant to.' He looks at the floor. Your supervisor's words come back to you: homework is where change happens. You're tempted to stress how important it is.",
+      "data": "PHQ-9 scores (0-27, higher = more depressed)\nSession 1: 18 | Session 2: 18 | Session 3: 19 | Session 4: 18 | Today: 18\nItem 9 ('thoughts you'd be better off dead or of hurting yourself'): 0, 0, 0, 0, today 1 ('several days')",
+      "choices": [
+        {
+          "label": "Respond with curiosity, not judgement: 'Thanks for telling me honestly, and for coming in today. Let's be detectives about it. What got in the way?' And make a note to check today's item 9 score with him before the end.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Ideal. Non-completion is information, not misbehaviour. Thanking him and getting curious protects the alliance. You also spotted the change on item 9: it must be asked about calmly and directly this session, following your service's risk protocol."
+        },
+        {
+          "label": "Explain the evidence: 'Research shows people who do homework get better faster. If we're going to make progress, it really needs to happen.'",
+          "next": "n1b",
+          "points": 4,
+          "feedback": "The fact is true, but delivering it now lands as a telling-off. A depressed client already full of self-criticism hears 'you're failing at therapy too'. Explaining a rationale is good; lecturing after a lapse isn't."
+        },
+        {
+          "label": "Drop homework entirely so he doesn't feel under pressure.",
+          "next": "n1b",
+          "points": 3,
+          "feedback": "Kind, but it removes the active ingredient of the treatment without understanding the problem. It can also confirm his belief that he can't do things. Adapt the task; don't abandon the method."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "A rupture",
+      "text": "David goes quiet, then says flatly: 'Maybe I'm just a bad patient. Maybe this sort of thing doesn't work for people like me.' He glances at the clock and folds his arms. You sense the connection between you has cracked.",
+      "choices": [
+        {
+          "label": "Name it and take your share: 'I think what I said came across as criticism, and I'm sorry, that wasn't fair. I'd really like to understand what makes the homework hard. Can we look at that together?'",
+          "next": "n2",
+          "points": 8,
+          "feedback": "This is alliance rupture repair. Noticing the crack, naming it openly and owning your part is strongly linked to better outcomes. Clients often trust a therapist more after a well-repaired rupture than before it."
+        },
+        {
+          "label": "Push on: 'If you don't put the work in, nothing will change. It's up to you.'",
+          "next": "end-bad",
+          "points": 1,
+          "feedback": "This deepens the rupture and confirms his hopelessness. Ruptures that aren't repaired are a common reason clients drop out. Responsibility in therapy is shared; the method has to fit the person."
+        }
+      ]
+    },
+    "n2": {
+      "title": "What got in the way",
+      "text": "David slowly opens up. 'The diary felt like being back at school. And when I filled in Monday, it was just... sofa, TV, sofa. Seeing it written down made me feel worse. Pathetic.' He pauses. 'I'll start doing things once I feel a bit more motivated. Right now I've got nothing.'",
+      "choices": [
+        {
+          "label": "Validate the shame, then explain behavioural activation's key idea: in depression, action usually comes before motivation, not after. Co-design one small activity linked to something he values, as an experiment.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "This is behavioural activation working outside-in. Waiting to feel motivated keeps depression going. Small, valued activities rebuild reward and mastery. Calling it an experiment removes the pass/fail feeling that made the diary feel like school."
+        },
+        {
+          "label": "Set a full plan: 30 minutes of exercise every day and seeing friends twice this week.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "Too big, too fast, and chosen by you. When someone does almost nothing, an ambitious plan sets up another 'failure', feeding his belief that he's pathetic. Start small and build on success."
+        },
+        {
+          "label": "Focus on the thought 'I'm pathetic' with a thought record instead of activities.",
+          "next": "n3",
+          "points": 5,
+          "feedback": "Thought work has a place, but a written thought record is yet another form he's likely to skip. With low activity and low motivation, behavioural work first is usually more effective."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Part of me...",
+      "text": "David considers the idea of walking to the depot café where his old colleagues have breakfast on Saturdays. 'Part of me would like that. I miss them. But part of me thinks, what's the point? They'll ask what I'm doing now, and I've got nothing to say.'",
+      "choices": [
+        {
+          "label": "Use motivational interviewing: reflect both sides ('Part of you misses them, and part of you dreads the question'), ask how important it is to him from 0 to 10, and when he says 4, ask, 'Why a 4 and not a 1?'",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Excellent. A double-sided reflection honours his ambivalence. The 'why not lower?' question invites him to argue for change in his own words, called change talk, which predicts action better than anything you could say."
+        },
+        {
+          "label": "Convince him: 'They'll be delighted to see you! And you don't need to explain anything, honestly.'",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "This is the righting reflex: arguing for change. When you take the 'go' side, he naturally defends the 'don't go' side and talks himself out of it. Let him voice the reasons for change."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Making it real",
+      "text": "David says, 'It's a 4, not a 1, because I used to love those Saturdays. I was someone there.' He agrees to try. You have ten minutes left. You still need to wrap up, and you haven't yet asked about item 9 on today's questionnaire.",
+      "choices": [
+        {
+          "label": "Ask calmly and directly about item 9 and follow your risk protocol, then make the plan specific (which Saturday, what time, what he'll say if asked about work), agree a simple phone note instead of a diary, and take the case to supervision.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Complete. The new item 9 score needs a direct conversation and recording, not assumptions. Specific plans with anticipated obstacles are far more likely to happen. A simpler record fits David. Supervision helps when therapy feels stuck."
+        },
+        {
+          "label": "Keep it light: 'Great, just try your best this week and let me know how it goes.' The item 9 score is only a 1, so it can wait.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Two misses. A vague plan rarely survives a depressed Saturday morning. More importantly, any new endorsement of suicidal thoughts must be asked about directly the same day; never assume a low number means low risk."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Saturday breakfast",
+      "text": "When asked, David says he's had fleeting thoughts that his family would cope without him, but no plans or intent. You record it, agree a safety plan with crisis numbers, and discuss it with your supervisor that day. On Saturday he walks to the café and stays an hour. Next session he brings a phone note with three entries. Over the following weeks his PHQ-9 falls to 11. 'It wasn't the café,' he says. 'It was finding out I could still do things.'"
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Some progress",
+      "text": "David stays in therapy, but progress is slow and uneven. Plans stay vague or he ends up defending his reasons not to change. In supervision, your supervisor also spots the item 9 change in your notes and asks you to call David that day to ask about it directly. He's safe, and you plan more carefully next time. The lesson: stuck therapy usually needs a better fit and a better process, not more pressure."
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "He stops coming",
+      "text": "David doesn't attend the next session and doesn't answer the service's calls. A letter confirming discharge goes out after two missed appointments. In supervision you realise the rupture was never repaired and the item 9 change was never discussed with him. The service follows its procedure and alerts his GP. He didn't need more pressure. He needed someone to notice that the method had stopped fitting him, and to say so out loud."
+    }
+  },
+  "debrief": "When a client keeps skipping homework, treat it as data. Get curious about the barriers, which often include shame, task design, low energy and hopelessness. Behavioural activation is one of the best-supported treatments for depression; its core is that action comes before motivation, so begin with small activities tied to the person's values and frame them as experiments. Motivational interviewing helps with ambivalence: reflect both sides, avoid the righting reflex, and draw out change talk. If the relationship cracks, name it and repair it; repaired ruptures predict good outcomes. Make plans specific and plan for obstacles. And always act on any new sign of suicidal thinking: ask directly, follow protocol, involve supervision.",
+  "real": "Behavioural activation stems from Lewinsohn's work in the 1970s and Jacobson's 1996 component study; the COBRA trial (Richards and colleagues, 2016) found it as effective as CBT for depression. Motivational interviewing was developed by Miller and Rollnick (1991). Safran and Muran's research on alliance ruptures, and a 2011 meta-analysis by Safran and colleagues, link rupture repair to better outcomes. The PHQ-9 (Kroenke and colleagues, 2001) is widely used in NHS Talking Therapies."
+}

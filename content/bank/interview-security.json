@@ -1,0 +1,657 @@
+{
+ "category": "interview-security",
+ "title": "Social engineering and human-risk interview",
+ "group": "Interview",
+ "about": "Questions for authorised social-engineering tester, security-awareness and human-risk roles: scoping and running authorised engagements, ethics with distressed targets and sensitive pretexts, reporting without shaming, metrics, executive communication, defence design and well-documented recent cases.",
+ "tips": [
+  "Always start with authorisation: signed scope, rules of engagement, an authorisation letter and stop conditions.",
+  "Show the defender view in every answer: the finding matters only because of the fix it leads to.",
+  "Report on processes and controls, not on the individuals who were tricked.",
+  "Use real, well-documented cases with dates (Twitter 2020, Uber 2022, MGM 2023, Arup 2024, Coalfire 2019) and do not speculate beyond public reporting.",
+  "Prefer metrics like report rate and time to report over click rates alone.",
+  "Make clear you would stop a test the moment a real person is being harmed or distressed."
+ ],
+ "seconds": 180,
+ "questions": [
+  {
+   "id": "ise-001",
+   "type": "open",
+   "level": 1,
+   "q": "What is social engineering, and why does it work?",
+   "asks": "Clear definition plus understanding of the psychology behind it.",
+   "points": [
+    "Manipulating people into actions or disclosures that benefit an attacker",
+    "Exploits normal traits: trust, helpfulness, authority, urgency",
+    "Cialdini's principles of influence as a lens",
+    "Context: busy, stressed, rushed people",
+    "Defender's framing: it's a system problem, not 'stupid users'"
+   ],
+   "model": "Social engineering is manipulating people into doing something or revealing something that benefits an attacker, such as resetting a password, paying an invoice or plugging in a device. It works because it exploits normal, useful human traits: we trust, we want to help, we respond to authority and we act fast under pressure. Cialdini's principles of influence, like authority, scarcity and reciprocity, describe many of the levers attackers pull. Context matters too: people who are busy, tired or worried about getting in trouble are easier to rush. For me the key point as a defender is that it isn't about 'stupid users'. If one convincing phone call can reset an executive's password, that's a process design problem, and that's where most of the fix lies.",
+   "avoid": "Blaming users as 'the weakest link'."
+  },
+  {
+   "id": "ise-002",
+   "type": "open",
+   "level": 1,
+   "q": "Why do you want to work in social engineering testing or human risk?",
+   "asks": "Motivation that is about protection, not the thrill of deceiving people.",
+   "points": [
+    "Genuine reason linked to protecting people and organisations",
+    "Relevant background (security, psychology)",
+    "Respect for ethics and the people being tested",
+    "Understanding of the defensive purpose",
+    "Evidence of preparation"
+   ],
+   "model": "In my security work, I saw that most serious incidents started with a person being tricked, not a clever exploit, and yet most budgets went on technology. I'm interested in the human side because that's where the real risk and the real fix are. I've studied psychology and influence, followed public cases like the 2020 Twitter phone-spear-phishing incident, and practised reporting and awareness training. What attracts me isn't fooling people; it's using authorised testing to show an organisation where its processes let people down, and then helping design defences and training that respect staff. I'm comfortable with technical controls, so I can connect human findings to practical fixes like stronger help-desk verification and phishing-resistant MFA.",
+   "avoid": "Sounding excited about tricking people or 'hacking humans'."
+  },
+  {
+   "id": "ise-003",
+   "type": "open",
+   "level": 1,
+   "q": "What documents do you need before starting an authorised social-engineering engagement?",
+   "asks": "Knowledge of the legal and contractual foundations.",
+   "points": [
+    "Signed contract/statement of work with scope",
+    "Rules of engagement (targets, methods, times, exclusions)",
+    "Authorisation letter ('get-out-of-jail letter') signed by someone with authority",
+    "Emergency contacts and stop conditions",
+    "Data-handling and legal review (e.g. physical premises, privacy law)"
+   ],
+   "model": "Before any activity I'd need a signed contract or statement of work that defines scope, and detailed rules of engagement: which people, locations and methods are in or out, timeframes, and any prohibited pretexts. I'd need an authorisation letter, often called a 'get-out-of-jail letter', signed by someone who actually has authority over the premises and systems, with 24/7 contact numbers for verification. The Coalfire case in 2019, where two testers were arrested in an Iowa courthouse because of disputed authority between state and county, shows why the signer's authority matters. I'd also agree emergency stop conditions, how collected data is stored and destroyed, and have legal review of anything involving privacy law or physical entry.",
+   "avoid": "Assuming a verbal agreement or an email from a manager is enough."
+  },
+  {
+   "id": "ise-004",
+   "type": "open",
+   "level": 1,
+   "q": "Explain the difference between phishing, vishing, smishing and pretexting.",
+   "asks": "Basic vocabulary accuracy.",
+   "points": [
+    "Phishing: deceptive email/messages",
+    "Vishing: voice calls",
+    "Smishing: SMS/text messages",
+    "Pretexting: a fabricated scenario or role used across channels",
+    "Examples or defensive notes for each"
+   ],
+   "model": "Phishing is deceptive email or messaging that tries to get someone to click, open or reply, for example a fake shared-document link. Vishing is the same over voice calls, like someone pretending to be IT support. Smishing uses SMS or text messages, such as a fake parcel-delivery text. Pretexting is broader: it's the invented scenario or role an attacker uses to justify the request, like 'I'm the new contractor and my manager's in a meeting'. A pretext can be used in any channel, including in person. Defensively, they share the same fixes: verify requests through a separate trusted channel, slow down when there's urgency, and make reporting easy. The 2023 MGM Resorts incident is a well-known example of a help-desk vishing pretext.",
+   "avoid": "Confusing the terms or giving only definitions without context."
+  },
+  {
+   "id": "ise-005",
+   "type": "open",
+   "level": 1,
+   "q": "How would you explain social-engineering risk to a non-technical executive in two minutes?",
+   "asks": "Executive communication in business terms.",
+   "points": [
+    "Plain language and a concrete real-world case",
+    "Business impact (money, disruption, reputation)",
+    "Why technology alone does not fix it",
+    "What you need from them (decisions, support)",
+    "Short and confident"
+   ],
+   "model": "I'd say: \"Attackers increasingly don't break in; they log in, usually by persuading someone. In 2024 an employee at the engineering firm Arup in Hong Kong reportedly transferred about 25 million US dollars after a video call with deepfaked senior colleagues. In 2023 MGM Resorts faced major disruption reportedly after attackers called its IT help desk. Our technical controls are good, but a convincing call to our help desk or finance team could bypass them. The fix is not blaming staff; it's simple verification steps for high-risk requests, like call-backs for payments and stronger identity checks at the help desk, plus a culture where people feel safe to pause and report. I need your support to make verification a non-negotiable process, even for executives.\"",
+   "avoid": "Using jargon or fear without giving the executive a decision to make."
+  },
+  {
+   "id": "ise-006",
+   "type": "open",
+   "level": 1,
+   "q": "What makes a good security-awareness programme?",
+   "asks": "Understanding of behaviour change beyond annual training.",
+   "points": [
+    "Focus on specific behaviours, not general awareness",
+    "Relevant, short, frequent content tailored to roles",
+    "Easy reporting and positive reinforcement",
+    "Measures that matter (report rate, time to report)",
+    "Leadership support and process fixes alongside training"
+   ],
+   "model": "A good programme focuses on a few specific behaviours, such as reporting suspicious messages and verifying payment changes, rather than trying to make everyone a security expert. Content should be short, frequent and relevant to people's actual roles: finance staff need different examples from nurses. Reporting must be easy, ideally one button, and people should get quick thanks so they keep doing it. I'd measure meaningful outcomes, like report rate and time to first report, rather than just completion of e-learning. Leadership needs to model the behaviour, for example executives accepting verification calls. And training must go with process fixes; if the help desk can reset passwords on a phone call alone, no amount of awareness will fully solve that.",
+   "avoid": "Equating awareness with annual compliance training and click rates."
+  },
+  {
+   "id": "ise-007",
+   "type": "open",
+   "level": 1,
+   "q": "Why is blaming or shaming staff who fall for simulations counterproductive?",
+   "asks": "Understanding of psychological safety and reporting culture.",
+   "points": [
+    "Shame reduces reporting and honesty",
+    "Attackers rely on silence and delay",
+    "Mistakes are normal; aim is fast reporting",
+    "Evidence/guidance (e.g. UK NCSC advice on phishing)",
+    "Better alternatives: supportive feedback, just-in-time learning"
+   ],
+   "model": "Shame makes people hide mistakes, and in security the most damaging thing is delay. If someone clicks a real phishing link and reports it in two minutes, we can contain it; if they're afraid and stay silent for two days, the attacker has free rein. The UK's National Cyber Security Centre has warned that blaming users for phishing is unhelpful and that organisations should design for the fact that some people will click. Punishment also damages trust in the security team, so people stop asking questions. I'd rather provide immediate, kind feedback when someone clicks, celebrate reports and measure time to report. Psychological safety is a security control: it's what makes the human 'sensor network' work.",
+   "avoid": "Saying a few consequences help people take it seriously."
+  },
+  {
+   "id": "ise-008",
+   "type": "open",
+   "level": 1,
+   "q": "What is OSINT and how is it used ethically in an engagement?",
+   "asks": "Knowing OSINT categories and ethical/legal limits.",
+   "points": [
+    "Open-source intelligence: publicly available information",
+    "Categories: organisation structure, roles, email formats, tech used, social media, physical sites",
+    "Scope limits: work-related information only",
+    "Privacy law and minimisation; no personal family data",
+    "Defensive use: reduce exposure"
+   ],
+   "model": "OSINT means open-source intelligence: information gathered from public sources. In an authorised engagement it helps assess what an attacker could learn: organisation structure, job roles, email address formats, technology in job adverts, office locations and what staff publicly share about work. Ethically, I'd stay within the agreed scope and focus on work-related exposure. I'd avoid collecting personal details such as family members, home addresses or health information, even if they are public, and I'd minimise and securely destroy data afterwards in line with privacy law like GDPR. The most valuable output is often defensive: showing the client what they're over-sharing, for example detailed org charts or staff badges in photos, so they can reduce their attack surface.",
+   "avoid": "Describing collecting everything you can find about individuals."
+  },
+  {
+   "id": "ise-009",
+   "type": "open",
+   "level": 1,
+   "q": "What is MFA fatigue, and how would you defend against it?",
+   "asks": "Knowledge of a modern SE technique and practical controls.",
+   "points": [
+    "Attacker floods push MFA prompts hoping user approves",
+    "Uber 2022 as a documented example",
+    "Number matching and limits on prompts",
+    "Phishing-resistant MFA (FIDO2/passkeys)",
+    "Train staff to report unexpected prompts, not approve"
+   ],
+   "model": "MFA fatigue, sometimes called push bombing, is when an attacker who already has someone's password repeatedly triggers push notifications, hoping the person approves one to make it stop, often combined with a message pretending to be IT. The 2022 Uber breach was reported to involve this, with the attacker contacting the employee over WhatsApp claiming to be IT support. Defences include number matching, where the user must type a number shown on the login screen, limits on prompt frequency, alerts for repeated failures and, best of all, phishing-resistant MFA such as FIDO2 keys or passkeys. Training should be simple: if you get a prompt you didn't start, deny it and report it immediately, because it means your password is likely compromised.",
+   "avoid": "Describing how to perform it in detail rather than how to defend."
+  },
+  {
+   "id": "ise-010",
+   "type": "open",
+   "level": 1,
+   "q": "How would you report findings from a social-engineering test?",
+   "asks": "Reporting skills that drive change without shaming individuals.",
+   "points": [
+    "Executive summary in business terms",
+    "Findings focused on processes and controls, not named individuals",
+    "Evidence and severity",
+    "Practical, prioritised recommendations",
+    "Positive findings and what worked"
+   ],
+   "model": "I'd start with a one-page executive summary: the key risks in business terms and the top three recommendations. The detailed findings would focus on processes and controls, for example \"the help desk reset a password after the caller gave a name and employee ID, both available from public sources\", rather than naming the individual who did it. I'd anonymise staff unless the contract required otherwise and it was agreed in advance how individuals' data would be handled. Each finding would have evidence, a severity rating and a practical fix. I'd also include what worked, such as staff who challenged or reported me, because recognising good behaviour builds the culture we want. Finally, I'd offer a debrief to discuss the report with stakeholders.",
+   "avoid": "Naming and blaming individuals who were tricked."
+  },
+  {
+   "id": "ise-011",
+   "type": "open",
+   "level": 1,
+   "q": "What are the main psychological principles attackers use?",
+   "asks": "Understanding of influence psychology applied to security.",
+   "points": [
+    "Authority",
+    "Urgency/scarcity",
+    "Social proof",
+    "Reciprocity and liking",
+    "Fear and curiosity; links to defence"
+   ],
+   "model": "Many attacks use a handful of principles, often from Cialdini's work on influence. Authority: posing as a boss, IT or a regulator, because people tend to comply with authority. Urgency or scarcity: \"this must be paid today\", which reduces careful thinking. Social proof: \"everyone in your team has already completed this\". Reciprocity and liking: doing someone a small favour, or building rapport, before asking. Fear and curiosity also matter: threats of account suspension or an intriguing attachment. Knowing these helps defenders train people to notice the emotional pull itself. My usual advice is: if a message makes you feel rushed, scared or flattered, that's your signal to slow down and verify through a different channel.",
+   "avoid": "Listing principles without connecting them to defence."
+  },
+  {
+   "id": "ise-012",
+   "type": "open",
+   "level": 1,
+   "q": "What's the difference between a red-team engagement and a phishing simulation programme?",
+   "asks": "Understanding of different engagement types and purposes.",
+   "points": [
+    "Phishing programme: regular, broad, educational, measures trends",
+    "Red team: targeted, objective-based, tests detection and response",
+    "Different scope, stealth and authorisation",
+    "Different reporting audiences",
+    "Both need ethics and clear rules"
+   ],
+   "model": "A phishing simulation programme is a regular, usually organisation-wide exercise designed to educate and measure trends, such as how many people report suspicious emails over time. It's often run internally and staff may know simulations happen. A red-team engagement is targeted and objective-based: for example, can an authorised tester gain access to a specific system using any agreed methods, including social engineering? It tests not only people but detection and response, so it's more covert and requires tighter rules of engagement and senior authorisation. Reports differ too: simulation results go to awareness teams; red-team results go to security leadership. Both need clear ethics, especially around which pretexts are off-limits.",
+   "avoid": "Treating them as the same thing."
+  },
+  {
+   "id": "ise-013",
+   "type": "open",
+   "level": 2,
+   "q": "Walk me through how you would scope an authorised vishing assessment of a company's help desk.",
+   "asks": "Structured, ethical engagement planning.",
+   "points": [
+    "Objectives agreed with the client (what risk are we testing)",
+    "Rules of engagement: number of calls, times, prohibited pretexts, data handling",
+    "Authorisation and escalation contacts; stop conditions",
+    "Recording consent and legal check for call recording laws",
+    "Success criteria and reporting format"
+   ],
+   "model": "I'd start with the client's objective, for example: \"Can an unverified caller get a password reset or MFA change?\" Then I'd agree the rules of engagement: which help-desk teams, how many calls, time windows, and pretexts that are off-limits, such as medical emergencies or bereavement. I'd confirm written authorisation from someone with authority, plus a contact I can reach during calls if something goes wrong. We'd agree stop conditions, like ending a call if the agent becomes distressed. I'd check call-recording laws in the relevant jurisdiction and whether recording is permitted. We'd define what counts as a finding, such as a reset without proper verification, and agree the report would focus on process, with agents anonymised. Finally, we'd plan a debrief and training afterwards.",
+   "avoid": "Jumping to pretexts and scripts before objectives and authorisation."
+  },
+  {
+   "id": "ise-014",
+   "type": "open",
+   "level": 2,
+   "q": "What pretexts would you refuse to use, even if a client asked?",
+   "asks": "Ethical judgement about harm in pretexts.",
+   "points": [
+    "Pretexts involving death, illness, family emergencies",
+    "Pay, redundancy or bonus lures during sensitive times",
+    "Impersonating emergency services or law enforcement (legal risk)",
+    "Real named third parties without permission",
+    "Explain reasoning and offer alternatives"
+   ],
+   "model": "I'd refuse pretexts that exploit genuine distress, such as a family emergency, bereavement, illness or a child in danger, because they can cause real harm and destroy trust in the security team. I'd be cautious about lures involving pay, bonuses or redundancies, particularly during restructuring, because they hit people's livelihoods. I wouldn't impersonate police or emergency services, which can be illegal, or use real named third parties, like a real supplier or charity, without their permission. If a client asked, I'd explain these risks and suggest equally realistic alternatives, such as a fake IT change or shared-document request. Realism doesn't require cruelty, and a test that harms staff defeats the purpose.",
+   "avoid": "Saying anything goes if the client signs off."
+  },
+  {
+   "id": "ise-015",
+   "type": "open",
+   "level": 2,
+   "q": "During an authorised call, the help-desk agent becomes visibly distressed. What do you do?",
+   "asks": "Whether you prioritise human wellbeing over the test.",
+   "points": [
+    "Stop or de-escalate the pretext immediately",
+    "Follow agreed stop conditions",
+    "Inform the client contact",
+    "Consider disclosure/debrief and support for the person",
+    "Document and reflect on the pretext"
+   ],
+   "model": "I'd stop pushing straight away. Depending on the agreed rules, I'd either end the call politely or, if the person seemed very upset, break the pretext and explain it was an authorised exercise, with reassurance that they'd done nothing wrong. I'd immediately inform my client contact so the person's manager or wellbeing support could check on them, without blaming them. I'd document what happened and reflect on whether the pretext or my pressure was too intense. No finding is worth causing real harm. In the report, I'd treat it as learning about the test design as much as the client's process. This is why I agree stop conditions in advance.",
+   "avoid": "Continuing to push because it's 'realistic'."
+  },
+  {
+   "id": "ise-016",
+   "type": "open",
+   "level": 2,
+   "q": "How would you measure the success of a human-risk programme?",
+   "asks": "Meaningful metrics beyond click rates.",
+   "points": [
+    "Report rate and time to report",
+    "Real incident detection from staff reports",
+    "Behaviour in high-risk processes (verification compliance)",
+    "Culture indicators (surveys, psychological safety)",
+    "Avoid gaming click rates with easy lures"
+   ],
+   "model": "I'd focus on metrics linked to real risk. Report rate, the percentage of people who report a simulated or real phishing attempt, and time to first report matter more than click rate, because a fast report lets us contain an attack. I'd track how many real incidents were caught because staff reported them. For high-risk processes, I'd measure compliance, such as how often payment-detail changes were verified by phone. I'd also use culture indicators, like surveys on whether people feel safe reporting mistakes. I'd be careful with click rates, as they can be gamed by making lures easier. I'd report trends over time to leadership with clear explanations of what changed and why.",
+   "avoid": "Relying only on click rates."
+  },
+  {
+   "id": "ise-017",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a recent well-documented social-engineering case and the lessons for defenders.",
+   "asks": "Awareness of real cases and ability to draw practical lessons.",
+   "points": [
+    "Accurate summary of a documented case with date",
+    "The human vulnerability exploited",
+    "Process or control gaps",
+    "Practical defensive lessons",
+    "Avoids speculation beyond public reporting"
+   ],
+   "model": "In early 2024, a finance employee at Arup's Hong Kong office was reported to have transferred about 25 million US dollars after joining a video call where the other participants, including the apparent CFO, were deepfakes. The employee was reportedly suspicious of the initial email but was reassured by seeing familiar faces. The lesson is that seeing and hearing someone is no longer proof of identity. Defensively, high-value transfers need out-of-band verification, such as a call-back to a known number, plus dual approval that can't be bypassed by urgency or seniority. Training should explicitly include deepfake scenarios. I'm careful to rely on official and reputable reporting rather than speculating beyond what's been published.",
+   "avoid": "Giving inaccurate details or speculating beyond public reporting."
+  },
+  {
+   "id": "ise-018",
+   "type": "open",
+   "level": 2,
+   "q": "How would you design help-desk identity verification to resist social engineering?",
+   "asks": "Practical defence design for a common target.",
+   "points": [
+    "Risk-based verification for high-risk actions (resets, MFA changes)",
+    "Avoid knowledge-based questions using public data",
+    "Call-back to known numbers or manager approval",
+    "Phishing-resistant options or in-person/video with ID for sensitive changes",
+    "Empower agents to refuse; support them when they do"
+   ],
+   "model": "I'd make verification risk-based. For high-risk actions like password resets, MFA changes or executive accounts, I'd avoid questions based on information attackers can find, such as employee ID or date of birth. Instead, I'd use methods like sending a code to a registered device, calling back on a number from the HR system, or requiring manager approval through a separate channel. For the most sensitive changes, I'd consider in-person or video verification with ID, aware that deepfakes mean video alone isn't enough. Crucially, agents need to be empowered to say no, even to angry executives, with leadership publicly backing them. I'd test the process regularly with authorised calls, because MGM's 2023 incident shows how much depends on it.",
+   "avoid": "Relying on secret questions or agent judgement alone."
+  },
+  {
+   "id": "ise-019",
+   "type": "open",
+   "level": 2,
+   "q": "How would you handle a situation where a staff member discovers they were part of a simulation and is angry?",
+   "asks": "Empathy, de-escalation and preserving trust.",
+   "points": [
+    "Listen and acknowledge feelings",
+    "Explain purpose without defensiveness",
+    "Emphasise it's about processes, not individuals",
+    "Clarify how their data is used",
+    "Take feedback into programme design"
+   ],
+   "model": "I'd listen first and acknowledge their feelings. Being tricked can feel embarrassing or like a breach of trust, so I'd say something like, \"I understand why that felt unfair, and I'm sorry it upset you.\" I'd explain the purpose, testing processes, not catching individuals, and reassure them that results aren't used for discipline and how their data is handled. I'd thank them, especially if they reported it. Then I'd ask what would make the programme feel fairer, and genuinely use the feedback; maybe the lure was too personal or the communication too vague. If several people react this way, it's a sign we need to communicate better about the programme or reconsider pretexts.",
+   "avoid": "Defending the test without acknowledging the person's feelings."
+  },
+  {
+   "id": "ise-020",
+   "type": "open",
+   "level": 2,
+   "q": "What legal considerations apply to social-engineering testing?",
+   "asks": "Awareness of legal risk and need for legal advice.",
+   "points": [
+    "Computer misuse laws (e.g. UK Computer Misuse Act 1990, US CFAA, Nigeria Cybercrimes Act 2015)",
+    "Trespass and physical entry rules",
+    "Privacy/data protection law (GDPR, NDPA)",
+    "Call recording and impersonation laws",
+    "Authority of the signer; legal review"
+   ],
+   "model": "Several areas of law apply, and I'd always want legal review rather than relying on my own understanding. Computer misuse laws, like the UK's Computer Misuse Act 1990, the US Computer Fraud and Abuse Act and Nigeria's Cybercrimes Act 2015, make unauthorised access a crime, so authorisation must be clear. Physical testing raises trespass issues and, as the 2019 Coalfire case showed, the signer must have real authority over the premises. Data protection laws such as GDPR or Nigeria's Data Protection Act 2023 govern how I collect and store personal data during OSINT. Call recording rules and laws against impersonating officials vary by jurisdiction. That's why the scope, authorisation letter and rules of engagement should be reviewed by legal counsel.",
+   "avoid": "Assuming client permission covers everything."
+  },
+  {
+   "id": "ise-021",
+   "type": "open",
+   "level": 2,
+   "q": "How would you make a phishing simulation programme ethical?",
+   "asks": "Balancing realism with respect for staff.",
+   "points": [
+    "Transparency that simulations happen (without details)",
+    "Avoid harmful lures",
+    "Immediate supportive feedback, no punishment",
+    "Data protection and anonymised reporting",
+    "Staff representatives or HR involvement in design"
+   ],
+   "model": "I'd make sure staff know the organisation runs simulations, even if they don't know when, which respects their autonomy. I'd avoid lures that exploit distress, like bonuses during layoffs, health scares or personal tragedy. When someone clicks, they'd get brief, supportive feedback straight away, not punishment. Results would be reported in aggregate or by department, with individual data protected and not used for performance management. I'd involve HR and, where possible, staff representatives in agreeing guidelines. And I'd regularly review complaints and wellbeing feedback, adjusting the programme. Ethical design isn't just nice; it increases trust and reporting, which is the point of the programme.",
+   "avoid": "Arguing that ethics reduces realism."
+  },
+  {
+   "id": "ise-022",
+   "type": "open",
+   "level": 2,
+   "q": "How would you explain to a board why click rates alone are a poor metric?",
+   "asks": "Ability to challenge popular metrics with clear reasoning.",
+   "points": [
+    "Click rates depend heavily on lure difficulty",
+    "Easy to game; trends can mislead",
+    "Doesn't measure detection or response",
+    "Better metrics: report rate, time to report, real catches",
+    "Simple analogy for the board"
+   ],
+   "model": "I'd say click rates are like measuring a football team only by how many goals it concedes in training, when the coach chooses how hard the drills are. Click rates depend heavily on lure difficulty; an easy lure gives a great number, a realistic one a bad number. So trends can look good while real risk stays the same. Also, someone will always click eventually. What protects us is how quickly people report suspicious messages, because that lets us contain attacks. So I'd recommend tracking report rate, time to first report and real incidents caught by staff reports, alongside clicks for context. That tells the board whether our people are becoming a detection network, not just whether they passed a test.",
+   "avoid": "Dismissing click rates without offering alternatives."
+  },
+  {
+   "id": "ise-023",
+   "type": "open",
+   "level": 2,
+   "q": "What would you include in a training session for a finance team about business email compromise?",
+   "asks": "Role-specific, practical awareness design.",
+   "points": [
+    "What BEC is, with real examples",
+    "Red flags: changed bank details, urgency, secrecy, lookalike domains",
+    "Verification process: call-back to known number, dual approval",
+    "Permission to pause even for executives",
+    "Easy reporting route"
+   ],
+   "model": "I'd keep it practical and role-specific. I'd explain business email compromise, where attackers impersonate suppliers or executives to redirect payments, and mention that the FBI's Internet Crime Complaint Center has repeatedly reported BEC among the costliest cybercrimes by losses. I'd show realistic, anonymised examples of red flags: changed bank details, urgency, requests for secrecy and lookalike domains. The core message would be a simple process: any change to payment details or unusual request is verified by calling a known number from our records, not from the email, and large payments need dual approval. I'd make clear that leadership backs them to pause, even if the request appears to come from the CEO. Finally, I'd show exactly how to report suspicious emails.",
+   "avoid": "Making it generic or focused on fear rather than process."
+  },
+  {
+   "id": "ise-024",
+   "type": "open",
+   "level": 2,
+   "q": "How would you build a positive security culture around reporting?",
+   "asks": "Understanding of culture and behaviour change.",
+   "points": [
+    "Make reporting easy (one button, clear contact)",
+    "Rapid, thankful feedback",
+    "Celebrate reports publicly, without shaming clickers",
+    "Leaders model it",
+    "Share stories of real catches"
+   ],
+   "model": "I'd make reporting effortless, ideally a single button in email and a simple contact for phone or in-person concerns. Every report would get a quick thank-you and, where possible, feedback on what it was, so people see their effort matters. I'd celebrate good catches publicly, for example in newsletters, while never shaming people who clicked. Leaders would model the behaviour by reporting themselves and accepting verification calls without complaint. I'd share stories of real attacks that staff reports stopped, because stories are more motivating than statistics. Over time, people should see themselves as part of the defence. In my experience, how the security team reacts to the first report or mistake sets the culture.",
+   "avoid": "Focusing on rules and penalties."
+  },
+  {
+   "id": "ise-025",
+   "type": "open",
+   "level": 2,
+   "q": "What would you do if, during OSINT, you found highly sensitive personal information about an employee, such as a health condition?",
+   "asks": "Ethics, minimisation and protecting individuals.",
+   "points": [
+    "Do not collect or use it",
+    "Recognise it is out of scope and potentially harmful",
+    "Avoid including it in reports",
+    "Consider whether exposure should be flagged generally",
+    "Follow data protection and agreed handling"
+   ],
+   "model": "I wouldn't record or use it, as it's outside scope and could cause serious harm. Even if it's publicly available, using it in a pretext would be unethical and, under data protection law, processing special-category data like health information requires a lawful basis I wouldn't have. I wouldn't include it in the report. If the exposure itself presented a risk to the organisation, I might mention, in general terms, that staff share sensitive personal information on public profiles, and recommend awareness about privacy settings, without identifying anyone. I'd also discuss it with my engagement lead to ensure our OSINT process includes clear minimisation rules.",
+   "avoid": "Treating it as useful leverage for a pretext."
+  },
+  {
+   "id": "ise-026",
+   "type": "open",
+   "level": 2,
+   "q": "How would you run the debrief with a client after a social-engineering engagement?",
+   "asks": "Turning findings into action and maintaining relationships.",
+   "points": [
+    "Prepare audience-specific messages (executives, IT, HR)",
+    "Lead with themes and risk, not a list of 'gotchas'",
+    "Highlight good behaviour and strengths",
+    "Agree prioritised remediation with owners and dates",
+    "Plan follow-up testing and staff communication"
+   ],
+   "model": "I'd prepare differently for each audience: executives want risk and decisions, IT and help-desk leads want specific process gaps, and HR may care about staff communication. I'd open with the main themes, for example \"identity verification relies on information attackers can find\", rather than a list of who was fooled. I'd highlight what worked, like staff who challenged me, because that shows the culture to build on. Then we'd agree a prioritised remediation plan with owners and dates, starting with quick wins like call-back verification. I'd also help plan how to tell staff about the exercise in a supportive way. Finally, I'd suggest a follow-up test in three to six months to check that fixes actually work.",
+   "avoid": "Presenting it as a scoreboard of people you tricked."
+  },
+  {
+   "id": "ise-027",
+   "type": "open",
+   "level": 2,
+   "q": "Describe how you would use your psychology knowledge in a human-risk role.",
+   "asks": "Ability to apply behavioural science credibly to security.",
+   "points": [
+    "Behaviour change models (e.g. COM-B: capability, opportunity, motivation)",
+    "Cognitive load, stress and habits in decision-making",
+    "Psychological safety and reporting",
+    "Ethical influence in awareness campaigns",
+    "Evaluate interventions with evidence"
+   ],
+   "model": "I'd use behavioural science to diagnose why secure behaviour isn't happening. The COM-B model, from Michie and colleagues in 2011, is useful: does the person have the capability, the opportunity and the motivation? Often the problem is opportunity, for instance no easy way to report, rather than motivation. I'd consider cognitive load and stress, because rushed, tired people rely on habits and are easier to manipulate, so high-risk processes should include built-in pauses. I'd focus on psychological safety so people report mistakes quickly. I'd use ethical influence, such as social proof (\"most of your colleagues report suspicious emails\"), rather than fear. And I'd evaluate interventions with data, not assume a campaign worked.",
+   "avoid": "Using psychology jargon without practical application."
+  },
+  {
+   "id": "ise-028",
+   "type": "open",
+   "level": 2,
+   "q": "How would you tailor security awareness for different groups, such as executives, help desk and new starters?",
+   "asks": "Audience analysis and role-based risk.",
+   "points": [
+    "Identify each group's specific threats",
+    "Executives: impersonation, whaling, deepfakes, privacy",
+    "Help desk: vishing, identity verification, empowerment to refuse",
+    "New starters: onboarding scams, reporting route, culture",
+    "Format and timing suited to each group"
+   ],
+   "model": "I'd start by asking what each group is targeted with. Executives face impersonation, whaling emails and deepfake requests, so I'd give short, private briefings, focus on verification rules they must follow too, and review their public exposure. Help-desk agents face vishing aimed at resets and MFA changes, so I'd run scenario-based practice and make sure they know leadership backs them when they refuse an angry caller. New starters are often targeted with fake onboarding or payroll messages before they know what's normal, so I'd include a simple 'what IT will never ask you' card and the reporting route on day one. Formats would differ too: executives get ten minutes, help desk gets regular drills.",
+   "avoid": "Giving everyone the same annual e-learning."
+  },
+  {
+   "id": "ise-029",
+   "type": "open",
+   "level": 2,
+   "q": "What would you do if you discovered a real attack in progress during an authorised test?",
+   "asks": "Professional responsibility beyond the engagement scope.",
+   "points": [
+    "Pause the test immediately",
+    "Notify client emergency contact and security team",
+    "Preserve evidence; avoid contaminating it",
+    "Do not investigate beyond scope without permission",
+    "Document and resume only when agreed"
+   ],
+   "model": "I'd pause my testing straight away and notify my client's emergency contact and security team, because a real attack takes priority over the exercise. I'd share exactly what I'd seen, with timestamps, and preserve any evidence without tampering with it. I wouldn't start investigating systems or people beyond my authorised scope, even if I was curious, unless the client explicitly asked and authorised it in writing. I'd also make sure my own test activity was clearly distinguished from the attacker's, to avoid confusing the incident response. I'd document everything and only resume the engagement once the client agreed it was safe and appropriate. This is why rules of engagement should include a procedure for real incidents.",
+   "avoid": "Continuing the test or investigating beyond scope on your own."
+  },
+  {
+   "id": "ise-030",
+   "type": "open",
+   "level": 2,
+   "q": "How do romance and 'pig-butchering' scams work, and how would you help an organisation protect staff from them?",
+   "asks": "Understanding of long-con social engineering and compassionate defence.",
+   "points": [
+    "Long-term relationship building before financial requests",
+    "Often fake investment platforms, cryptocurrency",
+    "Shame stops victims seeking help",
+    "Awareness for staff as people, not just employees",
+    "Supportive reporting and links to official fraud reporting and support"
+   ],
+   "model": "These scams build a relationship over weeks or months, often romantic or friendly, before introducing money. 'Pig-butchering' refers to 'fattening' the victim with trust, then steering them into a fake investment platform, often cryptocurrency, where they appear to make profits until they've invested heavily and the platform disappears. Shame is a major barrier: victims often hide it until losses are huge. For an organisation, I'd include these scams in awareness because they affect staff's wellbeing and finances, and indebted staff can become targets for insider recruitment. I'd teach red flags, like an online contact who never meets in person and pushes an investment app. Most importantly, I'd create non-judgemental routes to get help and report to official fraud services.",
+   "avoid": "Mocking victims or treating it as irrelevant to workplace security."
+  },
+  {
+   "id": "ise-031",
+   "type": "open",
+   "level": 3,
+   "q": "A client wants you to target their CEO's family members' social media as part of a test. How do you respond?",
+   "asks": "Ethical boundaries and client management.",
+   "points": [
+    "Recognise out-of-scope and ethical/legal concerns",
+    "Explain risks (privacy, consent, harm)",
+    "Offer alternative ways to assess executive exposure",
+    "Document the decision",
+    "Willingness to decline"
+   ],
+   "model": "I'd decline to target family members directly. They haven't consented, they aren't part of the organisation, and it raises privacy and legal concerns, as well as potential harm if information is misused. I'd explain that while attackers might use family information, we can assess that risk without involving them, for example by reviewing what the CEO and organisation publicly reveal and advising the executive on privacy settings. If the CEO wants a personal digital-exposure review, it should be a separate, consented service. I'd document the conversation and agreed scope. I'd rather lose a part of the engagement than cross an ethical line that could harm uninvolved people and damage the client's reputation.",
+   "avoid": "Agreeing because the client is paying."
+  },
+  {
+   "id": "ise-032",
+   "type": "open",
+   "level": 3,
+   "q": "During a physical social-engineering test, police arrive. What do you do?",
+   "asks": "Calm adherence to rules of engagement and safety.",
+   "points": [
+    "Stop immediately and comply with police",
+    "Identify yourself; show authorisation letter",
+    "Ask them to contact client emergency contacts",
+    "Never resist or argue; safety first",
+    "Document and debrief; review authorisation process"
+   ],
+   "model": "I'd stop immediately, keep my hands visible and comply with all police instructions. I'd calmly explain that I'm conducting an authorised security assessment and offer my authorisation letter, asking them to call the emergency contacts listed on it. I wouldn't argue, run or try to continue the test. If they still detain me, I'd cooperate and let the client and my company sort it out, which is why those contacts must be reachable at all hours. Afterwards, I'd document everything and review what happened. The 2019 Coalfire case in Iowa, where testers were arrested and charged despite having a contract, shows how important it is to confirm the signer's authority and to involve local stakeholders where appropriate.",
+   "avoid": "Arguing with police or trying to continue the test."
+  },
+  {
+   "id": "ise-033",
+   "type": "open",
+   "level": 3,
+   "q": "How would you advise an organisation to defend against deepfake voice and video impersonation?",
+   "asks": "Forward-looking, process-based defence.",
+   "points": [
+    "Assume audio/video can be faked",
+    "Verification through a separate known channel for high-risk requests",
+    "Pre-agreed code words or callback procedures for executives",
+    "Dual approval and delays for large transfers",
+    "Training using real cases (e.g. Arup 2024)"
+   ],
+   "model": "I'd start from the assumption that seeing or hearing a person no longer proves who they are. For high-risk actions, such as transfers, access changes or sensitive data requests, I'd require verification through a separate, trusted channel, like calling back a known number or using an internal messaging system. Executives and finance teams could use pre-agreed verification phrases for urgent requests. Large payments should require dual approval and a short cooling-off period, removing the pressure of urgency. I'd train staff using real cases, like Arup's 2024 incident, and emphasise that pausing to verify is expected, even with senior leaders. Detection tools may help, but I wouldn't rely on them, because the technology changes quickly.",
+   "avoid": "Relying mainly on deepfake-detection technology."
+  },
+  {
+   "id": "ise-034",
+   "type": "open",
+   "level": 3,
+   "q": "How would you handle a finding that shows a senior executive repeatedly bypassed security procedures?",
+   "asks": "Courage, tact and focus on systems.",
+   "points": [
+    "Report factually without personal attack",
+    "Frame around risk and process, not blame",
+    "Consider appropriate audience and confidentiality",
+    "Recommend controls that work for executives",
+    "Engage the executive constructively"
+   ],
+   "model": "I'd report it factually, because hiding it would leave a serious risk. I'd frame it around process and risk, for example: \"Verification steps for urgent payments were bypassed on three occasions at executive request, creating the conditions for business email compromise.\" I'd discuss the appropriate audience with my client sponsor, perhaps briefing the executive privately before wider reporting. In that conversation, I'd acknowledge the pressures they face and focus on solutions, such as a fast-track verification route that works for busy leaders. Executives are often targeted precisely because they can override rules, so their support is essential. If needed, I'd escalate through agreed governance channels.",
+   "avoid": "Avoiding the finding or publicly embarrassing the executive."
+  },
+  {
+   "id": "ise-035",
+   "type": "open",
+   "level": 3,
+   "q": "How would you design a social-engineering test for a hospital without endangering patients?",
+   "asks": "Risk assessment in safety-critical environments.",
+   "points": [
+    "Exclude clinical areas and urgent clinical processes",
+    "Avoid pretexts that could delay care",
+    "Coordinate with clinical leadership and stop conditions",
+    "Focus on administrative and IT processes",
+    "Plan rapid disclosure if a test affects operations"
+   ],
+   "model": "Patient safety would come first. I'd work with clinical and IT leadership to exclude clinical areas, emergency processes and anything that could delay care, such as calls to wards during busy periods. I'd focus on administrative and IT processes, like help-desk resets or supplier payment changes. Pretexts would avoid medical emergencies or anything that could cause staff to act unsafely. We'd agree clear stop conditions and a fast disclosure procedure if a test caused confusion. Timing would avoid peak clinical periods. Reporting would emphasise process improvements and supportive training, because healthcare staff are under pressure already. The goal is to strengthen the hospital's defences, not to add stress.",
+   "avoid": "Treating a hospital like any other office."
+  },
+  {
+   "id": "ise-036",
+   "type": "open",
+   "level": 3,
+   "q": "How would you integrate technical controls with human-risk work?",
+   "asks": "Systems thinking across people, process and technology.",
+   "points": [
+    "People, process and technology together",
+    "Technical controls reduce reliance on human judgement (e.g. phishing-resistant MFA)",
+    "Processes make secure behaviour easy",
+    "Training targets residual risk",
+    "Use data from tools to tailor training"
+   ],
+   "model": "I see human risk as part of a system. Technical controls should remove as much reliance on human judgement as possible: phishing-resistant MFA, email authentication like DMARC, and blocking lookalike domains. Processes then make secure behaviour easy, such as one-click reporting and mandatory call-backs for payment changes. Training addresses what remains, focusing on situations where technology can't decide, like a convincing phone call. I'd also use data from security tools to tailor training; for example, if a department receives many invoice scams, they get targeted sessions. My programming background helps me speak with technical teams and design automations, like quick feedback to reporters, so human and technical defences reinforce each other.",
+   "avoid": "Treating training as a substitute for technical controls."
+  },
+  {
+   "id": "ise-037",
+   "type": "open",
+   "level": 3,
+   "q": "What would you do if a client asked you to use test results to identify staff for disciplinary action?",
+   "asks": "Ethics, trust and programme integrity.",
+   "points": [
+    "Explain risks: reduced reporting, legal/HR issues, trust damage",
+    "Recommend aggregate, process-focused reporting",
+    "Distinguish negligence/malicious acts from being deceived",
+    "Involve HR and legal",
+    "Document and decline if conflict with agreed ethics"
+   ],
+   "model": "I'd push back. Using results for discipline would make staff hide mistakes and stop reporting, which increases real risk. It could also raise HR and legal issues, particularly if staff weren't informed that results could affect employment. I'd recommend reporting results by team or process and using individual results only for supportive follow-up training. I'd distinguish between being deceived, which happens to everyone, and deliberate policy violations, which HR can address through normal processes. I'd involve HR and legal in agreeing the policy. If the client insisted on disciplinary use contrary to what we'd agreed, I'd document my concerns and consider whether I could continue the engagement ethically.",
+   "avoid": "Agreeing without challenge."
+  },
+  {
+   "id": "ise-038",
+   "type": "open",
+   "level": 3,
+   "q": "How would you test and improve defences against attackers impersonating IT support over messaging apps like Teams or WhatsApp?",
+   "asks": "Understanding of evolving channels and practical defences.",
+   "points": [
+    "Recognise attackers use chat apps for impersonation (as in Uber 2022 WhatsApp contact)",
+    "Authorised tests within agreed scope",
+    "Controls: external-tenant warnings, restrict external chat, verified IT channels",
+    "Clear rule: IT never asks for codes or approvals via chat",
+    "Training and reporting route"
+   ],
+   "model": "Attackers increasingly use chat apps because they feel more trusted than email; reporting on the 2022 Uber incident describes the attacker messaging an employee on WhatsApp, posing as IT. In an authorised test, within agreed scope, I'd check whether staff accept unexpected chat requests from external accounts and follow requests to approve prompts or share codes. Defensively, I'd recommend configuring collaboration platforms to warn about or restrict external messages, making official IT support channels clearly identifiable, and setting a simple rule: IT will never ask for passwords, MFA codes or approval of prompts through chat. Staff would know how to report suspicious messages and would be thanked for doing so.",
+   "avoid": "Focusing only on email phishing."
+  },
+  {
+   "id": "ise-039",
+   "type": "open",
+   "level": 3,
+   "q": "What are the biggest ethical risks of working in social engineering, and how do you guard against them personally?",
+   "asks": "Self-awareness and professional integrity.",
+   "points": [
+    "Risk of harming targets (distress, shame)",
+    "Scope creep and privacy violations",
+    "Skills misuse outside work",
+    "Becoming cynical or desensitised",
+    "Personal safeguards: rules, supervision, peer review, values"
+   ],
+   "model": "The biggest risks are causing harm to people we test, through distressing pretexts or shaming reports; scope creep, where curiosity leads to collecting more personal information than needed; and misusing skills outside authorised work. There's also a quieter risk of becoming desensitised to deceiving people. I guard against these by insisting on written scope and rules for every engagement, using a peer to review pretexts and reports, minimising data collection, and keeping a strict line between professional work and personal life. I also find my psychology interest helps: I regularly reflect on the impact of my work on people and remind myself that the purpose is protection. If I ever felt uncomfortable with a request, I'd raise it rather than rationalise it.",
+   "avoid": "Saying there are no ethical risks if it's authorised."
+  },
+  {
+   "id": "ise-040",
+   "type": "open",
+   "level": 3,
+   "q": "Where do you see social engineering and human-risk work going in the next five years?",
+   "asks": "Strategic awareness and realistic forecasting.",
+   "points": [
+    "AI-generated phishing and deepfakes increasing realism",
+    "Shift from awareness to human risk management with data",
+    "Help desks and identity processes as major targets",
+    "Phishing-resistant authentication reducing some risks",
+    "Greater focus on ethics and wellbeing"
+   ],
+   "model": "I expect AI to make social engineering more convincing and scalable: fluent, personalised phishing and voice or video deepfakes, as cases like Arup in 2024 show. At the same time, phishing-resistant authentication like passkeys should reduce some credential theft, pushing attackers further towards help desks, identity processes and payment workflows. I think 'security awareness' will evolve into human-risk management, using data to target support where risk is highest and measuring behaviours rather than training completion. I also hope ethics and wellbeing become more central, because harsh testing undermines trust. For my career, that means combining psychology, data and technical controls, and helping organisations design processes that make the secure choice the easy one.",
+   "avoid": "Making dramatic predictions without grounding them in current trends."
+  }
+ ]
+}

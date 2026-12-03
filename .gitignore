@@ -1,0 +1,9 @@
+# Personal data: your progress database, private access key, threat cache
+data/
+__pycache__/
+*.pyc
+android/build/
+Mind30.apk
+*.idsig
+web/config.js
+public/

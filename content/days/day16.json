@@ -1,0 +1,212 @@
+{
+  "day": 16,
+  "week": 3,
+  "title": "Anxiety, depression and trauma: how they work and what helps",
+  "theme": "Clinical",
+  "minutes": 50,
+  "mindset": "Anxiety, depression and trauma reactions are kept alive by understandable loops - avoidance, withdrawal, rumination - and the best treatments work by gently breaking those loops.",
+  "cards": [
+    {
+      "title": "Fear is a smoke alarm; anxiety disorders are an oversensitive one",
+      "body": "**Fear** is your alarm for a present danger; **anxiety** is the alarm for a possible future one. Both are normal and useful: they sharpen attention before an exam or a dangerous drive. An **anxiety disorder** is like a smoke alarm that shrieks every time you make toast: the alarm is out of proportion to the real risk, it lasts (DSM-5-TR usually requires months, e.g. 6 for generalised anxiety disorder), and it causes real distress or gets in the way of life. Anxiety disorders are the most common mental disorders worldwide: WHO estimated about **301 million people** in 2019."
+    },
+    {
+      "title": "The anxiety family",
+      "body": "**Panic disorder**: repeated, unexpected panic attacks - a surge of pounding heart, breathlessness, dizziness, fear of dying or going mad - plus ongoing worry about more attacks. **Generalised anxiety disorder (GAD)**: hard-to-control worry about many things (health, money, family) with tension, poor sleep and fatigue. **Specific phobia**: intense fear of one thing such as heights, injections or snakes. **Social anxiety disorder**: fear of being judged or embarrassed. **Agoraphobia**: fear of places where escape feels hard. Note: **OCD** and **PTSD** now sit in their own chapters in DSM-5-TR, not under anxiety disorders."
+    },
+    {
+      "title": "OCD is not being tidy",
+      "body": "\"I'm so OCD about my desk\" misunderstands a serious condition. **Obsessive-compulsive disorder** involves **obsessions** - unwanted, intrusive thoughts, images or urges that cause distress (\"What if I hurt my baby?\", \"What if the door is unlocked and we're robbed?\") - and **compulsions**, repeated actions or mental rituals done to reduce that distress (checking, washing, counting, praying a set way). Compulsions bring short-term relief, like scratching a mosquito bite, which makes the itch worse later. Lifetime prevalence is about **2-3%**. Intrusive thoughts are common in everyone; in OCD they get stuck."
+    },
+    {
+      "title": "Depression is more than sadness",
+      "body": "**Major depressive disorder** (DSM-5-TR) needs at least **5 of 9 symptoms** for at least **2 weeks**, including depressed mood or **anhedonia** (loss of interest or pleasure). Others: appetite or weight change, sleep change, slowed or restless movement, fatigue, worthlessness or excessive guilt, poor concentration, and thoughts of death or suicide. WHO estimated about **280 million** people lived with depression in 2019. It is a leading cause of disability. Depression often shows up in the body - tiredness, aches, sleep problems - which is why many people first visit a GP, a pharmacist or a pastor, not a psychologist."
+    },
+    {
+      "title": "Grief is not depression - usually",
+      "body": "Grief after a death is normal and can be intense for a long time. DSM-5 (2013) removed the old \"bereavement exclusion\", so depression can be diagnosed during grief if full criteria are met - a debated change. Clinicians distinguish them: grief comes in waves of longing tied to the person who died, often with warm memories; depression is more constant emptiness and self-criticism. In 2022 DSM-5-TR added **prolonged grief disorder** (at least 12 months after the loss for adults; ICD-11 uses 6 months) for grief so intense and lasting that it blocks a person's life."
+    },
+    {
+      "title": "Trauma, PTSD and complex PTSD",
+      "body": "Most people exposed to a traumatic event - an assault, a crash, a kidnapping, war - **do not** develop PTSD; they recover with time and support. Across the WHO World Mental Health surveys lifetime PTSD was about **4%** (Koenen and colleagues, 2017), higher in war zones. DSM-5-TR PTSD has four symptom clusters lasting more than a month: **intrusions** (flashbacks, nightmares), **avoidance**, **negative changes in thinking and mood**, and **heightened arousal**. ICD-11 adds **complex PTSD**: PTSD plus lasting problems with emotion regulation, self-worth and relationships, often after prolonged or repeated trauma such as abuse, captivity or trafficking."
+    },
+    {
+      "title": "What works, honestly",
+      "body": "Good news: these are among the most treatable conditions. Guidelines such as the UK's NICE recommend **CBT** for anxiety disorders, **exposure and response prevention** for OCD, and **trauma-focused therapies** - trauma-focused CBT, cognitive processing therapy, prolonged exposure and EMDR - for PTSD. For depression, CBT, behavioural activation, interpersonal therapy and antidepressants all help; Cipriani and colleagues' 2018 network meta-analysis of 522 trials found all 21 antidepressants studied beat placebo, with **modest** average effects. Many people improve substantially; not everyone does, and relapse is common, so ongoing care matters."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Maintenance cycles: why anxiety and depression keep themselves going",
+      "analogy": "Avoidance is like paying off a loan shark: each payment brings instant relief, but the debt grows, and you return sooner and more desperate each time.",
+      "how": [
+        "**Panic cycle** (David Clark's cognitive model, 1986): a normal body sensation (a racing heart after stairs) -> **catastrophic misinterpretation** (\"I'm having a heart attack\") -> more fear -> more sensations -> full panic.",
+        "**Safety behaviours** - sitting down, carrying water, avoiding exercise, always going out with someone - stop the person learning that the catastrophe would not have happened, so the belief survives.",
+        "**Avoidance** reduces anxiety today but shrinks life tomorrow; each escape is negatively reinforced (recall Day 4 on learning).",
+        "**Depression cycle**: low mood -> withdraw from people and activities -> fewer rewards and more time to **ruminate** (repetitive brooding on \"why am I like this?\", studied by Susan Nolen-Hoeksema) -> lower mood.",
+        "**Trauma**: avoiding reminders and memories stops the memory from being processed and filed as \"past\", so it keeps intruding as if it is happening now (Ehlers and Clark's model, 2000)."
+      ],
+      "thinking": "A CBT clinician maps the loop with the client on paper: trigger, thought, feeling, body, behaviour, consequence. Their key question is \"What do you do to cope, and what does that stop you finding out?\" Their rule of thumb: whatever keeps the problem going is the lever for change.",
+      "risks": "Telling someone to \"just face your fears\" with no plan can flood and retraumatise them; exposure must be graded, consented and usually guided by a trained clinician. Treating every worry as pathology medicalises normal life. Missing physical causes is dangerous: thyroid disease, heart rhythm problems, anaemia, drug or caffeine use can mimic anxiety or depression.",
+      "best": "Assess properly (including medical checks), explain the cycle so the person understands their symptoms are not \"madness\", agree goals, and use structured, evidence-based treatment with outcome monitoring. In peer support, you can help someone notice their own cycle and encourage professional help - not run exposure therapy yourself."
+    },
+    {
+      "name": "Exposure: the most powerful tool for fear",
+      "analogy": "Exposure is like getting into a cold swimming pool: the first minute feels terrible, then your body adjusts - but only if you stay in long enough. Jumping out every time teaches you the water is unbearable.",
+      "how": [
+        "Build a **fear ladder** (hierarchy) together: situations rated 0-100 for anxiety, from easiest to hardest.",
+        "Start low and stay in the situation **without safety behaviours** long enough to learn something new (\"I panicked and did not faint\").",
+        "Modern **inhibitory learning** accounts (Craske and colleagues) say the goal is not just for anxiety to drop but to *violate expectations*: predict the outcome, test it, compare.",
+        "In **exposure and response prevention** for OCD, the person faces the obsession trigger and resists the compulsion, learning the distress fades and the feared event does not follow.",
+        "**Interoceptive exposure** for panic deliberately brings on harmless sensations (spinning in a chair, breathing through a straw) to break the link between sensation and catastrophe."
+      ],
+      "thinking": "Expert clinicians ask: \"What exactly does the person predict will happen, and how can we test it safely?\" They track predictions, not just anxiety ratings. Their rule of thumb is \"approach, don't avoid - at a pace the client chooses\". Lars-Goran Ost (1989) showed many specific phobias could be treated in a single session of about 2-3 hours of guided exposure.",
+      "risks": "Exposure done badly (too fast, without consent, or ending while terror is peaking with escape) can strengthen fear. It is under-used because therapists fear it is cruel, though clients usually rate it acceptable when it is explained well. For trauma, exposure belongs in structured trauma-focused therapy, never as a do-it-yourself project after a recent trauma.",
+      "best": "Explain the rationale, get informed consent, let the client control the pace, drop safety behaviours gradually, and practise between sessions. Combine with cognitive work. Measure outcomes with tools such as the GAD-7 or PCL-5 for PTSD."
+    }
+  ],
+  "story": {
+    "title": "Psychological debriefing: the help that hurt (Mayou, Ehlers & Hobbs, 2000)",
+    "body": "After disasters in the 1980s and 1990s, single-session **psychological debriefing** became routine: soon after a trauma, survivors were asked to describe the event and their feelings in detail. It felt helpful. But randomised trials told another story. Mayou, Ehlers and Hobbs followed road-traffic accident survivors in Oxford: at three years, those who had been debriefed had *worse* outcomes than those who were not. A Cochrane review (Rose and colleagues, 2002) found no evidence that single-session debriefing prevents PTSD. Today guidelines advise against it, favouring **psychological first aid**: practical help, safety, calm and watchful waiting, then proper treatment for those who stay unwell."
+  },
+  "hunt": "After an armed robbery at a fuel station, a manager tells the six staff: \"Tomorrow our wellbeing champion runs a compulsory 2-hour group session where each of you describes exactly what you saw and felt, so you get it out of your system and don't get PTSD. After that, no further support is needed.\" What is the problem?\n\nAnswer: This is single-session psychological debriefing, which trials and a Cochrane review found does not prevent PTSD and may worsen outcomes for some. Forcing people to relive details in a group can spread distress, and it is compulsory with no follow-up. Better: psychological first aid (safety, practical needs, information about normal reactions, social support), voluntary help, active monitoring at about a month, and referral to trauma-focused therapy for anyone still struggling.",
+  "lab": {
+    "title": "Reading the effect sizes behind \"it works\"",
+    "goal": "Translate treatment statistics into plain numbers so you can explain honestly how well treatments work.",
+    "steps": [
+      "Learn the idea of number needed to treat (NNT): how many people must receive a treatment for one extra person to benefit compared with control.",
+      "Use illustrative response rates close to those reported in antidepressant trials: about 50% respond on drug, about 35-40% on placebo.",
+      "Calculate the NNT and interpret it.",
+      "Compare with a smaller placebo gap, as tends to occur in milder depression (Fournier and colleagues, 2010)."
+    ],
+    "numbers": [
+      {
+        "label": "Absolute benefit (moderate-severe depression, illustrative)",
+        "calc": "50% respond on medication - 37% respond on placebo = 13 percentage points",
+        "explain": "Out of 100 people, about 13 more improve because of the drug itself beyond what time, support and expectation produce."
+      },
+      {
+        "label": "Number needed to treat",
+        "calc": "NNT = 1 / 0.13 = about 8",
+        "explain": "Treat about 8 people for one extra responder. For comparison, many accepted medical treatments have NNTs in this range or higher."
+      },
+      {
+        "label": "Milder depression (illustrative)",
+        "calc": "45% on drug - 40% on placebo = 5 points; NNT = 1 / 0.05 = 20",
+        "explain": "When symptoms are mild the drug-placebo gap shrinks, which is one reason guidelines often suggest psychological approaches first for less severe depression."
+      },
+      {
+        "label": "What the placebo arm really means",
+        "calc": "37 of 100 improve on placebo",
+        "explain": "Placebo response includes natural recovery, regression to the mean, hope and regular contact with clinicians. It is real improvement, but not caused by the pill's chemistry."
+      }
+    ],
+    "answer": "In our illustrative moderate-severe example about 8 people need treatment for one extra responder; in mild depression about 20. So antidepressants work, modestly, and the overall improvement people experience is a mix of drug effect, natural course and support. Explaining this honestly helps people make informed choices with their doctor - and protects you from both \"pills are useless\" and \"pills fix everything\" myths."
+  },
+  "tech": {
+    "title": "Skill drill: grounding and the worry-time experiment",
+    "why": "Everyone faces surges of anxiety, and you will meet friends and colleagues in panic or overwhelmed by worry. Two low-risk, evidence-informed self-help skills are grounding (bringing attention back to the present) and scheduled worry time (from CBT for GAD). They are not treatment for a disorder, but they help in everyday stress and help you recognise when someone needs more.",
+    "lang": "drill",
+    "code": "Part A - 5-4-3-2-1 grounding (for a surge of anxiety)\n1. Slow your breath a little: in for about 4, out for about 6. Don't force it.\n2. Name 5 things you can see.\n3. Name 4 things you can feel (feet on floor, chair, sleeve, air).\n4. Name 3 things you can hear.\n5. Name 2 things you can smell.\n6. Name 1 thing you can taste.\n7. Say: \"This is anxiety. It's unpleasant, not dangerous. It will pass.\"\n\nPart B - Worry-time experiment (1 week)\n1. Pick 15 minutes at the same time each day (not just before bed).\n2. During the day, when a worry arrives, jot it in a note and say:\n   \"Not now - I'll think about it at 6 pm.\"\n3. At worry time, sort each worry:\n   - Can I act on it? -> write one small next step.\n   - Can't act on it? -> notice it, let it go until tomorrow.\n4. At the end of the week rate (0-10): how much worrying took over your day.\n\nSupporting a friend in panic:\n\"I'm here. You're having a panic attack; it's horrible but it will pass.\n Let's breathe out slowly together. Tell me five things you can see.\"\n(If chest pain is new, or they have heart risk factors, call for medical help.)",
+    "explain": "Use Part A the next time you feel a spike of stress, and run Part B for a week as a personal experiment, rating your worry before and after. Good looks like: worries postponed more often than not, and grounding bringing you back within a few minutes. If anxiety or low mood lasts weeks, disrupts sleep, work or relationships, or you notice any thoughts of self-harm, see a GP or psychologist - these drills are not a substitute."
+  },
+  "terms": [
+    {
+      "term": "Catastrophic misinterpretation",
+      "def": "Reading a harmless body sensation as a sign of immediate disaster, such as a racing heart meaning a heart attack. Central to Clark's 1986 model of panic.",
+      "use": "\"Her panic attacks start with a catastrophic misinterpretation of palpitations after climbing stairs.\""
+    },
+    {
+      "term": "Safety behaviours",
+      "def": "Actions people take to prevent a feared outcome, such as gripping a chair or avoiding eye contact, which bring relief but stop them learning the fear was unfounded.",
+      "use": "\"Carrying a water bottle and always sitting near the exit are safety behaviours we'll drop gradually.\""
+    },
+    {
+      "term": "Anhedonia",
+      "def": "Loss of interest in, or pleasure from, things that used to be enjoyable. One of the two core symptoms of major depression.",
+      "use": "\"He doesn't describe sadness so much as anhedonia - football, music and friends all feel flat.\""
+    },
+    {
+      "term": "Complex PTSD",
+      "def": "An ICD-11 diagnosis: PTSD symptoms plus long-lasting problems with emotional control, a deeply negative self-view and difficulties in relationships, often after prolonged or repeated trauma.",
+      "use": "\"After years of trafficking she meets ICD-11 criteria for complex PTSD, so stabilisation comes before trauma processing.\""
+    },
+    {
+      "term": "Psychological debriefing",
+      "def": "A single, structured session soon after trauma where people recount the event and their feelings. Trials found it does not prevent PTSD and may harm some people.",
+      "use": "\"We won't run psychological debriefing after the incident; we'll offer psychological first aid and follow-up instead.\""
+    },
+    {
+      "term": "Prolonged grief disorder",
+      "def": "A diagnosis in DSM-5-TR (2022) and ICD-11 for intense, persistent longing or preoccupation with a dead loved one that seriously disrupts life well beyond cultural norms (12 months in DSM-5-TR, 6 months in ICD-11).",
+      "use": "\"Two years on she still can't function at work or accept the death - we're assessing for prolonged grief disorder.\""
+    },
+    {
+      "term": "Intolerance of uncertainty",
+      "def": "Finding uncertain situations very hard to bear, so the mind keeps worrying as an attempt to feel prepared. A key maintaining factor in generalised anxiety disorder.",
+      "use": "\"His worry is fuelled by intolerance of uncertainty - he'd rather assume the worst than not know.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A client avoids crowded buses because she fears fainting, and always carries a bottle of water and sits near the door. In CBT terms, what are the water bottle and seat choice?",
+      "options": [
+        "Compulsions that prove she has OCD",
+        "Safety behaviours that prevent her learning she would not faint",
+        "Healthy coping strategies to be encouraged indefinitely",
+        "Symptoms of complex PTSD"
+      ],
+      "answer": 1,
+      "why": "Safety behaviours bring relief but block disconfirming experiences, so the fear survives. Treatment usually drops them gradually during exposure."
+    },
+    {
+      "q": "What is the strongest evidence-based message about single-session psychological debriefing after trauma?",
+      "options": [
+        "Randomised trials and a Cochrane review found it does not prevent PTSD and may make some people worse",
+        "It is required by law after any workplace incident",
+        "It prevents PTSD if done within 24 hours",
+        "It works only when it is compulsory"
+      ],
+      "answer": 0,
+      "why": "Trials such as Mayou, Ehlers and Hobbs (2000) found worse outcomes in some debriefed survivors. Guidelines now favour psychological first aid and watchful waiting."
+    },
+    {
+      "q": "Which description best matches OCD?",
+      "options": [
+        "A preference for tidiness and order",
+        "Constant, general worry about money and health",
+        "A single intense fear of spiders",
+        "Distressing intrusive thoughts and repetitive rituals performed to reduce that distress"
+      ],
+      "answer": 3,
+      "why": "OCD is defined by obsessions and compulsions that cause distress or impairment. Liking tidiness is a preference, not a disorder."
+    },
+    {
+      "q": "A friend says, \"Antidepressants are just placebos.\" What is the most accurate response?",
+      "options": [
+        "Agree - the serotonin theory has been disproved, so they can't work",
+        "Disagree - they cure depression in almost everyone",
+        "A 2018 network meta-analysis of 522 trials found all 21 antidepressants beat placebo, with modest average effects; the right choice depends on the person and their doctor",
+        "They only work if you believe in them"
+      ],
+      "answer": 2,
+      "why": "Cipriani and colleagues (2018) found real but modest effects. The simple \"chemical imbalance\" story is outdated, but that is a separate question from whether the drugs help."
+    },
+    {
+      "q": "Which feature most distinguishes ICD-11 complex PTSD from PTSD?",
+      "options": [
+        "Symptoms lasting less than a month",
+        "Added lasting problems with emotion regulation, self-worth and relationships",
+        "Absence of flashbacks or nightmares",
+        "It is only diagnosed in soldiers"
+      ],
+      "answer": 1,
+      "why": "Complex PTSD includes core PTSD symptoms plus \"disturbances in self-organisation\": affect dysregulation, negative self-concept and relationship difficulties."
+    }
+  ],
+  "talk": {
+    "scenario": "An HSE manager at an oil company asks you: \"After a serious incident offshore, what should we do for the crew's mental health?\"",
+    "model": "I'd avoid compulsory one-off debriefing sessions - trials, including Mayou and colleagues' three-year follow-up, found they don't prevent PTSD and can make some people worse. Instead, offer psychological first aid straight away: safety, rest, practical help, contact with family and clear information that strong reactions are normal. Most people recover naturally, so we'd do active monitoring - a check-in, perhaps a PCL-5 or PHQ-9 screen, at about a month - and fast-track anyone still struggling to trauma-focused CBT or EMDR with a qualified clinician. Leaders should model that seeking help is normal, and we'd watch especially for alcohol use and isolation."
+  },
+  "reflect": "Think of something you avoid because it makes you anxious. What do you predict would happen if you faced it, and what small, safe step could test that prediction this week?"
+}

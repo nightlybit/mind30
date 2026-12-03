@@ -1,0 +1,141 @@
+{
+  "id": "the-eyewitness",
+  "title": "The eyewitness",
+  "area": "Forensic psychology",
+  "after": 5,
+  "days": [
+    5,
+    13
+  ],
+  "minutes": 7,
+  "role": "You are a newly trained investigative interviewer at a police station, interviewing a key witness to a street robbery.",
+  "setting": "Saturday afternoon. Two hours ago a woman's handbag was snatched at a bus stop; she was pushed over and broke her wrist. The only clear witness is Grace, 62, a retired teacher who was waiting for the same bus. She is shaken but keen to help. Officers have already picked up a young man nearby, and the investigating detective, DS Cole, is excited. Before you go in he leans over: 'Tall lad, red hoodie. We've got him, just need her to confirm.' You know from training that memory is not a recording.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Opening the interview",
+      "text": "Grace sits down with a cup of tea. Her hands are still trembling a little. 'I'll do my best,' she says, 'but it all happened so fast.' DS Cole's words about the red hoodie are still in your head. How do you start?",
+      "choices": [
+        {
+          "label": "Build rapport, explain that she has the information and you weren't there, ask her to report everything, even small details, and not to guess. Then invite her to describe what happened in her own words, without interrupting.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "This is the cognitive interview's opening. 'You're the expert, report everything, don't guess' transfers control to the witness. Uninterrupted free recall gets the most accurate information before any of your questions can shape it."
+        },
+        {
+          "label": "Ask straight away: 'Was the man wearing a red hoodie?'",
+          "next": "n1b",
+          "points": 1,
+          "feedback": "A leading question. It tells her what answer you expect and slips post-event information into her memory. Once that detail is in, you can't take it out, and a defence lawyer will rightly ask where it came from."
+        },
+        {
+          "label": "Go through a quick checklist: height, build, age, skin colour, clothing, direction he ran.",
+          "next": "n2",
+          "points": 4,
+          "feedback": "Better than leading, but rapid closed questions cut free recall short, and a checklist only gets what you think to ask for. Witnesses remember more, and more accurately, when they tell it their way first."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "It was red... I think",
+      "text": "Grace hesitates. 'Red? Yes... I think it might have been red. Or dark. Yes, red, probably.' You notice her answer firming up as she says it, as if your question has given her something to hold on to. The interview is being recorded.",
+      "choices": [
+        {
+          "label": "Stop, note in the record that you introduced the colour, and switch to open free recall: 'Let's start again. Tell me everything you saw, in your own words.'",
+          "next": "n2",
+          "points": 6,
+          "feedback": "A good recovery. You can't undo the contamination, but being transparent about it protects the investigation, and open recall now limits further damage. Honest records matter more than a clean-looking interview."
+        },
+        {
+          "label": "Keep going while she's on a roll: 'And he was quite tall, wasn't he?'",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "Now you're building the suspect's description into her memory, piece by piece. Her account will match DS Cole's man because you put it there, not because she saw it. This is how wrongful identifications are made."
+        }
+      ]
+    },
+    "n2": {
+      "title": "Digging deeper",
+      "text": "Grace gives a decent account: a young man came up behind the victim, grabbed the bag, she fell, he ran towards the market. She says he 'came at her fast'. She stops. 'That's really all I remember.' You suspect there's more she can recall.",
+      "choices": [
+        {
+          "label": "Use cognitive interview techniques: ask her to close her eyes if comfortable and mentally return to the bus stop (the weather, sounds, how she felt), then recall again, and try telling it in a different order. Follow up with open prompts using her words.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Mental reinstatement of context and varied retrieval routes are the core of the cognitive interview. They reliably increase correct details without a big rise in errors. Using her words ('came at her fast') avoids importing yours."
+        },
+        {
+          "label": "Ask: 'How fast was he going when he smashed into her?'",
+          "next": "n3",
+          "points": 2,
+          "feedback": "This is Loftus and Palmer's 1974 finding in action. Words like 'smashed' raise speed estimates and even lead people to 'remember' things that weren't there, like broken glass. Your verb has just become part of her memory."
+        },
+        {
+          "label": "Accept that's all she has. Pushing could make her invent things.",
+          "next": "n3",
+          "points": 5,
+          "feedback": "You're right to fear pressure and guessing, but there's a middle way. Context reinstatement and changing order are gentle, evidence-based retrieval aids, not pressure. Combined with 'don't guess', they bring out real details."
+        }
+      ]
+    },
+    "n3": {
+      "title": "The identification",
+      "text": "You have a good statement. Grace remembers a grey top, possibly with a hood, a scar or mark on one cheek, and a limp as he ran. DS Cole is impatient: 'Just show her the lad we've got. I'll do it myself and tell her we've caught someone; that'll calm her nerves.'",
+      "choices": [
+        {
+          "label": "Insist on a proper procedure: a double-blind line-up run by an officer who doesn't know who the suspect is, fillers who match her description, a warning that the culprit may not be present, and her confidence recorded in her own words immediately.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Correct. Double-blind administration stops the officer leaking cues. Fair fillers and the 'may not be present' warning reduce pressure to pick someone. Recording confidence straight away captures the most informative version of it."
+        },
+        {
+          "label": "Agree to a show-up: just let her see the young man in the back of the police car.",
+          "next": "end-bad",
+          "points": 1,
+          "feedback": "A single-suspect show-up is highly suggestive: it practically says 'this is him'. Add 'we've caught someone' and you've built the identification for her. Many legal systems restrict show-ups for exactly this reason."
+        },
+        {
+          "label": "Run a line-up yourself, but tell her: 'Take your time. We've got someone, so have a good look.'",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Half right. A line-up beats a show-up, but you know the suspect, and you've just told her the culprit is there. Both push her to pick the best match, even if the real robber isn't present."
+        }
+      ]
+    },
+    "n4": {
+      "title": "After the pick",
+      "text": "In the double-blind line-up, Grace looks for a long time, then points to number 4. 'I think so. Maybe. I'd say... 60 percent.' Number 4 is DS Cole's suspect, though he has no visible mark on his cheek. As she leaves, Grace asks you anxiously: 'Did I get the right one?'",
+      "choices": [
+        {
+          "label": "Give no feedback: thank her, explain you can't comment, and make sure her exact words and '60 percent' are recorded verbatim, along with the mismatch about the cheek mark.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Right. Confirming feedback inflates witness confidence afterwards, so by trial she might say she's 100 percent sure. Her initial, recorded confidence is the useful evidence. Flagging the mismatch keeps the investigation honest."
+        },
+        {
+          "label": "Reassure her: 'Yes, well done, that's our suspect.'",
+          "next": "end-ok",
+          "points": 1,
+          "feedback": "Kind, but it contaminates her memory and confidence. Wells and Bradfield (1998) showed confirming feedback makes witnesses more certain and even 'remember' a better view. Her 60 percent will quietly become 'I'll never forget his face'."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Evidence you can trust",
+      "text": "Grace's statement and her recorded 60 percent identification go in the file, together with your note that the suspect has no cheek mark. That mismatch prompts DS Cole to check CCTV from the market, which shows a different young man with a limp and a grey hoodie. He is arrested days later; the first suspect is released. Your careful interview didn't just avoid errors. It produced the details that solved the case."
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Shaky ground",
+      "text": "Grace's identification goes forward, but the procedure has problems: either she was told the culprit was in the line-up, or she was given confirming feedback and her confidence has grown. At a pre-trial review, the defence challenges the identification and an expert explains the contamination. The case is weakened, and nobody can now say for sure what Grace really remembers. Better procedure would have protected both the suspect and the investigation."
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "A confident, wrong witness",
+      "text": "Grace identifies DS Cole's suspect with growing certainty, describing a red hoodie and a tall build, details that came from you, not from her memory. The young man is charged. Months later CCTV surfaces showing a different man. By then he has spent weeks on remand. Grace is devastated: she was honest throughout. The errors came from the interview and the identification procedure, exactly as decades of research predict."
+    }
+  },
+  "debrief": "Memory is reconstructive: every time we recall an event, we rebuild it, and information from questions, conversations and feedback can blend into it. That is why professionals start with rapport and uninterrupted free recall, avoid leading questions and loaded words, and use cognitive interview techniques (context reinstatement, report everything, varied order) to get more accurate detail. Identification evidence needs a fair, double-blind line-up, a warning that the culprit may not be present, and confidence recorded immediately, before any feedback. A witness can be completely sincere and completely wrong. The interviewer's job is to protect the memory, not to confirm the theory.",
+  "real": "Loftus and Palmer (1974) showed that the verb 'smashed' versus 'hit' changed speed estimates and false memories of broken glass. Fisher and Geiselman developed the cognitive interview in the 1980s; the UK's PEACE model (1992) built on it. Wells and Bradfield (1998) showed post-identification feedback inflates confidence. The Innocence Project reports eyewitness misidentification in about 70 percent of US DNA exonerations."
+}

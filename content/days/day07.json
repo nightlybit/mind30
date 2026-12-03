@@ -1,0 +1,200 @@
+{
+  "day": 7,
+  "week": 1,
+  "title": "Feelings and fuel: emotion & motivation",
+  "theme": "Emotion & motivation",
+  "minutes": 45,
+  "mindset": "Emotions are not enemies of reason but fast predictions about what matters, and motivation lasts longest when people feel free, capable and connected.",
+  "cards": [
+    {
+      "title": "What an emotion actually is",
+      "body": "Psychologists describe an emotion as a package of parts that arrive together: a **trigger** (something happens), an **appraisal** (your quick judgement of what it means for you), **body changes** (heart rate, breathing, gut), an **expression** (face, voice, posture), an **urge to act** (flee, fight, hug) and a **feeling** you notice. Think of it as a smoke alarm plus a sprinkler system: it detects something important and starts a response before you have finished thinking. **Mood** is different: weaker, longer and often without a clear cause, more like the weather than a storm."
+    },
+    {
+      "title": "Four classic theories in one minute",
+      "body": "**James-Lange (1880s):** the body reacts first and the feeling is your reading of it: 'I tremble, so I am afraid.' **Cannon-Bard (1927):** body and feeling happen at the same time, because very different emotions share similar arousal. **Schachter-Singer two-factor (1962):** arousal plus a label you pick from the situation. **Appraisal theories (Arnold, Lazarus):** your judgement of the event drives the emotion, which is why two people feel differently about the same layoff. Modern research keeps a piece of each: body signals, context and interpretation all matter."
+    },
+    {
+      "title": "Are emotions universal? The big debate",
+      "body": "**Paul Ekman** argued that a handful of **basic emotions** (happiness, sadness, fear, anger, surprise, disgust, later contempt) have universal facial expressions, based partly on his 1960s-70s work with the Fore people of Papua New Guinea. **Lisa Feldman Barrett's** constructionist view says the brain builds each emotion from body signals, past experience and culture-specific concepts, so there is no single 'fear face'. The honest summary: some recognition beyond chance exists across cultures, but it is weaker and more context-dependent than pop books claim. Faces alone are a poor emotion detector."
+    },
+    {
+      "title": "Regulating emotions: what actually works",
+      "body": "James Gross's **process model** (1998) lists five points where you can steer an emotion: choose the situation, change the situation, shift your attention, change your interpretation (**reappraisal**), or change your response (**suppression**, breathing). Research by Gross and John (2003) and many later studies links habitual reappraisal with better well-being and habitual suppression with worse relationships and memory. Suppression is like holding a beach ball under water: possible, but tiring, and it pops up somewhere else. No strategy is always best; flexibility is the real skill."
+    },
+    {
+      "title": "Motivation: what keeps people going",
+      "body": "**Intrinsic motivation** means doing something because it is interesting or meaningful in itself. **Extrinsic motivation** means doing it for something outside it: money, grades, praise, avoiding punishment. Deci and Ryan's **self-determination theory** (from the 1980s) says people thrive when three needs are met: **autonomy** (I have a say), **competence** (I am getting better) and **relatedness** (I belong). Like a plant needing light, water and soil, remove one and growth slows. Managers, teachers, therapists and coaches use this daily."
+    },
+    {
+      "title": "Myth check: Maslow's pyramid and 'EQ beats IQ'",
+      "body": "Abraham Maslow (1943) described a hierarchy of needs, but he never drew the famous **pyramid**: management writers did later, and Maslow said needs overlap rather than unlock like video-game levels. Tay and Diener (2011), using data from over 120 countries, found the needs were broadly universal but people gained well-being from higher needs even when basic ones were unmet. Similarly, Daniel Goleman's 1995 bestseller popularised the idea that emotional intelligence matters more than IQ. Research shows EI matters, but the 'more than IQ' claim was never well supported."
+    },
+    {
+      "title": "Why this matters for therapy and social engineering",
+      "body": "In therapy, emotions are data: a client's anger points to a value being violated, their anxiety to a predicted threat. Good counsellors name and validate feelings before solving problems. In social engineering, attackers deliberately trigger **fear, urgency, greed or curiosity**, because strong arousal narrows attention and pushes people toward fast, automatic responses. 'Your account will be closed in 30 minutes' is an emotional trigger dressed as information. Defenders train one habit: **strong feeling + request to act fast = pause and verify**."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Misattribution of arousal (two-factor theory)",
+      "analogy": "Your body is like a car alarm that just goes 'loud'. Your mind looks around to decide whether it was a thief, a cat or thunder, and the label it picks becomes the feeling.",
+      "how": [
+        "Something raises general arousal: exercise, caffeine, danger, a crowd, loud music.",
+        "Your brain searches the situation for a plausible cause of the pounding heart.",
+        "If a convenient explanation is nearby (a person, a threat, a deadline), the arousal gets labelled as attraction, fear or anger.",
+        "Schachter and Singer (1962) tested this with adrenaline injections and a stooge acting happy or angry; Dutton and Aron's 1974 Capilano suspension-bridge study found men on a scary bridge more often called a female interviewer afterwards."
+      ],
+      "thinking": "Experts ask: 'Where else could this arousal be coming from?' A therapist notices a client is short of sleep and full of coffee before concluding their relationship is failing. A security analyst notices that an urgent message is engineered to create arousal that will be misread as genuine danger.",
+      "risks": "The original studies have methodological weaknesses and replications are mixed, so treat the effect as real but modest and context-dependent. Pop articles turn it into dating hacks ('take your date on a roller coaster'), which oversells it.",
+      "best": "Use it for self-awareness: before acting on a strong feeling, check body causes (hunger, sleep, caffeine, pain) and situational pressure. In counselling, help clients separate 'my body is activated' from 'this situation is dangerous'."
+    },
+    {
+      "name": "Self-determination theory and the overjustification effect",
+      "analogy": "Paying a child to read is like adding sugar to fruit: they may eat more today, but they may start believing fruit is only worth eating with sugar.",
+      "how": [
+        "People have three basic psychological needs: autonomy, competence and relatedness.",
+        "Rewards that feel **controlling** ('do this or no bonus') can shift the reason for an activity from 'I enjoy it' to 'I am paid for it'.",
+        "Lepper, Greene and Nisbett (1973) found preschoolers who expected a 'Good Player' award for drawing later drew less in free time than children who got no award or an unexpected one.",
+        "Rewards that feel **informational** ('this shows you are getting good') can support competence rather than undermine it."
+      ],
+      "thinking": "An organisational psychologist asks: 'Does this incentive make people feel controlled or recognised?' They distinguish boring tasks (where rewards help and do little harm) from tasks people already find interesting (where expected, contingent rewards carry more risk).",
+      "risks": "The undermining effect is real in meta-analyses (Deci, Koestner and Ryan 1999) but was hotly debated by Cameron and Pierce, and it is smaller in many real workplaces. It does NOT mean 'never pay people'. Fair pay is a hygiene need; underpaying in the name of intrinsic motivation is exploitation.",
+      "best": "Pay fairly, then build autonomy (choice in how), competence (clear feedback, growth) and relatedness (a team that cares). In security awareness, reward reporting with recognition and fast feedback rather than shaming clickers."
+    }
+  ],
+  "story": {
+    "title": "Ekman in Papua New Guinea and the universality fight (1967-2017)",
+    "body": "In the late 1960s Paul Ekman travelled to the Fore people of Papua New Guinea, who had little contact with Western media. He told short stories ('her child has died') and asked people to pick the matching face. Results beyond chance were taken as proof that basic emotions are universal (Ekman and Friesen 1971). Decades later, Lisa Feldman Barrett and others argued the method (pre-set choices, translated words) inflated agreement; studies in Namibia and the Trobriand Islands using free labelling found much weaker matches. Lesson: a famous result can be partly right and still overstated, and method shapes the answer."
+  },
+  "hunt": "A company buys a 'facial emotion AI' for job interviews. The sales pitch says: 'Our camera reads candidates' true emotions from micro-movements of their face with 90% accuracy. Candidates who show fear when asked about integrity are likely hiding something, so the system lowers their score.' HR loves it. What is the problem?\n\nAnswer: Several. A large 2019 review led by Lisa Feldman Barrett concluded that faces do not reliably reveal a specific inner emotion across people and contexts; a frown can mean anger, concentration or confusion. Nervousness in a job interview is normal and says nothing about honesty. Accuracy claims usually come from posed photos, not real people, and such systems can discriminate by culture, disability or neurodivergence. The EU AI Act (2024) bans emotion recognition in workplaces except for medical or safety reasons. A pro would refuse to use it for selection.",
+  "lab": {
+    "title": "Diagnose a demotivated team with self-determination theory",
+    "goal": "Use autonomy, competence and relatedness to explain why a motivated team went flat, and design a fix that does not rely only on money.",
+    "steps": [
+      "Read the case: a 6-person IT support team in Lagos was proud and fast. A new manager introduced a script for every call, a leaderboard of tickets closed, and a bonus for the top closer. Six months later quality dropped and two people resigned.",
+      "Score each SDT need before and after, from 1 (starved) to 5 (well fed).",
+      "Identify what the bonus and leaderboard probably did to the reason people worked.",
+      "Propose three changes, one per need, and one way to measure if they worked."
+    ],
+    "numbers": [
+      {
+        "label": "Need scores before vs after",
+        "calc": "Autonomy 4 -> 1 (rigid scripts)\nCompetence 4 -> 2 (only speed counted, not solving hard problems)\nRelatedness 4 -> 2 (leaderboard made colleagues rivals)",
+        "explain": "All three needs dropped. SDT predicts falling well-being, quality and retention, exactly what happened."
+      },
+      {
+        "label": "What gets measured gets gamed",
+        "calc": "Tickets closed per person up about 30%, re-opened tickets up about 50% (illustrative)",
+        "explain": "A controlling, contingent reward shifted effort from 'solve the user's problem' to 'close the ticket'. This is also Goodhart's law: a measure that becomes a target stops being a good measure."
+      }
+    ],
+    "answer": "The manager replaced intrinsic reasons (pride, helping users, teamwork) with controlling extrinsic ones. Fixes: **autonomy** - keep a short checklist for safety-critical steps but let staff choose their wording; **competence** - track first-time fix rate and user satisfaction, give weekly coaching on hard cases; **relatedness** - replace the individual leaderboard with a team goal and peer case reviews. Keep fair base pay. Measure re-opened tickets, satisfaction scores and resignations over the next quarter."
+  },
+  "tech": {
+    "title": "Skill drill: name it to tame it",
+    "why": "Putting feelings into words, called **affect labelling**, is one of the simplest regulation tools. In a brain imaging study, Lieberman and colleagues (2007) found labelling an emotional face reduced amygdala activity compared with just looking at it. Combined with reappraisal it helps you stay clear-headed under pressure, and when used on others ('you sound really frustrated') it is the backbone of validation in counselling, crisis negotiation and calming an upset colleague.",
+    "lang": "drill",
+    "code": "PART A - Self (use when you feel a strong reaction)\n1. Pause. One slow breath out, longer than the breath in.\n2. Name the feeling precisely: 'I notice I am feeling ___' (angry? embarrassed? anxious?).\n3. Rate it 0-10.\n4. Name the trigger and the story: 'Because ___, and I am telling myself ___.'\n5. Reappraise: 'Another way to see this is ___.'\n6. Choose the next action: 'What would the person I want to be do now?'\n\nPART B - Someone else (a friend or colleague who is upset)\n7. Listen without fixing for at least 60 seconds.\n8. Reflect the emotion tentatively: 'It sounds like you are really frustrated that ___.'\n9. Validate: 'That makes sense, given ___.'\n10. Ask before advising: 'Do you want ideas, or do you mostly need to vent?'\n\nPART C - Security pause\n11. Message makes you feel scared, rushed or excited? Say: 'Strong feeling. Slow down.'\n12. Verify through a channel you already trust before you click, pay or share.",
+    "explain": "Practise Part A once today on a small irritation (traffic, a slow app). Practise Part B in a normal conversation by reflecting one feeling. Good looks like: a precise word ('disappointed' beats 'bad'), a lower number after reappraisal, and the other person saying 'yes, exactly'. If someone you are listening to mentions wanting to die or harm themselves, take it seriously, ask directly and calmly, stay with them and connect them to professional or crisis help; this drill is not therapy."
+  },
+  "terms": [
+    {
+      "term": "Two-factor theory of emotion",
+      "def": "Schachter and Singer's 1962 idea that an emotion is body arousal plus a label your mind picks from the situation.",
+      "use": "\"From a two-factor view, the scam call raises arousal first and then hands the victim a label: panic about their bank account.\""
+    },
+    {
+      "term": "Theory of constructed emotion",
+      "def": "Lisa Feldman Barrett's view that the brain builds emotions from body signals, past experience and learned concepts, rather than triggering fixed universal programmes.",
+      "use": "\"Under the theory of constructed emotion, I would not assume a scowl means anger without knowing the context and culture.\""
+    },
+    {
+      "term": "Cognitive reappraisal",
+      "def": "Changing how you interpret a situation so that its emotional impact changes, for example seeing a tough interview as a challenge rather than a threat.",
+      "use": "\"We practised cognitive reappraisal: 'my heart is racing because my body is getting ready to perform'.\""
+    },
+    {
+      "term": "Self-determination theory",
+      "def": "Deci and Ryan's theory that people are most motivated and well when their needs for autonomy, competence and relatedness are met.",
+      "use": "\"Through a self-determination theory lens, the new micromanagement policy starves the team's need for autonomy.\""
+    },
+    {
+      "term": "Overjustification effect",
+      "def": "When an expected, controlling reward for something people already enjoy shifts their reason to the reward and reduces their interest once the reward stops.",
+      "use": "\"Paying staff per phishing report risks an overjustification effect; recognition and quick feedback work better.\""
+    },
+    {
+      "term": "Affect labelling",
+      "def": "Putting a feeling into words, which tends to reduce its intensity and helps the thinking brain stay online.",
+      "use": "\"Before we problem-solve, a bit of affect labelling: you sound embarrassed more than angry, is that right?\""
+    },
+    {
+      "term": "Emotional intelligence (EI)",
+      "def": "The ability to perceive, understand, use and manage emotions in yourself and others (Salovey and Mayer, 1990). Measured as an ability (e.g. MSCEIT) or as a self-reported trait.",
+      "use": "\"Emotional intelligence predicts some job outcomes, but much of its effect overlaps with personality and general ability.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A colleague habitually hides all signs of anger at work by keeping a blank face, and says it works perfectly. What does research on emotion regulation suggest?",
+      "options": [
+        "Suppression is the healthiest strategy because it avoids conflict",
+        "Habitual suppression is linked to worse relationships and memory than habitual reappraisal, though it can help in short bursts",
+        "Suppression and reappraisal have identical effects in all studies",
+        "Showing anger openly at all times is always better"
+      ],
+      "answer": 1,
+      "why": "Gross and John (2003) and later work link habitual suppression to poorer social and well-being outcomes. Suppression is not always wrong, but relying on it constantly has costs; flexibility matters."
+    },
+    {
+      "q": "Which statement about Maslow's hierarchy is most accurate?",
+      "options": [
+        "Maslow drew the pyramid and said each level must be fully satisfied before the next",
+        "The hierarchy has been proven false in every study",
+        "The pyramid is a validated clinical diagnostic tool",
+        "Maslow did not draw the pyramid, and evidence suggests needs overlap rather than unlock strictly in order"
+      ],
+      "answer": 3,
+      "why": "The pyramid was a later popularisation. Tay and Diener (2011) found broadly universal needs but no strict order: people benefit from higher needs even when lower ones are not fully met."
+    },
+    {
+      "q": "A manager starts paying staff a bonus for every volunteer mentoring session they already enjoyed doing. According to self-determination theory, what is the main risk?",
+      "options": [
+        "None; more reward always means more motivation",
+        "Mentoring may come to feel like a paid task, lowering intrinsic interest if the bonus stops",
+        "Staff will become more autonomous",
+        "It will improve relatedness automatically"
+      ],
+      "answer": 1,
+      "why": "This is the overjustification risk: expected, contingent rewards for an already enjoyable activity can shift the reason for doing it from interest to payment."
+    },
+    {
+      "q": "An email says: 'Final warning: your salary payment will be blocked in 20 minutes unless you confirm your details.' From an emotion perspective, why is this effective for attackers?",
+      "options": [
+        "It triggers fear and urgency, which narrow attention and push fast, automatic responses",
+        "It builds long-term trust through reciprocity",
+        "It relies on the target's intrinsic motivation to learn",
+        "It works because people enjoy reading warnings"
+      ],
+      "answer": 0,
+      "why": "Strong arousal plus time pressure reduces careful checking. Defenders teach the rule: strong feeling plus a rush to act means pause and verify through a trusted channel."
+    },
+    {
+      "q": "What is the most accurate summary of the evidence on emotional intelligence?",
+      "options": [
+        "EI is a myth and predicts nothing",
+        "EI is proven to matter twice as much as IQ for success",
+        "EI shows real but modest links with outcomes, and much of its predictive power overlaps with personality and general ability",
+        "EI can be measured perfectly by a 10-question online quiz"
+      ],
+      "answer": 2,
+      "why": "Meta-analyses (e.g. Joseph and Newman, 2010) find EI relates to job performance, especially in emotionally demanding roles, but adds limited prediction beyond the Big Five and cognitive ability. The 'more than IQ' claim was popular, not proven."
+    }
+  ],
+  "talk": {
+    "scenario": "An HR director asks you: 'Our engagement scores are falling. Should we just add bigger bonuses?'",
+    "model": "Bonuses can help if pay is below market, because unfair pay is demotivating. But self-determination theory suggests lasting motivation comes from autonomy, competence and relatedness, and controlling, contingent rewards can even trigger an overjustification effect on work people used to enjoy. I would first ask what the survey says about choice, growth and team climate, then pilot changes such as more say over how work is done and better feedback. We can measure the effect on engagement and turnover before committing to a company-wide bonus scheme."
+  },
+  "reflect": "Think of the last time a strong emotion pushed you into a quick decision. Which of Gross's five regulation points could you have used? Then list one thing you do purely for intrinsic reasons and one you do only for extrinsic reasons: which of your three SDT needs is least fed right now?"
+}

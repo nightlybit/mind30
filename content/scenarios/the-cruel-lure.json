@@ -1,0 +1,67 @@
+{
+  "id": "the-cruel-lure",
+  "title": "The cruel lure",
+  "area": "Security awareness",
+  "after": 26,
+  "days": [26, 27],
+  "minutes": 6,
+  "role": "You are the security awareness lead at a 3,000-person company, designing this year's phishing simulation programme.",
+  "setting": "Your company runs simulated phishing emails to train staff. Last year's click rate was 18%, and leadership is unhappy. In a planning meeting, the COO says: 'Make it realistic. Send a fake email saying bonuses are being paid early, click to confirm. Or better, a fake layoff list. That'll get them.' The HR director looks uncomfortable. The CISO turns to you for a recommendation. The company has just announced a hiring freeze, and staff morale is low.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "The lure question",
+      "text": "The COO adds: 'Attackers use this stuff. If we don't, we're not testing reality.' He has a point: criminals do use emotional lures. But the company is anxious about jobs.",
+      "choices": [
+        { "label": "Recommend realistic but non-cruel lures (a delivery notice, a shared document, an expense update), and teach emotional lures through training instead of tricking people with them.", "next": "n2", "points": 10, "feedback": "Strong answer. Simulations should be realistic without exploiting people's real fears about money or jobs. You can still teach that attackers use those themes, openly, in training." },
+        { "label": "Go with the fake bonus email: it's realistic and will show who's vulnerable.", "next": "n1b", "points": 2, "feedback": "Companies that tried this, like GoDaddy in 2020, faced public backlash and staff anger. Promising money to people during hard times, then saying 'gotcha', burns the trust that reporting depends on." },
+        { "label": "Go with the layoff list: fear gets the highest click rates.", "next": "end-bad", "points": 0, "feedback": "A fake layoff list during a hiring freeze can cause real distress. It also teaches staff that security is the enemy. High click rates from a cruel lure measure fear, not security." }
+      ]
+    },
+    "n1b": {
+      "title": "HR pushes back",
+      "text": "The HR director speaks up: 'People are worried about money. If they think they're getting a bonus and then find out it's a test, they'll feel humiliated. Some will go to the press.'",
+      "choices": [
+        { "label": "Agree, withdraw the bonus idea and propose an ethics review step for all future lures.", "next": "n2", "points": 7, "feedback": "Good recovery. A review step with HR and comms catches harmful pretexts before they go out. Changing your mind when given new information is a strength." },
+        { "label": "Run it anyway; the COO outranks HR.", "next": "end-bad", "points": 1, "feedback": "Rank doesn't make a harmful test ethical. Your job is to advise leadership honestly, including on reputational and welfare risks." }
+      ]
+    },
+    "n2": {
+      "title": "What to measure",
+      "text": "The CISO asks what metric should go in the board report. The COO wants click rate: 'It's simple and it shows who failed.'",
+      "data": "Last campaign:\nSent: 3,000\nClicked: 540 (18%)\nReported to security: 300 (10%)\nMedian time to first report: 42 minutes",
+      "choices": [
+        { "label": "Lead with report rate and time-to-first-report, with click rate as a secondary measure.", "next": "n3", "points": 10, "feedback": "Right. Click rates go up and down with how hard the lure is. Reporting is the behaviour that protects the company: one early report lets security block a real attack for everyone." },
+        { "label": "Use click rate only, and list repeat clickers by name for managers.", "next": "end-ok", "points": 3, "feedback": "Name-and-shame drives hiding, not learning. Staff who fear being listed won't report when they do click on a real attack, which is exactly when you need them to." }
+      ]
+    },
+    "n3": {
+      "title": "When someone clicks",
+      "text": "Now you must decide what happens when someone clicks a simulation. Options include a short training page, mandatory hours-long courses, or a note to their manager.",
+      "choices": [
+        { "label": "Show a short, friendly 'here's what to look for' page; make reporting a one-click button; thank people who report, even after clicking.", "next": "end-best", "points": 10, "feedback": "This is just culture: errors are treated as learning, and honesty is rewarded. People who click and then report quickly are an asset, not a failure." },
+        { "label": "Send repeat clickers to a two-hour course and copy their manager each time.", "next": "end-ok", "points": 4, "feedback": "Some follow-up for repeat clickers is fine, but punishment-led programmes tend to reduce reporting. Keep it short, supportive and focused on the reporting habit." }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A programme people trust",
+      "text": "Over a year, report rate rises from 10% to 45% and median time to first report falls from 42 minutes to under 10. Click rates vary with lure difficulty, as expected. When a real invoice-fraud email arrives, a warehouse clerk reports it in four minutes and security blocks it for everyone. The board sees a reporting culture, not a list of scapegoats.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Numbers, not culture",
+      "text": "Click rates fall a little as people get wary of all email, but reporting barely moves. Staff joke about 'security traps'. A real phishing email sits unreported for hours because the first person who clicked it was afraid of being listed again.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Backlash",
+      "text": "The lure goes out. Staff are furious when they learn the bonus or layoff email was a test. Screenshots appear on social media and in the press. The union files a complaint, HR handles grievances for weeks, and trust in the security team collapses. Reporting rates drop because people now assume any odd email is another trick.",
+      "choices": []
+    }
+  },
+  "debrief": "Phishing simulations exist to build a reporting habit, not to catch people out. Realistic is good; cruel is not. Lures that exploit real fears about pay, jobs or health cause harm and destroy the trust that reporting depends on, so teach those themes openly instead. Measure report rate and time-to-report, not just clicks, and treat clicks as learning moments within a just culture. Put every lure through an ethics check with HR and communications. Your role is to advise leadership honestly, even when a senior person wants a 'gotcha'.",
+  "real": "In December 2020 GoDaddy sent staff a simulated phishing email promising a US$650 holiday bonus; employees who clicked were told they had failed a test, and the company apologised after public criticism. In 2021 West Midlands Trains in the UK faced similar backlash over a fake 'thank you' bonus email. The UK NCSC advises against punitive phishing tests and stresses making reporting easy."
+}

@@ -1,0 +1,212 @@
+{
+  "day": 14,
+  "week": 2,
+  "title": "Culture and the mind: beyond WEIRD psychology",
+  "theme": "Cultural",
+  "minutes": 45,
+  "mindset": "Much of what textbooks call \"human nature\" was measured on a thin slice of humanity - so before you judge what is normal, ask \"normal for whom, and where?\"",
+  "cards": [
+    {
+      "title": "Psychology's sampling problem",
+      "body": "In 2008 Jeffrey Arnett counted the participants in top psychology journals: about **96%** came from Western industrialised countries holding only about **12%** of the world's people. In 2010 Joseph Henrich, Steven Heine and Ara Norenzayan named the problem: most research subjects are **WEIRD** - Western, Educated, Industrialised, Rich and Democratic - often American undergraduates. Then they showed WEIRD people are often *outliers*, not typical humans. Imagine writing a guide to \"human cuisine\" after tasting food only in one London neighbourhood. You would learn a lot about that neighbourhood, and little about jollof, kimchi or injera."
+    },
+    {
+      "title": "Even what you see is shaped by culture",
+      "body": "In the **Muller-Lyer illusion** two equal lines look different lengths because of arrow-like fins on their ends. In the 1960s Segall, Campbell and Herskovits tested people in many societies. Americans were strongly fooled; some groups, such as San foragers in the Kalahari, were barely fooled at all. One explanation, the **carpentered-world hypothesis**, says people raised among rectangular buildings learn to read angles as depth cues. The explanation is still debated, but the point stands: even basic perception, which psychologists assumed was universal, varies with the environment you grow up in."
+    },
+    {
+      "title": "Me or we? Individualism and collectivism",
+      "body": "Dutch researcher **Geert Hofstede** surveyed IBM employees in dozens of countries (data gathered about 1967-1973) and found national differences on dimensions such as **individualism vs collectivism** and power distance. Hazel Markus and Shinobu Kitayama (1991) described the self underneath: an **independent self** (\"I am my traits and goals\") versus an **interdependent self** (\"I am my relationships and roles\"). Nigeria, Ghana, China and Japan tend to score more collectivist; the USA, UK and Australia more individualist. Caution: these are averages. Lagos and London both contain every kind of person, and culture is not destiny."
+    },
+    {
+      "title": "Honour, face and dignity",
+      "body": "Cultures differ in where a person's worth comes from. In **dignity cultures** worth is inner and cannot be taken away by insults. In **honour cultures** worth depends on reputation and must be defended; Cohen and Nisbett's 1996 experiments found white men raised in the US South reacted to a staged insult with more anger and higher stress hormones than Northerners. In **face cultures**, common in East Asia and much of Africa, worth is social standing that others help you keep. Publicly correcting an elder or senior in Lagos or Seoul can cost them face - and cost you the relationship."
+    },
+    {
+      "title": "High-context and low-context talk",
+      "body": "Anthropologist **Edward T. Hall** (1976) contrasted **low-context** cultures, where the meaning is in the words (\"No, that deadline won't work\"), with **high-context** cultures, where meaning lives in relationship, tone and what is left unsaid (\"We will try our best, by God's grace\"). Germany, the Netherlands and the USA lean low-context; Nigeria, Japan, China and the Arab world lean high-context. Neither is better. Problems come when a low-context manager hears \"we will see\" as a yes, or a high-context colleague hears blunt feedback as an insult. Professionals learn to ask, kindly, what \"yes\" means."
+    },
+    {
+      "title": "Distress speaks in local languages",
+      "body": "Culture shapes how suffering is expressed. Arthur Kleinman's work in China in the 1980s found many patients who would meet Western criteria for depression described **bodily symptoms** - tiredness, headaches, poor sleep - and the label \"neurasthenia\". In Nigeria and across sub-Saharan Africa people often describe \"heat in the head\", \"something crawling in the body\" or spiritual attack. DSM-5 calls these **cultural concepts of distress** and includes a **Cultural Formulation Interview** to help clinicians ask how a person understands their own problem. Somatic complaints are not \"fake\"; they are a real way minds and bodies speak."
+    },
+    {
+      "title": "Mental health, stigma and healing in Nigeria",
+      "body": "Many Nigerians first seek help from pastors, imams or traditional healers, partly because they are trusted, local and affordable, and because illness is often explained spiritually. Stigma is heavy: families may hide a relative to protect marriage prospects. Human Rights Watch (2019) documented people with mental health conditions chained in some faith and traditional centres and state facilities. The colonial-era **Lunacy Act of 1958** was finally replaced when the **National Mental Health Act** was signed in January 2023. Specialists are scarce - a few hundred psychiatrists for over 200 million people - so collaboration with community and faith leaders matters."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Cultural humility in practice",
+      "analogy": "Cultural competence sounds like a certificate you pass once, like a driving test. Cultural humility is more like being a good guest in someone's home: you arrive curious, follow their customs and keep asking.",
+      "how": [
+        "Start with yourself: notice your own cultural defaults (time, eye contact, directness, family roles, religion) instead of treating them as \"normal\".",
+        "Ask, don't assume: \"How do people in your family usually talk about problems like this?\" \"What do you think is causing it?\"",
+        "Use the DSM-5 **Cultural Formulation Interview** ideas: the person's own explanation, sources of support, cultural stressors and what kind of help they expect.",
+        "Separate the person from the group average: a Yoruba Pentecostal engineer in Houston is not a Hofstede score.",
+        "Adapt the delivery, not the ethics: use trusted language, involve family if the person wants it, and keep safety and consent non-negotiable."
+      ],
+      "thinking": "Tervalon and Murray-Garcia (1998) proposed **cultural humility** for medicine: lifelong self-reflection, fixing power imbalances, and partnership with communities. A pro asks: \"What am I assuming, and what does this person mean by what they say?\" Their rule of thumb: culture explains patterns, the individual explains the person in front of you.",
+      "risks": "Two opposite errors: **cultural blindness** (\"everyone is the same\"), which pathologises normal differences, such as reading lack of eye contact with a senior as \"shifty\"; and **stereotyping** (\"all Asians avoid conflict\"), which ignores the individual. Cultural explanations must never excuse abuse or harm, such as chaining, beating or forced \"deliverance\".",
+      "best": "Good clinicians and managers learn local idioms, build partnerships with trusted community figures, use interpreters (not family members) for sensitive conversations, and check understanding with open questions. Zimbabwe's **Friendship Bench** (Chibanda and colleagues, RCT published 2016) trained lay health workers - often older women called \"grandmothers\" - to deliver problem-solving therapy on wooden benches and reduced depression symptoms more than enhanced usual care: a model of culturally grounded help."
+    },
+    {
+      "name": "Working and influencing across cultures",
+      "analogy": "Cultures are like different keyboards: QWERTY and AZERTY have the same letters in different places. Type fast without checking and you produce nonsense, even though both keyboards work perfectly.",
+      "how": [
+        "Map the context: is this team or client more high-context or low-context, and how much power distance (respect for hierarchy) is expected?",
+        "Adjust feedback: in high-context, high-face settings give critical feedback privately, soften it with relationship talk, and frame it as shared problem-solving.",
+        "Clarify agreements: confirm actions in writing, ask \"What would make this difficult?\" rather than \"Is that OK?\", which invites a polite yes.",
+        "Notice relationship time: in many African, Middle Eastern and Latin American settings trust is built before business, not after.",
+        "In security work, remember that attackers also use culture: deference to seniors and the cost of refusing an elder are levers for impersonation."
+      ],
+      "thinking": "An experienced cross-cultural professional assumes misunderstanding is likely and checks early. Their question: \"How would someone from this background read what I just said or did?\" They also know deference to authority (power distance) is a known social engineering risk - a junior in a high power-distance culture may find it hard to challenge a \"director\" calling with an urgent request.",
+      "risks": "Over-reading national scores; mistaking politeness for agreement; treating indirectness as dishonesty; or making cultural jokes that land as insults. In security awareness, training that tells staff to \"challenge everyone\" may fail where challenging a senior is socially costly unless leaders explicitly give permission.",
+      "best": "Leaders in high power-distance organisations should say publicly and repeatedly: \"If I ever call asking you to bypass a process, verify it - I will thank you.\" Build verification into procedure so nobody has to win a social battle to follow it."
+    }
+  ],
+  "story": {
+    "title": "\"The weirdest people in the world?\" - Henrich, Heine & Norenzayan (2010)",
+    "body": "In 2010 three researchers published a review in *Behavioral and Brain Sciences* comparing findings across societies on fairness, cooperation, visual illusions, reasoning and self-concept. In economic games such as the Ultimatum Game, what counted as a \"fair\" offer and when people rejected low offers varied widely between small-scale societies and US students. Their conclusion: WEIRD participants were often at the extreme end of the human range, so findings built on them cannot be assumed to be universal. The paper sparked efforts to diversify samples, including large multi-country collaborations. The lesson: always ask who was studied before you generalise a result."
+  },
+  "hunt": "A UK manager writes about a new Nigerian engineer: \"Chinedu never disagrees in meetings, says 'yes sir' to everything, then the work comes back different from what I asked. He looks at the floor during feedback. He's either dishonest or not capable. I'm starting a performance plan.\" What is the problem?\n\nAnswer: The manager reads cultural behaviour through a low-context, low power-distance lens. In many Nigerian workplaces openly disagreeing with a senior is disrespectful, \"yes sir\" signals respect rather than agreement, and lowered eyes show deference, not deceit. The real issue is unclear communication. Better: a private one-to-one, invite concerns (\"What might go wrong with this plan?\"), confirm tasks in writing, say disagreement is welcome - and judge capability on the work.",
+  "lab": {
+    "title": "How a WEIRD sample distorts the picture",
+    "goal": "See in numbers why a sample drawn mostly from 12% of humanity can mislead, and what weighting does.",
+    "steps": [
+      "Take Arnett's 2008 figure: about 96% of participants in leading journals came from Western countries holding about 12% of the world population.",
+      "Work out how over-represented the Western group is.",
+      "Imagine a trait that 80% of Western students show but only 40% of people elsewhere show (illustrative numbers).",
+      "Compare the estimate from the biased sample with the true world figure."
+    ],
+    "numbers": [
+      {
+        "label": "Over-representation of Western participants",
+        "calc": "96% of sample / 12% of population = 8 times over-represented",
+        "explain": "Western participants appear in studies about 8 times more than their share of humanity."
+      },
+      {
+        "label": "Everyone else's representation",
+        "calc": "4% of sample / 88% of population = about 0.05, i.e. roughly 1/20 of their fair share",
+        "explain": "The other 88% of humanity is almost invisible in the evidence base of that period."
+      },
+      {
+        "label": "Estimate from the biased sample (illustrative trait)",
+        "calc": "0.96 x 80% + 0.04 x 40% = 76.8% + 1.6% = 78.4%",
+        "explain": "The study would report that about 78% of \"people\" show the trait."
+      },
+      {
+        "label": "True world figure (illustrative trait)",
+        "calc": "0.12 x 80% + 0.88 x 40% = 9.6% + 35.2% = 44.8%",
+        "explain": "The real answer is about 45%: the biased sample overstated the trait by more than 30 percentage points."
+      }
+    ],
+    "answer": "A sample can be large and still badly wrong if it is drawn from the wrong population. A 96%-Western sample gave about 78% instead of a true 45% in our example. The professional habit: check who was studied, whether results were replicated in other cultures, and whether measures (such as questionnaires) were translated and validated locally before applying them in Lagos, Nairobi or Jakarta."
+  },
+  "tech": {
+    "title": "Skill drill: the explanatory-model questions",
+    "why": "Whether you are supporting a friend, managing a team abroad or running an authorised security assessment in another country, you need to understand how people themselves explain a problem. Arthur Kleinman's \"explanatory model\" questions, which inspired the DSM-5 Cultural Formulation Interview, are a respectful, curious way to learn someone's frame before offering your own.",
+    "lang": "drill",
+    "code": "Explanatory-model questions (adapted from Kleinman, plain language)\n\n1. \"What do you call this problem? What name does it have for you?\"\n2. \"What do you think caused it? Why do you think it started when it did?\"\n3. \"What does it do to you - your body, your mind, your work, your family?\"\n4. \"How serious is it? What worries you most about it?\"\n5. \"What have you tried so far? Who have you gone to for help?\"\n6. \"What kind of help would you like? What would a good result look like?\"\n7. \"Who else in your family or community should be part of this, if anyone?\"\n\nPractice dialogue:\nYou: \"You said things have been hard since your father passed. What do you call\n     what's been happening?\"\nFriend: \"My people would say it's heaviness in the head. My aunt says it's spiritual.\"\nYou: \"Heaviness in the head. What do you think is causing it?\"\nFriend: \"Maybe grief. Maybe the pressure of being the first son now.\"\nYou: \"So grief and new responsibility both. What has helped even a little?\"\nFriend: \"Prayer helps. Talking to my cousin helps.\"\nYou: \"Those sound important. Would it also help to talk to someone trained,\n     alongside prayer?\"",
+    "explain": "Practise with a friend or family member about any everyday problem, or role-play it. Good looks like: you use their words (\"heaviness in the head\") rather than replacing them with clinical labels, you never mock spiritual explanations, and you offer professional help as an addition, not a replacement. If anything suggests risk of self-harm, stop the drill and help them reach a professional or crisis service."
+  },
+  "terms": [
+    {
+      "term": "WEIRD samples",
+      "def": "Research participants who are mostly Western, Educated, Industrialised, Rich and Democratic - a narrow and often unusual slice of humanity.",
+      "use": "\"Before we roll this wellbeing questionnaire out in Port Harcourt, check whether it was validated beyond WEIRD samples.\""
+    },
+    {
+      "term": "Individualism-collectivism",
+      "def": "A cultural dimension describing whether people mainly see themselves as independent individuals or as members of close groups with shared duties.",
+      "use": "\"On individualism-collectivism the team leans collectivist, so group recognition will motivate more than an employee-of-the-month award.\""
+    },
+    {
+      "term": "High-context communication",
+      "def": "A style where much of the meaning is carried by relationship, tone, setting and what is left unsaid, rather than explicit words.",
+      "use": "\"In a high-context communication culture 'we will look into it' may be a polite no, so confirm next steps in writing.\""
+    },
+    {
+      "term": "Power distance",
+      "def": "How much people in a culture expect and accept that power is unequally distributed, for example deference to bosses, elders and officials.",
+      "use": "\"High power distance makes it harder for juniors to question a caller claiming to be the MD, so verification has to be procedural.\""
+    },
+    {
+      "term": "Cultural concepts of distress",
+      "def": "DSM-5's term for the ways cultures experience, explain and talk about suffering, including local syndromes, idioms and explanations.",
+      "use": "\"'Heat in the head' is a cultural concept of distress here; it's a real complaint, not something to dismiss.\""
+    },
+    {
+      "term": "Brain fag",
+      "def": "A cultural concept of distress first described in Nigerian students (Prince, 1960): head and neck pain, burning sensations and difficulty concentrating linked to study pressure.",
+      "use": "\"Several final-year students reported brain fag during exams, so the counsellor addressed both study stress and sleep.\""
+    },
+    {
+      "term": "Cultural humility",
+      "def": "A lifelong stance of self-reflection and curiosity about others' cultures, recognising power imbalances, rather than claiming to be an expert on someone's culture.",
+      "use": "\"Cultural humility means I ask how she understands her illness instead of assuming I know what Igbo families believe.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did Henrich, Heine and Norenzayan (2010) argue about WEIRD research participants?",
+      "options": [
+        "They are a perfect stand-in for all humans because the brain is the same everywhere",
+        "They are fine for perception studies but not for social studies",
+        "They are often outliers on measures from fairness to visual illusions, so findings may not generalise",
+        "They should be excluded from all research"
+      ],
+      "answer": 2,
+      "why": "The review showed WEIRD people often sit at the extreme of human variation, so results based on them cannot be assumed to be universal."
+    },
+    {
+      "q": "A Ghanaian colleague says \"We will try\" when you ask if a deadline is achievable. As a low-context manager, what is the best response?",
+      "options": [
+        "Treat it as a firm yes and plan around it",
+        "Ask in private what might make the deadline difficult and agree concrete steps in writing",
+        "Report the colleague for being evasive",
+        "Repeat the question louder until you get a yes or no"
+      ],
+      "answer": 1,
+      "why": "In high-context communication \"we will try\" may signal real doubt. A private, open question about obstacles lets them raise concerns without losing face."
+    },
+    {
+      "q": "A clinician in Nigeria sees a patient who complains mainly of headaches, tiredness and \"heat in the head\" after losing her job. What is the most culturally competent first step?",
+      "options": [
+        "Explore what she believes is causing it and how it affects her life, while also screening for depression and ruling out physical causes",
+        "Tell her the symptoms are imaginary",
+        "Diagnose a culture-bound syndrome and send her home",
+        "Tell her spiritual beliefs are the cause of her problem"
+      ],
+      "answer": 0,
+      "why": "Somatic symptoms are a common, real expression of distress. Ask about her explanatory model, screen properly, and check for medical causes - without dismissing her."
+    },
+    {
+      "q": "Why does high power distance matter for social engineering defence?",
+      "options": [
+        "It makes phishing emails easier to spot",
+        "It only matters in military organisations",
+        "It means staff will always verify unusual requests",
+        "Staff may find it socially costly to challenge someone claiming seniority, so verification should be built into procedure and endorsed by leaders"
+      ],
+      "answer": 3,
+      "why": "Attackers impersonate executives because deference to authority is strong. Leaders explicitly permitting and rewarding verification lowers the social cost."
+    },
+    {
+      "q": "Which statement about Hofstede-style cultural dimensions is most accurate?",
+      "options": [
+        "They tell you exactly how any individual from that country will behave",
+        "They describe national averages that are useful starting points but cannot predict a specific person",
+        "They were measured on random samples of every country's population",
+        "They have been shown to be meaningless"
+      ],
+      "answer": 1,
+      "why": "The original data came from IBM employees, and scores are averages with huge individual variation. Use them as hypotheses, not stereotypes."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer for a global HR / people-analytics role asks: \"We want to roll out our US-designed employee wellbeing survey to our teams in Nigeria and Indonesia. Any concerns?\"",
+    "model": "My first concern is that the survey was probably validated on WEIRD samples, so questions may not mean the same thing elsewhere. In high-context, high power-distance workplaces people may give polite, positive answers rather than admit stress to the company, and distress may be expressed physically - tiredness, headaches - rather than as \"feeling depressed\". I'd translate and back-translate the items, pilot them with local staff, check the scores behave the same way statistically across sites, and guarantee anonymity clearly. And I'd pair the numbers with local focus groups so we understand people's own explanations, not just our categories."
+  },
+  "reflect": "Which of your own habits - how you give feedback, use eye contact, address seniors or express stress - would look strange in another culture? Where did you learn them?"
+}

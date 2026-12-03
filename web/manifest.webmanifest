@@ -1,0 +1,16 @@
+{
+  "name": "Mind30 — Psychology, therapy & social engineering",
+  "short_name": "Mind30",
+  "description": "30 days of bite-sized lessons, real-life cases and drills to understand people, help them, and defend them from manipulation.",
+  "start_url": "./#/today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0b14",
+  "theme_color": "#0d0b14",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

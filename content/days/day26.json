@@ -1,0 +1,209 @@
+{
+  "day": 26,
+  "week": 4,
+  "title": "Running a professional SE engagement",
+  "theme": "Social engineering",
+  "minutes": 50,
+  "mindset": "In professional social engineering the paperwork is not bureaucracy around the job - it is the job; the con is only legal, safe and useful because of what was signed before it.",
+  "cards": [
+    {
+      "title": "Criminal vs professional: same tricks, different contract",
+      "body": "A criminal and an authorised tester may send similar emails or make similar calls. What separates them is consent, purpose and care. The professional has **written permission** from someone entitled to give it, a defined **scope**, rules on what must never be done, and a goal of making the client safer. Think of a surgeon and an attacker: both cut skin, but one has consent, sterile tools and a plan to heal. Without the paperwork, social engineering is fraud, trespass or a computer-crime offence, however good your intentions."
+    },
+    {
+      "title": "Scoping: deciding what the test is for",
+      "body": "Every engagement starts with a **scoping** conversation. Key questions: What risk worries you (payment fraud, help-desk takeovers, physical access)? Which teams, sites and channels are in scope? Which are excluded (for example, staff on sick leave, the CEO's family, unions' representatives)? What does success look like? A good scope turns \"test our people\" into something like \"measure whether the IT help desk will reset an account without proper identity checks, by phone, during business hours, in March\". Vague scopes produce useless reports and legal risk."
+    },
+    {
+      "title": "Rules of engagement and the authorisation letter",
+      "body": "The **rules of engagement (RoE)** list what testers may and may not do: allowed pretexts, forbidden topics, hours, whether recordings are made, and stop conditions. The **authorisation letter** (nicknamed the \"get-out-of-jail letter\") is a signed statement from the client confirming the tester is permitted, with 24/7 contacts who can confirm it. Testers carry it on physical jobs and keep it ready for calls. But remember Iowa 2019: a letter only protects you if the signer truly has authority over the people, systems and buildings involved."
+    },
+    {
+      "title": "Ethical limits: no shaming, no real harm",
+      "body": "Professionals avoid pretexts that exploit pain: fake bonuses during layoffs, health scares, bereavement, pandemic relief, or threats to someone's family. They never collect real passwords (they record only that a submission happened), never move real money, never touch people's personal accounts, and never name individuals in reports for ridicule. Why so strict? The goal is a stronger organisation, and fear or humiliation makes people hide mistakes. A test that leaves staff distrustful of their own security team has made the company less safe."
+    },
+    {
+      "title": "Legal frameworks to know",
+      "body": "Laws differ, so pros check locally. In the UK, unauthorised access is an offence under the **Computer Misuse Act 1990**; in the US, the **Computer Fraud and Abuse Act**; in Nigeria, the **Cybercrimes (Prohibition, Prevention, etc.) Act 2015**. Collecting personal data during OSINT and testing falls under privacy law: the EU/UK **GDPR** and Nigeria's **Data Protection Act 2023**. Recording phone calls may need one-party or all-party consent depending on the jurisdiction. Physical entry raises trespass and burglary law. When in doubt, the client's lawyer reviews the RoE before anything starts."
+    },
+    {
+      "title": "Tooling categories (not recipes)",
+      "body": "Professionals use tools by category: **phishing simulation platforms** that send lures and count clicks and reports without storing real credentials; **OSINT tools** that organise public information; **call-tracking spreadsheets** and approved recording setups; **physical kits** such as cameras for evidence; and **reporting templates**. Tools are the easy part. Judgement is the hard part: which pretext is fair, when to stop, what not to record. Regulated red-team frameworks like the EU's **TIBER-EU** and the UK's **CBEST** include social engineering inside strict governance."
+    },
+    {
+      "title": "Reporting, debriefing and careers",
+      "body": "The report is the product. It has an executive summary in plain language, findings tied to **controls** (\"help-desk identity check relied on publicly available information\"), evidence, risk ratings and practical fixes. A good debrief thanks staff, explains the test openly, and turns it into learning. Careers: SE testers often start in security awareness, help desks, pen testing or investigations, and train through courses such as SANS SEC467 and Social-Engineer LLC programmes, alongside broader pen-testing credentials. Psychology knowledge is a real edge."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The engagement lifecycle",
+      "analogy": "An SE engagement is like a medical procedure: consultation (scoping), consent form (authorisation), the operation under strict protocols (execution), recovery notes (evidence handling), and a follow-up appointment (debrief and retest).",
+      "how": [
+        "Pre-engagement: scoping meetings, objectives, exclusions, legal review, signed statement of work, RoE and authorisation letter, and named trusted agents in the client.",
+        "Reconnaissance: OSINT within scope and privacy law, recorded with sources and dates; personal social media of private family members is off-limits.",
+        "Planning: pretexts drafted and approved by the client, stop conditions written, deconfliction agreed so the client's real security team does not mistake the test for a live attack (or vice versa).",
+        "Execution: calls, emails or site visits within the window, every action logged with time, target role and outcome.",
+        "Evidence handling: store data encrypted, minimise personal data, keep a chain of custody, and destroy data after the agreed retention period.",
+        "Reporting and debrief: control-focused findings, risk ratings, fixes, a staff-friendly debrief, and a retest later to confirm improvement."
+      ],
+      "thinking": "A seasoned lead thinks backwards from the report: \"What decision will the client make with this, and what evidence will convince them?\" Their rule of thumb: if an action is not in the RoE, it does not happen, however tempting the opportunity.",
+      "risks": "Scope creep, testing people outside the client's authority (contractors employed by another firm, customers), mishandled personal data, a real incident hidden behind a test, and reports that read like a list of 'fools'. Each can create legal liability and damage trust permanently.",
+      "best": "Get everything in writing, keep a trusted agent informed, log every action, minimise data, report by control and role, debrief with kindness, and recommend a retest so the client can measure progress."
+    },
+    {
+      "name": "Choosing a fair pretext",
+      "analogy": "A good pretext is like a realistic exam question: hard enough to measure the skill, fair enough that a well-prepared person can pass, and never cruel.",
+      "how": [
+        "Start from the threat: what pretexts do real attackers use against this sector (invoice fraud, IT support, delivery, recruiter messages)?",
+        "Match the control under test: a help-desk pretext tests identity checks; an invoice pretext tests payment verification.",
+        "Screen for harm: reject anything involving bonuses during hardship, health, bereavement, immigration status, disciplinary threats or real brands of third parties without permission.",
+        "Get client sign-off on the exact pretext and the debrief message before launch.",
+        "Plan the reveal: what staff will be told afterwards and how anyone upset will be supported."
+      ],
+      "thinking": "Experts ask: \"If this pretext appeared on the front page tomorrow, could we defend it?\" They know realistic does not mean cruel, and that the most damaging pretexts (fake bonuses, health scares) teach less than they cost.",
+      "risks": "Real cases show the cost of bad pretexts. In December 2020, GoDaddy ran an internal phishing test promising staff a US$650 holiday bonus during a hard pandemic year; employees who clicked were told they had failed and needed training, and the company apologised after public criticism. Similar 'bonus' tests elsewhere drew the same backlash.",
+      "best": "Use pretexts based on real threats, approved by the client, harmless if believed, and paired with a respectful debrief. Pick difficulty deliberately so results can be compared across time."
+    }
+  ],
+  "story": {
+    "title": "GoDaddy's 'holiday bonus' phishing test (2020)",
+    "body": "In December 2020, GoDaddy employees received an email that appeared to promise a US$650 holiday bonus and asked them to fill in details. It was an internal phishing simulation. About two days later, those who had responded were told they had failed and must complete security training. Staff, many already stressed by the pandemic, felt betrayed, and after media coverage the company apologised. The test was technically realistic, since criminals do use bonus lures, but it ignored the human cost and damaged trust in the security team. Lesson: realism must be balanced against harm; pretexts that exploit people's hopes or fears in hard times teach resentment, not security."
+  },
+  "hunt": "A draft rules-of-engagement excerpt for a fictional bank: \"Scope: all staff and contractors, including personal social media. Pretexts: tester's discretion, may include salary changes and disciplinary notices. Testers may record credentials entered, as proof. Authorisation: verbal approval from the IT manager. Report: list of individuals who failed, shared with HR.\" What is the problem?\n\nAnswer: Contractors may belong to employers who never consented, and personal social media is outside the client's authority. Pretexts need client approval, and salary or disciplinary lures are harmful. Never capture real credentials; log only that a submission happened. Verbal approval from an IT manager is not adequate: get a signed letter from proper authority plus legal review. Naming 'failures' to HR builds a blame culture.",
+  "lab": {
+    "title": "Building a scope and timeline for a vishing assessment",
+    "goal": "Turn a client's vague request into a measurable, lawful, safe plan with realistic numbers.",
+    "steps": [
+      "Client request: \"Test whether our IT help desk can be talked into resetting accounts.\" The help desk has 24 agents across 3 shifts.",
+      "Agree objective: measure whether agents follow the identity-verification procedure under pressure. Success for the tester = agent agrees to reset without completing the procedure (the reset is then stopped by the trusted agent, so no real change happens).",
+      "Sample: aim to reach each agent at least once; plan for no-answers and repeat contacts.",
+      "Pace: limit calls so the test does not disrupt real customers (no more than 6 calls per shift).",
+      "Calculate the number of calls and testing days, then list the documents needed before day one."
+    ],
+    "numbers": [
+      {
+        "label": "Planned calls allowing for no-answers",
+        "calc": "24 agents / 0.75 expected answer-and-reach rate = 32 calls",
+        "explain": "If roughly a quarter of calls go to voicemail or reach an agent already contacted, you need about 32 attempts to reach all 24."
+      },
+      {
+        "label": "Calls per day and testing days",
+        "calc": "6 calls per shift x 3 shifts = 18 calls/day; 32 / 18 = 1.8, so 2 testing days",
+        "explain": "Two days keeps the test light-touch and covers every shift, which matters because night shifts often have different staffing and pressure."
+      },
+      {
+        "label": "Reading the result fairly",
+        "calc": "Example outcome: 7 of 24 agents agreed to reset without full verification = 29%",
+        "explain": "The finding is that the procedure fails roughly 3 in 10 times under pressure. Look for patterns by shift or by step skipped; that tells you whether the fix is training, the procedure itself, or tooling."
+      }
+    ],
+    "answer": "Plan: 32 calls over 2 days, all 3 shifts, max 6 calls per shift, pre-approved IT-support pretext, no real resets (a trusted agent intercepts), no recordings unless the RoE and local consent law allow, data deleted 90 days after the report. Documents before day one: signed statement of work, RoE with stop conditions and forbidden topics, authorisation letter from an executive with authority over the help desk, legal review, deconfliction plan with the security operations team. Report by shift and procedure step, never by agent name."
+  },
+  "tech": {
+    "title": "Skill drill: the scoping interview",
+    "why": "The most valuable skill in professional social engineering is not the con, it is the client conversation that defines a safe, lawful, useful test. Scoping is also a core counselling-style skill: open questions, clarifying what someone actually needs, and setting boundaries. Being able to run this conversation calmly is what clients, managers and interviewers look for in a senior tester.",
+    "lang": "drill",
+    "code": "OPENING\n  \"Before we talk methods, what worries you most about people-based attacks?\"\n\nCLARIFY THE RISK\n  \"Has this happened, nearly happened, or is it something you've read about?\"\n  \"If we found a weakness here, what would you change?\"\n\nDEFINE SCOPE\n  \"Which teams, sites and channels are in? Which are clearly out?\"\n  \"Are any staff in a vulnerable situation we should exclude?\"\n  \"Do you control all these people and buildings, or do others (landlords,\n   contractors' employers) need to sign too?\"\n\nRULES\n  \"Which topics are off-limits? I'd suggest no bonuses, health or HR threats.\"\n  \"Who is our 24/7 contact if police or security get involved?\"\n  \"Can calls be recorded under local law and your policy?\"\n\nOUTPUT\n  \"Who reads the report? How should we debrief staff?\"\n  \"We report by control and role, not by name. Does that work for you?\"\n\nCLOSE\n  \"I'll send a written scope and RoE for legal review; nothing starts until\n   it's signed by someone with authority over all of this.\"",
+    "explain": "Practise by role-playing with a friend who plays a rushed manager saying \"just test everyone, do whatever works\". Your job is to stay friendly while turning that into a narrow, written, lawful scope. Good looks like: you ask more than you talk, you name exclusions and harms before the client does, and you never agree to start on a verbal yes."
+  },
+  "terms": [
+    {
+      "term": "Rules of engagement (RoE)",
+      "def": "The written rules for a security test: what is in and out of scope, allowed and forbidden actions, hours, stop conditions and contacts.",
+      "use": "\"Recording calls isn't in the RoE, so we take notes only.\""
+    },
+    {
+      "term": "Get-out-of-jail letter",
+      "def": "Informal name for the signed authorisation letter a tester carries, confirming the client permits the test and listing 24/7 contacts who can verify it.",
+      "use": "\"The get-out-of-jail letter is useless if the person who signed it doesn't control the building.\""
+    },
+    {
+      "term": "Trusted agent",
+      "def": "A small number of people inside the client organisation who know a test is happening, can confirm it, intervene to prevent real harm, and help with deconfliction.",
+      "use": "\"If an agent actually starts a reset, the trusted agent stops it before anything changes.\""
+    },
+    {
+      "term": "Deconfliction",
+      "def": "The process of telling apart test activity from real attacks, so the client's security team does not waste effort on the tester or, worse, ignore a real attacker hiding behind the test.",
+      "use": "\"The SOC flagged a suspicious call at 14:02; deconfliction confirmed it wasn't ours, so it's a real incident.\""
+    },
+    {
+      "term": "Scope creep",
+      "def": "When a test gradually expands beyond what was agreed, for example new targets, channels or areas, without new written approval.",
+      "use": "\"The door upstairs was open, but going through it would be scope creep, so we logged it as a finding instead.\""
+    },
+    {
+      "term": "TIBER-EU",
+      "def": "A European framework (Threat Intelligence-Based Ethical Red Teaming) for controlled, intelligence-led red-team tests of financial institutions, which can include social engineering under strict governance.",
+      "use": "\"Under TIBER-EU, the social-engineering scenarios come from a threat-intelligence report, not the tester's imagination.\""
+    },
+    {
+      "term": "Data minimisation",
+      "def": "Collecting and keeping only the personal data you truly need for a stated purpose, and deleting it when done; a core principle of GDPR and Nigeria's Data Protection Act 2023.",
+      "use": "\"Under data minimisation we log 'credential submitted: yes', never the password itself.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A client's IT manager says on the phone: \"Go ahead, test everyone however you like.\" What is the professional response?",
+      "options": [
+        "Start immediately, since verbal permission counts as authorisation",
+        "Start with email only, because it is lower risk",
+        "Ask the IT manager to send a quick text confirming it",
+        "Thank them, then agree a written scope and RoE signed by someone with proper authority, reviewed by legal, before any testing"
+      ],
+      "answer": 3,
+      "why": "Verbal, vague permission leaves both tester and client exposed. Written scope, RoE and authorisation from someone with real authority are the foundation of lawful testing."
+    },
+    {
+      "q": "Why do professional testers record 'credential submitted: yes' instead of the actual password?",
+      "options": [
+        "Data minimisation and safety: real passwords are unnecessary for the finding and dangerous to hold",
+        "Passwords are too long to store",
+        "Clients prefer not to know the results",
+        "It makes the report shorter"
+      ],
+      "answer": 0,
+      "why": "The finding is that someone would have given their credential. Holding real secrets creates legal, privacy and security risk with no benefit."
+    },
+    {
+      "q": "What was the main lesson of GoDaddy's 2020 'holiday bonus' phishing test?",
+      "options": [
+        "Phishing simulations should never be realistic",
+        "Bonus lures never fool anyone",
+        "Realistic pretexts must still be screened for harm; exploiting people's hopes in hard times damages trust",
+        "Only external firms should run tests"
+      ],
+      "answer": 2,
+      "why": "Criminals do use bonus lures, but the test's emotional cost and the 'you failed' message damaged trust. Pretext selection is an ethical decision, not only a technical one."
+    },
+    {
+      "q": "During a test, the security operations team sees a suspicious call that the testers did not make. What does this show the value of?",
+      "options": [
+        "Scope creep",
+        "Deconfliction",
+        "Pretext rotation",
+        "Data minimisation"
+      ],
+      "answer": 1,
+      "why": "Deconfliction lets the client separate test activity from real attacks, so a genuine incident is not dismissed as 'probably the testers'."
+    },
+    {
+      "q": "Which report finding is written most professionally?",
+      "options": [
+        "\"Agents on the night shift skipped the call-back step in 5 of 8 calls; the procedure lacks a clear escalation option when callers claim urgency.\"",
+        "\"John on nights is a weak link and should be retrained.\"",
+        "\"Help desk failed badly.\"",
+        "\"We fooled 7 people easily.\""
+      ],
+      "answer": 0,
+      "why": "Good findings name the control, the pattern, the evidence and a likely root cause, without naming or shaming individuals."
+    }
+  ],
+  "talk": {
+    "scenario": "In an interview for a red-team role, the interviewer asks: \"Walk me through how you'd run a social-engineering engagement from start to finish.\"",
+    "model": "I start with scoping: what risk worries the client, which teams and channels are in scope, and who is excluded. That becomes a written statement of work, rules of engagement with stop conditions and forbidden pretexts, and an authorisation letter signed by someone with authority over every person and site involved, reviewed by legal. I agree a trusted agent and deconfliction with their security team, then do in-scope OSINT, get pretexts approved and execute within the window, logging everything and applying data minimisation, so no real credentials are kept. The report focuses on controls and patterns, never named individuals, and I recommend a respectful staff debrief and a retest."
+  },
+  "reflect": "Imagine your own employer hired testers to phish or phone you. What would feel fair, and what would feel like a betrayal? Write three rules you would insist on if you were the client, then compare them with today's ethical limits. Which of your rules protects people, and which protects the organisation?"
+}

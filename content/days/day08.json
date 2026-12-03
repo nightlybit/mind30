@@ -1,0 +1,201 @@
+{
+  "day": 8,
+  "week": 2,
+  "title": "From cradle to old age: how people develop",
+  "theme": "Developmental",
+  "minutes": 45,
+  "mindset": "Early experience shapes us strongly but not permanently: development is a lifelong conversation between biology, relationships and culture.",
+  "cards": [
+    {
+      "title": "What developmental psychology studies",
+      "body": "Developmental psychology asks how people change, and stay the same, from conception to death: thinking, emotions, relationships, identity. Three old debates run through it. **Nature vs nurture:** today the answer is always 'both, interacting', like seeds and soil. **Continuity vs stages:** does change happen gradually like a ramp, or in jumps like stairs? **Stability vs change:** is a shy toddler a shy adult? Researchers use **cross-sectional** studies (compare ages at one moment) and **longitudinal** studies (follow the same people for years), which are slower but much more convincing."
+    },
+    {
+      "title": "Piaget: children as little scientists",
+      "body": "Jean Piaget (Swiss, 1896-1980) watched children, including his own, and proposed four stages. **Sensorimotor** (0-2): learning through senses and action; **object permanence** develops. **Preoperational** (2-7): language and pretend play, but egocentric thinking. **Concrete operational** (7-11): logic about real things, such as **conservation** (pouring water into a taller glass does not make more). **Formal operational** (11+): abstract and hypothetical reasoning. Critique: later research (e.g. Renee Baillargeon's work from the 1980s) shows infants know more, earlier, than Piaget thought, and stages are less tidy and more culture-dependent."
+    },
+    {
+      "title": "Vygotsky: we learn through other people",
+      "body": "Lev Vygotsky (Russian, 1896-1934) stressed that thinking grows through social interaction and culture, especially language. His key idea is the **zone of proximal development**: the gap between what you can do alone and what you can do with help. Good teaching aims there, not too easy, not impossible. The support is called **scaffolding** (a term from Wood, Bruner and Ross, 1976): like scaffolding on a building, it is removed as the learner gets stronger. Apprenticeships on a rig, residency in medicine and supervised therapy training all run on this principle."
+    },
+    {
+      "title": "Erikson: eight life challenges",
+      "body": "Erik Erikson described eight **psychosocial stages**, each a tension to work through: trust vs mistrust (infancy), autonomy vs shame and doubt, initiative vs guilt, industry vs inferiority (school age), **identity vs role confusion** (adolescence), intimacy vs isolation (young adulthood), generativity vs stagnation (midlife, giving to the next generation) and integrity vs despair (old age). Treat it as a useful map for conversations, not a tested scientific law: the stages are hard to measure, and cultures differ in timing and emphasis."
+    },
+    {
+      "title": "Attachment: Harlow, Bowlby, Ainsworth",
+      "body": "In the 1950s Harry Harlow showed infant rhesus monkeys clung to a soft cloth 'mother' over a wire one that gave milk: comfort, not just food, builds bonds (research now seen as ethically troubling). John Bowlby argued infants evolved to seek a **secure base** from caregivers. Mary Ainsworth, after fieldwork in Uganda in the 1950s, created the **Strange Situation** test, finding patterns such as secure, avoidant and resistant attachment; Main and Solomon later added disorganised. Secure children use the parent like a harbour: they explore, and return when stormy."
+    },
+    {
+      "title": "Adolescence, ACEs and ageing",
+      "body": "**Adolescence:** reward systems become very sensitive while self-control networks mature into the twenties, so teens take more risks, especially with peers watching (Gardner and Steinberg, 2005). 'The brain finishes at exactly 25' is a myth. **ACEs:** the 1998 CDC-Kaiser Permanente study linked adverse childhood experiences (abuse, neglect, household dysfunction) with later health problems in a dose-response way. **Ageing:** speed and fluid reasoning decline gradually, but knowledge and vocabulary often hold or grow, and many older adults report better emotional well-being than young adults."
+    },
+    {
+      "title": "Development across cultures, and why it matters to you",
+      "body": "Most classic research came from Western, middle-class families. In many African, including Nigerian, communities, children are raised by several caregivers: grandparents, aunties, older siblings, neighbours. Ainsworth herself saw this in Uganda. Multiple caregivers are not a problem; consistency and responsiveness matter more than one single mother figure. For you: therapists use development to understand where patterns started; leaders use it to coach; and social engineers know that needs for belonging, approval and secure attachment can be exploited, especially in lonely or isolated people."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Attachment from infancy to adult relationships",
+      "analogy": "Attachment is like a phone's default settings: installed early, influencing how it behaves, but they can be updated later by new experiences.",
+      "how": [
+        "Infants signal distress; caregivers respond consistently, inconsistently or by withdrawing.",
+        "Children form **internal working models**: expectations such as 'people come when I need them' or 'I must handle things alone'.",
+        "In the Strange Situation (about 20 minutes, with separations and reunions), secure infants are comforted on reunion; avoidant ones ignore the parent; resistant ones cling and stay upset; disorganised ones show confused or frightened behaviour.",
+        "Hazan and Shaver (1987) applied attachment to adult romance. Modern research measures adults on two **dimensions**, attachment anxiety (fear of abandonment) and avoidance (discomfort with closeness), rather than neat boxes."
+      ],
+      "thinking": "A clinician asks: 'What did this person learn to expect when they needed someone?' They look for patterns across relationships, including with the therapist, and they keep in mind that people can develop **earned security** through good relationships or therapy.",
+      "risks": "Pop psychology turns attachment into labels ('he's avoidant, run!'). Early attachment predicts later outcomes only modestly; temperament, later life events and culture matter. Distributions of attachment types vary across countries (van IJzendoorn and Kroonenberg, 1988), so Western norms are not universal standards. Disorganised attachment is not a diagnosis of abuse.",
+      "best": "Use attachment ideas to understand, not to label. Therapists use them in emotionally focused couple therapy and parenting programmes. In everyday life, responsiveness and consistency build security at any age."
+    },
+    {
+      "name": "Adverse childhood experiences (ACEs)",
+      "analogy": "ACEs are like risk factors for heart disease: smoking raises risk across a population, but it cannot tell you who exactly will get ill.",
+      "how": [
+        "Felitti, Anda and colleagues (1998) asked adults in a US health plan about 7 categories of childhood adversity (later 10): abuse, neglect, household substance misuse, mental illness, violence, separation, incarceration.",
+        "More categories meant higher rates of smoking, depression, heart disease, substance misuse and suicide attempts: a **dose-response** pattern.",
+        "Proposed pathways: chronic stress (the HPA axis from Day 2), coping through risky behaviours, and social disadvantage.",
+        "Protective factors, especially one stable, caring adult, reduce risk substantially."
+      ],
+      "thinking": "Public health experts read ACEs at the population level: 'How do we reduce adversity and build support?' Clinicians ask about history gently and focus on current functioning, strengths and safety, not a score.",
+      "risks": "Using an ACE score to predict or screen individuals is not supported; ACE researchers including Anda have warned against it. The list misses things such as poverty, racism, war and community violence, which are very relevant in many countries. A high score is not destiny, and a low score does not mean no trauma.",
+      "best": "Use a trauma-informed approach: assume some people carry adversity, offer choice and safety, avoid retraumatising questions, and connect people with qualified help. If this topic stirs up your own memories, talking with a trusted person or professional is a strength, not a weakness."
+    }
+  ],
+  "story": {
+    "title": "Romania's orphanages and the Bucharest Early Intervention Project (from 2000)",
+    "body": "Under Ceausescu, tens of thousands of Romanian children grew up in institutions with food but almost no individual care. After 1989 the world saw the results. In 2000, Charles Nelson, Nathan Fox and Charles Zeanah began a randomised study: some institutionalised children were placed in quality foster care, others stayed in usual care. Children fostered earlier, especially before about age 2, showed better IQ, language, attachment and brain activity. The UK English and Romanian Adoptees study found similar patterns. Lesson: early neglect matters, timing matters, and recovery is possible. Ethically, the study was debated, but it helped change Romanian child policy."
+  },
+  "hunt": "A parenting influencer posts: 'Science proves the first three years decide everything. If your baby was in daycare or raised mainly by grandma, they will have an insecure attachment for life. Take my free quiz to find your child's attachment style and their future relationship problems.' What is the problem?\n\nAnswer: It overstates and distorts the science. Early years matter, but development continues across life, and later relationships can change attachment patterns (earned security). Good-quality care from several consistent caregivers, including grandparents, is common worldwide and compatible with secure attachment. Infant attachment is assessed with structured observation like the Strange Situation by trained coders, not an online quiz, and it predicts later relationships only modestly. The post creates guilt and fear to sell something: a classic emotional hook.",
+  "lab": {
+    "title": "Code a Strange Situation reunion",
+    "goal": "Practise thinking like an attachment researcher: classify behaviour from observation, not from labels or assumptions.",
+    "steps": [
+      "Read three reunion episodes: after a 3-minute separation, the parent returns to the playroom.",
+      "Baby A cries during separation, crawls straight to the parent on return, is comforted within a minute and goes back to playing.",
+      "Baby B barely reacts to separation and on return looks away, keeps playing and turns away when picked up.",
+      "Baby C is very distressed, reaches to be held on return, then arches away and hits the parent, and is still crying after several minutes.",
+      "Classify each, then note what a single 20-minute observation can and cannot tell you."
+    ],
+    "numbers": [
+      {
+        "label": "Typical distribution in middle-class US samples",
+        "calc": "Secure about 60-65%\nAvoidant about 20%\nResistant about 10-15%\n(disorganised coded additionally in later studies)",
+        "explain": "Most infants are secure. Distributions vary by country and sample, for example more resistant patterns in some Japanese and Israeli kibbutz samples, more avoidant in some German ones."
+      },
+      {
+        "label": "Classification of the three babies",
+        "calc": "A = secure; B = avoidant; C = resistant (ambivalent)",
+        "explain": "Classification relies mainly on reunion behaviour, not on how much a baby cries when the parent leaves."
+      }
+    ],
+    "answer": "Baby A shows secure attachment: protest, then quick comfort, then exploration. Baby B shows avoidant attachment: minimising distress and avoiding the parent on reunion. Baby C shows resistant/ambivalent attachment: seeking contact while also resisting it, and hard to soothe. Limits: one session can be affected by a baby's tiredness, illness or temperament; cultural norms affect separation experiences; and the classification describes a relationship with one caregiver, not the child's whole personality or future."
+  },
+  "tech": {
+    "title": "Skill drill: scaffold someone in their zone",
+    "why": "Scaffolding is how good mentors, teachers, therapists and security trainers grow people without taking over. You will often help a junior colleague, a younger sibling or a client learn a skill. Too much help creates dependence; too little creates failure and shame. Learning to give the smallest useful hint, then fading support, builds competence and confidence, the same needs from yesterday's self-determination theory.",
+    "lang": "drill",
+    "code": "Scenario: a junior colleague is stuck writing their first incident report (or a sibling is stuck on homework).\n\n1. Find the edge: 'Show me what you have so far. Where exactly did you get stuck?'\n2. Praise effort and specifics: 'Your timeline is clear. Good.'\n3. Hint ladder - start at the top, go down only if needed:\n   a. Prompt: 'What do you think the reader needs to know first?'\n   b. Cue: 'Look at the template headings again.'\n   c. Model a small piece: 'Here is how I would write the first sentence.'\n   d. Do it together: 'Let us write this paragraph side by side.'\n4. Hand back control: 'Now you try the next section.'\n5. Check understanding: 'Explain back to me why we put impact before cause.'\n6. Fade: next time, start one rung higher on the ladder.\n7. Close warmly: 'You did most of that yourself.'\n\nAvoid: grabbing the keyboard, sighing, 'it is easy', giving the full answer first.",
+    "explain": "Practise once this week with anyone learning something from you. Good looks like: you talk less than the learner, you mostly use rungs a and b, and they can do a similar task alone next time. Notice your urge to rescue; resisting it is the skill."
+  },
+  "terms": [
+    {
+      "term": "Object permanence",
+      "def": "Understanding that things still exist when you cannot see them. Piaget placed it around 8-12 months; later studies suggest earlier signs.",
+      "use": "\"Peekaboo is fun for babies because object permanence is still developing.\""
+    },
+    {
+      "term": "Zone of proximal development",
+      "def": "Vygotsky's term for tasks a learner cannot yet do alone but can do with guidance: the sweet spot for teaching.",
+      "use": "\"Shadowing on live incidents keeps new analysts in their zone of proximal development.\""
+    },
+    {
+      "term": "Psychosocial stage",
+      "def": "In Erikson's theory, one of eight life periods defined by a central social and emotional challenge, such as identity vs role confusion in adolescence.",
+      "use": "\"At 45 he is in Erikson's generativity psychosocial stage, which helps explain his urge to mentor.\""
+    },
+    {
+      "term": "Strange Situation",
+      "def": "Mary Ainsworth's standard lab procedure of brief separations and reunions between an infant and caregiver, used to classify attachment patterns.",
+      "use": "\"Attachment classification comes from coded Strange Situation reunions, not from a parenting quiz.\""
+    },
+    {
+      "term": "Earned security",
+      "def": "When an adult with a difficult early attachment history develops a secure way of relating, often through supportive relationships or therapy.",
+      "use": "\"Her story shows earned security: a rough childhood, but now she trusts and comforts others well.\""
+    },
+    {
+      "term": "Adverse childhood experiences (ACEs)",
+      "def": "Potentially traumatic childhood events such as abuse, neglect or household dysfunction, linked at population level to later health risks.",
+      "use": "\"ACEs raise population risk, but we never use the score to predict one person's future.\""
+    },
+    {
+      "term": "Socioemotional selectivity theory",
+      "def": "Laura Carstensen's theory that as people see their time as limited, they focus on emotionally meaningful goals and close relationships.",
+      "use": "\"Socioemotional selectivity theory explains why my grandmother prefers a few close friends to big parties.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A 5-year-old insists a tall, thin glass has more juice than a short, wide glass after watching you pour the same juice between them. In Piaget's terms, what is missing?",
+      "options": [
+        "Object permanence",
+        "Conservation",
+        "Formal operational reasoning about hypotheticals",
+        "Secure attachment"
+      ],
+      "answer": 1,
+      "why": "Conservation (understanding quantity stays the same despite changes in shape) typically develops in the concrete operational stage, around age 7."
+    },
+    {
+      "q": "In the Strange Situation, which behaviour is most typical of a securely attached infant?",
+      "options": [
+        "Never shows any distress and ignores the parent on return",
+        "Shows no interest in toys throughout",
+        "Clings to the parent while hitting them and cannot be soothed",
+        "Is distressed, seeks the parent on reunion, is comforted and returns to play"
+      ],
+      "answer": 3,
+      "why": "Secure infants use the caregiver as a secure base and safe haven: reunion brings comfort and then renewed exploration. The other descriptions fit avoidant or resistant patterns."
+    },
+    {
+      "q": "A school wants to give every child an ACE questionnaire and flag high scorers as 'future problem students'. What is the best response?",
+      "options": [
+        "Good idea: ACE scores accurately predict individual outcomes",
+        "Fine, as long as parents sign a form",
+        "Not appropriate: ACEs describe population risk, the score is not a validated individual predictor, and labelling can harm; invest in support and trauma-informed practice instead",
+        "Only flag children with 10 out of 10"
+      ],
+      "answer": 2,
+      "why": "ACE researchers caution against individual screening and prediction. Labelling children risks stigma and self-fulfilling prophecy. Building safe relationships and access to support is the evidence-aligned use."
+    },
+    {
+      "q": "A trainee therapist is given a few hints by a supervisor until she can run an intake interview alone, then the hints are withdrawn. Which concept fits best?",
+      "options": [
+        "Scaffolding within the zone of proximal development",
+        "Object permanence",
+        "Integrity vs despair",
+        "Overjustification"
+      ],
+      "answer": 0,
+      "why": "Support pitched just beyond current ability and gradually removed is scaffolding in Vygotsky's zone of proximal development."
+    },
+    {
+      "q": "Which statement about teenage risk-taking is best supported by research?",
+      "options": [
+        "Teenagers cannot understand risk at all",
+        "Teens often understand risks but are especially drawn to rewards, more so when peers are watching, while self-control systems are still maturing",
+        "The brain finishes developing on exactly the 25th birthday",
+        "Risk-taking is caused entirely by bad parenting"
+      ],
+      "answer": 1,
+      "why": "Dual-systems research (e.g. Steinberg) and peer-presence studies such as Gardner and Steinberg (2005) show heightened reward sensitivity and peer effects. Brain maturation is gradual, with no magic age."
+    }
+  ],
+  "talk": {
+    "scenario": "In a counselling-course interview you are asked: 'How much does early childhood determine who we become?'",
+    "model": "Early experience matters a great deal: attachment research from Bowlby and Ainsworth, the ACE studies and the Bucharest Early Intervention Project all show that early care shapes later health and relationships, with timing effects. But the effects are probabilistic, not destiny. Internal working models can be revised, people develop earned security, and protective factors such as one stable caring adult reduce risk. I would also be careful with cultural assumptions: multiple consistent caregivers, common in Nigeria and many other places, are entirely compatible with secure development. So as a practitioner I would explore a client's history to understand patterns, while focusing on what can change now."
+  },
+  "reflect": "Who was your 'secure base' growing up, and who scaffolded a skill you are proud of? Which Erikson challenge feels most active in your life right now, and what would progress on it look like this year?"
+}

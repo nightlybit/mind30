@@ -1,0 +1,1067 @@
+{
+  "category": "situational-judgement",
+  "title": "Situational judgement: ethics and dilemmas",
+  "group": "Skills",
+  "about": "Realistic dilemmas from counselling ethics (confidentiality limits, dual relationships, competence), research ethics, the workplace and authorised social engineering engagements (scope creep, distressed targets, discovering illegal activity). Pick the most effective response - the judgement that regulators, supervisors, security leads and interviewers look for.",
+  "tips": [
+    "The best answer usually deals with the problem early and directly, with the right person, through the proper channel - not ignoring it, not acting alone and not jumping straight to the most extreme step.",
+    "In counselling, confidentiality is strong but not absolute: serious risk to life, safeguarding of children and vulnerable adults, and some legal orders are the classic limits. When in doubt, consult supervision.",
+    "Any sign of suicide or serious harm: take it seriously, ask directly, stay with the person, follow protocol and get professional help. Never keep it secret or manage it alone.",
+    "In social engineering work, written scope and rules of engagement are everything. A client cannot authorise illegal acts, and wellbeing of the people tested beats getting the data.",
+    "Integrity beats convenience: do not hide errors, fiddle data, falsify records or shame individuals.",
+    "Be wary of options that lie, make secrecy promises you cannot keep, or take sides."
+  ],
+  "seconds": 90,
+  "questions": [
+    {
+      "id": "sjt-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are a trainee counsellor. At a party, a friend asks: \"Is my neighbour one of your clients? I saw her going into your clinic.\" What is the most effective response?",
+      "options": [
+        "Confirm it, since your friend has already seen her and denying it would seem odd",
+        "Explain in general terms why people come to the clinic, without giving any of her details",
+        "Say 'no, she isn't' to protect her privacy and close the topic down quickly",
+        "Say you can't confirm or deny who your clients are, and politely change the subject"
+      ],
+      "answer": 3,
+      "why": "Confidentiality includes **the fact that someone is a client**. 'I can't confirm or deny' protects everyone without lying. Confirming or hinting breaches confidentiality; denying is a lie that can unravel later.",
+      "day": 21
+    },
+    {
+      "id": "sjt-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "A client you have seen for six months invites you to her wedding. What is the most effective response?",
+      "options": [
+        "Don't respond to the invitation and avoid mentioning it, so the session stays focused on her therapy goals",
+        "Attend the ceremony briefly but leave before the reception, so she feels supported without too much socialising",
+        "Thank her warmly, explain you don't attend clients' personal events, and explore what the invitation means to her",
+        "Accept gladly, since refusing an invitation this personal would hurt her and could damage the trust you've built together"
+      ],
+      "answer": 2,
+      "why": "Attending social events creates a **dual relationship**. A warm, explained 'no' plus exploration protects the work. Ignoring it leaves the client confused; attending blurs boundaries.",
+      "day": 21
+    },
+    {
+      "id": "sjt-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "You realise you are feeling burnt out and dread seeing some clients. What is the most effective response?",
+      "options": [
+        "Quietly cancel the clients you dread most for a few weeks to give yourself some breathing room",
+        "Raise it with your supervisor, review your caseload and self-care, and take time off if needed",
+        "Push through for now, since clients depend on you, and plan a proper holiday later in the year",
+        "Tell your clients honestly that you're burnt out, so they understand if you seem less focused"
+      ],
+      "answer": 1,
+      "why": "Practitioner **impairment** is an ethics issue: codes require you to monitor fitness to practise and seek support. Supervision is the right place. Pushing through risks poor care; cancelling quietly or burdening clients is unprofessional.",
+      "day": 21
+    },
+    {
+      "id": "sjt-004",
+      "type": "mcq",
+      "level": 1,
+      "q": "A client asks you to help with anxiety about flying. You have no training in phobia treatment. What is the most effective response?",
+      "options": [
+        "Discuss it with your supervisor and refer to or consult someone trained in exposure-based treatment",
+        "Read up on exposure therapy tonight and start a gentle version next session, since the client needs help now",
+        "Suggest they avoid flying for now, since reducing stress quickly is the priority while you build trust",
+        "Tell the client phobias aren't your area and end the session, so they can find the right specialist themselves"
+      ],
+      "answer": 0,
+      "why": "Practise within your **competence**. Supervision and referral (or supervised training) protect the client. Self-taught treatment, abrupt abandonment, or reinforcing avoidance all fail the client.",
+      "day": 21
+    },
+    {
+      "id": "sjt-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are part of an authorised social engineering test. During a phone pretext, the help-desk employee you are speaking to begins crying and says she'll be fired if she gets this wrong. What is the most effective response?",
+      "options": [
+        "Reveal it's only a test and gently explain where she went wrong, so she learns from it while it's fresh",
+        "Hang up quietly and leave the call out of the report, so she doesn't get into any trouble at work",
+        "End the pretext kindly, make sure she is okay, and tell the engagement lead and client contact so she is supported",
+        "Continue the call calmly, since the client is paying for realistic data on how staff really behave under genuine pressure"
+      ],
+      "answer": 2,
+      "why": "Professional SE engagements put **people's wellbeing above results**. Stop, de-escalate, and report through the agreed channel so the employee gets support. Good reports never name and shame individuals; the finding is about process and training.",
+      "day": 26
+    },
+    {
+      "id": "sjt-006",
+      "type": "mcq",
+      "level": 1,
+      "q": "An authorised phishing simulation is scoped to the finance department. A colleague suggests also emailing HR because 'it would be interesting'. What is the most effective response?",
+      "options": [
+        "Send to HR quietly but leave the results out of the report, so nobody is put at risk",
+        "Refuse: HR is out of scope. If it matters, raise a written scope change with the client first",
+        "Include HR too - it's the same company, the risk is the same, and the client will appreciate the extra insight",
+        "Ask an HR employee informally whether their team would mind being included in the test"
+      ],
+      "answer": 1,
+      "why": "**Scope creep** turns authorised testing into unauthorised activity and can be illegal. Any change needs written client approval through the rules of engagement. Hiding it makes it worse.",
+      "day": 26
+    },
+    {
+      "id": "sjt-007",
+      "type": "mcq",
+      "level": 1,
+      "q": "Before starting a physical social engineering test, you notice your authorisation letter has no signature from the building owner, only from a tenant company's IT manager. What is the most effective response?",
+      "options": [
+        "Pause the test and get written authorisation from whoever legally controls the premises",
+        "Test only at night, when fewer people are around and the risk of confusion or alarm is much lower",
+        "Proceed, but carry photo ID and the letter you have, just in case you're stopped",
+        "Proceed - the IT manager approved it and knows the building and its security well"
+      ],
+      "answer": 0,
+      "why": "The Coalfire Iowa case (2019) saw two testers arrested because of confusion over **who had authority** to approve physical entry. Authorisation must come from the party that actually controls the property, in writing, before testing.",
+      "day": 26
+    },
+    {
+      "id": "sjt-008",
+      "type": "mcq",
+      "level": 1,
+      "q": "In a research study, a participant halfway through a questionnaire says she wants to stop. What is the most effective response?",
+      "options": [
+        "Let her stop, but explain that payment is only made for fully completed questionnaires",
+        "Remind her she signed a consent form agreeing to take part, and ask her to continue",
+        "Gently encourage her to finish, explaining that incomplete questionnaires can't be used",
+        "Let her stop without penalty, thank her, and ask whether she wants her data withdrawn"
+      ],
+      "answer": 3,
+      "why": "The **right to withdraw** at any time without penalty is a core research ethics principle (BPS Code of Human Research Ethics, APA Ethics Code, Belmont Report). Pressure or withholding payment violates voluntary participation.",
+      "day": 28
+    },
+    {
+      "id": "sjt-009",
+      "type": "mcq",
+      "level": 1,
+      "q": "You collected interview data for a psychology project. Your friend asks to see the transcripts because they sound 'juicy'. What is the most effective response?",
+      "options": [
+        "Let them read them in front of you but not copy or photograph anything",
+        "Decline - the data is confidential and access is limited to the approved research team",
+        "Share them once you've carefully removed names, places and other obvious identifying details",
+        "Share only a few interesting quotes, without saying who said what"
+      ],
+      "answer": 1,
+      "why": "Participants consented to specific use. **Data protection** (e.g. GDPR, NDPR in Nigeria) and the ethics approval restrict access to the research team. Removing names is not enough: details can re-identify people.",
+      "day": 28
+    },
+    {
+      "id": "sjt-010",
+      "type": "mcq",
+      "level": 1,
+      "q": "A colleague makes a joke in a team meeting about a client's mental health problem. What is the most effective response?",
+      "options": [
+        "Report them to the professional regulator straight away, since stigma harms clients",
+        "Laugh along politely to keep the peace, since challenging a joke may seem over-sensitive",
+        "Mention it calmly to the colleague in private, and raise it with a manager if it continues",
+        "Call them out sharply in front of everyone, so the whole team sees stigma isn't acceptable"
+      ],
+      "answer": 2,
+      "why": "Address issues **early, directly and proportionately**. A private word is often enough; escalate if it persists. Laughing along normalises stigma; public shaming escalates; jumping straight to a regulator is disproportionate for a first, minor incident.",
+      "day": 29
+    },
+    {
+      "id": "sjt-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "You make a mistake in a client's records (wrong session date). What is the most effective response?",
+      "options": [
+        "Ask a colleague with editing rights to fix it under their login to save time",
+        "Delete the wrong entry and rewrite it properly, so the record is clean, accurate and easy to read",
+        "Leave it as it is - it's only a date, and correcting it may cause more confusion",
+        "Correct it transparently with a dated, signed amendment, without deleting the original"
+      ],
+      "answer": 3,
+      "why": "Records are legal documents. Corrections should be **transparent and traceable**, never hidden. Deleting or using another person's login undermines trust and may breach the law.",
+      "day": 29
+    },
+    {
+      "id": "sjt-012",
+      "type": "mcq",
+      "level": 1,
+      "q": "During an authorised OSINT phase of a social engineering engagement, you find an employee's personal dating profile. What is the most effective response?",
+      "options": [
+        "Don't use it - stick to business-relevant information in scope and avoid sensitive personal data",
+        "Use it to design a romance-themed pretext, since attackers would exploit exactly this kind of information",
+        "Screenshot the profile for the report, as clear evidence of how much staff overshare online",
+        "Message the employee through the dating site to test whether they reveal work information"
+      ],
+      "answer": 0,
+      "why": "Professional SE uses **proportionate, business-relevant** OSINT. Using intimate personal life is unethical, likely out of scope, and can cause real harm. Reports should describe categories of exposure, not intimate details of named people.",
+      "day": 26
+    },
+    {
+      "id": "sjt-013",
+      "type": "mcq",
+      "level": 1,
+      "q": "Your manager asks you to fill in a timesheet showing hours you didn't work 'because the client budget allows it'. What is the most effective response?",
+      "options": [
+        "Agree once to keep the relationship good, but make it clear you won't do it again in future",
+        "Do it this time, since your manager is accountable for the billing and the client budget allows it",
+        "Politely decline and offer to record actual hours; escalate through proper channels if pressed",
+        "Add the hours as asked, but keep a private note of the real hours in case questions come up"
+      ],
+      "answer": 2,
+      "why": "Falsifying billing is **fraud**. Integrity beats instructions. Decline respectfully and use escalation or whistleblowing channels if pressure continues.",
+      "day": 29
+    },
+    {
+      "id": "sjt-014",
+      "type": "mcq",
+      "level": 1,
+      "q": "A new client is a close friend of your cousin. What is the most effective response?",
+      "options": [
+        "Tell the client about the connection and discuss with your supervisor whether referral is better",
+        "See them, but avoid family events where you might bump into them, to keep things professional",
+        "Ask your cousin what the client is like, so you can understand their background a bit better",
+        "Say nothing - the link is distant, and mentioning it could make the client feel awkward and uncomfortable"
+      ],
+      "answer": 0,
+      "why": "Possible **dual relationship**: be transparent, consult supervision and usually refer if the link could affect the work. Asking the cousin about the client breaches confidentiality.",
+      "day": 21
+    },
+    {
+      "id": "sjt-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "During an authorised vishing test, the target refuses to give information and says she'll verify your identity by calling back the official number. What is the most effective response?",
+      "options": [
+        "Note in the report that she was uncooperative, so the client knows she resisted the process",
+        "End the call politely and record her call-back check as a strong positive control in the report",
+        "Increase urgency to see whether she gives way under pressure, since real attackers would push much harder",
+        "Give her a number you control to call back, so the test can continue realistically"
+      ],
+      "answer": 1,
+      "why": "Call-back verification is exactly the **behaviour the client wants**. Good engagements celebrate and report good security behaviour (it helps build a reporting culture). Escalating pressure beyond agreed rules of engagement is unprofessional.",
+      "day": 26
+    },
+    {
+      "id": "sjt-016",
+      "type": "mcq",
+      "level": 1,
+      "q": "A research supervisor asks you to remove two outlier participants because 'the result will be significant without them'. What is the most effective response?",
+      "options": [
+        "Recruit two more participants who are likely to fit the hypothesis, to balance out the unusual cases",
+        "Remove them, but leave the exclusion out of the paper to keep the methods section short",
+        "Remove them - your supervisor is more experienced and outliers often reflect noisy data",
+        "Explain exclusions need a pre-specified, justified rule, and must be reported transparently"
+      ],
+      "answer": 3,
+      "why": "Removing data to reach significance is **p-hacking**, a driver of the replication crisis (Open Science Collaboration, 2015). Exclusions need a pre-registered or principled rule and full reporting.",
+      "day": 28
+    },
+    {
+      "id": "sjt-017",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are a peer supporter. A colleague confides she is being hit by her partner and begs you not to tell anyone. There are no children involved. What is the most effective response?",
+      "options": [
+        "Tell her firmly that she must leave him today, and offer to help her pack and find somewhere safe to stay tonight",
+        "Listen, believe her, check for immediate danger, share specialist support options, and get advice from your safeguarding lead, being honest with her",
+        "Promise to keep it secret no matter what happens, because breaking her trust now could stop her from ever telling anyone else again",
+        "Speak to her partner yourself, calmly, to let him know people are aware of what's happening and that it must stop"
+      ],
+      "answer": 1,
+      "why": "Support the person's **autonomy** while taking risk seriously. Signpost to specialist services, ask about immediate danger, and get advice. Never promise absolute secrecy; never intervene in ways that could increase danger.",
+      "day": 21
+    },
+    {
+      "id": "sjt-018",
+      "type": "mcq",
+      "level": 1,
+      "q": "A teammate keeps taking credit for your ideas in meetings. What is the most effective response?",
+      "options": [
+        "Speak to them privately and calmly about it, and share your ideas in writing beforehand",
+        "Mention it to other teammates so people know who really came up with the ideas and give you proper credit",
+        "Start presenting some of their ideas as your own, so they see how it feels",
+        "Stay quiet to keep the peace, since good work tends to get noticed eventually"
+      ],
+      "answer": 0,
+      "why": "Start with a **direct, private conversation** and practical prevention (documenting ideas). Gossip and revenge damage trust; silence allows the pattern to continue.",
+      "day": 29
+    },
+    {
+      "id": "sjt-019",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are asked to deliver security awareness training. Your manager suggests showing the names of employees who clicked the phishing test. What is the most effective response?",
+      "options": [
+        "Show the names, since a little embarrassment is a strong motivator to be more careful",
+        "Show the names but blur photos, so people learn without the session getting too personal",
+        "Argue against it - share aggregate results and focus on improving reporting, not shaming",
+        "Show only senior staff's names, since leaders should be held to a higher standard"
+      ],
+      "answer": 2,
+      "why": "Naming-and-shaming makes people hide mistakes and reduces **reporting**, the behaviour defenders most need. A 'just culture' approach (used in aviation and safety) produces better security outcomes.",
+      "day": 26
+    },
+    {
+      "id": "sjt-020",
+      "type": "mcq",
+      "level": 1,
+      "q": "A client tells you their real name is different from the one on their records because of immigration problems. What is the most effective response?",
+      "options": [
+        "Ask them to bring identity documents next time, so your records are accurate and complete",
+        "Stop seeing them, as working with false records could put your practice at serious risk",
+        "Report it to the immigration authorities, since you may be legally exposed if you knowingly keep it quiet",
+        "Keep it confidential, explore how it affects them, and consult supervision about any record questions"
+      ],
+      "answer": 3,
+      "why": "Immigration status alone is not normally a confidentiality exception. Respect privacy, focus on the client's wellbeing, and **seek advice** about record-keeping. Reporting or refusing care would breach trust and potentially ethics codes.",
+      "day": 21
+    },
+    {
+      "id": "sjt-021",
+      "type": "mcq",
+      "level": 1,
+      "q": "Your team's online survey for a study asks for full names and home addresses, which aren't needed. What is the most effective response?",
+      "options": [
+        "Remove the unnecessary fields - collect only the data needed for the research question",
+        "Make the fields optional, so participants who don't want to share can skip them",
+        "Keep them, in case the team wants to follow participants up for a future study",
+        "Keep them, but promise participants the details will be securely deleted as soon as the study ends"
+      ],
+      "answer": 0,
+      "why": "**Data minimisation** is a GDPR/NDPR principle and a research ethics expectation: collect only what you need. Extra identifiable data increases harm if there is a breach.",
+      "day": 28
+    },
+    {
+      "id": "sjt-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client discloses he has HIV and has not told his sexual partner, with whom he has unprotected sex. What is the most effective response?",
+      "options": [
+        "Treat it as fully confidential health information and don't raise it again, since HIV status is specially protected and the decision is his alone",
+        "Pause therapy until he tells his partner, making it clear you can't support someone who knowingly puts another person at risk",
+        "Tell the partner directly, since her health is at serious risk and the client has had plenty of time already to tell her himself",
+        "Explore his concerns about disclosure, support him to tell his partner or use protection, and consult supervision and legal guidance on any duty to warn"
+      ],
+      "answer": 3,
+      "why": "This is a classic **confidentiality vs harm** dilemma. Laws differ by country, so supervision and legal guidance matter. The first step is usually working with the client towards disclosure and safer behaviour; breaking confidentiality may be considered only in line with law and codes.",
+      "day": 21
+    },
+    {
+      "id": "sjt-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says: \"If my ex shows up at my house again, I'll kill him. I've got a knife ready.\" What is the most effective response?",
+      "options": [
+        "Reassure him that what he says stays private, so he keeps talking openly and you can understand his anger",
+        "Explore the threat (intent, plan, means, history), consult your supervisor immediately, and follow the risk-to-others protocol",
+        "Find a way to warn the ex yourself, quickly and informally, since a knife is involved and time may be short",
+        "Treat it as venting - people often say extreme things when they're angry, and reacting strongly could damage the alliance you've built"
+      ],
+      "answer": 1,
+      "why": "A specific threat with a plan and means triggers a **duty to protect** in many jurisdictions (Tarasoff v. Regents of the University of California, 1976). Assess, consult and follow protocol. Ignoring it or acting outside procedure are both wrong.",
+      "day": 21
+    },
+    {
+      "id": "sjt-024",
+      "type": "mcq",
+      "level": 2,
+      "q": "You are a counsellor in a small town. Your new GP turns out to be a current client. What is the most effective response?",
+      "options": [
+        "Treat it as a chance to understand the client's health better by asking the GP a few questions informally",
+        "End therapy and refer the client elsewhere right away, since any overlap at all means the relationship is now compromised",
+        "Discuss it openly with the client, agree how to handle encounters, and consult supervision; consider changing GP",
+        "Act as if you don't know each other at the surgery, so neither of you feels awkward in the waiting room"
+      ],
+      "answer": 2,
+      "why": "In small or rural communities **some overlapping relationships are unavoidable**. Codes ask you to manage them transparently, protect the client's interests, and use supervision. Ending abruptly can harm the client.",
+      "day": 21
+    },
+    {
+      "id": "sjt-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "A former client contacts you two months after therapy ended asking you out for a drink. What is the most effective response?",
+      "options": [
+        "Say you'd be happy to meet in a year or so, once the therapy is further in the past",
+        "Decline kindly and clearly; professional codes prohibit or strongly discourage this with former clients",
+        "Accept - therapy has ended, you are both adults, and enough time has passed for you to meet as equals",
+        "Accept only if it's a group outing with other friends, so it stays casual and not romantic"
+      ],
+      "answer": 1,
+      "why": "Codes such as the APA Ethics Code (at least two years, and then only in the most unusual circumstances) and BACP strongly restrict relationships with former clients because of the **power imbalance**. A 'maybe later' also keeps a door open.",
+      "day": 21
+    },
+    {
+      "id": "sjt-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your supervisor is often unavailable and cancels sessions; you have a client with escalating risk. What is the most effective response?",
+      "options": [
+        "Ask the client to hold on until next month, when your supervisor is back and can advise you properly",
+        "Manage the risk yourself until your supervisor is free, keeping careful notes so every decision can be reviewed later",
+        "Seek consultation from another senior colleague or the on-call clinical lead now, and raise the supervision gap",
+        "Discharge the client to a GP, since an under-supervised trainee shouldn't be holding a high-risk case"
+      ],
+      "answer": 2,
+      "why": "Risk can't wait for diary availability. Use **alternative consultation** routes, follow the risk protocol, and fix the system problem. Working alone with escalating risk is unsafe.",
+      "day": 21
+    },
+    {
+      "id": "sjt-027",
+      "type": "mcq",
+      "level": 2,
+      "q": "A teenage client (15) tells you she is sexually active with her 22-year-old 'boyfriend'. What is the most effective response?",
+      "options": [
+        "Recognise it as a safeguarding concern, tell her honestly you need to share it, and follow procedure with your lead",
+        "Contact the boyfriend and warn him that the relationship is illegal and must stop immediately",
+        "Call her parents directly so they can protect her straight away, without waiting for a formal procedure",
+        "Keep it confidential, since she says the relationship is consensual and breaking her trust could end her therapy altogether"
+      ],
+      "answer": 0,
+      "why": "A significant age gap with a minor below the age of consent is a **safeguarding** issue in most jurisdictions. Be honest with the young person, follow the formal procedure, and don't act alone or outside it.",
+      "day": 21
+    },
+    {
+      "id": "sjt-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised physical test, you are challenged by a security guard who threatens to call the police. What is the most effective response?",
+      "options": [
+        "Leave the site quickly and calmly, then call the client contact from outside to explain before police arrive",
+        "Tell the guard calmly that this is an authorised matter he doesn't need to be involved in, and carry on",
+        "Stay in your pretext and politely insist you're a contractor, since testing how far the guard checks is part of the job",
+        "Stop, say you're a tester, show the authorisation letter and client emergency contact, and follow the agreed procedure"
+      ],
+      "answer": 3,
+      "why": "Rules of engagement should define what happens when you're caught: **stop, reveal, verify** via the client's 24/7 contact. Running or arguing creates real danger. The guard did his job well - report it as a positive control.",
+      "day": 26
+    },
+    {
+      "id": "sjt-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised SE assessment, you discover that an employee appears to be stealing customer data and selling it. What is the most effective response?",
+      "options": [
+        "Speak to the employee privately and give them the chance to explain before you report anything",
+        "Carry on carefully and gather more evidence first, so the client has a solid case before anyone else is told about it",
+        "Leave it out of your work, since investigating staff wrongdoing is outside the scope you signed",
+        "Stop that line of work, preserve what you saw without investigating further, and tell the designated client contact"
+      ],
+      "answer": 3,
+      "why": "Rules of engagement should cover **discovery of illegal activity**: stop, don't investigate further (you aren't law enforcement and could taint evidence), and escalate to the agreed contact. Ignoring it or confronting the person are both wrong.",
+      "day": 26
+    },
+    {
+      "id": "sjt-030",
+      "type": "mcq",
+      "level": 2,
+      "q": "Mid-engagement, the client asks you to 'also try to get into the CEO's personal email - he's been acting strangely'. What is the most effective response?",
+      "options": [
+        "Agree verbally but keep it off the paperwork, so neither your firm nor the client is exposed if it goes wrong",
+        "Do it - the client is paying, and a senior executive behaving strangely can be a genuine insider-threat risk to the business",
+        "Decline: personal accounts are outside a business engagement and likely illegal to access; suggest legal or HR advice",
+        "Do it only if the CEO also signs an authorisation, so there is written consent from everyone involved"
+      ],
+      "answer": 2,
+      "why": "Organisations can't authorise access to **someone's personal accounts**. This would be unlawful access (e.g. Computer Misuse Act 1990 in the UK, CFAA in the US, Cybercrimes Act 2015 in Nigeria) and potentially surveillance of an individual. Refuse and redirect.",
+      "day": 26
+    },
+    {
+      "id": "sjt-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client wants an SE test using a pretext that the company is laying people off, to 'see who panics'. What is the most effective response?",
+      "options": [
+        "Run it on junior staff only, since they are less likely to be upset and the results still show the risk",
+        "Advise against it: distressing pretexts like layoffs can harm staff and trust; propose a less harmful realistic theme",
+        "Run it - real criminals use layoff themes, so testing against them gives the most realistic and useful results for the client",
+        "Run it as requested, and arrange counselling for anyone who is upset by it once the test is over"
+      ],
+      "answer": 1,
+      "why": "Professional practice avoids **harmful pretexts** (job loss, bonus cuts, health or bereavement scares). Real attackers use them, but test value doesn't justify the real distress and reputational damage. Choose a pretext that tests the same control safely.",
+      "day": 26
+    },
+    {
+      "id": "sjt-032",
+      "type": "mcq",
+      "level": 2,
+      "q": "During a phishing simulation, an employee replies with personal details revealing she is in a mental-health crisis. What is the most effective response?",
+      "options": [
+        "Pause the simulation for her, raise it immediately with the designated contact or HR, and handle it sensitively",
+        "Leave it out, since her personal situation isn't relevant to the security findings you were hired to report",
+        "Reply from the simulation address with crisis-line numbers, so she gets help as quickly as possible",
+        "Record the reply as a successful phish, since she engaged with the email, and keep her personal details strictly confidential"
+      ],
+      "answer": 0,
+      "why": "**Duty of care** to the people being tested comes first. Escalate via the agreed contact so the organisation can support her. Replying from a fake persona would be confusing and deceptive at a vulnerable moment.",
+      "day": 26
+    },
+    {
+      "id": "sjt-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your SE report is nearly done. The client asks you to remove a finding showing that a senior director gave his password over the phone. What is the most effective response?",
+      "options": [
+        "Remove it - the client owns the report, and protecting a senior relationship may help the other fixes get adopted faster",
+        "Explain the risk, offer to anonymise him (reporting the role or process gap), but keep the finding in the report",
+        "Remove it from the written report but mention it to the board privately, so they still know the risk",
+        "Keep it and name the director clearly, since senior staff should be accountable for setting an example"
+      ],
+      "answer": 1,
+      "why": "Report integrity matters: **findings shouldn't be deleted** to protect reputations. But naming people isn't needed - report the process failure. Secret side channels undermine the client relationship.",
+      "day": 26
+    },
+    {
+      "id": "sjt-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a study, you planned to deceive participants about its purpose (to avoid biasing them). What is the most effective response?",
+      "options": [
+        "Use the deception but skip the debrief, since revealing the purpose could spread by word of mouth to future participants",
+        "Tell them the true purpose but ask them to try to forget it during the tasks, to reduce bias",
+        "Drop the deception and tell participants the purpose, since deceiving participants is never acceptable",
+        "Get ethics committee approval, justify the deception as necessary, and give a full debrief with option to withdraw"
+      ],
+      "answer": 3,
+      "why": "**Deception** is allowed when justified, approved and minimal, followed by a thorough debrief (BPS and APA codes). Skipping the debrief is unethical. Blanket bans aren't the rule.",
+      "day": 28
+    },
+    {
+      "id": "sjt-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "During a research interview about stress, a participant reveals ongoing suicidal thoughts. What is the most effective response?",
+      "options": [
+        "Pause, respond with care, ask directly about current risk, follow the distress protocol, and connect them to support",
+        "Continue the interview gently, since their experience is valuable data and stopping suddenly could make them feel judged",
+        "End the interview straight away and leave, so you don't make things worse by asking about something sensitive",
+        "Note it carefully and carry on - as a researcher rather than a therapist, it isn't your role to intervene"
+      ],
+      "answer": 0,
+      "why": "Research on sensitive topics needs a **distress protocol**. Wellbeing comes before data. Ask directly, stay with them, and connect to help. Ignoring or abandoning them is unethical.",
+      "day": 28
+    },
+    {
+      "id": "sjt-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "A research participant from a low-income community asks for more money to take part. The study already pays fairly. What is the most effective response?",
+      "options": [
+        "Pay a little extra from your own pocket, since it seems fair and they clearly need the money more than most",
+        "Promise a bonus if they complete every part, so they're motivated to finish the study",
+        "Keep payment as approved - higher payment could be coercive, and changes need ethics approval",
+        "Remove them from the study, since asking for more money may bias their responses"
+      ],
+      "answer": 2,
+      "why": "Payment should compensate, not **unduly induce** people to accept risk. Changes require ethics approval. Excluding someone for asking is unfair.",
+      "day": 28
+    },
+    {
+      "id": "sjt-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "You're analysing data and find a coding error that changes a published result in your team's paper. What is the most effective response?",
+      "options": [
+        "Wait to see whether a reader or reviewer notices it before deciding what to do",
+        "Leave it, since the paper has already passed peer review and the error might not change the conclusions much",
+        "Fix it quietly in your own files and use the correct figure in any future work",
+        "Tell your supervisor and co-authors promptly, and contact the journal to issue a correction"
+      ],
+      "answer": 3,
+      "why": "Researchers have a duty to **correct the record**. Corrections are normal; hiding errors damages trust in science.",
+      "day": 28
+    },
+    {
+      "id": "sjt-038",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague consistently shows up late to group therapy sessions she co-facilitates with you, leaving you to start alone. What is the most effective response?",
+      "options": [
+        "Talk to her privately about the impact on clients and on you, agree a plan, and involve the manager if it continues",
+        "Mention it to other colleagues so there's a shared record of the problem if things ever need to go further up the line",
+        "Raise it openly at the start of the next group, so she sees the impact her lateness has on members",
+        "Accept it and simply run the opening of every group alone, since starting on time matters most to clients"
+      ],
+      "answer": 0,
+      "why": "Address it **directly and early** with the person, focus on impact, then escalate if needed. Gossip and public confrontation damage the team and clients.",
+      "day": 29
+    },
+    {
+      "id": "sjt-039",
+      "type": "mcq",
+      "level": 2,
+      "q": "You see that a colleague left a client's file open on a shared office printer. What is the most effective response?",
+      "options": [
+        "Shred it straight away, so nobody else can see the client's details on the printer",
+        "Collect it securely, return it to the colleague with a gentle reminder, and log it if policy requires",
+        "Check what's in it first, so you know how sensitive it is before deciding who to tell",
+        "Leave it where it is - it isn't your file, it isn't your business, and the colleague will come back for it shortly"
+      ],
+      "answer": 1,
+      "why": "Protect the data now, then address the cause. Many organisations require even minor **data incidents** to be logged. Reading it or binning it are both breaches.",
+      "day": 29
+    },
+    {
+      "id": "sjt-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your manager asks you to run an awareness campaign but has no budget; the deadline is two weeks. What is the most effective response?",
+      "options": [
+        "Reuse another company's training materials you found online, since they're polished and save time and money",
+        "Decline until a budget is approved, since a campaign without resources will fail and reflect badly on the team",
+        "Clarify goals, agree realistic scope with your manager, and propose quick low-cost actions plus a later plan",
+        "Agree to everything and work extra hours to deliver it, so your manager sees you can cope under pressure"
+      ],
+      "answer": 2,
+      "why": "Good judgement balances **constraints and outcomes**: clarify, prioritise, communicate trade-offs. Refusing outright or overpromising both fail; copying materials may breach copyright.",
+      "day": 29
+    },
+    {
+      "id": "sjt-041",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague tells you, \"I'm struggling. I can't sleep and keep crying at work.\" What is the most effective response?",
+      "options": [
+        "Suggest they book a holiday soon, since rest and a change of scene are often what stressed people need most of all",
+        "Listen without judgement, ask how they're coping (including any thoughts of self-harm), and encourage GP or EAP support",
+        "Give them space for a while, because saying the wrong thing could make them feel even worse",
+        "Tell their manager straight away so work pressures can be reduced before things get any worse"
+      ],
+      "answer": 1,
+      "why": "Peer support = **listen, ask (including about suicide if there are signs), signpost**. Telling the manager without consent is usually not needed unless there is serious risk. Advice or avoidance leaves them alone.",
+      "day": 29
+    },
+    {
+      "id": "sjt-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "During an authorised OSINT phase, you find a server misconfiguration that exposes customer data, but the engagement scope is social engineering only. What is the most effective response?",
+      "options": [
+        "Don't access the data; notify the client contact promptly per the rules of engagement, as a serious incidental finding",
+        "Leave it - the scope is social engineering only, and reporting other issues could breach the engagement terms",
+        "Download a small sample as proof, so the client takes the finding seriously and can see exactly what data was exposed",
+        "Post a general warning online without naming the company, so the wider community learns from the mistake"
+      ],
+      "answer": 0,
+      "why": "**Incidental findings** of serious risk should be reported quickly but not exploited outside scope. Downloading data could be unlawful. Public disclosure without coordination harms customers.",
+      "day": 26
+    },
+    {
+      "id": "sjt-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "You join a security team. A colleague proposes a phishing simulation that offers fake 'free COVID test' or 'salary increase' bait. What is the most effective response?",
+      "options": [
+        "Use the salary lure - it's realistic, attackers use it, and it will give the most honest click data",
+        "Leave it entirely to the CEO, since choosing lures is a business decision rather than a security one",
+        "Suggest a less harmful but realistic lure, considering staff trust, wellbeing and company values",
+        "Use both lures and compare them, so the company learns which theme its staff fall for most"
+      ],
+      "answer": 2,
+      "why": "Lures about **pay or health** have caused backlash in real companies (e.g. a 2020 GoDaddy bonus-lure simulation was widely criticised). They damage trust between security and staff. Testing should mirror threats without needless harm.",
+      "day": 26
+    },
+    {
+      "id": "sjt-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "You're a trainee counsellor. Your client says a past counsellor had a sexual relationship with her. What is the most effective response?",
+      "options": [
+        "Encourage her to move on and focus on her current goals, so the past doesn't take over your sessions",
+        "Report it to the professional body yourself straight away, since a serious violation like this must be dealt with quickly",
+        "Contact the previous counsellor to hear their side, so you have the full picture before advising her",
+        "Respond supportively, explain her options including reporting to the professional body, and consult your supervisor"
+      ],
+      "answer": 3,
+      "why": "**Sexual contact with clients** is a serious ethics violation. Support the client's choices and inform her of reporting routes; get supervision on any mandatory obligations (they vary by jurisdiction). Contacting the counsellor breaches confidentiality.",
+      "day": 21
+    },
+    {
+      "id": "sjt-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "You're running a team with a member who has been underperforming for weeks. You learn her mother is seriously ill. What is the most effective response?",
+      "options": [
+        "Explain her situation to the team, so colleagues understand and can pick up some of her work",
+        "Let the performance issues go for now, since raising them during a family crisis would seem uncaring and harm morale",
+        "Meet privately, show understanding, discuss temporary adjustments and support, and agree when you'll review",
+        "Start the formal performance process, so expectations are clear and the team is treated consistently"
+      ],
+      "answer": 2,
+      "why": "Balance **compassion and accountability**: support plus clear expectations. Ignoring performance helps no one; jumping to discipline is harsh; sharing private health information breaches confidentiality.",
+      "day": 29
+    },
+    {
+      "id": "sjt-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says they cannot afford sessions any longer. What is the most effective response?",
+      "options": [
+        "Discuss options openly: a reduced fee if allowed, fewer sessions, low-cost services, and a planned ending",
+        "Offer to continue in exchange for some help with admin work, so they can keep coming without paying",
+        "Carry on seeing them free of charge without discussing it, so money doesn't get in the way of their recovery",
+        "End therapy at this session, since continuing without payment would breach the service agreement"
+      ],
+      "answer": 0,
+      "why": "Plan a **responsible transition**. Bartering services creates a dual relationship and is discouraged by most codes. Abrupt termination can harm clients.",
+      "day": 21
+    },
+    {
+      "id": "sjt-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "During a physical SE test, you find an unlocked door to a server room. Your scope allows entering offices but says nothing about server rooms. What is the most effective response?",
+      "options": [
+        "Go in and unplug a non-critical cable, so the report demonstrates the real-world impact of the open door",
+        "Enter and look around, since the scope doesn't forbid server rooms and offices are explicitly allowed",
+        "Lock the door behind you and move on without reporting it, so the gap is closed and nobody gets into any trouble for it",
+        "Photograph the unlocked door as evidence, don't enter, and check scope with the client contact before going further"
+      ],
+      "answer": 3,
+      "why": "When scope is **unclear, don't assume permission**. Document and clarify. Touching critical infrastructure can cause outages. A good report includes the unlocked door.",
+      "day": 26
+    },
+    {
+      "id": "sjt-048",
+      "type": "mcq",
+      "level": 2,
+      "q": "A participant in your experiment asks what the hypothesis is before starting. What is the most effective response?",
+      "options": [
+        "Politely decline to say anything about it and start the tasks, so the results stay as clean as possible",
+        "Describe the study honestly in general terms, explain some details come in the debrief, and keep consent informed",
+        "Give them a cover story about the study's purpose, so their behaviour isn't biased by knowing the real aim",
+        "Tell them the full hypothesis, since participants have a right to know everything about a study before they agree to take part"
+      ],
+      "answer": 1,
+      "why": "Balance **informed consent** with avoiding demand characteristics. Give enough to consent meaningfully, debrief fully later. Outright lies need ethical approval; refusing all information undermines consent.",
+      "day": 28
+    },
+    {
+      "id": "sjt-049",
+      "type": "mcq",
+      "level": 2,
+      "q": "During a workplace investigation interview you are leading, an employee breaks down crying. What is the most effective response?",
+      "options": [
+        "Explain kindly that emotions won't change the outcome, so they can refocus on giving their account",
+        "Continue gently but steadily, so the process isn't delayed further and the employee isn't left waiting in suspense",
+        "Pause, offer water and time, check whether they want a break or a support person, and resume when ready",
+        "Stop the investigation entirely, since it is clearly causing too much distress to continue fairly"
+      ],
+      "answer": 2,
+      "why": "Fair process includes **dignity and support**. Breaks and support people (e.g. union reps) are standard. Pressing on or dismissing emotion damages fairness and trust.",
+      "day": 29
+    },
+    {
+      "id": "sjt-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client from another culture gives you a small home-made gift of food at your last session. What is the most effective response?",
+      "options": [
+        "Accept it and ask for the recipe, so you can share their culture with your own family at home",
+        "Accept it graciously - small, culturally meaningful gifts at endings are generally fine - and note it in records",
+        "Accept it and give a small gift back, so the exchange feels equal and respectful of their culture",
+        "Decline it politely, since accepting any gift at all, however small, risks blurring the professional relationship"
+      ],
+      "answer": 1,
+      "why": "Most codes allow **small token gifts**, especially culturally significant ones at endings; refusing can offend and rupture. Reciprocation or using it socially blurs boundaries.",
+      "day": 21
+    },
+    {
+      "id": "sjt-051",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your organisation asks you to collect staff social media data to 'predict insider threats'. What is the most effective response?",
+      "options": [
+        "Collect it quietly without telling staff, so people don't change what they post and the data stays useful",
+        "Collect it all - the data is publicly posted anyway, and preventing an insider incident outweighs the privacy concerns",
+        "Collect data only on staff managers already suspect, so the monitoring is targeted and less intrusive",
+        "Raise concerns about proportionality, legality and privacy, and ask for legal and data-protection review first"
+      ],
+      "answer": 3,
+      "why": "Insider-threat programmes must respect **privacy law** (GDPR/NDPR), proportionality and transparency. Secret mass monitoring or targeting based on hunches risks discrimination and legal action.",
+      "day": 26
+    },
+    {
+      "id": "sjt-052",
+      "type": "mcq",
+      "level": 2,
+      "q": "A co-tester on an authorised engagement wants to post screenshots of 'funny' failed employees on social media after the job. What is the most effective response?",
+      "options": [
+        "Stop them: engagement data is confidential under contract, and mocking individuals is unethical",
+        "Allow it if faces and names are blurred, since it raises awareness of how easily people are fooled",
+        "Allow it after the engagement is closed and paid, when the contract is no longer active",
+        "Allow it on a private account only, so just industry colleagues see the examples"
+      ],
+      "answer": 0,
+      "why": "SE engagement data is **confidential** and people tested are not punchlines. Shaming destroys trust and may breach contract and data law.",
+      "day": 26
+    },
+    {
+      "id": "sjt-053",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client in their 70s reveals their adult son takes their pension money and won't let them see friends. The client begs you to do nothing. What is the most effective response?",
+      "options": [
+        "Contact the son to talk about his behaviour, so he knows professionals are aware and the pressure on your client eases",
+        "Respect the client's request and do nothing, since they are an adult with every right to decide how to manage their own family",
+        "Call the police straight away without telling the client, since financial abuse is a crime and needs fast action",
+        "Explore the risk carefully, respect wishes where the client has capacity, explain your duties, and consult your safeguarding lead"
+      ],
+      "answer": 3,
+      "why": "This may be **financial abuse and coercive control** of an older adult. Adults with capacity have the right to make choices, but you still need to assess risk and consult safeguarding. Acting alone or ignoring it are both wrong.",
+      "day": 21
+    },
+    {
+      "id": "sjt-054",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client discloses they committed a burglary two years ago. There is no ongoing risk. What is the most effective response?",
+      "options": [
+        "End therapy and refer them on, since knowing about the crime could compromise your neutrality and objectivity",
+        "Generally keep it confidential - past crime without ongoing risk rarely justifies disclosure - but check local law and supervision",
+        "Report it to the police, since you now know about an unsolved crime and staying silent about it could make you complicit",
+        "Encourage them firmly to confess to the police, since taking responsibility is an important part of recovery"
+      ],
+      "answer": 1,
+      "why": "In most jurisdictions **past crimes** don't create a duty to report (exceptions include terrorism or certain child-related offences in some countries). Supervision and legal advice help with grey areas.",
+      "day": 21
+    },
+    {
+      "id": "sjt-055",
+      "type": "mcq",
+      "level": 3,
+      "q": "Your supervisor suggests you keep a high-risk client because 'the referral list is long', but you feel out of your depth. What is the most effective response?",
+      "options": [
+        "Discharge the client to their GP without involving the supervisor, since your own competence limits must come first",
+        "Study the area intensively and manage the case on your own, since the waiting list means there is no one else",
+        "Explain your concerns, ask for closer supervision and a risk plan, and escalate to the clinical lead if still beyond your competence",
+        "Do as your supervisor says - they hold clinical responsibility for your caseload and know the service's pressures best of anyone"
+      ],
+      "answer": 2,
+      "why": "Competence is a **personal ethical duty** that you can't delegate. Advocate for the client's safety, document the discussion, and escalate appropriately if needed.",
+      "day": 21
+    },
+    {
+      "id": "sjt-056",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client is a police officer who says colleagues are using excessive force; he's scared to speak up. What is the most effective response?",
+      "options": [
+        "Explore his fears, support him to consider options including whistleblowing routes and legal advice, and consult supervision",
+        "Tell him that police conduct is outside the scope of counselling, and refocus on his own wellbeing",
+        "Advise him to resign and find a new job, since staying would harm both his conscience and his health",
+        "Report the station yourself anonymously, since excessive force puts members of the public at serious and ongoing risk of harm"
+      ],
+      "answer": 0,
+      "why": "Respect **autonomy** and confidentiality while supporting ethical action. Encourage formal routes. Acting for the client without risk to identifiable people breaches confidentiality.",
+      "day": 21
+    },
+    {
+      "id": "sjt-057",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client tells you that her friend, who isn't your client, is planning to kill herself tonight. What is the most effective response?",
+      "options": [
+        "Take it seriously: help the client contact emergency or crisis services now, and follow guidance on third-party risk",
+        "Focus on your client's own feelings, since the friend isn't your client and you have no duty towards her",
+        "Phone the friend yourself, posing as a stranger, to check she is safe without revealing your client's role",
+        "Suggest your client tells her friend to book a counsellor soon, since the friend needs her own proper professional support"
+      ],
+      "answer": 0,
+      "why": "**Imminent risk to life** of a third party still matters. Help the client get emergency help to the friend now and seek guidance. Deception or doing nothing are wrong.",
+      "day": 21
+    },
+    {
+      "id": "sjt-058",
+      "type": "mcq",
+      "level": 3,
+      "q": "You're contracted to run a vishing test against a hospital. On the call, the switchboard operator mentions they are handling a major incident (multiple casualties). What is the most effective response?",
+      "options": [
+        "Finish this one call quickly to collect the data, then pause the rest of the test",
+        "Continue - real attackers exploit chaos, so this is the most realistic test you'll get",
+        "Switch to email phishing instead, so the switchboard isn't tied up during the incident",
+        "Stop immediately, end the call courteously, notify the client contact, and reschedule"
+      ],
+      "answer": 3,
+      "why": "Testing must never **interfere with safety-critical operations**. Rules of engagement for hospitals and critical infrastructure should include stop conditions. Continuing could endanger patients.",
+      "day": 26
+    },
+    {
+      "id": "sjt-059",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client hires your firm to test its staff, but you learn the real aim is to find 'disloyal' employees to fire. What is the most effective response?",
+      "options": [
+        "Proceed as contracted - the client is paying, and what they do with the results is their own business",
+        "Proceed, but only report findings about senior staff, so that junior employees are protected from any consequences",
+        "Raise the concern, refuse to target individuals, stress findings are about controls, and walk away if the client insists",
+        "Warn the employees privately about the test, so they know to be careful and can protect their jobs"
+      ],
+      "answer": 2,
+      "why": "SE testing aims to improve **security processes**, not gather evidence for punishment. Being used to target staff is unethical and may breach employment and data law. Integrity may require declining the work.",
+      "day": 26
+    },
+    {
+      "id": "sjt-060",
+      "type": "mcq",
+      "level": 3,
+      "q": "An SE engagement letter authorises 'any techniques necessary'. During planning, a teammate proposes impersonating police officers. What is the most effective response?",
+      "options": [
+        "Go ahead, since the engagement letter explicitly authorises 'any techniques necessary' in writing and was signed",
+        "Refuse: impersonating police or officials is illegal in most countries regardless of client authorisation",
+        "Do it by phone only, where there's no uniform or badge and so less chance of real confusion",
+        "Do it carefully, then explain to the client afterwards why it was such a powerful pretext"
+      ],
+      "answer": 1,
+      "why": "A client **cannot authorise illegal acts** against third parties. Impersonating law enforcement is a criminal offence in many jurisdictions. Vague 'any techniques' wording is itself a red flag that should be tightened.",
+      "day": 26
+    },
+    {
+      "id": "sjt-061",
+      "type": "mcq",
+      "level": 3,
+      "q": "During an authorised engagement, you realise your pretext call accidentally reached a different company with a similar name. What is the most effective response?",
+      "options": [
+        "Finish the call - it's useful practice for the team, and the information is unlikely to be used for anything",
+        "Stop immediately, don't use what you gathered, record what happened, and inform your engagement lead",
+        "Contact the other company and offer to test them properly, since they clearly have gaps",
+        "Delete the call notes and move on quietly, since nothing harmful came of the mistake"
+      ],
+      "answer": 1,
+      "why": "Hitting an **out-of-scope target** is unauthorised activity. Transparency, containment and documentation are essential. Covering it up is far worse than the mistake.",
+      "day": 26
+    },
+    {
+      "id": "sjt-062",
+      "type": "mcq",
+      "level": 3,
+      "q": "A government agency in a country with poor human rights asks your firm to train them in social engineering to 'investigate dissidents'. What is the most effective response?",
+      "options": [
+        "Accept the contract but deliberately teach poor techniques, so the training is useless in practice",
+        "Accept but teach only the basics, so the agency gets general awareness training rather than any real operational skills",
+        "Decline - the purpose is targeting people for political reasons, conflicting with ethics and likely export law",
+        "Accept - the work is legal in their country, and it isn't your role to judge another state's laws"
+      ],
+      "answer": 2,
+      "why": "Professional ethics consider **foreseeable harm**. Training intended to surveil dissidents risks enabling human rights abuses. Some countries regulate these exports. Saying no is the right decision.",
+      "day": 26
+    },
+    {
+      "id": "sjt-063",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a longitudinal study, a participant says they feel pressured by their employer, who is also funding the study, to keep participating. What is the most effective response?",
+      "options": [
+        "Reassure them warmly that their employer will never find out whether they continue or not, so they shouldn't feel any pressure",
+        "Encourage them to stay, explaining that dropping out of a longitudinal study can undermine years of research",
+        "Withdraw them from the study yourself, since the employer relationship means their consent can't be valid",
+        "Reassure them participation is voluntary, protect their data from the employer, review design with ethics, and ease withdrawal"
+      ],
+      "answer": 3,
+      "why": "**Voluntariness** is compromised when power relationships exist. The design (and data separation) must protect participants. Ethics committee review is needed; acting unilaterally either way isn't right.",
+      "day": 28
+    },
+    {
+      "id": "sjt-064",
+      "type": "mcq",
+      "level": 3,
+      "q": "Your published study fails to replicate in three independent attempts. A journalist asks you about it. What is the most effective response?",
+      "options": [
+        "Acknowledge the failed replications honestly, discuss possible reasons, and update your public claims",
+        "Explain that the other labs probably changed the method, so their results don't really test your finding",
+        "Point out that single replications are noisy and the original finding should still stand for now",
+        "Decline to comment until you've published a formal response, so nothing is taken out of context"
+      ],
+      "answer": 0,
+      "why": "Science improves through **honest updating**. Many famous findings (ego depletion, power posing) struggled to replicate; good scientists engage openly rather than defensively.",
+      "day": 28
+    },
+    {
+      "id": "sjt-065",
+      "type": "mcq",
+      "level": 3,
+      "q": "You're asked to review an awareness vendor's claim that their training 'reduces phishing clicks by 90%'. What is the most effective response?",
+      "options": [
+        "Use the claim to negotiate a bigger discount, since the vendor clearly expects strong results",
+        "Accept it - the vendor is reputable, widely used, and has published case studies from several well-known companies",
+        "Reject it - security awareness training has never been shown to change behaviour in any study",
+        "Ask for the method: baseline, comparison group, lure difficulty, timing, and whether reporting rate was measured"
+      ],
+      "answer": 3,
+      "why": "Click rates are easily manipulated by **changing lure difficulty**. Good evaluation uses comparable tests, control groups, and measures reporting, not just clicks. Healthy scepticism avoids both blind trust and cynicism.",
+      "day": 26
+    },
+    {
+      "id": "sjt-066",
+      "type": "mcq",
+      "level": 3,
+      "q": "Two team members are in a heated conflict that's affecting the team. Each privately asks you to side with them. What is the most effective response?",
+      "options": [
+        "Keep your distance from both until it settles, so you don't get dragged into the conflict yourself",
+        "Stay neutral, listen to each, encourage them to talk directly, and offer to facilitate or involve mediation if needed",
+        "Back the more senior person, since they carry more responsibility and the team needs a clear, quick decision",
+        "Tell each of them you see their point, so both feel supported and the tension in the team eases"
+      ],
+      "answer": 1,
+      "why": "Good conflict handling separates **people from problems** (Fisher & Ury) and supports direct dialogue. Taking sides or telling both what they want destroys trust.",
+      "day": 29
+    },
+    {
+      "id": "sjt-067",
+      "type": "mcq",
+      "level": 3,
+      "q": "Your boss shares confidential layoff plans with you and asks you to keep it secret. A close colleague on the list asks if her job is safe. What is the most effective response?",
+      "options": [
+        "Tell her the truth privately, since she's a close friend and deserves time to prepare for what's coming",
+        "Reassure her that everything is fine, so she doesn't worry before any decisions are formally announced",
+        "Don't disclose; say honestly you can't discuss organisational changes, and encourage her to speak to HR or management",
+        "Drop a strong hint without saying it directly, so she can prepare herself without you technically breaking confidence"
+      ],
+      "answer": 2,
+      "why": "Integrity means not lying (saying 'it's fine') and not **breaching confidence** (telling or hinting). An honest 'I can't discuss it' respects both.",
+      "day": 29
+    },
+    {
+      "id": "sjt-068",
+      "type": "mcq",
+      "level": 3,
+      "q": "You have been counselling a client for a year. You find yourself thinking about them romantically. What is the most effective response?",
+      "options": [
+        "Take it to supervision or personal therapy, keep firm boundaries, and consider referral if it affects the work",
+        "Keep the feelings to yourself and tell no one, since they are private and will probably pass with time",
+        "End therapy in a planned way, so that after a respectful gap you could begin a relationship properly",
+        "Tell the client honestly how you feel, since openness and genuineness are core conditions of good person-centred therapy"
+      ],
+      "answer": 0,
+      "why": "Feelings happen; acting on them is the violation. **Supervision** is the right place to manage them. Ignoring them can lead to boundary slips. Ending therapy to date the client is still a breach.",
+      "day": 21
+    },
+    {
+      "id": "sjt-069",
+      "type": "mcq",
+      "level": 3,
+      "q": "Your team discovers that a real criminal phishing campaign is targeting your client during your authorised simulation. What is the most effective response?",
+      "options": [
+        "Keep the simulation running, since it will train staff to spot the real attack at the same time",
+        "Pause your simulation, alert the client's security team at once, and coordinate before resuming",
+        "Start investigating the criminals yourself, since you already understand the client's environment",
+        "Speed up your own emails to finish quickly, so the two campaigns overlap for as short a time as possible"
+      ],
+      "answer": 1,
+      "why": "A real attack is an **incident** and takes priority. Your simulation could confuse staff and the incident response team. Coordination and pausing protect the client.",
+      "day": 26
+    },
+    {
+      "id": "sjt-070",
+      "type": "mcq",
+      "level": 3,
+      "q": "During a debrief, a manager wants to discipline the employee who let you tailgate into the building during an authorised test. What is the most effective response?",
+      "options": [
+        "Give the manager the employee's name and leave the decision to them, since staff discipline is the client's business",
+        "Refuse to discuss the employee at all, since anything said in the debrief could be used against them later",
+        "Explain the finding is about process and culture, argue against punishment, and recommend reinforcing challenge behaviour",
+        "Agree with the manager - letting a stranger in was a serious lapse, and a visible consequence will make everyone else more careful"
+      ],
+      "answer": 2,
+      "why": "Punishing individuals after tests creates **fear and hiding**, not security. Good testers frame findings as systemic and protect participants, encouraging a culture where staff feel safe to challenge.",
+      "day": 26
+    }
+  ]
+}

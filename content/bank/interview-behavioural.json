@@ -1,0 +1,817 @@
+{
+ "category": "interview-behavioural",
+ "title": "Behavioural interview (STAR)",
+ "group": "Interview",
+ "about": "Competency questions that test how you actually behaved: calming upset people, ethics under pressure, influence without authority, learning fast, mistakes, conflict and resilience. Used across counselling, security and people-role interviews.",
+ "tips": [
+  "Use STAR: Situation and Task in 2-3 sentences, Action is most of the answer, Result with a number if you can.",
+  "Say \"I\", not just \"we\": the interviewer is assessing you.",
+  "Prepare 8-10 strong stories and adapt them to different competencies; your tech and security background is a source of good stories.",
+  "For ethics and risk questions, show you would stop, speak up, document and use the proper channel.",
+  "When someone was in distress, show you listened first and connected them to professional help rather than handling it alone.",
+  "End with what you learned and how it applies to the role."
+ ],
+ "seconds": 180,
+ "questions": [
+  {
+   "id": "beh-001",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you had to calm down an upset person.",
+   "asks": "Whether you can stay regulated, listen first and move an emotional person towards a workable next step.",
+   "points": [
+    "Brief situation and why the person was upset",
+    "You stayed calm and listened before solving",
+    "You named or reflected their feeling",
+    "Agreed a concrete next step",
+    "Result and what you learned about de-escalation"
+   ],
+   "model": "When I worked on an IT help desk, a finance manager called shouting because a locked account meant she could not run payroll an hour before the deadline (Situation). My job was to restore access safely, not just quickly (Task). I let her finish without interrupting, then said, \"You've got payroll due and you're locked out, that's genuinely stressful.\" Her tone dropped straight away. I explained the one identity check I needed and why it protected her staff's pay, did it in two minutes, and stayed on the line until she was in (Action). Payroll went out on time and she later emailed my team lead to thank me (Result). I learned that people calm down when they feel heard, and that a short reflection of their feeling saves time rather than costing it.",
+   "avoid": "Jumping straight to the fix or telling the person to 'calm down'."
+  },
+  {
+   "id": "beh-002",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you worked as part of a team to achieve a goal.",
+   "asks": "Whether you contribute to shared goals and can describe your own specific part.",
+   "points": [
+    "Clear team goal and context",
+    "Your specific role in 'I' language",
+    "How you coordinated or supported others",
+    "A concrete result",
+    "What you learned about teamwork"
+   ],
+   "model": "At university four of us built a small vulnerability-scanning dashboard for a capstone project with eight weeks to deliver (Situation and Task). I volunteered for the backend and set up a shared task board with a fifteen-minute check-in twice a week. When a teammate fell behind on the front end, I paired with him for two evenings rather than taking the work away, so he kept ownership and learned the API (Action). We delivered a week early, demoed it to the department and got the top grade in the cohort (Result). I learned that visible tasks and short, regular check-ins prevent most team friction, and that helping someone succeed beats rescuing them.",
+   "avoid": "Saying 'we' throughout so the interviewer cannot tell what you did."
+  },
+  {
+   "id": "beh-003",
+   "type": "open",
+   "level": 1,
+   "q": "Describe a time you had to learn something new very quickly.",
+   "asks": "Your learning strategy, humility and ability to become useful fast.",
+   "points": [
+    "Why speed mattered",
+    "A deliberate learning plan, not just 'I read a lot'",
+    "Use of experts, practice and feedback",
+    "Evidence you applied it",
+    "What you would reuse"
+   ],
+   "model": "Two weeks before a client demo, my team decided to switch our logging to a tool none of us knew (Situation). I was asked to get it working and teach the others (Task). I set a plan: one day on the official tutorial, then building a tiny version of our real pipeline rather than reading more. I booked a thirty-minute call with an engineer at another company who used it daily and brought a list of specific questions. I wrote a one-page cheat sheet as I went (Action). The pipeline worked three days before the demo and my cheat sheet became the team's onboarding note (Result). My method now for any new field, including psychology, is: learn the core model, practise on a real case early, ask an expert targeted questions, and teach it back.",
+   "avoid": "Describing effort ('I worked all night') without a method or an outcome."
+  },
+  {
+   "id": "beh-004",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a mistake you made at work or study and what you did about it.",
+   "asks": "Honesty, ownership and whether you learn and put safeguards in place.",
+   "points": [
+    "A real mistake with real consequences",
+    "Owned it quickly without blaming others",
+    "Fixed the immediate impact",
+    "Changed a process to prevent repeats",
+    "Reflection on what it taught you"
+   ],
+   "model": "In my first developer job I pushed a configuration change on a Friday that broke password resets for some users (Situation). Once I noticed the spike in support tickets, my responsibility was to own it and fix it (Task). I told my lead within ten minutes, said plainly that it was my change, rolled it back and helped the help desk answer the affected users. On Monday I wrote a short blameless review and proposed a rule that config changes needed a second reviewer and could not go out on Friday afternoons (Action). Resets were back within an hour, the rule was adopted and we had no repeat (Result). I learned that speed of disclosure matters more than looking perfect, which is the same principle I value in counselling and security work.",
+   "avoid": "Choosing a fake mistake like 'I work too hard' or blaming a colleague."
+  },
+  {
+   "id": "beh-005",
+   "type": "open",
+   "level": 1,
+   "q": "Why are you moving from programming into this field?",
+   "asks": "Whether your career change is coherent, motivated and realistic rather than an escape.",
+   "points": [
+    "A genuine, specific reason with a moment that triggered it",
+    "Link between your past skills and the new field",
+    "Evidence you have already invested (courses, volunteering, reading)",
+    "Realism about what you still need to learn",
+    "What you will bring that others may not"
+   ],
+   "model": "Working in cybersecurity, I kept noticing that the hardest problems were human, not technical. Most incidents I saw started with someone being rushed, tricked or afraid to report. That made me curious about why people behave as they do under pressure (trigger). I have since completed introductory psychology and counselling-skills courses and volunteered on a peer-support line, which confirmed I enjoy the listening and the structure (investment). I am realistic: I know I need supervised training and experience before working at a professional level. What I bring is a systems mindset, comfort with data and a practical understanding of how people get manipulated. I want to combine those so that my work helps people directly rather than only protecting machines.",
+   "avoid": "Sounding like you are running away from tech, or claiming expertise you do not yet have."
+  },
+  {
+   "id": "beh-006",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you received critical feedback.",
+   "asks": "Coachability and emotional maturity when hearing something uncomfortable.",
+   "points": [
+    "Specific feedback you received",
+    "Your initial reaction, honestly told",
+    "How you checked and understood it",
+    "What you changed",
+    "Evidence the change stuck"
+   ],
+   "model": "After my first presentation to a client, my manager told me I had buried the key risk on slide twelve and spoken too technically (Situation). My task was to fix it before the next quarterly review. I admit my first reaction was defensive, because I had worked hard on the detail. I slept on it, then asked two colleagues which slide they remembered and neither named the risk (Action, checking). I rebuilt the deck with the main message first, one plain-English slide per risk and the detail in an appendix, and rehearsed with a non-technical friend (Action). At the next review the client asked to share my summary with their board (Result). I now actively ask for feedback after any presentation, and I treat my first defensive feeling as a signal to listen harder.",
+   "avoid": "Claiming you never get criticised or describing feedback you ignored."
+  },
+  {
+   "id": "beh-007",
+   "type": "open",
+   "level": 1,
+   "q": "Describe a time you went above and beyond for someone.",
+   "asks": "Your motivation to help and judgement about where extra effort actually matters.",
+   "points": [
+    "Who needed help and why",
+    "What normal duty was, and what you added",
+    "Why you chose to do it",
+    "Impact on the person",
+    "Balanced with your own workload and boundaries"
+   ],
+   "model": "A retired neighbour was targeted by a phone scam claiming to be her bank and had nearly given her card details (Situation). Beyond reporting it, I wanted to make sure she felt safe rather than foolish (Task). I sat with her, called the real bank number from her card together, and helped her block the card. Then I made her a large-print note by the phone with three rules: banks never ask for your PIN, hang up and call back on the number you know, and it is fine to be rude to pressure. I also ran a short session for her church group the next month (Action). She later hung up on a similar call and told me proudly (Result). I learned that shame stops people reporting, so warmth is part of protection.",
+   "avoid": "Describing working unpaid overtime as the only example, or neglecting other duties to do it."
+  },
+  {
+   "id": "beh-008",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you had to explain something complex to a non-expert.",
+   "asks": "Communication skill: simplifying without talking down.",
+   "points": [
+    "Who the audience was and what they needed",
+    "How you found out their starting point",
+    "Analogy or structure you used",
+    "How you checked understanding",
+    "Outcome"
+   ],
+   "model": "My church asked me to explain to its committee why they needed multi-factor authentication on the donation account (Situation). Most were over sixty and nervous about technology (Task). I first asked what worried them; it turned out they feared being locked out. So I used an analogy: a password is a key, and MFA is like the bank calling to check it's really you before opening the vault. I demonstrated on one volunteer's phone, then had each person try it while I watched, and I left a one-page picture guide (Action). All seven set it up that evening and the treasurer said it was the first tech talk she had understood (Result). I learned to start from the audience's worry, not from my explanation.",
+   "avoid": "Using jargon or describing the topic rather than how you made it land."
+  },
+  {
+   "id": "beh-009",
+   "type": "open",
+   "level": 1,
+   "q": "Give an example of how you handle stress or pressure.",
+   "asks": "Self-awareness and practical coping, not just 'I thrive under pressure'.",
+   "points": [
+    "A real high-pressure situation",
+    "Early signs you notice in yourself",
+    "Specific strategies you used",
+    "Effect on your performance and others",
+    "Sustainable habits outside the crisis"
+   ],
+   "model": "During a ransomware scare at a small firm I supported, I had to work through the night checking backups while the owner rang every hour (Situation and Task). I notice pressure in myself as a tight jaw and a pull to do everything at once. That night I wrote a priority list, set the owner a fixed update every two hours so I could focus, and took a five-minute walk at 3am when I caught myself rereading the same log (Action). We confirmed clean backups by morning and restored the main systems within the day (Result). Outside crises I protect sleep and exercise and debrief hard days with a friend or supervisor. I think saying how I manage stress is more honest than claiming I don't feel it.",
+   "avoid": "Saying you never feel stress or that you just 'push through'."
+  },
+  {
+   "id": "beh-010",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you showed initiative.",
+   "asks": "Whether you spot problems and act without waiting to be told, while respecting boundaries.",
+   "points": [
+    "Problem nobody owned",
+    "Why you decided to act",
+    "How you got buy-in or permission",
+    "What you did",
+    "Measurable result"
+   ],
+   "model": "At my last job, new starters regularly took two weeks to get access to the systems they needed, and everyone complained but nobody owned it (Situation). I decided to try fixing it (Task). I asked my manager if I could spend Friday afternoons on it, interviewed five recent starters about where they got stuck, and mapped the approvals. I built a simple checklist and a shared form that routed requests to the right approver automatically (Action). Average time to full access fell from about ten working days to three, and HR adopted the form for every department (Result). I learned that initiative works best when you ask permission for the time, listen to the people affected first, and keep the fix simple.",
+   "avoid": "Describing initiative that ignored rules or went over your manager's head without reason."
+  },
+  {
+   "id": "beh-011",
+   "type": "open",
+   "level": 1,
+   "q": "Describe a time you had to adapt to a big change.",
+   "asks": "Flexibility and a constructive attitude to change.",
+   "points": [
+    "What changed and how it affected you",
+    "Your honest first reaction",
+    "How you adjusted, practically",
+    "How you helped others adapt",
+    "Outcome and learning"
+   ],
+   "model": "Midway through a project our company moved fully remote with a week's notice (Situation). As the team's informal tech person, I had to keep myself productive and help others settle (Task). I was frustrated at first because I liked whiteboard sessions. I set up a shared online board, suggested a fixed daily fifteen-minute call and wrote a short guide to the video tools. I also noticed one colleague going quiet and started a weekly one-to-one check-in with her (Action). We hit the project deadline and the check-in habit became team practice (Result). I learned that change is easier when people have structure and someone notices who is struggling, which is a lesson I carry into supporting people through transitions.",
+   "avoid": "Complaining about the change or implying you resisted it."
+  },
+  {
+   "id": "beh-012",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you helped someone who was struggling.",
+   "asks": "Empathy, listening and knowing the limits of your role.",
+   "points": [
+    "How you noticed something was wrong",
+    "How you opened the conversation",
+    "Listening and support you offered",
+    "Signposting to proper help where needed",
+    "Respecting their choice and confidentiality"
+   ],
+   "model": "A colleague who was usually sharp started missing deadlines and snapping in meetings (Situation). I wanted to check in without prying (Task). I invited him for coffee and said, \"You've seemed under a lot of strain lately, how are you doing?\" He told me his mother was seriously ill. I mostly listened, asked what would help at work, and with his permission spoke to our manager about temporary flexibility. I also mentioned our employee assistance programme and gave him the number, because I'm not a counsellor (Action). He took two weeks of leave, used the counselling service, and came back steadier (Result). I learned that a simple, specific question opens doors, and that a good helper knows when to connect someone to professionals.",
+   "avoid": "Presenting yourself as fixing someone's mental health on your own."
+  },
+  {
+   "id": "beh-013",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you managed several priorities at once.",
+   "asks": "Organisation, prioritisation and communication when you cannot do everything.",
+   "points": [
+    "The competing demands",
+    "How you decided priority (impact, deadline, risk)",
+    "Communication with stakeholders about trade-offs",
+    "Tools or habits used",
+    "Result"
+   ],
+   "model": "In one week I had a security patch to deploy, an audit evidence pack due and exam revision for a certification (Situation). I needed to deliver all three without dropping quality (Task). I listed each task with its deadline and the risk of slipping. The patch was highest risk, so it went first. I told the audit lead on Monday that I could deliver on Thursday instead of Wednesday and asked if that was acceptable; it was. I blocked early mornings for revision and turned off notifications during focus blocks (Action). The patch went out on day one, the pack was accepted on Thursday and I passed the exam (Result). I learned that telling people early about a trade-off beats quietly missing a deadline.",
+   "avoid": "Saying you just worked longer hours without prioritising or communicating."
+  },
+  {
+   "id": "beh-014",
+   "type": "open",
+   "level": 1,
+   "q": "Describe a situation where you had to listen carefully to understand what someone really needed.",
+   "asks": "Active listening: hearing the need behind the request.",
+   "points": [
+    "The surface request",
+    "Questions or reflections you used",
+    "The real underlying need you uncovered",
+    "How you met it",
+    "Result"
+   ],
+   "model": "A department head asked me to \"block all social media\" on the office network (Situation). My task was to deliver a solution that actually worked for her (Task). Rather than just doing it, I asked what had prompted the request. After a few open questions she explained that a junior staff member had been tricked by a fake recruiter on a social platform and shared internal documents. Her real need was protection from social-engineering, not less browsing (Action, listening). We agreed a short awareness session on recruiter scams and a simple rule for verifying unexpected job approaches, instead of a blanket block that staff would have resented (Action). Reports of suspicious approaches rose and nobody lost access they needed (Result). I learned to treat the first request as a starting point.",
+   "avoid": "Taking the request literally and missing the underlying problem."
+  },
+  {
+   "id": "beh-015",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you set a goal and achieved it.",
+   "asks": "Self-direction, planning and persistence.",
+   "points": [
+    "A specific, stretching goal",
+    "Why it mattered to you",
+    "Your plan and milestones",
+    "Obstacles and how you handled them",
+    "The measurable outcome"
+   ],
+   "model": "Last year I set a goal to complete an accredited counselling-skills certificate while working full time (Situation and Task). It mattered because I wanted to test whether this career change was right before committing further. I planned two evenings a week plus Saturday mornings, found a practice partner for skills triads and kept a reflective journal after each session. Halfway through I fell behind during a busy release at work, so I spoke to the tutor, agreed an extension of one week and caught up (Action). I completed the certificate with good feedback on my listening skills, and the experience confirmed my decision (Result). I learned that a public commitment, a practice partner and early honesty about slippage keep me on track.",
+   "avoid": "Picking a trivial goal or one with no measurable end point."
+  },
+  {
+   "id": "beh-016",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you influenced someone without having formal authority over them.",
+   "asks": "Influence skill: understanding others' interests and persuading ethically.",
+   "points": [
+    "Why you lacked authority and what you needed",
+    "How you understood the other person's interests",
+    "Evidence, framing or small trials you used",
+    "Ethical influence, no pressure tricks",
+    "Outcome and relationship afterwards"
+   ],
+   "model": "I wanted our sales team to stop sharing a single login for the customer database, but I had no authority over them (Situation and Task). I first sat with their team lead to understand why they shared it; individual accounts took a week to approve and they feared losing deals. So I framed the change around their goal: I showed how one compromised shared password could leak their whole client list to a competitor. I then worked with IT to cut account approval to one day and offered to run a two-week pilot with two volunteers (Action). The pilot went smoothly, the lead championed it, and the whole team moved to individual accounts within a month (Result). Influence worked because I removed their real obstacle rather than lecturing them.",
+   "avoid": "Describing pressure, going over people's heads, or 'I just convinced them' with no method."
+  },
+  {
+   "id": "beh-017",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you faced an ethical dilemma at work.",
+   "asks": "Your values, how you reason through grey areas and whether you act on them.",
+   "points": [
+    "A real dilemma with competing pressures",
+    "How you reasoned (rules, harm, who is affected)",
+    "Who you consulted",
+    "The action you took, even if uncomfortable",
+    "Outcome and what you would repeat"
+   ],
+   "model": "A client asked me to quietly read a former employee's personal email account using a password left on a sticky note, to 'see what he took' (Situation). My task was to help them while staying legal and ethical. I explained that accessing his account without authority would likely be illegal and could ruin any case they had. I checked my view with my manager, who agreed. Instead, I offered to review the company's own logs for downloads and to recommend they speak to a lawyer about lawful options (Action). The logs showed he had downloaded a client list, and the lawyer used that evidence properly (Result). I learned that you can usually serve the client's real goal without crossing the line, and that saying no clearly early is easier than later.",
+   "avoid": "Choosing a dilemma where the right answer was obvious and cost nothing."
+  },
+  {
+   "id": "beh-018",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you disagreed with your manager.",
+   "asks": "Whether you can challenge respectfully, with evidence, and accept the decision.",
+   "points": [
+    "What you disagreed about and why it mattered",
+    "Chose the right time and place",
+    "Used evidence and acknowledged their view",
+    "Accepted or escalated appropriately",
+    "Relationship and outcome"
+   ],
+   "model": "My manager planned to send a company-wide phishing test that mimicked a bonus announcement during a pay freeze (Situation). I thought it would damage trust (Task). I asked for fifteen minutes privately rather than objecting in the team meeting. I acknowledged the goal of a realistic test, then shared research and examples where emotionally loaded lures caused staff anger and less reporting. I proposed an equally realistic lure, a fake shared-document notification (Action). She agreed to change it. The test still found useful gaps and the follow-up survey showed staff felt it was fair (Result). If she had decided against me I would have carried out her decision professionally. I learned that disagreement lands better when you offer an alternative that meets the same goal.",
+   "avoid": "Portraying the manager as foolish or describing a public confrontation."
+  },
+  {
+   "id": "beh-019",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a conflict between team members that you helped resolve.",
+   "asks": "Mediation skill and fairness.",
+   "points": [
+    "Nature of the conflict and impact on work",
+    "Met each person separately and listened",
+    "Found the shared interest beneath positions",
+    "Agreed concrete working rules",
+    "Follow-up and outcome"
+   ],
+   "model": "Two developers on my team kept clashing in code reviews; one felt the other's comments were personal, and work was slowing down (Situation). As the senior person, I wanted to help without taking sides (Task). I spoke to each separately and mostly listened. Both actually wanted high-quality code; the problem was that blunt written comments read as contempt. I brought them together, summarised what I'd heard from each, and we agreed simple rules: comments describe the code not the person, anything long becomes a quick call, and they would pair once a week (Action). Within a month review times fell and they were joking in stand-ups (Result). I learned that most conflicts are about how things are said, and people relax once they feel understood.",
+   "avoid": "Taking sides or escalating straight to the manager without trying to understand."
+  },
+  {
+   "id": "beh-020",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you had to deliver bad news.",
+   "asks": "Honesty, timing and compassion when the message will disappoint.",
+   "points": [
+    "What the bad news was and who received it",
+    "Prepared and chose the right setting",
+    "Said it clearly and early, not buried",
+    "Handled the reaction with empathy",
+    "Offered next steps"
+   ],
+   "model": "I had to tell a small business owner that the penetration test I'd run found their customer database was exposed to the internet and had likely been accessed (Situation). I needed to tell him clearly without causing panic (Task). I asked for a call that day rather than emailing. I said the key fact in the first minute, then paused and let him react; he was angry and frightened. I acknowledged that, then walked through three immediate steps, offered to join the call with his lawyer about breach notification, and followed up in writing (Action). He closed the exposure that afternoon and met his notification duties on time (Result). I learned that clarity is kind: hedging prolongs fear, but warmth and a plan make bad news bearable.",
+   "avoid": "Burying the bad news in caveats or delivering it by email to avoid the reaction."
+  },
+  {
+   "id": "beh-021",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you failed.",
+   "asks": "Resilience, honesty and learning from genuine failure.",
+   "points": [
+    "A real failure, not a disguised success",
+    "Your share of responsibility",
+    "How you felt and coped",
+    "What you changed afterwards",
+    "Evidence the learning paid off"
+   ],
+   "model": "I applied for a security analyst role I really wanted and failed the final interview (Situation). I asked the recruiter for feedback, which was that my technical answers were strong but I couldn't explain how I'd work with non-technical staff (Task: understand and fix the gap). I felt flat for a few days, honestly. Then I volunteered to run awareness sessions at a local charity and joined a public-speaking group to practise explaining things simply (Action). Six months later I got a similar role and the interviewer specifically praised how I described working with users (Result). That failure is part of why I became interested in psychology: I realised the human side was my weak spot, and I chose to work on it rather than avoid it.",
+   "avoid": "Choosing a 'failure' that was really someone else's fault or trivial."
+  },
+  {
+   "id": "beh-022",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you had to build trust with someone who was suspicious of you.",
+   "asks": "Rapport building, consistency and patience.",
+   "points": [
+    "Why they distrusted you",
+    "Listened to their concerns rather than defending",
+    "Small, reliable actions over time",
+    "Transparency about your intentions",
+    "Evidence trust developed"
+   ],
+   "model": "When I joined a team as the new security person, the operations staff assumed I was there to catch them out and block their work (Situation). My task was to become someone they would actually call when something went wrong. I spent my first week shadowing their shifts and asking what slowed them down, without suggesting changes. I fixed two small annoyances they raised, explained exactly what I logged and why, and when someone reported clicking a bad link I thanked them publicly instead of blaming them (Action). Within three months they were reporting suspicious emails to me within minutes and inviting me to planning meetings (Result). I learned that trust comes from listening and reliability, and that how you react to the first mistake decides whether people tell you about the next.",
+   "avoid": "Expecting trust because of your title or expertise."
+  },
+  {
+   "id": "beh-023",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to say no to someone.",
+   "asks": "Boundary setting while keeping the relationship.",
+   "points": [
+    "What was asked and why you had to refuse",
+    "Acknowledged their need",
+    "Clear, kind 'no' with reasons",
+    "Offered an alternative",
+    "Outcome for the relationship"
+   ],
+   "model": "A senior director asked me to give his personal assistant full access to his email and the HR system so she could 'handle things' while he travelled (Situation). HR access would have exposed every employee's records, so I needed to refuse part of it (Task). I said, \"I understand you need things covered while you're away. I can set up delegate access to your email today. HR access I can't grant, because it would let her see everyone's salaries and medical notes.\" I offered a named HR contact for urgent requests (Action). He was briefly annoyed but agreed, and later thanked me after an audit flagged similar access elsewhere (Result). I learned that a no lands better when you show you understand the need and offer a yes to part of it.",
+   "avoid": "Refusing rudely, or caving in and describing why you broke the rule."
+  },
+  {
+   "id": "beh-024",
+   "type": "open",
+   "level": 2,
+   "q": "Give an example of when you used data or evidence to change someone's mind.",
+   "asks": "Evidence-based thinking and persuasive communication.",
+   "points": [
+    "The belief you wanted to change",
+    "Data you gathered and how",
+    "Presented it simply and fairly, including limits",
+    "Respect for their expertise",
+    "Decision changed and impact"
+   ],
+   "model": "Our leadership believed staff were the 'weakest link' and wanted stricter punishments for clicking phishing tests (Situation). I believed punishment would reduce reporting, so I wanted to test that with our own data (Task). I pulled two years of results and found that departments with the most reports of suspicious emails also detected real attacks fastest, while click rates barely related to real incidents. I showed this on one chart, admitted the data had limits, and pointed to published guidance from the UK's NCSC that warns against blame-based phishing programmes (Action). Leadership dropped the penalties and set a target for report rate instead. Reporting rose by roughly half over the next year (Result). I learned that one clear chart plus honesty about limitations persuades better than a lecture.",
+   "avoid": "Using data selectively or disrespecting the people who held the original view."
+  },
+  {
+   "id": "beh-025",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you handled confidential or sensitive information.",
+   "asks": "Trustworthiness and judgement with sensitive data.",
+   "points": [
+    "What the information was and the risk",
+    "Followed policy and least-privilege",
+    "Handled pressure to share",
+    "Protected people's dignity, not only the rules",
+    "Outcome"
+   ],
+   "model": "While investigating a data leak, I found that an employee had been searching for information about a domestic-abuse charity on his work laptop (Situation). It was unrelated to the leak, and I had to decide what to do with it (Task). I recorded only what was relevant to the investigation and did not include his browsing in my report. When a colleague asked what else I'd found, I said it was outside scope. I did check with HR, in general terms, that our employee assistance programme was well advertised (Action). The investigation concluded without exposing him, and our policy was later updated to require investigators to exclude unrelated personal information (Result). I learned that confidentiality is about protecting people's dignity, not just following rules.",
+   "avoid": "Gossiping about the information in the story itself, or being vague about what you protected."
+  },
+  {
+   "id": "beh-026",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you made a decision with incomplete information.",
+   "asks": "Judgement under uncertainty: how you weigh risk and stay open to correction.",
+   "points": [
+    "Why you had to decide before you had full facts",
+    "What you knew and did not know",
+    "How you weighed options and risk",
+    "Made a reversible choice where possible",
+    "How you reviewed it afterwards"
+   ],
+   "model": "At 11pm I saw signs that a server might be compromised, but the evidence was ambiguous and the server ran our online shop (Situation). I had to decide whether to take it offline without my manager reachable (Task). I listed what I knew: unusual outbound traffic and a new admin account. I didn't know if it was a legitimate contractor. Taking it offline would cost some sales; leaving it might leak customer card data. I chose the reversible option: I isolated the server from the internet but kept a static holding page, documented my reasoning and kept calling my manager (Action). It was an attacker, and we contained it with minimal data loss (Result). I learned to prefer reversible actions, write down my reasoning, and accept that good decisions can still have imperfect outcomes.",
+   "avoid": "Pretending you had certainty, or describing reckless guessing."
+  },
+  {
+   "id": "beh-027",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you supported someone through a difficult change.",
+   "asks": "Empathy and practical support during transitions.",
+   "points": [
+    "What was changing and how it affected them",
+    "Noticed their concerns early",
+    "Listened, gave information, reduced uncertainty",
+    "Practical help or training",
+    "Outcome"
+   ],
+   "model": "When we replaced an old records system, a long-serving administrator was openly dreading it and close to retiring early (Situation). I was leading the rollout and wanted her to stay and succeed (Task). I asked her what worried her most; it was looking incompetent in front of younger staff. So I offered private training sessions before the public launch, wrote a short guide in her own terms and asked her to test the workflows she knew best, because her knowledge of edge cases was valuable (Action). She found three bugs we would have missed, became the team's go-to person for the new system and stayed two more years (Result). I learned that resistance to change is often fear of losing competence, and that giving people a role restores it.",
+   "avoid": "Labelling the person as 'resistant' without understanding their fear."
+  },
+  {
+   "id": "beh-028",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you had to work with someone very different from you.",
+   "asks": "Openness, cultural humility and adapting your style.",
+   "points": [
+    "The difference (culture, style, background)",
+    "Your initial assumptions, honestly",
+    "What you learned about their perspective",
+    "How you adapted",
+    "Result of working together"
+   ],
+   "model": "On an international project I worked with a colleague from Japan who rarely disagreed openly in meetings, while I was used to direct debate (Situation). I worried at first that she simply agreed with everything (Task: work well together). Over coffee, I asked how decisions were usually made in her previous teams. She explained that challenging someone in a group felt disrespectful, and she preferred raising concerns privately or in writing. So I started sharing proposals a day before meetings and asking for written comments (Action). Her written feedback caught two design flaws, and our working relationship became one of the strongest on the project (Result). I learned not to treat my own communication style as the default, which I see as central to working with clients from different cultures.",
+   "avoid": "Stereotyping the other person or implying they had to adapt to you."
+  },
+  {
+   "id": "beh-029",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you spotted a risk that others had missed.",
+   "asks": "Attention to detail, risk awareness and courage to raise it.",
+   "points": [
+    "What you noticed and why others missed it",
+    "How you checked it was real",
+    "How you raised it so people listened",
+    "Action taken",
+    "Impact"
+   ],
+   "model": "During a supplier onboarding, I noticed their invoice bank details had changed in an email that came from a lookalike domain, with one letter different (Situation). Finance had already scheduled a large payment (Task: stop it if it was fraud). I compared the email headers with earlier messages and confirmed the domain was new. I called finance immediately rather than emailing, explained calmly what I'd found, and suggested they phone the supplier on the number from our original contract (Action). The supplier confirmed they had not changed banks; it was a business email compromise attempt, and the payment was stopped (Result). We then introduced a rule that bank-detail changes are always verified by phone. I learned that the safest fixes are simple procedures, not just vigilance.",
+   "avoid": "Making it sound like everyone else was careless."
+  },
+  {
+   "id": "beh-030",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to persuade a group to adopt a new way of working.",
+   "asks": "Change leadership: getting buy-in rather than imposing.",
+   "points": [
+    "Current practice and the case for change",
+    "Involved people early",
+    "Addressed concerns honestly",
+    "Piloted and showed results",
+    "Adoption and sustainment"
+   ],
+   "model": "Our team handled security alerts in a shared inbox, and things were regularly missed (Situation). I wanted to move us to a simple ticketing workflow (Task). I knew forcing it would fail, so I first asked each person what frustrated them about the inbox. I then demonstrated a ticketing setup that solved their top complaints, admitted it would add a few seconds per alert, and suggested we trial it for two weeks with a review at the end (Action). During the trial we missed zero alerts compared with four the previous fortnight, and the team voted to keep it (Result). I learned that people adopt change they've helped shape, and a time-limited trial lowers the cost of saying yes.",
+   "avoid": "Describing announcing a change and expecting people to comply."
+  },
+  {
+   "id": "beh-031",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to manage your emotions at work.",
+   "asks": "Emotional regulation and professionalism.",
+   "points": [
+    "The trigger and the emotion you felt",
+    "How you noticed it in yourself",
+    "Strategy you used in the moment",
+    "How you responded professionally",
+    "Reflection afterwards"
+   ],
+   "model": "In a post-incident meeting, a senior manager blamed my team, in front of others, for a breach that had actually started with his own approval of an exception (Situation). I felt hot anger and a strong urge to correct him on the spot (Task: respond professionally). I noticed my heart rate, took a breath and said, \"I want to make sure we get the timeline right. Could I share it after the meeting so everyone has the facts?\" I then sent a neutral, factual timeline to all attendees, including the approved exception, without commentary (Action). The timeline was accepted and the exception process was tightened (Result). Afterwards I talked it through with a mentor. I learned that naming a feeling to myself and delaying my response turns anger into something useful.",
+   "avoid": "Claiming you never feel emotions at work, or describing an outburst as 'standing up for yourself'."
+  },
+  {
+   "id": "beh-032",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you had to work to a tight deadline.",
+   "asks": "Planning, focus and communication under time pressure.",
+   "points": [
+    "The deadline and why it was tight",
+    "How you broke the work down",
+    "What you cut or deferred, and agreed",
+    "Kept stakeholders informed",
+    "Result and quality"
+   ],
+   "model": "A regulator gave our organisation five working days to provide evidence of our access controls after a complaint (Situation). I was responsible for compiling it (Task). On day one I listed every item required and who owned it, then agreed with my manager what 'good enough' looked like for each. I deferred my other work after agreeing that with stakeholders, held a ten-minute daily check-in with the owners and drafted the cover document early so gaps were obvious (Action). We submitted a day early and the regulator closed the matter without further questions (Result). I learned that early clarity about what is required, and explicitly agreeing what to deprioritise, matters more than heroic effort at the end.",
+   "avoid": "Describing last-minute heroics instead of planning."
+  },
+  {
+   "id": "beh-033",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you received or gave support through supervision or mentoring.",
+   "asks": "Whether you value reflective practice and can use support well.",
+   "points": [
+    "The mentoring relationship and its purpose",
+    "An issue you brought or helped with",
+    "How reflection changed your thinking",
+    "What you did differently",
+    "How you use supervision now"
+   ],
+   "model": "When I started volunteering on a peer-support listening line, I had a monthly session with a supervisor (Situation). After one call I felt I had failed because the caller hung up upset, and I brought it to supervision (Task). My supervisor asked me to replay what I'd said. I realised I had jumped to suggestions because the silence made me uncomfortable. We practised staying with silence and reflecting feelings instead (Action). Over the next few months my calls were longer, callers more often said they felt heard, and my own anxiety dropped (Result). It taught me that supervision isn't about being judged; it is where you see your blind spots safely. I now bring my hardest cases to supervision first, not last.",
+   "avoid": "Describing supervision as just 'getting advice' or something you rarely needed."
+  },
+  {
+   "id": "beh-034",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you improved a process.",
+   "asks": "Continuous-improvement mindset and evidence of impact.",
+   "points": [
+    "The process and its problem",
+    "How you measured the problem",
+    "Who you involved",
+    "The change you made",
+    "Measured improvement"
+   ],
+   "model": "Our team's process for reporting suspicious emails involved forwarding them to a mailbox, then someone manually checking each one, which took up to two days (Situation). I wanted to cut that delay (Task). I measured a month of reports, interviewed the analysts and found most reports were obvious spam. I built a simple triage script that grouped duplicates and flagged known-bad senders, and added an automatic thank-you reply so reporters felt valued (Action). Average response time fell from about two days to four hours, and reporting volume increased because people saw a response (Result). I learned that improving a process for the helpers also improves it for the people being helped, because quick acknowledgement encourages them to keep reporting.",
+   "avoid": "Describing a change without any measurement before and after."
+  },
+  {
+   "id": "beh-035",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you took responsibility for something that wasn't entirely your fault.",
+   "asks": "Ownership, team loyalty and maturity.",
+   "points": [
+    "Situation where blame was shared or unclear",
+    "Why you chose to take responsibility",
+    "Actions to fix the problem",
+    "How you protected relationships",
+    "What you learned"
+   ],
+   "model": "A client complained that our security report was late and confusing. Partly it was because a colleague had missed his section deadline, but I was the report lead (Situation). I needed to repair the client relationship (Task). I called the client, apologised for the delay without blaming anyone, and agreed a corrected report within forty-eight hours. Internally, I spoke privately with my colleague, who was dealing with a family illness, and arranged cover for him. I also added a mid-point review to our report process (Action). The client accepted the revised report and renewed the following year (Result). I learned that as the lead, the client's experience is my responsibility, and that blaming a teammate externally only damages trust in the whole team.",
+   "avoid": "Making it obvious in the story that you were really blaming someone else."
+  },
+  {
+   "id": "beh-036",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to give difficult feedback to a peer.",
+   "asks": "Courage and skill in giving honest feedback that helps.",
+   "points": [
+    "Behaviour that needed addressing and its impact",
+    "Private, timely setting",
+    "Specific, behaviour-focused feedback",
+    "Listened to their side",
+    "Outcome"
+   ],
+   "model": "A peer regularly shared screenshots of customer data in our team chat to ask questions, which broke our data-handling policy (Situation). I wanted to raise it without embarrassing him (Task). I asked for a quick private chat and said, \"When you post screenshots with customer names in the group chat, it means anyone in the channel can see personal data, which puts us in breach of policy. I know you're trying to get answers quickly.\" He hadn't realised the chat was retained. We agreed he'd blur names first, and I showed him the tool to do it (Action). He changed immediately and later suggested a blur reminder for the whole team (Result). I learned that describing the impact, not the person, and assuming good intent makes feedback easy to hear.",
+   "avoid": "Avoiding the conversation or reporting the peer without speaking to them first."
+  },
+  {
+   "id": "beh-037",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to stay patient with someone who was slow to understand.",
+   "asks": "Patience, empathy and teaching skill.",
+   "points": [
+    "Who it was and what they struggled with",
+    "Your internal frustration, honestly",
+    "How you changed your explanation",
+    "Checked understanding without patronising",
+    "Result"
+   ],
+   "model": "An older volunteer at a charity I support kept getting locked out of the new password manager, and called me almost daily (Situation). I needed to help her become independent (Task). I'll admit I felt impatient by the fourth call. I realised repeating the same instructions louder wasn't working, so I visited in person, watched her try and saw she was confusing two passwords. I wrote a one-page guide in her words, had her teach the steps back to me, and scheduled one follow-up a week later (Action). She stopped calling and later helped another volunteer set it up (Result). I learned that when someone isn't understanding, the explanation usually needs to change, not the person, and that watching someone try reveals the real problem.",
+   "avoid": "Making the other person sound stupid or showing contempt."
+  },
+  {
+   "id": "beh-038",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you were pressured to cut an ethical corner.",
+   "asks": "Integrity under pressure: whether you hold the line when it costs you.",
+   "points": [
+    "Real pressure from someone with power",
+    "What made it tempting or risky",
+    "How you refused or escalated",
+    "Protected yourself with documentation",
+    "Outcome, including any cost to you"
+   ],
+   "model": "Before a compliance audit, my director asked me to backdate access-review records to show reviews that had not actually happened (Situation). Refusing could damage my relationship with him and my bonus (Task). I said I couldn't falsify records, but I could complete the reviews properly that week and write an honest note to the auditors explaining the gap and our fix. When he pushed, I calmly repeated that position, then summarised our conversation in an email to him so there was a record (Action). He was cold for a while, but agreed. The auditors noted the gap as a minor finding and praised our remediation plan (Result). I learned that offering a legitimate path to the person's real goal makes refusing much easier, and that integrity sometimes costs short-term comfort.",
+   "avoid": "Describing a case where refusing cost you nothing, or vague 'I would never do that'."
+  },
+  {
+   "id": "beh-039",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time someone disclosed something serious to you, such as thoughts of self-harm.",
+   "asks": "Whether you take risk seriously, stay calm and connect the person to professional help rather than managing alone.",
+   "points": [
+    "Stayed calm and took the disclosure seriously",
+    "Asked directly and listened without judgement",
+    "Did not promise secrecy you couldn't keep",
+    "Connected them to professional or crisis help and stayed with them",
+    "Looked after yourself and used supervision afterwards"
+   ],
+   "model": "A colleague I'd been mentoring stayed after a late shift and said, almost in passing, that he didn't see the point any more (Situation). I needed to respond safely (Task). I sat down, put my phone away and asked directly, \"Are you thinking about ending your life?\" He said he'd had those thoughts. I listened, thanked him for telling me, and explained that I cared too much to keep it just between us. With his agreement we called a crisis line together, then his GP the next morning, and I stayed with him until his sister arrived (Action). He got support and later told me that being asked directly was a relief (Result). I debriefed with my own manager and used our employee assistance line, because I'm not a therapist and shouldn't carry that alone.",
+   "avoid": "Promising to keep it secret, avoiding the direct question, or trying to counsel the person alone."
+  },
+  {
+   "id": "beh-040",
+   "type": "open",
+   "level": 3,
+   "q": "Describe a time you had to influence senior leaders on a risk they didn't want to hear about.",
+   "asks": "Executive communication and courage: framing risk in business terms.",
+   "points": [
+    "Why leaders were resistant",
+    "Framed the risk in their language (money, reputation, people)",
+    "Used a concrete scenario or evidence",
+    "Gave options with costs, not just a problem",
+    "Decision and follow-through"
+   ],
+   "model": "Our executive team saw social engineering as 'an IT problem' and had rejected funding for help-desk identity verification (Situation). I wanted them to understand the business risk (Task). I avoided jargon and opened with a well-documented case: in 2023 MGM Resorts suffered major disruption reportedly after attackers called the IT help desk and impersonated an employee. I then showed, step by step, how a caller could reset an executive's password at our own help desk under current process. I offered three options with costs, including a cheap interim fix of call-back verification (Action). They approved the interim fix that day and the full programme the next quarter (Result). I learned that executives respond to a credible story about their own business and a menu of choices, not fear or technical detail.",
+   "avoid": "Using scare tactics or blaming leaders for not listening."
+  },
+  {
+   "id": "beh-041",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about the hardest conflict you have been part of and your role in it.",
+   "asks": "Self-awareness about your own contribution to conflict.",
+   "points": [
+    "Genuinely difficult conflict",
+    "Honest about your own part",
+    "How you de-escalated and repaired",
+    "Outcome, even if imperfect",
+    "Lasting learning about yourself"
+   ],
+   "model": "In a startup, the co-founder and I clashed for months over whether to ship features quickly or fix security debt first (Situation). It became personal and the team felt it (Task: repair it). Looking back, my part was that I framed every disagreement as safety versus recklessness, which made him feel accused. A mentor pointed this out. I apologised for that, and we agreed to use a simple risk register where we scored each issue together, so decisions were about data, not personalities. We also agreed to disagree privately, never in front of the team (Action). We worked well for another two years, though he did eventually leave for other reasons (Result). I learned that being right on the facts can still make you wrong in how you treat people.",
+   "avoid": "Presenting yourself as entirely blameless."
+  },
+  {
+   "id": "beh-042",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to act when you saw someone being treated unfairly.",
+   "asks": "Moral courage and appropriate use of channels.",
+   "points": [
+    "What you saw and its impact",
+    "Checked facts and spoke to the person affected",
+    "Chose an appropriate channel (direct, manager, HR)",
+    "Protected the person's wishes and confidentiality",
+    "Outcome"
+   ],
+   "model": "I noticed a manager repeatedly making mocking comments about a junior colleague's accent in meetings, and she had started staying silent (Situation). I wanted to help without taking over her story (Task). I first checked in privately with her; she was upset but feared retaliation. In the next meeting I calmly redirected attention back to her point. Then, with her consent, I raised the pattern with HR, describing specific incidents and dates rather than opinions (Action). HR spoke to the manager, he received coaching, and the comments stopped; she later presented at the all-hands meeting (Result). I learned that bystanders have more power than we think, especially when we act early, check what the target wants and use the right channel.",
+   "avoid": "Acting without the affected person's input or making it about your heroism."
+  },
+  {
+   "id": "beh-043",
+   "type": "open",
+   "level": 3,
+   "q": "Describe a time your first approach failed and you had to change tactic.",
+   "asks": "Adaptability and learning in the moment.",
+   "points": [
+    "Initial approach and why you chose it",
+    "Signs it wasn't working",
+    "How you diagnosed why",
+    "The new approach",
+    "Result and what it taught you"
+   ],
+   "model": "I was asked to raise phishing-report rates at a hospital (Situation and Task). My first approach was an e-learning module and a monthly simulated phishing email. After three months, reporting had barely moved and nurses were complaining. I went to the wards and asked why. Nurses said the module was irrelevant and they had no time to work out the reporting button. So I scrapped the generic module, made a two-minute talk at shift handover using real phishing emails sent to the hospital, and worked with IT to add a single 'Report' button (Action). Within two months reports roughly tripled and nurses began flagging scams for each other (Result). I learned that when a behaviour isn't changing, go and watch the people you're asking to change.",
+   "avoid": "Pretending the first approach was fine or blaming the audience."
+  },
+  {
+   "id": "beh-044",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to balance being honest with being kind.",
+   "asks": "Ethical judgement and communication skill: truth delivered with compassion.",
+   "points": [
+    "Situation where honesty might hurt",
+    "Why honesty mattered",
+    "How you prepared and framed it",
+    "Compassion in the delivery",
+    "Outcome"
+   ],
+   "model": "A friend who'd lost his job asked me to review the security consultancy he was about to launch, and his plan had a serious flaw: he wanted to run unauthorised scans of local businesses to 'show them' their weaknesses (Situation). I needed to be honest about the legal risk without crushing him (Task). I started with what was genuinely strong in his plan, then said clearly that scanning without written permission could be a crime under computer misuse laws and could end his career before it started. I suggested offering free authorised assessments to two friendly businesses to build case studies (Action). He changed his approach, got his first paying client from one of those case studies, and thanked me later (Result). I learned that honesty is kind when it comes with respect and a path forward.",
+   "avoid": "Choosing brutal honesty without care, or kindness that avoided the truth."
+  },
+  {
+   "id": "beh-045",
+   "type": "open",
+   "level": 3,
+   "q": "Describe a time you made an unpopular decision.",
+   "asks": "Leadership judgement and handling disagreement with your decision.",
+   "points": [
+    "Decision and why it was unpopular",
+    "How you weighed the options",
+    "How you communicated reasons",
+    "How you handled pushback",
+    "Outcome and reflection"
+   ],
+   "model": "As project lead on a social-engineering assessment, I decided to remove a pretext the client's own managers had requested: a fake email about redundancies (Situation). The client contact and my own team thought it would be the most realistic test (Task: decide and explain). I believed it would cause real distress during actual restructuring rumours and damage trust in the security team. I explained the reasons, offered an equally realistic alternative about a delayed parcel, and put the decision and reasoning in writing (Action). The client was unhappy at first but agreed. The test still revealed useful gaps, and when staff were later told about the exercise there were no complaints (Result). I learned that a leader's job sometimes is to protect people who aren't in the room.",
+   "avoid": "Describing a decision that was only unpopular because you were stubborn."
+  },
+  {
+   "id": "beh-046",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to rebuild trust after it was damaged.",
+   "asks": "Accountability and repair skills.",
+   "points": [
+    "How trust was damaged and your part in it",
+    "Acknowledged the harm without excuses",
+    "Concrete actions to repair",
+    "Patience over time",
+    "Evidence trust returned"
+   ],
+   "model": "I ran a phishing simulation at a charity that, despite approvals, used a lure about a staff wellbeing payment. Staff felt tricked and angry (Situation). I needed to repair trust in the security programme and in me (Task). I wrote to all staff, acknowledging that the lure had caused real upset and that this was my misjudgement, not theirs. I held two open sessions where people could voice concerns, published new rules for future simulations including a ban on lures about pay or welfare, and invited two staff representatives to review future scenarios (Action). Attendance at the next awareness session doubled and reporting rates recovered within three months (Result). I learned that a sincere apology plus visible change works, and that the people being tested should have a voice in how.",
+   "avoid": "Giving a non-apology or blaming the people who were upset."
+  },
+  {
+   "id": "beh-047",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you were working on something emotionally heavy. How did you look after yourself?",
+   "asks": "Self-care, vicarious trauma awareness and sustainable practice.",
+   "points": [
+    "Nature of the emotionally heavy work",
+    "Signs of strain you noticed",
+    "Specific self-care and support you used",
+    "Boundaries you set",
+    "What you'd do in future"
+   ],
+   "model": "I spent three months investigating sextortion scams targeting young people for an awareness project, which meant reading many distressing victim reports (Situation). I needed to do the work without being worn down (Task). After a few weeks I noticed I was sleeping badly and thinking about the cases at home. I set limits: no case reading after 6pm, a short walk between batches, and a fortnightly debrief with a colleague trained in trauma support. I also spoke to my manager to share some of the reading with a colleague (Action). My sleep recovered and the project delivered resources now used in several schools (Result). I learned that vicarious trauma is real, and that noticing early and using support is part of professional practice, not a weakness.",
+   "avoid": "Saying it didn't affect you, or describing burnout without any coping."
+  },
+  {
+   "id": "beh-048",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to influence someone whose values were very different from yours.",
+   "asks": "Respectful persuasion across difference without manipulation.",
+   "points": [
+    "The value difference",
+    "Effort to understand their values",
+    "Found shared ground or common goals",
+    "Framed your message in their terms, honestly",
+    "Outcome and respect maintained"
+   ],
+   "model": "A senior pastor at a community organisation I volunteered with believed talking about mental health openly would encourage 'weakness' and resisted a wellbeing session for youth (Situation). I wanted to get the session approved without dismissing his beliefs (Task). I met him and asked what he hoped for the young people. He spoke about protecting them and their faith. I shared that suicide is a leading cause of death among young people worldwide according to the WHO, and suggested a session co-led by a church elder and a qualified counsellor, framed around care for one another (Action). He agreed, attended, and later invited the counsellor back (Result). I learned that understanding someone's deepest values lets you find honest common ground, which is very different from manipulating them.",
+   "avoid": "Treating the other person's values as stupid or using tricks to win."
+  },
+  {
+   "id": "beh-049",
+   "type": "open",
+   "level": 3,
+   "q": "Describe a situation where you discovered a colleague doing something wrong.",
+   "asks": "Integrity, fairness and correct use of reporting channels.",
+   "points": [
+    "What you discovered and its seriousness",
+    "Checked facts before acting",
+    "Considered speaking to them vs reporting",
+    "Used the right channel and documented",
+    "Outcome and how you handled the relationship"
+   ],
+   "model": "While reviewing access logs, I found that a well-liked colleague had been looking up the records of a celebrity customer with no work reason (Situation). It was a serious privacy breach (Task: handle it properly). I double-checked the logs to rule out a system error. Because it involved personal data, I didn't confront him myself; I reported it to my manager and the data protection officer with the evidence, keeping it factual and confidential (Action). The investigation confirmed the misuse, he received a formal warning and training, and the customer was informed as required (Result). It was uncomfortable because I liked him. I learned that fairness means following the process consistently, and that confidentiality protects everyone, including the person being investigated.",
+   "avoid": "Gossiping about it, or ignoring it because the colleague was popular."
+  },
+  {
+   "id": "beh-050",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to work through a long setback or period of uncertainty.",
+   "asks": "Resilience: sustained coping, meaning-making and persistence.",
+   "points": [
+    "The setback and how long it lasted",
+    "Your emotional reaction, honestly",
+    "Coping strategies and support used",
+    "Steps you took to move forward",
+    "What it changed in you"
+   ],
+   "model": "After my contract ended during a hiring freeze, I spent seven months looking for work while deciding whether to switch towards psychology (Situation). I needed to stay motivated and make a sound decision (Task). Some weeks I felt discouraged and doubted myself. I kept a routine: mornings on applications, afternoons on a counselling-skills course and volunteering on a support line. I set a weekly target, talked honestly with a mentor, and tracked small wins in a notebook (Action). I got a part-time security role that pays the bills while I study, and the volunteering confirmed my interest in working with people (Result). I learned that resilience is not about feeling fine, it is about keeping small routines and connections going until things shift.",
+   "avoid": "Presenting resilience as never feeling down."
+  }
+ ]
+}

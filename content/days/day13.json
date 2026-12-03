@@ -1,0 +1,212 @@
+{
+  "day": 13,
+  "week": 2,
+  "title": "Body language, rapport and the truth about lie detection",
+  "theme": "Social",
+  "minutes": 45,
+  "mindset": "Nobody can read lies from a face or a fidget - good communicators listen deeply, compare against a baseline and ask questions that make the truth easier to tell than a lie.",
+  "cards": [
+    {
+      "title": "Three channels, one message",
+      "body": "Every message travels on three channels. **Verbal** is the words. **Nonverbal** is the body: face, gaze, posture, gestures, distance, touch. **Paraverbal** (also called paralanguage) is *how* the words sound: tone, pace, volume, pauses, sighs. Think of a song: the lyrics are verbal, the melody is paraverbal and the singer's stage presence is nonverbal. \"Fine\" said brightly and \"fine\" said flatly with folded arms are different messages. Professionals notice when the channels **disagree** - not as proof of anything, but as a cue to ask a gentle follow-up question."
+    },
+    {
+      "title": "Myth: \"93% of communication is nonverbal\"",
+      "body": "You will hear that communication is 7% words, 38% tone and 55% body language. This comes from two small 1967 experiments by **Albert Mehrabian**, in which people heard single words such as \"dear\" or \"terrible\" spoken in a tone that clashed with the word, and judged how much the speaker *liked* them. The rule only applies to that narrow case: feelings and attitudes, sent with inconsistent signals. Mehrabian himself has said it does not apply to ordinary conversation. Try watching a foreign film with no subtitles and see how much of the plot you get from the 93%."
+    },
+    {
+      "title": "Rapport is built, not faked",
+      "body": "**Rapport** is the felt sense that two people are \"in sync\". Tickle-Degnen and Rosenthal (1990) described three ingredients: **mutual attention** (both people focused on each other), **positivity** (warmth, friendliness) and **coordination** (a smooth rhythm of turn-taking and posture). The *chameleon effect* (Chartrand & Bargh, 1999) showed people unconsciously mimic each other and like partners who mimic them a little more. But crude, deliberate copying is easy to spot and feels creepy. Real rapport comes from genuine interest: like a good dance partner, you follow the other person's lead rather than mirroring every step."
+    },
+    {
+      "title": "Active listening: proof that you heard",
+      "body": "Carl Rogers and Richard Farson coined **active listening** in 1957. It means listening to understand, then *showing* you understood. The tools: open questions (\"What happened next?\"), short encouragers (\"mm-hm\", \"go on\"), paraphrasing the content, reflecting the feeling (\"That sounds really frustrating\"), and summarising. Silence counts too: a few seconds of quiet often brings out the most important sentence. Think of it as a receipt: when you pay at a shop you want proof the payment went through. People relax when they get proof they were heard."
+    },
+    {
+      "title": "Humans are barely better than a coin at spotting lies",
+      "body": "**Bond and DePaulo (2006)** pooled 206 studies with about 24,000 judges. Average accuracy at telling lies from truths was about **54%**, where 50% is pure guessing. People were better at calling truths true (about 61%) than lies false (about 47%) - the **truth bias**: we assume honesty by default, which is usually right and keeps society running. Police officers, judges and other \"experts\" were generally not much better than students, yet they were often more *confident*. Confidence and accuracy were almost unrelated. The lesson: your gut feeling that someone is lying is weak evidence."
+    },
+    {
+      "title": "There is no Pinocchio's nose",
+      "body": "A survey across 58 countries (Global Deception Research Team, 2006) found the most popular belief everywhere was that liars **avoid eye contact**. The evidence says gaze aversion is not a reliable cue. DePaulo and colleagues' 2003 meta-analysis of 158 possible cues found most were weak or absent; liars were only slightly less forthcoming and their stories slightly less detailed and less plausible. Fidgeting, touching the nose and looking up-left are myths. Nervousness is the problem: an honest person accused of something serious also sweats, stammers and looks away."
+    },
+    {
+      "title": "What actually works: make lying harder",
+      "body": "Since watching bodies fails, researchers such as **Aldert Vrij** and **Pär Anders Granhag** focus on *what people say* under good questioning. Lying takes more mental effort than telling the truth: the liar must invent, remember, monitor the listener and stay consistent. **Cognitive-load interviewing** adds effort (for example telling the story in reverse order) so that liars' stories thin out. The **Strategic Use of Evidence** approach holds back known facts and checks whether the account contradicts them. Even so, these improve accuracy modestly - from the 50s into roughly the 60s-70s percent in lab studies - not to certainty."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Baselines: compare a person with themselves",
+      "analogy": "A doctor does not panic at a heart rate of 90 until they know your resting rate is 60. A baseline is your resting rate for behaviour.",
+      "how": [
+        "Observe the person in a relaxed, low-stakes stretch of conversation: small talk, routine facts they have no reason to hide.",
+        "Note their normal speech speed, amount of detail, gestures, pauses and eye contact.",
+        "When the topic shifts, look for changes from *their* normal, not from some universal rule.",
+        "Treat a change as a **hot spot**: a signal that the topic matters emotionally, which could mean stress, embarrassment, grief, fear of not being believed - or deception.",
+        "Follow up with open, non-accusing questions to find out which explanation fits."
+      ],
+      "thinking": "A professional interviewer asks: \"Changed compared with what, and why else might this have changed?\" They list at least three innocent explanations before considering a lie. Their rule of thumb is that a behaviour change tells you *where* to ask, never *what* the answer is.",
+      "risks": "Baselines can be contaminated: if the \"relaxed\" period was actually stressful (a job interview, a police station), the baseline is wrong. Culture, autism, ADHD, anxiety, trauma and a second language all change behaviour in ways untrained observers misread as deceit. The worst error is **Othello's error**: mistaking an honest person's fear of being disbelieved for guilt.",
+      "best": "Use baselines to steer curiosity, document what you saw (\"paused 4 seconds, answer became shorter\") rather than your interpretation (\"he lied\"), and always check claims against independent evidence. In HR, security and clinical work, never take action on demeanour alone."
+    },
+    {
+      "name": "Cognitive-load and evidence-based interviewing",
+      "analogy": "Juggling three balls is manageable; ask someone to juggle while reciting the alphabet backwards and the weak juggler drops one first. A liar is already juggling, so extra load shows up in their story.",
+      "how": [
+        "Start with a **free recall**: \"Tell me everything that happened, in as much detail as you can, even things that seem unimportant.\" Truth-tellers can usually add rich, checkable detail.",
+        "Ask **unexpected questions** a rehearsed liar has not prepared for, such as spatial details (\"Sketch where everyone sat\").",
+        "Use **reverse-order recall** or ask for the same event from a different angle (Vrij and colleagues, 2008, found this increased cues to deceit in their studies).",
+        "With **Strategic Use of Evidence (SUE)**, hold back what you already know, let the person commit to an account, then compare it with the evidence.",
+        "Judge the *content*: detail, verifiability, plausibility and consistency with evidence - not the body."
+      ],
+      "thinking": "Experts think in terms of **verifiable detail**. Their question is \"What in this account could I check?\" Truth-tellers often volunteer names, times and witnesses; liars tend to keep to vague, uncheckable statements. The aim is information, not a confession.",
+      "risks": "Accusatory, high-pressure interrogation produces false confessions, especially from young, tired, frightened or intellectually disabled people. Lab accuracy gains are modest and not proven in every real-world setting. Polygraphs measure arousal, not lies: the US National Research Council (2003) found them above chance but unreliable for screening. The US TSA's behaviour-detection programme (SPOT) was criticised by the GAO in 2013 for lacking scientific support.",
+      "best": "Follow non-coercive models such as the UK **PEACE** interview framework (Preparation and planning, Engage and explain, Account, Closure, Evaluate). Be open-minded, rapport-based and evidence-led, record everything, and let independent evidence - not a gut feeling - decide."
+    }
+  ],
+  "story": {
+    "title": "Bond & DePaulo's 2006 meta-analysis - the end of the human lie detector",
+    "body": "In 2006 Charles Bond and Bella DePaulo combined results from 206 documents covering about 24,500 people judging truths and lies. Average accuracy: **54%**. Judges did a little better when they could hear speech than when they only saw silent video, which suggests words carry more information than faces. Later work by Bond and DePaulo (2008) found that people differ more in how believable they *look* than in how good they are at *judging*. Claims of rare \"truth wizards\" have been criticised as statistical flukes. The lesson for professionals: stop trying to read bodies, start asking better questions and checking facts."
+  },
+  "hunt": "A security manager reviews CCTV of a 22-year-old employee interviewed about a missing laptop. English is the employee's third language. The manager writes: \"Subject avoided eye contact, crossed his arms, touched his nose and paused before saying where he was at 6 pm. Classic deception indicators. Recommend dismissal.\" Nothing else links him to the laptop. What is the problem?\n\nAnswer: Every \"indicator\" is a myth or a stress signal, not evidence of lying (DePaulo et al., 2003). No baseline was taken, and youth, a second language, respect norms about eye contact with seniors and fear of being disbelieved all explain the behaviour (Othello's error). Dismissal on demeanour alone is unfair and legally risky. Fix: an open, PEACE-style interview, then check access logs, badge records and CCTV of the laptop itself.",
+  "lab": {
+    "title": "Why \"I can tell when someone is lying\" goes wrong",
+    "goal": "Use base rates to see how even a good lie detector produces many false accusations when most people are honest.",
+    "steps": [
+      "Imagine screening 1,000 employees about a data leak where only 20 (2%) are actually lying.",
+      "Assume a method that is unusually good: it flags 70% of liars and wrongly flags only 20% of truth-tellers.",
+      "Count true flags, false flags, and the chance that a flagged person is really lying.",
+      "Repeat with ordinary human accuracy to see how much worse it gets."
+    ],
+    "numbers": [
+      {
+        "label": "Liars correctly flagged",
+        "calc": "20 liars x 70% = 14 people",
+        "explain": "Of the 20 people actually lying, 14 are caught and 6 slip through."
+      },
+      {
+        "label": "Honest people wrongly flagged",
+        "calc": "980 truth-tellers x 20% = 196 people",
+        "explain": "Because almost everyone is honest, even a modest error rate creates a crowd of innocent suspects."
+      },
+      {
+        "label": "Chance a flagged person is really lying",
+        "calc": "14 / (14 + 196) = 14 / 210 = about 6.7%",
+        "explain": "More than 9 out of 10 people flagged are innocent. This is the base-rate problem behind airport behaviour screening and polygraph screening."
+      },
+      {
+        "label": "Human judges at about 54% overall accuracy",
+        "calc": "Roughly 47% of lies caught and about 39% of truths wrongly called lies (Bond & DePaulo, 2006): 20 x 47% = 9 true flags; 980 x 39% = about 382 false flags; 9 / 391 = about 2%",
+        "explain": "With gut feeling alone, about 98 of every 100 people you \"catch\" would be honest. The averages come from lab studies, so treat this as illustrative."
+      }
+    ],
+    "answer": "Even a better-than-human method gives only about a 7% chance that a flagged person is lying when liars are rare, and ordinary intuition gives about 2%. So a \"deception cue\" can only ever be a reason to gather more evidence, never a verdict. This is why professionals use evidence-led interviews and records, and why security teams should never accuse staff on the basis of behaviour."
+  },
+  "tech": {
+    "title": "Skill drill: the LEAPS listening loop",
+    "why": "Good listening is the foundation of therapy, leadership, negotiation, interviewing and security investigations - and the antidote to the \"read their body\" trap. When people feel heard they give more detail, which is also the best raw material for judging whether a story hangs together. Practise a simple loop until it becomes automatic in everyday conversations.",
+    "lang": "drill",
+    "code": "LEAPS listening loop (practise in a 5-minute chat)\n\n1. L - Look and settle: put the phone away, face the person, relax your shoulders.\n2. E - Encourage: \"Tell me more about that.\" / \"Mm-hm... go on.\"\n3. A - Ask open questions: \"What happened then?\" \"How did that feel?\"\n   (Avoid: \"Why did you do that?\" - it sounds like an accusation.)\n4. P - Paraphrase content: \"So the deadline moved and nobody told you.\"\n5. S - Summarise + reflect feeling: \"You've been carrying this all week,\n   and it sounds like you feel let down. Have I got that right?\"\n\nBaseline note (in your head, not out loud):\n- During small talk: pace? detail? gestures?\n- When the topic got harder: what changed? -> ask, don't conclude.\n\nPractice dialogue:\nFriend: \"Work's just... fine, I guess.\"\nYou: \"'Fine, I guess' - sounds like there's more to it.\"\nFriend: \"My manager keeps giving my ideas to someone else.\"\nYou: \"That sounds frustrating. What happened most recently?\"\nFriend: \"In Monday's meeting he presented my plan as Tunde's.\"\nYou: \"So your work was credited to someone else in front of everyone.\n     How did you feel sitting there?\"",
+    "explain": "Try the loop once today with a friend, partner or colleague in a normal conversation - not on a stranger and not as a test of whether they are honest. Good looks like: you talk less than 30% of the time, at least one reflection makes them say \"Yes, exactly\", and you never guessed their motives aloud. Afterwards, note one moment where their tone and words did not match and how your follow-up question handled it."
+  },
+  "terms": [
+    {
+      "term": "Paralanguage",
+      "def": "The vocal part of a message apart from the words: tone, pitch, pace, volume, pauses and sounds like sighs. Also called paraverbal communication.",
+      "use": "\"Her words said yes but the paralanguage - the long pause and flat tone - suggested we should check she was really on board.\""
+    },
+    {
+      "term": "Truth bias",
+      "def": "The default tendency to believe others are telling the truth. It makes everyday life work, but it means lies often go unnoticed.",
+      "use": "\"Help-desk staff have a natural truth bias toward polite callers, so the verification step must not depend on the agent's judgement.\""
+    },
+    {
+      "term": "Behavioural baseline",
+      "def": "How a particular person normally speaks and behaves when relaxed, used as a comparison point when the topic changes.",
+      "use": "\"Before reading anything into his pauses I want a behavioural baseline from the routine part of the interview.\""
+    },
+    {
+      "term": "Othello's error",
+      "def": "Mistaking an honest person's signs of fear - of not being believed - for signs of lying. Named by Paul Ekman after Shakespeare's Othello.",
+      "use": "\"She was shaking because she was terrified of being accused; calling that guilt would be Othello's error.\""
+    },
+    {
+      "term": "Cognitive-load interviewing",
+      "def": "An interviewing approach that makes recalling a story more mentally demanding, for example telling it backwards, because liars have less spare mental capacity than truth-tellers.",
+      "use": "\"Instead of watching body language we used cognitive-load interviewing and checked how much verifiable detail each account contained.\""
+    },
+    {
+      "term": "Strategic Use of Evidence (SUE)",
+      "def": "An interview technique where the interviewer holds back known evidence, lets the person give their account, then reveals evidence to test for contradictions.",
+      "use": "\"Under SUE we didn't mention the badge logs until he'd described his evening in full.\""
+    },
+    {
+      "term": "Chameleon effect",
+      "def": "The unconscious tendency to mimic the posture, gestures and speech of the people we interact with, which tends to increase liking.",
+      "use": "\"Natural mirroring from the chameleon effect builds rapport, but deliberately copying every gesture just looks manipulative.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "According to Bond and DePaulo's 2006 meta-analysis, how accurate are people on average at telling lies from truths?",
+      "options": [
+        "About 90%, if they are trained police officers",
+        "About 54%, only slightly better than chance",
+        "About 75%, as long as they watch the face closely",
+        "About 30%, worse than guessing"
+      ],
+      "answer": 1,
+      "why": "Across 206 studies average accuracy was about 54%. Professionals were not much better than students, and seeing faces did not help as much as hearing speech."
+    },
+    {
+      "q": "A colleague cites \"55% of communication is body language\" to argue emails are useless. What is the best reply?",
+      "options": [
+        "Correct - that is why video calls replaced email",
+        "The figure is right, but only in Western cultures",
+        "Mehrabian's figures came from narrow 1967 experiments on feelings conveyed with mismatched single words; they do not apply to ordinary communication",
+        "The real figure is 93% body language, so the point is even stronger"
+      ],
+      "answer": 2,
+      "why": "The 7-38-55 rule is a misapplied finding. Mehrabian himself warned it only applies to judging feelings and attitudes when words and tone clash."
+    },
+    {
+      "q": "During an interview a candidate who was chatty during small talk becomes brief and slower when asked about leaving her last job. What should a skilled interviewer conclude?",
+      "options": [
+        "This is a topic that matters to her; ask an open, non-judgemental follow-up and check facts independently",
+        "She is lying about why she left",
+        "Nothing; behaviour changes are always meaningless",
+        "She has poor communication skills and should be rejected"
+      ],
+      "answer": 0,
+      "why": "A change from baseline marks a \"hot spot\" - it shows where to explore, not what the answer is. Leaving a job can involve grief, embarrassment, illness or conflict, all innocent."
+    },
+    {
+      "q": "Which approach has the best scientific support for improving deception detection?",
+      "options": [
+        "Training people to spot microexpressions and nose-touching",
+        "Using a polygraph to screen all new employees",
+        "Watching whether the person looks up and to the left",
+        "Asking for detailed, verifiable accounts and unexpected questions, and comparing answers with evidence held back"
+      ],
+      "answer": 3,
+      "why": "Content-based approaches - cognitive load, unexpected questions, verifiable detail and Strategic Use of Evidence - show modest but real gains. Body cues and polygraph screening are weak."
+    },
+    {
+      "q": "Why does the \"truth bias\" matter to a social engineering defender?",
+      "options": [
+        "It means people can easily detect lies over the phone",
+        "Staff naturally assume a polite caller is honest, so verification must come from a procedure such as a call-back, not from judging the caller",
+        "It only affects children and inexperienced staff",
+        "It means attackers must avoid building rapport"
+      ],
+      "answer": 1,
+      "why": "Attackers exploit our default assumption of honesty. Since humans cannot reliably detect lies, defences must rely on process - verification and call-backs - rather than intuition."
+    }
+  ],
+  "talk": {
+    "scenario": "A CISO asks you: \"Should we train our help-desk staff to read body language and voice cues so they can spot social engineers?\"",
+    "model": "I'd put the budget elsewhere. Meta-analyses such as Bond and DePaulo's 2006 review show people detect lies at about 54% accuracy, barely above chance, and training on cues like gaze aversion doesn't help much because those cues aren't reliable. The bigger risk is our staff's natural truth bias toward polite, confident callers. So the defence should be procedural: identity verification that doesn't depend on judgement, a call-back to a number on file, and a no-blame way to escalate odd requests. We can still teach active listening and how to notice when a caller pushes for urgency - as a cue to slow down and follow the procedure, not as lie detection."
+  },
+  "reflect": "Think of a time you were sure someone was lying - or sure they were honest. What were you actually basing that on, and what evidence could you have checked instead?"
+}

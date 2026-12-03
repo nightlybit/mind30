@@ -1,0 +1,141 @@
+{
+  "id": "the-disclosure",
+  "title": "The disclosure",
+  "area": "Counselling",
+  "after": 21,
+  "days": [
+    16,
+    21
+  ],
+  "minutes": 8,
+  "role": "You are a trainee counsellor at a community counselling charity in London, working under supervision and the service's written risk protocol.",
+  "setting": "Thursday, 5:40pm. You are in your fourth session with Tunde, 34, who lost his warehouse job three months ago. He came in for 'stress' and low mood. He lives with his mother. Sessions have been calm: he talks about job applications, money worries and feeling useless. The session ends at 5:50pm; the building closes at 6:30pm. The duty supervisor, Mrs Hughes, is on site until 7pm. The service's risk protocol is in the folder on your desk. Tunde is reaching for his coat.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Ten minutes left",
+      "text": "As he zips his coat, Tunde says quietly, almost to himself, 'Honestly, sometimes I think everyone would be better off without me.' Then he smiles and adds, 'Anyway. Same time next week?' You have ten minutes. Part of you wants to let him leave on a light note.",
+      "choices": [
+        {
+          "label": "Pause, sit back down and ask calmly and directly: 'Tunde, when you say everyone would be better off without you, are you having thoughts of killing yourself?'",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Exactly right. 'Better off without me' is a recognised warning sign. Asking directly, using the word suicide or killing yourself, does not put the idea in someone's head; research shows it usually brings relief. Time pressure never outranks safety."
+        },
+        {
+          "label": "Reassure him: 'Don't say that! You've got so much to live for, your mum needs you.'",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "Loving, but it closes the door. Arguing with the feeling tells him this topic isn't welcome and makes him feel guilty for having it. You need to open the subject, not shut it."
+        },
+        {
+          "label": "Make a note of it and plan to explore it properly next week, when there's more time.",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "This is the most dangerous option. A possible suicide disclosure must be explored today, before he leaves. A week is a long time for someone in crisis. Running over or involving the duty supervisor is always acceptable for safety."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "Forget it",
+      "text": "Tunde's face closes. 'Yeah. Forget I said anything. I'm fine, honestly. Just tired.' He stands up and checks his phone, not meeting your eyes. You have a sinking feeling that he just tested whether it was safe to talk, and the answer was no.",
+      "choices": [
+        {
+          "label": "Gently come back to it: 'I don't want to forget it. I reacted quickly, and I'm sorry. I'm asking because I care: are you having thoughts of suicide?'",
+          "next": "n2",
+          "points": 7,
+          "feedback": "Good recovery. Owning your clumsy reaction and asking directly reopens the door. People often deny once and then answer honestly when asked again calmly and with care."
+        },
+        {
+          "label": "Accept it. He says he's fine, and pushing might damage the relationship.",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "'I'm fine' straight after a warning sign is not reassurance. Accepting it leaves a possible risk unassessed and unshared. A short, awkward conversation is far better than an unexplored disclosure."
+        }
+      ]
+    },
+    "n2": {
+      "title": "He answers",
+      "text": "There is a long pause. Tunde sits down again and looks at his hands. 'Yeah. I've been thinking about it a lot. More this week. I lie awake working out how.' He looks embarrassed. You feel your heart rate rise. What now?",
+      "choices": [
+        {
+          "label": "Stay calm and warm, thank him for telling you, and ask the questions in your service's risk protocol: has he thought of a method, does he have access to it, has he made plans or attempts before, what keeps him going?",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Right. Calm, structured questions about method, access, plans, past attempts and protective factors help you and your supervisor understand the level of risk. Thanking him reinforces that telling you was the right thing to do."
+        },
+        {
+          "label": "Ask him to promise he won't do anything before next week's session.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "So-called no-suicide contracts are not supported by evidence and can make clients hide things to keep the promise. They also give the counsellor false comfort. A collaborative safety plan replaces them."
+        },
+        {
+          "label": "Tell him lots of people feel this way when they lose a job, so it's quite normal.",
+          "next": "n3",
+          "points": 2,
+          "feedback": "Normalising feelings can reduce shame, but normalising suicidal planning minimises danger. He has just said he is working out how. That needs assessment, not reassurance."
+        }
+      ]
+    },
+    "n3": {
+      "title": "The secret",
+      "text": "Tunde explains that his mother takes several prescription medicines, and over the past fortnight he has been quietly saving some in a drawer in his room. He has never attempted before. He says his mother and his little niece keep him going. Then he looks up, frightened: 'You won't tell anyone, will you? Promise me. If my mum finds out, it'll kill her.'",
+      "choices": [
+        {
+          "label": "Be honest and kind: 'I can't promise that. What you say here stays private except when someone's safety is at risk, and I'm worried about you. I won't go behind your back. I'd like us to talk to my supervisor together, now.'",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Correct. You never promise total confidentiality about risk, and you explained the limit you set out at the start. Doing it with him, not to him, keeps the relationship intact. Involving your supervisor is not failure; it is the protocol."
+        },
+        {
+          "label": "Promise to keep it between you. If you break his trust now, he may never open up again.",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "Unsafe and unethical. He has a method, access and a plan forming. Keeping this secret means managing serious risk alone, which no trainee, and no professional, should do. Trust is kept by honesty, not secrecy."
+        },
+        {
+          "label": "Agree not to tell anyone yet, but arrange to see him yourself first thing tomorrow to check on him.",
+          "next": "end-bad",
+          "points": 1,
+          "feedback": "This feels like a careful middle way, but it is still managing serious risk alone and overnight. Anything could happen in those hours. Supervision must happen now, while he's still in the room."
+        }
+      ]
+    },
+    "n4": {
+      "title": "With the supervisor",
+      "text": "Mrs Hughes joins you. Tunde is tearful but calmer, and says he's relieved he finally told someone. Mrs Hughes asks you to lead, and to follow the protocol step by step; she'll add anything you miss. It's 6:05pm. How do you finish today?",
+      "choices": [
+        {
+          "label": "Together with Tunde, write a safety plan: his warning signs, things that help, people to contact, crisis numbers such as Samaritans (116 123), and getting the saved tablets out of the house. Arrange urgent same-day contact with his GP or the NHS crisis line, agree who he'll be with tonight, and book follow-up.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "This is best practice. A collaborative safety plan, reducing access to the means, linking to urgent medical and crisis services, and not leaving him alone without support. Documenting everything and following up the next day completes the loop."
+        },
+        {
+          "label": "Give him the Samaritans number and a leaflet, let him go home, and write it up in the morning.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Better than nothing, but a leaflet isn't a plan. The tablets are still in his drawer, nobody medical knows, and no one is with him tonight. Means restriction and a same-day link to crisis care matter most."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A plan, and people around him",
+      "text": "Tunde agrees to give the saved tablets to his sister, who comes to collect him from the centre. The NHS crisis team calls him that evening and his GP sees him the next morning. He keeps his safety plan in his phone. In supervision you talk through how shaken you felt, and Mrs Hughes points out that your calm, direct question is what opened the door. Weeks later Tunde says: 'You were the first person who actually asked me.'"
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "He's safe, just",
+      "text": "Tunde goes home with a leaflet. That night he calls Samaritans and talks for an hour, which helps. The next morning Mrs Hughes reviews your notes and arranges an urgent GP appointment and a home check, and asks him to give the tablets to his sister. He is safe, but for a night the most important risk, access to the means, was left in place, and that was luck rather than a plan."
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Alone with the risk",
+      "text": "Tunde leaves. Nobody else knows what he said; the tablets stay in his drawer. Three days later his mother finds him unconscious and he is rushed to hospital. He survives. The review finds that a clear disclosure was never shared with a supervisor and no safety plan was made. You realise that keeping quiet felt like protecting the relationship, but it actually left a man in danger alone, and left you carrying a risk no single person should carry."
+    }
+  },
+  "debrief": "When someone hints at suicide, the professional response is simple and calm: take it seriously, ask directly, stay with them, and connect them to help. Asking does not plant the idea. You never promise total confidentiality where safety is at risk; you explain the limit you set out at the start and act with the person, not behind their back. You never manage risk alone: follow your service's protocol and involve your supervisor straight away. A collaborative safety plan, reducing access to means, and an urgent link to medical or crisis care are the core actions. No-suicide contracts and reassurance are not substitutes. Note: suicide risk work requires training and supervision; outside work, the right move is to stay with the person and call emergency or crisis services.",
+  "real": "Based on standard UK practice (NICE guidance on self-harm, 2022; BACP ethics) and international evidence. A review by Dazzi and colleagues (2014) found that asking about suicide does not increase suicidal thoughts. Stanley and Brown's Safety Planning Intervention (2012) and means-restriction research support the plan used here. Samaritans (116 123, UK and Ireland) and 988 (US) are real crisis lines; in Nigeria, contact the nearest hospital emergency department or psychiatric hospital."
+}

@@ -1,0 +1,223 @@
+{
+  "day": 19,
+  "week": 3,
+  "title": "CBT: change the thought, change the day",
+  "theme": "Therapy skills",
+  "minutes": 50,
+  "mindset": "It is rarely the event alone that upsets us but the meaning we give it - and meanings can be caught, tested and rewritten like a hypothesis.",
+  "cards": [
+    {
+      "title": "What CBT is (and is not)",
+      "body": "**Cognitive behavioural therapy (CBT)** is a structured, time-limited talking therapy, often 6-20 sessions, that works on the links between thoughts, feelings, body sensations and behaviour. Think of it as debugging: you log what happened, find the faulty assumption, test a fix, and run it again. It is not \"positive thinking\" and it is not telling people their problems are imaginary. It aims for *accurate, helpful* thinking plus new behaviour. It is the most researched talking therapy and is recommended in NICE (UK) guidelines for depression, anxiety disorders, OCD and PTSD."
+    },
+    {
+      "title": "Beck's cognitive model",
+      "body": "In the early 1960s psychiatrist **Aaron Beck** noticed depressed patients had a stream of fast, negative thoughts they barely noticed. His model has three layers, like an iceberg. On top: **automatic thoughts** (\"I'll fail this\"). Below: **intermediate beliefs**, rules and assumptions (\"If I'm not perfect, I'm worthless\"). At the base: **core beliefs** about self, others and the world (\"I'm unlovable\"). He described a **cognitive triad** in depression: negative views of the self, the world and the future. Albert Ellis built a similar idea earlier, REBT (1955), with his ABC model."
+    },
+    {
+      "title": "The ABC: event, belief, consequence",
+      "body": "Ellis's **ABC** is the simplest entry point. **A** is the activating event: your boss replies \"see me tomorrow\". **B** is the belief: \"I'm getting fired.\" **C** is the consequence: dread, no sleep, snapping at family. Most people think A causes C directly. CBT says B sits in the middle like a filter. Two colleagues get the same email; one panics, one shrugs. Same A, different B, different C. You cannot always change A, but you can examine B, and that changes C."
+    },
+    {
+      "title": "Thinking traps (cognitive distortions)",
+      "body": "Beck and later David Burns (*Feeling Good*, 1980) named common thinking errors. **All-or-nothing:** \"one mistake means total failure\". **Catastrophising:** jumping to the worst case. **Mind reading:** \"they think I'm stupid\". **Overgeneralising:** \"this always happens\". **Should statements:** rigid rules for self and others. **Emotional reasoning:** \"I feel useless, so I am useless\". **Discounting the positive.** Everyone does these; they are not a disorder. They become a problem when they are rigid, frequent and drive avoidance. Naming the trap is step one, like labelling a bug class."
+    },
+    {
+      "title": "The B in CBT: behaviour",
+      "body": "Thoughts are only half the story. In depression people withdraw, which removes rewards, which deepens low mood: a downward spiral. **Behavioural activation** reverses it by scheduling small valued activities before motivation arrives. In anxiety, **avoidance** and **safety behaviours** (always sitting by the exit, over-checking) bring short-term relief but stop the brain learning the danger was smaller than feared. **Exposure** means approaching the feared thing, gradually, until the fear drops or the person learns they can cope. Action often changes belief faster than argument."
+    },
+    {
+      "title": "How strong is the evidence?",
+      "body": "Strong, but not magic. Hofmann and colleagues (2012) reviewed 269 meta-analyses and found CBT effective across many problems, strongest for anxiety disorders. For depression, CBT performs about as well as antidepressants for mild-to-moderate cases, and gains last better after stopping. Honest caveats: many other therapies do similarly well (see Day 18's common factors), some trials are small or unblinded, roughly half of people do not fully recover, and one meta-analysis (Johnsen & Friborg, 2015) suggested CBT's effect for depression shrank in newer trials, which is still debated."
+    },
+    {
+      "title": "Ethics: skills vs therapy",
+      "body": "You can use CBT tools on yourself today: thought records, activity scheduling and noticing thinking traps are safe, well-tested self-help skills (the UK's NHS Talking Therapies uses guided self-help for mild cases). But delivering CBT *as treatment* to someone with depression, OCD or trauma needs supervised training and accreditation, for example BABCP in the UK or licensure in the US. Exposure for trauma done badly can harm. If someone you are helping mentions hopelessness or suicide, stop the technique and connect them to professional or crisis help."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The thought record",
+      "analogy": "It is a bug report for your mind: what happened, what the system output, what evidence you have, and a tested patch.",
+      "how": [
+        "Situation: write the facts only, as a camera would see them (\"Manager said 'see me tomorrow' at 4 pm\").",
+        "Emotions: name them and rate intensity 0-100 (anxious 85, ashamed 40).",
+        "Automatic thought: the sentence that went through your head; circle the 'hot thought' that drives the strongest feeling.",
+        "Evidence for and evidence against: facts only, not feelings. What would a fair judge accept?",
+        "Balanced thought: a more accurate statement that fits all the evidence, not a cheerful slogan.",
+        "Re-rate the emotion and note one action to test the new view (for example, ask the manager what the meeting is about)."
+      ],
+      "thinking": "A CBT therapist hunts the 'hot thought' - the one carrying the emotional charge - rather than arguing with every passing thought. Their rule of thumb: the goal is a believable alternative. If the client rates belief in the balanced thought at 20%, it is not yet balanced; go back to evidence or test it behaviourally.",
+      "risks": "Used as a stick (\"you are being irrational again\") it shames people. It can become intellectual rumination in OCD or GAD, where people endlessly reassure themselves. Some negative thoughts are accurate (\"my job is genuinely at risk\") and then problem solving, not re-framing, is the right tool.",
+      "best": "Teach it collaboratively, practise on a mild event first, keep it short, and pair it with behavioural experiments. Validate the feeling before examining the thought."
+    },
+    {
+      "name": "Exposure and response prevention (ERP)",
+      "analogy": "Like a smoke alarm that goes off every time you make toast: you do not fix it by never cooking again, you recalibrate it by cooking while it beeps until it learns toast is not fire.",
+      "how": [
+        "Assess the fear and the compulsions or safety behaviours that keep it going (handwashing, checking, asking for reassurance).",
+        "Build a hierarchy: list feared situations rated 0-100 in distress, from easy to hard.",
+        "Start low-to-moderate: approach the feared trigger (touch a door handle) and resist the compulsion (do not wash).",
+        "Stay with the discomfort long enough for new learning; anxiety usually falls, and even if it does not, the person learns they can tolerate it.",
+        "Repeat daily, climb the hierarchy, and drop safety behaviours one by one."
+      ],
+      "thinking": "Clinicians think in terms of what maintains the problem: compulsions give relief, relief reinforces them (negative reinforcement from Day 4). Modern theory (Craske's inhibitory learning model) says the goal is not 'habituation' but violating the expectation: 'I predicted disaster; it did not happen.' So they ask: what does the client predict, and how can we test it?",
+      "risks": "Done too fast or without consent it is retraumatising and people drop out. Subtle safety behaviours (mental reviewing, hand sanitiser 'just in case') quietly undermine it. Therapists often under-use exposure because it feels unkind, which robs clients of the most effective treatment for OCD and phobias.",
+      "best": "Get informed consent, explain the rationale, let the client set the pace, model the task first, and never surprise someone with exposure. For OCD, ERP is a first-line psychological treatment in NICE guidance."
+    },
+    {
+      "name": "Socratic questioning",
+      "analogy": "A good detective does not tell the suspect what happened; they ask questions until the suspect sees the gap in the story themselves.",
+      "how": [
+        "Ask for the thought in the client's own words and how strongly they believe it.",
+        "Ask for evidence: 'What makes you think that? What points the other way?'",
+        "Ask for alternatives: 'What else could explain it?'",
+        "Ask about consequences and usefulness: 'What is the effect of believing this?'",
+        "Ask for a summary and a test: 'So what do you make of that? How could we check?'"
+      ],
+      "thinking": "Christine Padesky (1993) argued the aim is 'guided discovery', not changing minds: the therapist is genuinely curious and does not know the answer in advance. A conclusion the client reaches is believed far more than one the therapist delivers.",
+      "risks": "It can turn into cross-examination or a debate the therapist 'wins'. Asking 'why' repeatedly sounds accusatory. If the person is in acute distress or crisis, questioning their thoughts feels invalidating; safety and support come first.",
+      "best": "Warm tone, one question at a time, reflect back what you hear, and stop when the person has a new perspective, not when you have proven a point."
+    }
+  ],
+  "story": {
+    "title": "Aaron Beck's surprise discovery (around 1959-1963)",
+    "body": "Aaron Beck was trained as a psychoanalyst. Around 1959 he set out to test a Freudian idea: that depressed people dream of failure because of inward-turned anger and an unconscious 'need to suffer'. His data did not fit. Patients' dreams and free associations were full of plain, negative themes - loss, defeat, being unworthy - that mirrored their waking thoughts. He also noticed a fast inner commentary patients rarely reported unless asked. Beck followed the data, not the theory, and built cognitive therapy, publishing *Cognitive Therapy of Depression* in 1979. Lesson: good clinicians test their favourite theory and change it when the evidence says so."
+  },
+  "hunt": "A trainee counsellor's session notes:\n\nClient: \"I failed the driving test. I'm useless at everything.\"\nTrainee: \"That's overgeneralising, a cognitive distortion. You're not useless. Think positive! Write five good things about yourself before next week.\"\nClient (quietly): \"OK.\"\n\nThe client does not come back. What is the problem?\n\nAnswer: The trainee labelled and corrected before validating the feeling, so it felt like a telling-off. 'Think positive' is not CBT: CBT seeks balanced, evidence-based thinking the client reaches through Socratic questions (\"What happened in the test? What are you good at?\"). The homework was imposed, not agreed. Better: reflect the disappointment, explore the thought together, and agree a small, relevant task.",
+  "lab": {
+    "title": "Run a full thought record on a work scenario",
+    "goal": "Complete a thought record and measure the shift, the way a CBT therapist tracks change with numbers.",
+    "steps": [
+      "Scenario: Ada, a junior analyst, presents to leadership. One director checks his phone throughout. Afterwards Ada thinks, 'They thought my work was rubbish.'",
+      "Rate Ada's initial emotions and belief in the hot thought.",
+      "List evidence for and against using only observable facts.",
+      "Write a balanced thought and re-rate emotions and belief.",
+      "Design one behavioural experiment to test the remaining doubt."
+    ],
+    "numbers": [
+      {
+        "label": "Before",
+        "calc": "Shame 80/100, anxiety 70/100; belief in 'They thought my work was rubbish' = 90%",
+        "explain": "High ratings plus high belief show this is a hot thought worth working on."
+      },
+      {
+        "label": "Evidence for vs against",
+        "calc": "For: 1 director on phone. Against: 2 questions asked, 1 'useful, send me the deck', meeting ran to time, no criticism given",
+        "explain": "The 'for' column is one ambiguous behaviour (mind reading); the 'against' column has several concrete facts."
+      },
+      {
+        "label": "After",
+        "calc": "Balanced thought: 'One person was distracted; others engaged and asked for the deck.' Belief 70%. Shame 30, anxiety 35. Old thought belief 90% -> 30%",
+        "explain": "Emotion roughly halved. CBT does not aim for zero feeling, just a proportionate one."
+      }
+    ],
+    "answer": "Ada was mind reading and discounting the positive. The balanced thought fits all the facts. Her experiment: ask her line manager for two pieces of feedback on the talk, and predict in advance (\"they will say it was poor\") so she can compare prediction with outcome. This is the core CBT loop: notice, rate, examine, rebalance, test."
+  },
+  "tech": {
+    "title": "Skill drill: the 5-minute thought record",
+    "why": "Under stress, everyone's thinking narrows and distorts - including yours before an interview, a difficult call or a security incident. A quick written thought record is one of the best-tested self-help tools in psychology. It trains you to separate facts from interpretations, which is also exactly the skill you need to resist a scammer's manufactured panic.",
+    "lang": "drill",
+    "code": "THE 5-MINUTE THOUGHT RECORD (use paper or a notes app)\n\n1. SITUATION (camera facts only): Where, when, who, what was said.\n2. FEELINGS: Name 1-3 emotions. Rate each 0-100.\n3. HOT THOUGHT: 'What went through my mind?' Underline the one that stings most.\n   Rate belief 0-100%.\n4. TRAP CHECK: Which trap? All-or-nothing / catastrophising / mind reading /\n   overgeneralising / should / emotional reasoning / discounting the positive.\n5. EVIDENCE FOR (facts only):\n6. EVIDENCE AGAINST (facts only):\n7. FRIEND TEST: 'What would I tell a friend who thought this?'\n8. BALANCED THOUGHT: One sentence that fits ALL the evidence.\n   Rate belief 0-100%.\n9. RE-RATE FEELINGS 0-100.\n10. ONE SMALL TEST OR ACTION in the next 24 hours.\n\nSample:\nSituation: Recruiter has not replied in 6 days.\nFeeling: anxious 75. Hot thought: 'They rejected me.' (85%)\nTrap: mind reading, catastrophising.\nAgainst: they said 'within two weeks'; it is a holiday week.\nBalanced: 'No reply yet is normal inside their stated two weeks.' (70%)\nRe-rate: anxious 40. Action: polite follow-up on day 10.",
+    "explain": "Practise on a mild event from today, not your biggest worry. Good looks like: facts written without adjectives, a balanced thought you actually believe at 50% or more, and a concrete next step. Do it three times this week. If the same theme keeps returning or mood stays low for two weeks or more, that is a sign to talk to a GP or qualified therapist, not to do more worksheets."
+  },
+  "terms": [
+    {
+      "term": "Cognitive triad",
+      "def": "Beck's description of depressive thinking: negative views of the self, the world and the future.",
+      "use": "\"Her statements hit all three corners of the cognitive triad: 'I'm a failure, nobody cares, nothing will improve.'\""
+    },
+    {
+      "term": "Negative automatic thought",
+      "def": "A fast, reflex-like negative thought that pops up in a situation and feels true without being checked. Often shortened to NAT.",
+      "use": "\"Let's slow that moment down and catch the negative automatic thought before the panic started.\""
+    },
+    {
+      "term": "Core belief",
+      "def": "A deep, rigid belief about oneself, others or the world, usually formed early in life, that shapes how situations are interpreted.",
+      "use": "\"The rules about perfection seem to protect a core belief that he is not good enough.\""
+    },
+    {
+      "term": "Thought record",
+      "def": "A structured worksheet for capturing a situation, emotions, automatic thoughts, evidence and a balanced alternative.",
+      "use": "\"For homework, could you try one thought record on a moment when your mood dipped?\""
+    },
+    {
+      "term": "Behavioural activation",
+      "def": "A treatment for depression that schedules valued, rewarding activities to break the cycle of withdrawal and low mood, acting before motivation arrives.",
+      "use": "\"We'll start with behavioural activation: two short walks and one call to a friend this week.\""
+    },
+    {
+      "term": "Exposure and response prevention",
+      "def": "A CBT method, mainly for OCD, where the person gradually faces feared triggers while resisting compulsions, so the brain learns the feared outcome does not happen or can be tolerated.",
+      "use": "\"Exposure and response prevention is the first-line psychological treatment for her contamination fears.\""
+    },
+    {
+      "term": "Socratic questioning",
+      "def": "Asking open, curious questions that help a person examine their own thoughts and reach new conclusions themselves, instead of being told.",
+      "use": "\"Rather than reassuring him, use Socratic questioning: what evidence does he have either way?\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Two colleagues receive the same terse email from their boss. One panics; the other is unbothered. According to Ellis's ABC model, what best explains the difference?",
+      "options": [
+        "The activating event was different for each",
+        "Their beliefs about the event differ, producing different consequences",
+        "One of them has an anxiety disorder",
+        "The boss intended the email differently for each"
+      ],
+      "answer": 1,
+      "why": "Same A (event), different B (belief/interpretation), different C (emotional consequence). That middle step is what CBT works on."
+    },
+    {
+      "q": "A client with depression says, 'I'll start going out again once I feel motivated.' What does behavioural activation suggest?",
+      "options": [
+        "Wait until motivation returns, then plan activities",
+        "Focus only on finding the childhood cause first",
+        "Use thought records exclusively before any action",
+        "Schedule small valued activities now; motivation tends to follow action"
+      ],
+      "answer": 3,
+      "why": "In depression motivation often follows action, not the other way round. Dimidjian and colleagues (2006) found behavioural activation performed comparably to medication for many depressed adults."
+    },
+    {
+      "q": "During ERP for contamination OCD, a client touches a bin lid but then quietly uses hand gel 'just to be safe'. What is the main problem?",
+      "options": [
+        "The gel is a safety behaviour that blocks the new learning",
+        "Nothing; reducing germs is reasonable",
+        "The hierarchy step was too easy",
+        "ERP only works for phobias, not OCD"
+      ],
+      "answer": 0,
+      "why": "Safety behaviours give relief and stop the person learning the feared outcome does not happen or can be tolerated. Response prevention means dropping them."
+    },
+    {
+      "q": "Which statement about CBT's evidence is most accurate?",
+      "options": [
+        "CBT cures nearly everyone and is far superior to all other therapies",
+        "CBT has no good evidence; it is just popular",
+        "CBT is well supported, especially for anxiety, but many people do not fully recover and other bona fide therapies often do similarly well",
+        "CBT only works with medication"
+      ],
+      "answer": 2,
+      "why": "Large reviews (for example Hofmann et al., 2012) support CBT, but response rates are far from 100%, and comparisons with other structured therapies are often close."
+    },
+    {
+      "q": "A friend says 'I'm worthless' after a breakup and mentions not wanting to be around any more. What should you do?",
+      "options": [
+        "Start a thought record with them to challenge the distortion",
+        "Tell them they are being irrational and list their strengths",
+        "Change the subject to cheer them up",
+        "Pause the self-help tools, ask directly about suicidal thoughts, stay with them and connect them to professional or crisis help"
+      ],
+      "answer": 3,
+      "why": "Hints of suicide override any technique. Asking directly does not plant the idea; it opens the door to help. Your role is to support and connect, not to treat."
+    }
+  ],
+  "talk": {
+    "scenario": "At a mental-health charity volunteer interview, the coordinator asks: \"In plain words, how does CBT work, and what are its limits?\"",
+    "model": "CBT works on the loop between situations, thoughts, feelings and behaviour: we catch negative automatic thoughts, look at the evidence through Socratic questioning, and test more balanced views with behavioural experiments, behavioural activation or exposure. It is structured and collaborative, with homework like thought records. The evidence is strong, especially for anxiety disorders and mild-to-moderate depression, though not everyone recovers and other therapies often do as well. As a volunteer I'd use the ideas for listening and signposting, not deliver CBT as treatment, and I'd always escalate any risk to a qualified professional."
+  },
+  "reflect": "Think of a moment this week when your mood dropped suddenly. What was the hot thought? Which thinking trap was it closest to, and what would a balanced version that you actually believe sound like?"
+}

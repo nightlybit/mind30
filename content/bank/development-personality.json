@@ -1,0 +1,1067 @@
+{
+  "category": "development-personality",
+  "title": "Development, personality and intelligence",
+  "group": "Knowledge",
+  "about": "Lifespan development (Piaget, Vygotsky, Erikson, attachment, adolescence, ageing), personality traits (Big Five, HEXACO, Dark Triad), the MBTI critique, intelligence and psychometrics. Core content in degree courses, GRE Psychology and licensing exams.",
+  "tips": [
+    "Match the term to the theorist: schemas and stages = Piaget; ZPD and scaffolding = Vygotsky; eight life conflicts = Erikson; internal working models = Bowlby.",
+    "In the Strange Situation, classify by the REUNION behaviour, not by how upset the child is when the parent leaves.",
+    "Reliability is consistency, validity is accuracy: a test can be reliable but not valid, never valid but unreliable.",
+    "Heritability describes differences in a population, not how 'genetic' one person is, and it never means unchangeable.",
+    "Be suspicious of options that say 'fixed for life', 'proves' or 'always': development research favours gradual change, sensitive periods and probabilities.",
+    "When an option praises the MBTI, learning styles or multiple intelligences as strongly evidence-based, it is almost always the myth."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "dev-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Ainsworth's Strange Situation, a 14-month-old cries when her mother leaves, greets her eagerly on return, is comforted within a minute and goes back to playing. Which attachment pattern does this fit?",
+      "options": [
+        "Anxious-avoidant",
+        "Anxious-resistant (ambivalent)",
+        "Disorganised",
+        "Secure"
+      ],
+      "answer": 3,
+      "why": "**Secure** infants use the caregiver as a 'safe base': upset at separation is normal, and the key sign is that they are *quickly soothed* on reunion and return to exploring. Distress alone does not mean insecurity. Ainsworth et al. (1978) found secure to be the most common pattern in her Baltimore sample.",
+      "day": 8
+    },
+    {
+      "id": "dev-002",
+      "type": "mcq",
+      "level": 2,
+      "q": "A toddler shows little visible distress when his father leaves the room and turns away, ignoring him, when he comes back. A trainee says, 'He's clearly the most independent and secure child here.' What is the best correction?",
+      "options": [
+        "The trainee is right: calm separation and ignoring the parent on return are signs of secure attachment",
+        "This is the disorganised pattern, which always shows the child is being abused at home",
+        "Attachment cannot be judged from the Strange Situation; only adult interviews can classify it",
+        "Anxious-avoidant; such infants often show physiological stress even when they look calm"
+      ],
+      "answer": 3,
+      "why": "Avoiding the caregiver on **reunion** is the hallmark of the **avoidant** pattern. Looking calm is not the same as feeling calm: heart-rate and cortisol studies (e.g. Spangler & Grossmann 1993) found avoidant infants were physiologically stressed. Disorganised attachment is linked to elevated risk, but it is not proof of abuse.",
+      "day": 8
+    },
+    {
+      "id": "dev-003",
+      "type": "mcq",
+      "level": 2,
+      "q": "On reunion a 12-month-old crawls toward her mother, then freezes with a dazed expression and backs away. Which classification, added by Main and Solomon (1990), fits best?",
+      "options": [
+        "Slow-to-warm-up",
+        "Disorganised/disoriented",
+        "Anxious-avoidant",
+        "Anxious-resistant (ambivalent)"
+      ],
+      "answer": 1,
+      "why": "**Disorganised** attachment describes contradictory or frozen behaviour with no coherent strategy, often seen when the caregiver is both the source of comfort and of fear. 'Slow-to-warm-up' is a **temperament** category (Thomas & Chess), not an attachment category. Classification needs trained coders; it is not a diagnosis of the family.",
+      "day": 8
+    },
+    {
+      "id": "dev-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "A toddler clings to his mother before she leaves, screams during the separation, and on her return reaches to be held but then angrily pushes her away and stays upset for a long time. Which pattern is this?",
+      "options": [
+        "Disorganised/disoriented",
+        "Secure, but temperamentally intense",
+        "Resistant (ambivalent)",
+        "Anxious-avoidant (insecure)"
+      ],
+      "answer": 2,
+      "why": "**Resistant/ambivalent** infants both seek and resist contact and are hard to soothe. This is linked to inconsistent caregiving, where the child cannot predict whether comfort will come. Secure infants seek contact *and* settle; avoidant infants ignore the parent on return.",
+      "day": 8
+    },
+    {
+      "id": "dev-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Harlow's studies (1958), infant rhesus monkeys could choose between a bare wire 'mother' that gave milk and a soft cloth 'mother' that gave none. What did they do, and what did it suggest?",
+      "options": [
+        "Clung mostly to the cloth mother, suggesting contact comfort matters beyond feeding",
+        "Bonded with whichever mother they saw first, showing imprinting works in primates as in geese",
+        "Stayed with the wire mother, because attachment is driven by whoever provides the food",
+        "Showed no consistent preference, suggesting attachment in primates is purely genetic"
+      ],
+      "answer": 0,
+      "why": "Harlow's monkeys clung to the cloth mother and ran to it when frightened, visiting the wire mother only to feed. This undermined the 'cupboard love' view (we love whoever feeds us). The studies are also a standard example of research that would face serious animal-welfare objections today.",
+      "day": 8
+    },
+    {
+      "id": "dev-006",
+      "type": "mcq",
+      "level": 2,
+      "q": "A client says, 'Everyone I get close to eventually leaves, so I never expect anyone to stay.' Bowlby would describe this belief, built from early experiences with caregivers, as part of a person's:",
+      "options": [
+        "Zone of proximal development",
+        "Identity foreclosure",
+        "Object permanence",
+        "Internal working model"
+      ],
+      "answer": 3,
+      "why": "Bowlby proposed that early caregiving experiences build an **internal working model**: mental expectations about whether others are reliable and whether the self is worth caring for. These models guide later relationships but can be revised. The other terms come from Vygotsky, Piaget and Marcia.",
+      "day": 8
+    },
+    {
+      "id": "dev-007",
+      "type": "mcq",
+      "level": 3,
+      "q": "A research team runs the Strange Situation in one country and finds a higher share of avoidant infants than in US samples. Which interpretation is most consistent with cross-cultural research (e.g. van IJzendoorn & Kroonenberg 1988)?",
+      "options": [
+        "Parents in that country are less loving and responsive than American parents, on average",
+        "Distributions vary with childrearing norms, though secure is the most common pattern almost everywhere",
+        "The procedure has been shown to be invalid in every culture and should be abandoned entirely",
+        "Avoidant attachment is the healthiest pattern, because it shows the infants have learned independence early"
+      ],
+      "answer": 1,
+      "why": "Meta-analysis found **secure** to be the modal pattern across cultures, but the share of avoidant or resistant infants varies (e.g. more avoidant in some German samples, more resistant in some Japanese samples). Cultures that encourage early independence, or rarely leave babies with strangers, change what the brief separation means to the child. The mistake is to rank cultures by 'love'.",
+      "day": 8
+    },
+    {
+      "id": "dev-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "Using Bartholomew's four-category model of adult attachment, which description fits someone who craves closeness but constantly fears rejection and seeks reassurance from a partner?",
+      "options": [
+        "Dismissing-avoidant",
+        "Fearful-avoidant",
+        "Preoccupied",
+        "Secure-autonomous"
+      ],
+      "answer": 2,
+      "why": "Bartholomew and Horowitz (1991) crossed a model of self with a model of others. **Preoccupied** people see themselves negatively and others positively, so they cling and seek reassurance. Dismissing people value independence and play down closeness. Fearful people want closeness but avoid it because they fear being hurt.",
+      "day": 8
+    },
+    {
+      "id": "dev-009",
+      "type": "mcq",
+      "level": 2,
+      "q": "Kemi says she does not 'need' anyone, feels uneasy when partners want to talk about feelings, and says relationships are not very important to her. Which adult attachment style does this best match?",
+      "options": [
+        "Dismissing-avoidant",
+        "Preoccupied",
+        "Disorganised infant attachment",
+        "Secure"
+      ],
+      "answer": 0,
+      "why": "**Dismissing-avoidant** adults keep a positive view of the self, distrust depending on others, and minimise the importance of closeness. Note the difference from fearful-avoidant, where the person *wants* closeness but fears it. 'Disorganised' is an infant classification, not an adult style in this model.",
+      "day": 8
+    },
+    {
+      "id": "dev-010",
+      "type": "mcq",
+      "level": 3,
+      "q": "A popular article claims, 'Your attachment style is set by age one and decides every relationship you will ever have.' Which statement best reflects the evidence?",
+      "options": [
+        "It is moderately stable but can change with relationships, life events and therapy ('earned security')",
+        "The claim is accurate; longitudinal studies show near-perfect stability from infancy into adult relationships",
+        "Attachment style is almost entirely inherited, so later experiences and relationships have little effect",
+        "A short online attachment quiz can reliably diagnose your adult style, and it will not change over your life"
+      ],
+      "answer": 0,
+      "why": "Longitudinal studies show **modest-to-moderate** continuity from infancy to adulthood, and change is linked to events such as loss, divorce, or a supportive partner (Fraley 2002; Waters et al. 2000). Adults who describe difficult childhoods coherently are said to have 'earned security'. Twin studies suggest infant attachment is mostly environmental, not genetic.",
+      "day": 8
+    },
+    {
+      "id": "dev-011",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 5-month-old reaches for a toy, but when a cloth is thrown over it she stops reaching and looks away. Piaget would explain this as lack of object permanence. What later research qualifies his view?",
+      "options": [
+        "Later research showed object permanence is fully present from birth in every infant tested",
+        "Looking-time studies (Baillargeon) suggest infants expect hidden objects to exist earlier than he thought",
+        "Infants do not develop object permanence until they start school and learn to reason logically",
+        "Object permanence appears only after children learn words for objects, at around two to three years old"
+      ],
+      "answer": 1,
+      "why": "Piaget dated full object permanence to the **sensorimotor** stage (about 8 to 12 months onward). Violation-of-expectation studies (Baillargeon 1987) found 3.5 to 4.5-month-olds looked longer at 'impossible' events with hidden objects, hinting at earlier knowledge. The debate continues over how to interpret looking times, but 'Piaget underestimated infants' is the mainstream conclusion.",
+      "day": 8
+    },
+    {
+      "id": "dev-012",
+      "type": "mcq",
+      "level": 1,
+      "q": "Juice is poured from a short, wide glass into a tall, thin glass while a 4-year-old watches. He insists the tall glass now has more juice. Which Piagetian stage and limitation does this show?",
+      "options": [
+        "Sensorimotor stage: lack of object permanence",
+        "Concrete operational stage: lack of abstract thought",
+        "Formal operational stage: egocentrism",
+        "Preoperational stage: lack of conservation"
+      ],
+      "answer": 3,
+      "why": "In Piaget's **preoperational** stage (about 2 to 7 years), children focus on one striking feature (height) and cannot yet mentally reverse the action, so they fail **conservation** tasks. Children in the concrete operational stage (about 7 to 11) usually pass them.",
+      "day": 8
+    },
+    {
+      "id": "dev-013",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Piaget's 'three mountains' task, a young child is asked what a doll sitting opposite sees, and chooses a picture of her own view. Piaget called this:",
+      "options": [
+        "Accommodation",
+        "Egocentrism",
+        "Animism",
+        "Centration on number"
+      ],
+      "answer": 1,
+      "why": "**Egocentrism** in Piaget's sense is not selfishness: it is difficulty taking another viewpoint. Later work (e.g. Hughes 1975, 'policeman doll' task) showed many 3 to 5-year-olds can take perspectives when the task makes human sense to them, another example of Piaget underestimating children.",
+      "day": 8
+    },
+    {
+      "id": "dev-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 15-year-old solving a pendulum problem changes only one factor at a time (string length, weight, push) to see which one affects the swing. Which Piagetian stage does this systematic, hypothesis-testing reasoning show?",
+      "options": [
+        "Preoperational",
+        "Formal operational",
+        "Sensorimotor",
+        "Concrete operational"
+      ],
+      "answer": 1,
+      "why": "Inhelder and Piaget (1958) used the pendulum task to show **formal operational** thinking: reasoning about hypotheses and isolating variables. Research since suggests many adults do not use formal reasoning consistently, especially outside familiar areas, so the stage is not reached by everyone in every domain.",
+      "day": 8
+    },
+    {
+      "id": "dev-015",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which criticism of Piaget's theory is best supported by later research?",
+      "options": [
+        "He overestimated infants: later studies show they understand far less than he proposed",
+        "He underestimated young children: abilities appear earlier on simpler tasks, and change is more gradual",
+        "His stages have since been shown to occur at exactly the same ages in every culture studied",
+        "He focused too much on social and cultural influences on thinking and ignored the individual child"
+      ],
+      "answer": 1,
+      "why": "Studies such as McGarrigle and Donaldson's 'naughty teddy' (1974), where an accident rather than an adult changed the display, raised conservation success in young children. Development also looks more continuous and uneven across domains. The idea that Piaget over-stressed culture is backwards: that was Vygotsky's critique of him.",
+      "day": 8
+    },
+    {
+      "id": "dev-016",
+      "type": "mcq",
+      "level": 1,
+      "q": "A tutor notices that Ade cannot solve long division alone but can do it when she gives him hints and asks guiding questions. In Vygotsky's terms, long division is currently in Ade's:",
+      "options": [
+        "Zone of proximal development",
+        "Sensitive period for mathematics",
+        "Concrete operational stage",
+        "Accommodation of a schema"
+      ],
+      "answer": 0,
+      "why": "The **zone of proximal development** (ZPD) is the gap between what a learner can do alone and what they can do with help from a more skilled person. Vygotsky argued that teaching should aim at this zone, where learning is stretched but possible.",
+      "day": 8
+    },
+    {
+      "id": "dev-017",
+      "type": "mcq",
+      "level": 1,
+      "q": "A coach shows a new employee every step of a task, then gives only reminders, then just checks the final result, pulling back support as competence grows. This is best described as:",
+      "options": [
+        "Habituation",
+        "Scaffolding",
+        "Operant extinction",
+        "Assimilation"
+      ],
+      "answer": 1,
+      "why": "**Scaffolding** (Wood, Bruner & Ross 1976) is support that is adjusted to the learner and gradually removed, like building scaffolding taken down when the wall can stand. It fits Vygotsky's ZPD. Assimilation is a Piagetian term for fitting new information into an existing schema.",
+      "day": 8
+    },
+    {
+      "id": "dev-018",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 4-year-old mutters 'big piece first... no, the corner one' while doing a puzzle. How would Vygotsky interpret this private speech?",
+      "options": [
+        "As egocentric speech with no useful function, which simply fades away with age",
+        "As a sign of a language delay that parents and teachers should discourage",
+        "As evidence that she has not yet developed object permanence or symbolic thought",
+        "As a tool for guiding her own thinking, which later becomes inner speech"
+      ],
+      "answer": 3,
+      "why": "Vygotsky saw **private speech** as self-guidance: social speech turned inward to plan and control behaviour, eventually becoming inner speech. Piaget had seen it as egocentric and functionless. Research (e.g. Berk 1992) supports Vygotsky: children use more private speech on harder tasks, and it relates to better performance.",
+      "day": 8
+    },
+    {
+      "id": "dev-019",
+      "type": "mcq",
+      "level": 1,
+      "q": "A toddler who knows dogs sees a cow for the first time and shouts 'Doggy!' According to Piaget, the child is:",
+      "options": [
+        "Accommodating by creating a new schema for cows",
+        "Showing conservation of the animal's size",
+        "Assimilating the cow into an existing schema",
+        "Using the zone of proximal development"
+      ],
+      "answer": 2,
+      "why": "**Assimilation** means fitting a new experience into an existing mental category (schema). When the child later learns 'cows are different: bigger, say moo', they change the schema, which is **accommodation**. The balance between the two is what Piaget called equilibration.",
+      "day": 8
+    },
+    {
+      "id": "dev-020",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Erikson's psychosocial theory, which conflict is central in adolescence?",
+      "options": [
+        "Intimacy vs isolation",
+        "Trust vs mistrust",
+        "Industry vs inferiority",
+        "Identity vs role confusion"
+      ],
+      "answer": 3,
+      "why": "Erikson proposed eight life-stage conflicts. Adolescence centres on **identity vs role confusion**: working out values, roles and direction. Trust vs mistrust is infancy, industry vs inferiority is school age, and intimacy vs isolation is young adulthood. His theory is influential but based largely on clinical observation rather than tests of each stage.",
+      "day": 8
+    },
+    {
+      "id": "dev-021",
+      "type": "mcq",
+      "level": 2,
+      "q": "Mr Okafor, 74, reflects on his life, feels bitter about missed chances, and says, 'It's too late now; it was all a waste.' In Erikson's model he is struggling with:",
+      "options": [
+        "Integrity vs despair",
+        "Generativity vs stagnation",
+        "Intimacy vs isolation",
+        "Autonomy vs shame and doubt"
+      ],
+      "answer": 0,
+      "why": "**Integrity vs despair** is Erikson's late-life stage: making peace with one's life as it was (integrity) or feeling regret and that time has run out (despair). Life-review conversations in counselling for older adults draw on this idea.",
+      "day": 8
+    },
+    {
+      "id": "dev-022",
+      "type": "mcq",
+      "level": 1,
+      "q": "A 45-year-old engineer starts mentoring graduates and volunteering at a youth club because she wants to 'leave something behind'. Which Erikson stage does this reflect?",
+      "options": [
+        "Industry vs inferiority",
+        "Identity vs role confusion",
+        "Integrity vs despair",
+        "Generativity vs stagnation"
+      ],
+      "answer": 3,
+      "why": "**Generativity** is concern for guiding the next generation, through parenting, mentoring, teaching or creative work. Its opposite is **stagnation**: self-absorption and a sense of going nowhere. Erikson placed it in middle adulthood.",
+      "day": 8
+    },
+    {
+      "id": "dev-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "Chidi is studying medicine because his parents always said he would be a doctor. He has never seriously considered any other path but feels certain. In Marcia's identity statuses he is in:",
+      "options": [
+        "Moratorium",
+        "Identity achievement",
+        "Identity diffusion",
+        "Foreclosure"
+      ],
+      "answer": 3,
+      "why": "Marcia (1966) crossed **exploration** with **commitment**. Foreclosure = commitment *without* exploration (often adopting parents' choices). Achievement = commitment after exploration. Moratorium = exploring, not yet committed. Diffusion = neither exploring nor committed.",
+      "day": 8
+    },
+    {
+      "id": "dev-024",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 20-year-old has switched courses twice, is actively trying internships in three fields, and says she is still deciding. Which identity status is this, and how is it usually viewed?",
+      "options": [
+        "Diffusion: a sign of a serious psychological disorder needing treatment",
+        "Moratorium: an active, often anxious phase that usually leads to achievement",
+        "Foreclosure: she has committed too early to a path chosen by others",
+        "Identity achievement: exploring many options is itself the healthy end goal"
+      ],
+      "answer": 1,
+      "why": "**Moratorium** means high exploration with low commitment. It can feel stressful, but Marcia saw it as a healthy step toward **achievement**. Diffusion differs because the person is not exploring at all. Exploring does not make someone disordered.",
+      "day": 8
+    },
+    {
+      "id": "dev-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "A support worker says, 'Her ACE score is 6, so she will definitely end up with addiction problems.' What is the most accurate response based on the ACE research (Felitti et al. 1998)?",
+      "options": [
+        "That is correct; studies show an ACE score above 4 predicts addiction with near certainty",
+        "ACEs have no measurable link with adult health, so her score is meaningless and can be ignored",
+        "ACEs predict higher risk at population level, but a score does not decide any individual's future",
+        "ACE scores are a validated diagnostic test and should be used to label and plan for clients"
+      ],
+      "answer": 2,
+      "why": "The CDC-Kaiser ACE Study found that more types of childhood adversity were associated with higher rates of later health problems (a **dose-response** pattern). But these are **population-level associations**; many people with high scores do well, especially with supportive relationships. Researchers warn against using the ACE score to predict or label individuals.",
+      "day": 8
+    },
+    {
+      "id": "dev-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "Emmy Werner's Kauai longitudinal study followed children born in 1955. About one-third of the 'high-risk' children grew into competent, caring adults. Which factor was most associated with this resilience?",
+      "options": [
+        "Being kept away from other children to avoid bad influences",
+        "Having had no stressful experiences at all during childhood",
+        "At least one stable, supportive adult in their life",
+        "High family income, regardless of relationships at home"
+      ],
+      "answer": 2,
+      "why": "Werner and Smith found that resilient children often had at least one **caring adult** outside or inside the family, an easy temperament, and community supports such as school or church. Resilience is 'ordinary magic' (Masten 2001): common protective processes, not rare superpowers.",
+      "day": 8
+    },
+    {
+      "id": "dev-027",
+      "type": "mcq",
+      "level": 1,
+      "q": "Using Thomas and Chess's temperament categories, an infant who is wary of new people and foods, reacts mildly, and adapts slowly after repeated exposure is best described as:",
+      "options": [
+        "Easy",
+        "Slow-to-warm-up",
+        "Difficult",
+        "Insecure-avoidant"
+      ],
+      "answer": 1,
+      "why": "The New York Longitudinal Study (Thomas & Chess 1977) described **easy**, **difficult** (intense, irregular, negative reactions) and **slow-to-warm-up** (mild, cautious, slow to adapt) temperaments. Temperament describes inborn style; attachment describes the relationship with a caregiver, so the two should not be confused.",
+      "day": 8
+    },
+    {
+      "id": "dev-028",
+      "type": "mcq",
+      "level": 3,
+      "q": "An infant with a 'difficult' temperament does well because her parents stay calm, flexible and patient, while a similar infant in a chaotic, harsh home develops behaviour problems. Which concept explains this?",
+      "options": [
+        "Object permanence in the infant",
+        "The agentic state of the parents",
+        "Goodness of fit",
+        "Imprinting during a critical period"
+      ],
+      "answer": 2,
+      "why": "Thomas and Chess stressed **goodness of fit**: outcomes depend on how well the environment's demands match the child's temperament. Later 'differential susceptibility' research (Belsky; Pluess) suggests some reactive children do *worse* in poor environments but *better* in supportive ones.",
+      "day": 8
+    },
+    {
+      "id": "dev-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "Parents who are warm, set clear limits, explain their rules, and allow age-appropriate independence fit which of Baumrind's parenting styles?",
+      "options": [
+        "Uninvolved (neglectful)",
+        "Authoritarian",
+        "Authoritative",
+        "Permissive-indulgent"
+      ],
+      "answer": 2,
+      "why": "**Authoritative** = high warmth + high control with explanation. **Authoritarian** = high control, low warmth, 'because I said so'. **Permissive** = warm but few limits. **Uninvolved** = low on both. In mainly Western samples authoritative parenting predicts better outcomes, but the data are largely correlational.",
+      "day": 8
+    },
+    {
+      "id": "dev-030",
+      "type": "mcq",
+      "level": 3,
+      "q": "A study in one collectivist setting finds that strict, demanding parenting is not linked to the poor outcomes seen in some US samples. Which conclusion is most defensible?",
+      "options": [
+        "Parenting effects can differ by culture, so correlational data should be generalised with care",
+        "Baumrind's research has been completely disproven by cross-cultural studies of parenting",
+        "Strict parenting is harmful everywhere, so the study's findings must contain an error",
+        "Culture has no real influence on child development once income is controlled for"
+      ],
+      "answer": 0,
+      "why": "Work such as Chao (1994) on Chinese 'training' (guan) suggested that strictness can be read as care in some cultures, changing its effects. The broad pattern that warmth helps holds widely, but labels developed on US samples do not transfer automatically. Most parenting research is correlational, so child temperament may also shape parenting.",
+      "day": 8
+    },
+    {
+      "id": "dev-031",
+      "type": "mcq",
+      "level": 1,
+      "q": "Teenagers take more risks when friends are watching, as Gardner and Steinberg's (2005) driving-game study showed. Which explanation is best supported?",
+      "options": [
+        "Teenagers do not understand that risky actions are dangerous until they reach adulthood",
+        "Reward systems mature before self-control systems, and peers increase the reward value of risk",
+        "The teenage brain is fully mature by 13, so risk-taking is purely a matter of character",
+        "Risk-taking is caused only by hormones and has nothing to do with the social context"
+      ],
+      "answer": 1,
+      "why": "'Dual-systems' models propose that reward sensitivity peaks in adolescence while self-control systems mature into the mid-20s. Teens often *know* the risks; in Gardner and Steinberg's study, risky choices rose sharply when peers were present. The model is useful but debated in detail; brain maturation is gradual, not a switch.",
+      "day": 8
+    },
+    {
+      "id": "dev-032",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 68-year-old retired engineer is slower than before on unfamiliar puzzles but is better than ever at explaining engineering concepts. This pattern matches which distinction?",
+      "options": [
+        "Fluid ability declines from early adulthood; crystallised ability holds or grows",
+        "All forms of intelligence decline together at the same rate after about age 25",
+        "Intelligence is fixed in adulthood, so the slowing must reflect illness or low effort",
+        "Crystallised intelligence declines first with age, while fluid intelligence improves"
+      ],
+      "answer": 0,
+      "why": "Cattell and Horn distinguished **fluid** intelligence (solving new problems, speed) from **crystallised** intelligence (knowledge and skills built up over time). Fluid abilities typically decline gradually from early adulthood, while vocabulary and expertise hold up or grow until late life.",
+      "day": 8
+    },
+    {
+      "id": "dev-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "Older adults often narrow their social circles to a few close, meaningful relationships and report fairly stable or even improved emotional well-being. Which theory explains this?",
+      "options": [
+        "Disengagement theory of inevitable decline",
+        "Erikson's industry vs inferiority stage",
+        "Piaget's formal operational stage",
+        "Socioemotional selectivity theory"
+      ],
+      "answer": 3,
+      "why": "Carstensen's **socioemotional selectivity theory** proposes that when time feels limited, people prioritise emotionally meaningful goals and relationships. Related research describes a 'positivity effect' in older adults' attention and memory. It is a choice about priorities, not simply withdrawal.",
+      "day": 8
+    },
+    {
+      "id": "dev-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "The English and Romanian Adoptees study (Rutter and colleagues) followed children from severely depriving Romanian institutions. Which finding is accurate?",
+      "options": [
+        "All children recovered completely within a year of adoption, regardless of when they were adopted",
+        "No children showed meaningful recovery after adoption, whatever their age when they left the institution",
+        "The age at adoption made no difference; all children followed the same developmental path afterwards",
+        "Early adoptees (under about 6 months) largely caught up; longer deprivation often had lasting effects"
+      ],
+      "answer": 3,
+      "why": "The ERA study found a strong effect of **duration** of deprivation: early adoption (under 6 months) predicted much better outcomes, while longer deprivation predicted more persistent problems in many children. Variation was large. This supports a **sensitive period** idea (a window of greater influence) rather than an absolute critical period.",
+      "day": 8
+    },
+    {
+      "id": "dev-035",
+      "type": "mcq",
+      "level": 1,
+      "q": "Konrad Lorenz found that newly hatched goslings followed the first moving object they saw, even Lorenz himself. This is called:",
+      "options": [
+        "Social referencing",
+        "Scaffolding",
+        "Imprinting",
+        "Conservation"
+      ],
+      "answer": 2,
+      "why": "**Imprinting** is a rapid form of attachment in some birds, occurring in a limited early window. Bowlby borrowed the idea of an evolved attachment system from ethology, but human attachment develops more slowly and flexibly than imprinting.",
+      "day": 8
+    },
+    {
+      "id": "dev-036",
+      "type": "mcq",
+      "level": 3,
+      "q": "A cross-sectional study tests 30-year-olds and 70-year-olds in 2025 and finds the older group scores lower on a reasoning test. Before concluding that ageing causes the decline, what is the main problem?",
+      "options": [
+        "Longitudinal studies always show bigger declines, so this cross-sectional result must be too small",
+        "Cohort effects: the groups grew up with different schooling, health and test experience",
+        "Cross-sectional designs cannot measure intelligence at all, only personality and mood",
+        "The sample is too large, so even tiny meaningless differences become statistically significant"
+      ],
+      "answer": 1,
+      "why": "Cross-sectional designs compare *different* people of different ages, so age is confounded with **generation** (cohort). Schaie's Seattle Longitudinal Study showed that declines look smaller and later when the same people are followed over time. Longitudinal designs have their own problems (dropout, practice effects).",
+      "day": 8
+    },
+    {
+      "id": "dev-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "In the Sally-Anne task, a child watches Sally hide a marble in a basket and leave; Anne moves it to a box. Asked where Sally will look, most 3-year-olds say 'the box' and most 4 to 5-year-olds say 'the basket'. What ability does passing show?",
+      "options": [
+        "Object permanence for hidden items",
+        "Conservation of number and volume",
+        "Formal operational reasoning",
+        "Theory of mind"
+      ],
+      "answer": 3,
+      "why": "Passing a **false-belief** task shows **theory of mind**: understanding that other people's beliefs can differ from reality and from your own. It typically appears around age 4 on verbal tasks (Wimmer & Perner 1983). Some non-verbal studies suggest earlier implicit understanding, though replications are mixed.",
+      "day": 8
+    },
+    {
+      "id": "dev-038",
+      "type": "mcq",
+      "level": 3,
+      "q": "Asked why someone should not steal medicine for a dying spouse, a person replies, 'Because laws keep society running; if everyone broke them, there would be chaos.' In Kohlberg's scheme this reasoning is mainly:",
+      "options": [
+        "Conventional (law-and-order orientation)",
+        "Formal operational",
+        "Postconventional (universal ethical principles)",
+        "Preconventional (avoiding punishment)"
+      ],
+      "answer": 0,
+      "why": "Kohlberg judged the **reasoning**, not the answer. Upholding law to keep social order is **conventional** (stage 4). Fear of punishment is preconventional; reasoning from principles that can override law is postconventional. Gilligan (1982) criticised the scheme for underweighting an ethic of care, and cross-cultural work found the higher stages rare outside Western, educated samples.",
+      "day": 8
+    },
+    {
+      "id": "dev-039",
+      "type": "mcq",
+      "level": 1,
+      "q": "Ngozi is organised, keeps careful to-do lists, meets every deadline and thinks before acting. Which Big Five trait is she likely high in?",
+      "options": [
+        "Openness to experience",
+        "Conscientiousness",
+        "Extraversion",
+        "Agreeableness"
+      ],
+      "answer": 1,
+      "why": "The Big Five (OCEAN: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism; McCrae & Costa) describe broad trait dimensions. **Conscientiousness** covers organisation, self-discipline, reliability and planning.",
+      "day": 9
+    },
+    {
+      "id": "dev-040",
+      "type": "mcq",
+      "level": 1,
+      "q": "A colleague loves parties, talks easily to strangers, seeks excitement and feels energised by busy social settings. Which Big Five trait is high?",
+      "options": [
+        "Conscientiousness",
+        "Openness to experience",
+        "Neuroticism",
+        "Extraversion"
+      ],
+      "answer": 3,
+      "why": "**Extraversion** includes sociability, assertiveness, positive emotion and excitement-seeking. Introverts are not necessarily shy or anxious; that link belongs to neuroticism. Shyness and introversion are different things.",
+      "day": 9
+    },
+    {
+      "id": "dev-041",
+      "type": "mcq",
+      "level": 2,
+      "q": "Femi worries a lot, gets upset easily, has frequent mood swings and feels stressed by small setbacks. In Big Five terms he is likely:",
+      "options": [
+        "Low in agreeableness and warmth",
+        "Low in openness to experience",
+        "High in conscientiousness",
+        "High in neuroticism"
+      ],
+      "answer": 3,
+      "why": "**Neuroticism** is the tendency to experience negative emotions such as anxiety, sadness and irritability. It is a normal trait dimension, not a diagnosis, though very high scores are a risk factor for anxiety and depression. Low agreeableness means being critical, competitive or cold, not anxious.",
+      "day": 9
+    },
+    {
+      "id": "dev-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "An HR manager asks which Big Five trait most consistently predicts job performance across many different kinds of jobs. Based on meta-analyses (e.g. Barrick & Mount 1991), the best answer is:",
+      "options": [
+        "Extraversion",
+        "Openness to experience",
+        "Conscientiousness",
+        "Neuroticism"
+      ],
+      "answer": 2,
+      "why": "Barrick and Mount found **conscientiousness** predicted performance across all job groups studied, although the effect size is modest (correlations around .2). Extraversion predicted performance mainly in sales and management roles. Personality tests add some value to selection but are far from perfect predictors.",
+      "day": 9
+    },
+    {
+      "id": "dev-043",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which behaviour pattern is most typical of high openness to experience?",
+      "options": [
+        "Keeping a tidy desk and sticking to familiar routines",
+        "Seeking out new ideas, art and unfamiliar experiences",
+        "Being warm, trusting and cooperative with colleagues",
+        "Staying calm and even-tempered under heavy pressure"
+      ],
+      "answer": 1,
+      "why": "**Openness** covers curiosity, imagination, aesthetic interest and willingness to consider new ideas. It is the Big Five trait most related to creativity and, modestly, to some measures of intelligence. Tidiness is conscientiousness, warmth is agreeableness, calmness is low neuroticism.",
+      "day": 9
+    },
+    {
+      "id": "dev-044",
+      "type": "mcq",
+      "level": 3,
+      "q": "A security team wants a validated personality model that includes a separate factor for sincerity, fairness, greed-avoidance and modesty, because these relate to exploitation and workplace deviance. Which model fits?",
+      "options": [
+        "The Myers-Briggs Type Indicator",
+        "HEXACO, which adds Honesty-Humility to the five dimensions",
+        "Freud's id, ego and superego",
+        "Eysenck's two-factor model (extraversion and neuroticism only)"
+      ],
+      "answer": 1,
+      "why": "Ashton and Lee's **HEXACO** model adds **Honesty-Humility**. Low scores relate to manipulation, unethical behaviour and Dark Triad traits. Even so, such questionnaires are easy to fake when stakes are high, so they should not be used alone to screen people for insider risk.",
+      "day": 9
+    },
+    {
+      "id": "dev-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "A manager flatters people he does not respect, plans long-term schemes to get ahead, and believes 'everyone can be used if you know how'. Which Dark Triad trait does this best describe?",
+      "options": [
+        "Grandiose narcissism",
+        "Psychopathy",
+        "Machiavellianism",
+        "Neuroticism (emotional instability)"
+      ],
+      "answer": 2,
+      "why": "The Dark Triad (Paulhus & Williams 2002) is **narcissism**, **Machiavellianism** and **psychopathy**, measured as normal-range traits. Machiavellianism centres on cynical, strategic manipulation. Psychopathy adds impulsivity and callousness; narcissism centres on grandiosity and need for admiration.",
+      "day": 9
+    },
+    {
+      "id": "dev-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague constantly seeks admiration, feels entitled to special treatment, and reacts with rage to mild criticism. A team member says, 'He has narcissistic personality disorder.' What is the most accurate response?",
+      "options": [
+        "The colleague definitely has narcissistic personality disorder, because rage at criticism is the defining sign",
+        "These behaviours describe Machiavellianism rather than narcissism, so the label is simply the wrong trait",
+        "These suggest high trait narcissism; a disorder diagnosis needs a clinician's assessment of pervasive impairment",
+        "Narcissism is a clinical concept only, so it cannot be used to describe behaviour in ordinary workplaces"
+      ],
+      "answer": 2,
+      "why": "Dark Triad traits are **dimensional**: everyone falls somewhere on them. **Narcissistic personality disorder** is a clinical diagnosis (DSM-5-TR) requiring a pervasive, impairing pattern assessed by a professional. Armchair diagnosis is unreliable and can be unfair. Describe behaviour, not labels.",
+      "day": 9
+    },
+    {
+      "id": "dev-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which cluster of features best describes subclinical psychopathy in Dark Triad research?",
+      "options": [
+        "Grandiosity, entitlement and a need to be admired",
+        "Impulsivity, callousness and low remorse",
+        "Careful long-term scheming and cynicism about others",
+        "High anxiety, guilt and fear of punishment"
+      ],
+      "answer": 1,
+      "why": "Subclinical **psychopathy** combines **callousness** (low empathy and remorse) with **impulsivity** and thrill-seeking. Machiavellians are thought to be more strategic and patient; narcissists more focused on admiration. High anxiety and guilt are roughly the opposite of the psychopathic profile.",
+      "day": 9
+    },
+    {
+      "id": "dev-048",
+      "type": "mcq",
+      "level": 3,
+      "q": "Researchers have proposed adding a fourth trait to the Dark Triad, making a 'Dark Tetrad'. Buckels and colleagues (2014), for example, linked it to enjoying online trolling. Which trait?",
+      "options": [
+        "Introversion",
+        "Low openness to experience",
+        "Everyday sadism",
+        "Neuroticism (emotional instability)"
+      ],
+      "answer": 2,
+      "why": "**Everyday sadism** is taking pleasure in others' suffering in ordinary life (e.g. enjoying cruelty in games or online). Buckels, Trapnell and Paulhus (2014) found it among the strongest correlates of self-reported trolling. Like the other dark traits, it is measured on a continuum in normal populations.",
+      "day": 9
+    },
+    {
+      "id": "dev-049",
+      "type": "mcq",
+      "level": 3,
+      "q": "A start-up founder wants every job applicant to take a free online 'Dark Triad test' and reject anyone who scores high in psychopathy. What is the strongest objection?",
+      "options": [
+        "Dark Triad traits do not exist as measurable constructs, so the test measures nothing at all",
+        "High scorers on psychopathy always make the best employees, so they should be hired, not rejected",
+        "Such scales are not validated for individual hiring, are easy to fake and risk unfair rejections",
+        "The only problem is that the test is free; a paid commercial version would be valid for screening"
+      ],
+      "answer": 2,
+      "why": "Short Dark Triad measures are useful for **group-level research**, but self-report in selection invites faking, and false positives could unfairly exclude people. Using unvalidated tests can also create discrimination risk. Better: structured interviews, work samples, references and good controls (e.g. least privilege) that limit harm from any one person.",
+      "day": 9
+    },
+    {
+      "id": "dev-050",
+      "type": "mcq",
+      "level": 1,
+      "q": "A friend says his MBTI result shows he is an 'INTJ' for life. What is the best-known evidence problem with the MBTI?",
+      "options": [
+        "Many people get a different type on retest within weeks, and types predict performance poorly",
+        "It measures traits on fine continuous scales, which makes its results too precise to interpret",
+        "It is illegal to use in organisations in most countries because of its discriminatory questions",
+        "It was created by a team of neuroscientists from brain scans, so it ignores behaviour"
+      ],
+      "answer": 0,
+      "why": "Pittenger (1993; 2005) reviewed studies showing that many people, often cited as up to about half, receive a different type on retest within weeks. The MBTI also has weak evidence for predicting performance. The Big Five has far stronger reliability and validity evidence. The MBTI is popular and can start conversations, but it is not a strong scientific tool.",
+      "day": 9
+    },
+    {
+      "id": "dev-051",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why does sorting people into MBTI 'types' (for example 'E' or 'I') throw away information?",
+      "options": [
+        "Because personality traits are perfectly bimodal, with two clear peaks the MBTI misses",
+        "Because the MBTI has far too many categories for people to remember their own type",
+        "Because MBTI types are partly based on blood groups rather than on questionnaire answers",
+        "Most people score near the middle, so a cut-off splits similar people into opposite types"
+      ],
+      "answer": 3,
+      "why": "Traits like extraversion are distributed roughly **normally**, with most people near the middle. Forcing a **dichotomy** means two people with almost identical scores can be labelled opposites, while two people far apart can share a label. Dimensional models (Big Five, HEXACO) keep the scores.",
+      "day": 9
+    },
+    {
+      "id": "dev-052",
+      "type": "mcq",
+      "level": 2,
+      "q": "Students are each given the 'same' personality profile, told it is personalised, and most rate it as highly accurate. What does this demonstrate?",
+      "options": [
+        "The Barnum (Forer) effect",
+        "High test-retest reliability of the profile",
+        "Strong construct validity of the profile",
+        "The fundamental attribution error"
+      ],
+      "answer": 0,
+      "why": "Forer (1949) gave students identical horoscope-style descriptions; they rated them as very accurate. Statements like 'you have a need for others to like you' apply to almost everyone. Fortune tellers, cold readers and some online quizzes use this. Rating a report as 'accurate' is not evidence of validity.",
+      "day": 9
+    },
+    {
+      "id": "dev-053",
+      "type": "mcq",
+      "level": 3,
+      "q": "A friend says, 'Personality traits are a myth. Sam is shy at work but loud at football.' Which reply best reflects the person-situation debate?",
+      "options": [
+        "Your friend is correct; Mischel's 1968 review proved that personality traits do not really exist",
+        "Traits weakly predict single acts but predict averages well, and people show stable if-then patterns",
+        "Situations have no effect on behaviour; Sam's loudness at football must be a measurement error",
+        "Personality is entirely genetic, so the situation cannot change how shy or loud Sam is"
+      ],
+      "answer": 1,
+      "why": "Mischel (1968) noted that traits correlate only about .30 with single behaviours. But **aggregating** behaviour across occasions raises prediction a lot (Epstein 1979), and Mischel and Shoda (1995) described stable **if-then signatures** (e.g. 'if at work, quiet; if with friends, loud'). Modern views see person and situation interacting.",
+      "day": 9
+    },
+    {
+      "id": "dev-054",
+      "type": "mcq",
+      "level": 2,
+      "q": "Large studies (e.g. Roberts et al. 2006 meta-analysis) show typical personality change across adulthood. Which pattern is most accurate?",
+      "options": [
+        "Conscientiousness and agreeableness tend to rise and neuroticism to fall",
+        "Personality is completely fixed after age 7 and shows no change in adulthood",
+        "On average people become more neurotic and less agreeable as they get older",
+        "Personality changes randomly across adulthood, with no average trends at all"
+      ],
+      "answer": 0,
+      "why": "Rank-order stability increases with age, but **mean-level** changes occur, especially in young adulthood: people on average become more conscientious, more agreeable and emotionally stable. Work, relationships and deliberate effort can shift traits a little. Change is not fixed at any age.",
+      "day": 9
+    },
+    {
+      "id": "dev-055",
+      "type": "mcq",
+      "level": 2,
+      "q": "Twin studies estimate the heritability of Big Five traits at roughly 40 to 50 percent. What does this mean?",
+      "options": [
+        "The traits are fixed at birth and cannot be changed by experience or effort later",
+        "Specific personality genes have been identified that together explain half of each trait",
+        "About half of each person's personality comes from their genes and half from upbringing",
+        "About 40 to 50 percent of the variation between people is linked to genetic differences"
+      ],
+      "answer": 3,
+      "why": "**Heritability** is a population statistic about differences between people in a specific population and environment. It says nothing about how much of *your* trait is 'genetic', and it does not mean unchangeable. Specific genes found so far each explain tiny amounts of variance.",
+      "day": 9
+    },
+    {
+      "id": "dev-056",
+      "type": "mcq",
+      "level": 3,
+      "q": "A blogger says, 'IQ is highly heritable, so schooling and nutrition can't raise it.' What is the main error?",
+      "options": [
+        "Heritability only applies to animals bred in laboratories, not to human populations",
+        "IQ has zero heritability in twin studies, so the blogger's premise is simply false",
+        "Heritable does not mean fixed: height is heritable, yet it rose with better nutrition",
+        "Heritability means a trait is caused entirely by a single gene passed down in families"
+      ],
+      "answer": 2,
+      "why": "Heritability tells you how much of the variation is linked to genes **within a given environment**. If the whole environment improves, average levels can still rise; height and IQ (the Flynn effect) both rose across the 20th century. Phenylketonuria (PKU) is genetic, yet a diet prevents its effects.",
+      "day": 9
+    },
+    {
+      "id": "dev-057",
+      "type": "mcq",
+      "level": 1,
+      "q": "A bathroom scale always shows exactly 2 kg more than your true weight, every time. In psychometric terms the scale is:",
+      "options": [
+        "Reliable but not valid",
+        "Neither reliable nor valid",
+        "Valid but not reliable",
+        "Both reliable and valid"
+      ],
+      "answer": 0,
+      "why": "**Reliability** = consistency. **Validity** = measuring what it claims to measure, accurately. A scale that is consistently wrong is reliable but not valid. A test can be reliable without being valid, but it cannot be valid if it is not reliable.",
+      "day": 9
+    },
+    {
+      "id": "dev-058",
+      "type": "mcq",
+      "level": 1,
+      "q": "A team gives a new resilience questionnaire to the same staff twice, three weeks apart, and finds scores correlate at .85. Which property have they measured?",
+      "options": [
+        "Predictive validity for later outcomes",
+        "Face validity of the items",
+        "Test-retest reliability",
+        "Inter-rater reliability between scorers"
+      ],
+      "answer": 2,
+      "why": "**Test-retest reliability** checks whether scores are stable over time for a trait that should not change much. Inter-rater reliability concerns agreement between different scorers. Predictive validity would require linking scores to a later outcome.",
+      "day": 9
+    },
+    {
+      "id": "dev-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "A researcher checks whether the 20 items of an anxiety questionnaire all tend to correlate with each other, reporting Cronbach's alpha = .88. What does alpha mainly indicate?",
+      "options": [
+        "Internal consistency of the items",
+        "That the questionnaire predicts a later clinical diagnosis",
+        "That the questionnaire has no measurement error at all",
+        "Agreement between two clinicians scoring the same person"
+      ],
+      "answer": 0,
+      "why": "**Cronbach's alpha** estimates **internal consistency**. Values around .70 to .90 are usually acceptable. A high alpha does not prove the test measures *anxiety* (that is validity), and very high values can mean redundant items.",
+      "day": 9
+    },
+    {
+      "id": "dev-060",
+      "type": "mcq",
+      "level": 2,
+      "q": "Graduate aptitude test scores collected at hiring are found to correlate with supervisor ratings of performance two years later. This is evidence of:",
+      "options": [
+        "Test-retest reliability over two years",
+        "Face validity in the eyes of managers",
+        "Internal consistency of the test items",
+        "Predictive validity"
+      ],
+      "answer": 3,
+      "why": "**Criterion validity** asks whether test scores relate to an outside outcome. When the outcome is measured later, it is **predictive validity**. Measured at the same time, it is concurrent validity. Both are part of the broader case for construct validity.",
+      "day": 9
+    },
+    {
+      "id": "dev-061",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 'leadership potential' quiz is full of questions that obviously sound like leadership ('Do you like taking charge?'). Managers like it, but scores do not predict who performs well as a leader. The quiz has:",
+      "options": [
+        "Strong predictive validity but low face validity",
+        "Face validity but poor criterion validity",
+        "Strong construct validity",
+        "Perfect reliability, so it must be valid"
+      ],
+      "answer": 1,
+      "why": "**Face validity** is just whether a test *looks* right to non-experts. It helps acceptance but is not scientific evidence. What matters is whether scores relate to real outcomes and to theoretically related measures. Obvious items are also easy to fake.",
+      "day": 9
+    },
+    {
+      "id": "dev-062",
+      "type": "mcq",
+      "level": 1,
+      "q": "Most modern IQ tests are scaled to a mean of 100 and a standard deviation of 15. Roughly what share of people score 130 or above?",
+      "options": [
+        "About 15 percent",
+        "About 30 percent",
+        "About 50 percent",
+        "About 2 percent"
+      ],
+      "answer": 3,
+      "why": "130 is two standard deviations above the mean. In a normal distribution about 95 percent of people fall within two SDs, leaving about 2.3 percent above 130 and 2.3 percent below 70. IQ scores are **norm-referenced**: they show rank relative to a reference group.",
+      "day": 9
+    },
+    {
+      "id": "dev-063",
+      "type": "mcq",
+      "level": 2,
+      "q": "Across hundreds of datasets, people who do well on vocabulary tests also tend to do well on spatial, memory and reasoning tests. What does this 'positive manifold' support?",
+      "options": [
+        "Spearman's idea of a general intelligence factor (g)",
+        "Gardner's theory that abilities are completely independent",
+        "Learning-styles theory",
+        "The claim that IQ tests measure only motivation"
+      ],
+      "answer": 0,
+      "why": "Spearman (1904) noticed that scores on different mental tests are all positively correlated, and proposed a **general factor, g**. Modern models (e.g. Cattell-Horn-Carroll) keep g at the top with more specific abilities below. The positive manifold is one of the most replicated findings in psychology.",
+      "day": 9
+    },
+    {
+      "id": "dev-064",
+      "type": "mcq",
+      "level": 2,
+      "q": "A school advertises that it identifies each pupil's 'intelligence type' (musical, bodily, interpersonal, etc.) and teaches only through that type. What is the best evaluation?",
+      "options": [
+        "Evidence for separate intelligences is weak, and teaching to a 'type' resembles the learning-styles myth",
+        "This is strongly supported; brain scans have found a separate dedicated region for each intelligence",
+        "It is valid because Gardner proved that traditional IQ tests measure nothing useful about children",
+        "It is the standard method recommended by most intelligence researchers and school inspectors"
+      ],
+      "answer": 0,
+      "why": "Gardner's theory has been influential in education, but critics note that most 'intelligences' correlate with g or are better called talents, and there are few validated tests of them (e.g. Waterhouse 2006). Matching teaching to a preferred style has failed experimental tests (Pashler et al. 2008). Varied teaching is good; type-labelling is not evidence-based.",
+      "day": 9
+    },
+    {
+      "id": "dev-065",
+      "type": "mcq",
+      "level": 3,
+      "q": "IQ test raw scores rose by about 3 points per decade in many countries during the 20th century (the Flynn effect). Which conclusion is best supported?",
+      "options": [
+        "Human genes for intelligence changed rapidly across the 20th century through selection",
+        "IQ tests are meaningless, because scores that change over time cannot measure anything",
+        "Environmental factors can shift population scores, so tests need re-norming",
+        "Each generation is born with a larger brain capacity that fully explains the rise"
+      ],
+      "answer": 2,
+      "why": "The gains were too fast to be genetic, which points to **environmental** causes (debated: education, nutrition, health, smaller families, familiarity with abstract tasks). Some countries (e.g. Norway, Denmark) have recently seen small reversals. Old norms inflate scores, which matters for high-stakes cut-offs.",
+      "day": 9
+    },
+    {
+      "id": "dev-066",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which task most purely taps fluid intelligence?",
+      "options": [
+        "Completing an unfamiliar abstract matrix puzzle",
+        "Recalling engineering formulas learned at university",
+        "Defining difficult words such as 'ephemeral'",
+        "Answering general-knowledge questions about history"
+      ],
+      "answer": 0,
+      "why": "**Fluid intelligence** is solving new problems without relying on learned knowledge; Raven's Progressive Matrices are a classic measure. Vocabulary, general knowledge and learned formulas tap **crystallised** intelligence.",
+      "day": 9
+    },
+    {
+      "id": "dev-067",
+      "type": "mcq",
+      "level": 3,
+      "q": "A consultant gives a vocabulary-heavy IQ test, normed on UK children, to rural Nigerian children who mainly speak Igbo at home, and reports that many have 'low intelligence'. What is the core psychometric problem?",
+      "options": [
+        "The norms and content do not fit this group, so the scores may not mean the same thing",
+        "IQ tests cannot be translated or adapted into any African language, so testing is impossible",
+        "The children's low scores show the test is highly valid, because it separates groups clearly",
+        "The only real problem is that the test was too short to give a reliable score for each child"
+      ],
+      "answer": 0,
+      "why": "Valid comparison needs **measurement invariance**: the test must measure the same construct in the same way across groups. Language, schooling, familiarity with testing and norms from another population all threaten this. Good practice uses adapted, locally normed tests and is cautious with any cross-cultural score comparison.",
+      "day": 9
+    },
+    {
+      "id": "dev-068",
+      "type": "mcq",
+      "level": 2,
+      "q": "Steele and Aronson (1995) reported that reminding people of a negative stereotype about their group lowered their test scores ('stereotype threat'). What is the most accurate summary of the evidence today?",
+      "options": [
+        "The idea is plausible, but large replications find smaller, less consistent effects",
+        "It is one of the most robust effects in psychology and fully explains group differences in scores",
+        "It has been proven impossible, because test performance cannot be affected by beliefs",
+        "It works reliably only for numerical tests and never affects verbal or memory tests"
+      ],
+      "answer": 0,
+      "why": "Early studies found sizeable effects, but later large replications (e.g. Finnigan & Corker 2016) and meta-analyses correcting for publication bias (e.g. Flore & Wicherts 2015) suggest effects are smaller and less reliable. Steele and Aronson never claimed it explains all group gaps. Treat it as a debated effect.",
+      "day": 9
+    },
+    {
+      "id": "dev-069",
+      "type": "mcq",
+      "level": 1,
+      "q": "Why must an IQ or personality test be given in the same way to everyone, with the same instructions, timing and scoring rules?",
+      "options": [
+        "It removes the need to compare scores with a norm group at all",
+        "It makes scores comparable with each other and with the norm group",
+        "It makes the test more interesting and less stressful for candidates",
+        "It guarantees that the test is valid for every purpose it is used for"
+      ],
+      "answer": 1,
+      "why": "**Standardisation** means uniform administration and scoring. Without it, differences could come from how the test was given rather than from the person. It supports reliability and fair comparison but does not, by itself, prove validity.",
+      "day": 9
+    },
+    {
+      "id": "dev-070",
+      "type": "mcq",
+      "level": 3,
+      "q": "A hiring manager asks which methods have the best evidence for predicting job performance. Which summary best reflects recent research (e.g. Sackett et al. 2022 re-analysis)?",
+      "options": [
+        "Personality type indicators such as the MBTI are the gold standard for predicting job performance",
+        "Graphology (handwriting analysis) and astrology are as predictive as structured interviews",
+        "Structured interviews and work samples are strong, ability tests moderate, unstructured interviews weak",
+        "Unstructured 'gut feel' interviews by experienced managers outperform all other selection methods"
+      ],
+      "answer": 2,
+      "why": "Schmidt and Hunter (1998) ranked general mental ability at the top; Sackett and colleagues (2022) corrected for over-adjustment of range restriction and found **structured interviews** at the top and cognitive tests lower but still useful. Unstructured interviews do worse; graphology has essentially no validity. Combining methods helps, but adverse impact must be monitored.",
+      "day": 9
+    }
+  ]
+}

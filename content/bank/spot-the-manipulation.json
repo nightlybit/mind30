@@ -1,0 +1,767 @@
+{
+  "category": "spot-the-manipulation",
+  "title": "Spot the manipulation",
+  "group": "Skills",
+  "about": "Read a short message, email, chat, call or conversation and name the tactic or red flag: urgency, authority, scarcity, reciprocity, gaslighting, DARVO, love-bombing, foot-in-the-door, pretext inconsistencies, lookalike senders, deepfakes and common scam scripts. Useful for security awareness, fraud prevention, counselling, HR and everyday self-protection. All organisations and people are fictional.",
+  "tips": [
+    "Ask: what feeling is this message trying to create (fear, excitement, obligation, guilt)? That usually names the lever.",
+    "Urgency + secrecy + unusual payment method (gift cards, crypto, 'safe account') = stop and verify.",
+    "Verify through a separate channel you already know (number on your card, known contact), never one the message supplies.",
+    "Read codes and links carefully: what the message says it is for often contradicts what it actually does.",
+    "In relationships, look for patterns over time (isolation, denial of events, victim reversal), not one-off arguments.",
+    "Voice and video can be faked; trust process controls (call-back, dual approval) over recognising a face or voice."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "spt-001",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Email from 'Brightfield Bank Security':\n\"Your account will be SUSPENDED in 2 hours due to unusual activity. Click the link below immediately to verify your details or lose access permanently.\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Urgency (artificial time pressure)",
+        "Reciprocity (repaying a past favour)",
+        "Social proof (following what others do)",
+        "Foot-in-the-door (small ask, then bigger ask)"
+      ],
+      "answer": 0,
+      "why": "A tight deadline plus a threat pushes you into fast, System 1 thinking so you skip checking. Defence: slow down and contact the bank via its official app or the number on your card, never the link."
+    },
+    {
+      "id": "spt-002",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Phone call: \"Hello, this is Inspector Danjuma from the Federal Revenue Office. There is a warrant for your arrest over unpaid tax. You must pay a settlement today using gift cards to avoid being detained.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "The caller stayed calm and polite throughout",
+        "Gift-card payment demanded by an 'official'",
+        "The call is about unpaid income tax",
+        "The caller gave a name and a rank"
+      ],
+      "answer": 1,
+      "why": "No real tax authority or police force takes payment in gift cards. Gift cards are favoured by scammers because they are fast and hard to trace. The 'authority + threat + unusual payment' pattern is a classic government-impersonation scam."
+    },
+    {
+      "id": "spt-003",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Text message: \"Only 3 places left on the Dalewood Crypto Masterclass! Prices double at midnight. 400 people signed up this week!\"",
+      "q": "Which TWO influence principles are combined here?",
+      "options": [
+        "Unity and authority",
+        "Commitment and liking",
+        "Authority and reciprocity",
+        "Scarcity and social proof"
+      ],
+      "answer": 3,
+      "why": "'Only 3 left' and 'prices double' trigger **scarcity**; '400 people signed up' triggers **social proof** (Cialdini). Real offers rarely need both under a midnight deadline."
+    },
+    {
+      "id": "spt-004",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Chat with a new online contact, week 1:\n\"I've never felt this connected to anyone so fast. You're my soulmate. I told my mum about you already. I want to spend my life with you.\"",
+      "q": "Which manipulation pattern does this early stage most resemble?",
+      "options": [
+        "Love-bombing (overwhelming early affection)",
+        "DARVO (deny, attack, reverse victim and offender)",
+        "Gaslighting (making you doubt your memory)",
+        "Door-in-the-face (big ask first, then a smaller one)"
+      ],
+      "answer": 0,
+      "why": "**Love-bombing** is an overwhelming flood of affection and future-talk very early, creating intense attachment before trust is earned. It is common in coercive relationships and in romance scams before the first request for money."
+    },
+    {
+      "id": "spt-005",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Partner, after Ade says she saw a message on his phone:\n\"That never happened. You're imagining things again. You've always been forgetful. Maybe you should see someone about your memory.\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Reciprocity (making her feel she owes him)",
+        "Scarcity (implying she could lose him soon)",
+        "Love-bombing (overwhelming her with affection)",
+        "Gaslighting (making her doubt her own memory)"
+      ],
+      "answer": 3,
+      "why": "**Gaslighting** makes a person doubt their own memory or perception (term from the 1938 play *Gas Light*). Warning signs: denial of clear events, attacking the person's reliability, and suggesting they are unwell. Keeping records and trusted outside perspectives help."
+    },
+    {
+      "id": "spt-006",
+      "type": "mcq",
+      "level": 2,
+      "passage": "After Kemi says a colleague harassed her, he replies:\n\"I never did anything. Honestly, I'm the one being bullied here. She's trying to ruin my career with lies.\"",
+      "q": "Which pattern does this match?",
+      "options": [
+        "Pretexting (inventing a cover story to get access)",
+        "Foot-in-the-door (small ask, then bigger ask)",
+        "Love-bombing (flooding the target with praise)",
+        "DARVO (deny, attack, reverse victim and offender)"
+      ],
+      "answer": 3,
+      "why": "Jennifer Freyd described **DARVO**: deny the behaviour, attack the person raising it, and reverse who is the victim. Recognising it helps investigators and bystanders not be swayed by the performance."
+    },
+    {
+      "id": "spt-007",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Email: \"Hi, it's Ruth, CEO. I'm in a meeting and can't talk. I need you to buy six 50,000-naira gift cards for client gifts right now and send me the codes. Keep this between us.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "It refers to buying gifts for the firm's clients",
+        "The amount requested is a suspiciously round number of cards",
+        "An odd request with secrecy and an excuse not to talk",
+        "The CEO signed off using only her first name"
+      ],
+      "answer": 2,
+      "why": "This is a classic **CEO fraud / BEC** pattern: authority + urgency + secrecy + a channel you can't verify. Defence: verify through a separate known channel (call her known number, ask her PA). Policy should forbid gift-card purchases by email request."
+    },
+    {
+      "id": "spt-008",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Email from 'Kestrel Logistics' accounts team:\n\"Please note our bank details have changed. Use the new account for invoice #4471, due today. Our old account is frozen for audit.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "The message is short and has no attachments",
+        "A change of payment details by email, with a deadline",
+        "The supplier is one the company already works with regularly",
+        "The email quotes a specific invoice number, #4471"
+      ],
+      "answer": 1,
+      "why": "Payment-redirection (a BEC type) relies on a real supplier relationship, sometimes from a compromised mailbox. Any bank-detail change should be verified by calling a number already on file, never one in the email. The FBI's IC3 reports BEC among the costliest internet crimes."
+    },
+    {
+      "id": "spt-009",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Email apparently from 'Norvale Health' IT. The display name is correct, but the sender's address swaps the lowercase 'l' in Norvale for a capital 'I', and the link text says Norvale while hovering shows a different domain.",
+      "q": "What is the key technical red flag?",
+      "options": [
+        "The message claims to come from the internal IT department",
+        "A lookalike sender domain and link text that hides the real address",
+        "The email carries Norvale's logo and the standard IT signature block",
+        "It arrived during normal working hours on a weekday morning"
+      ],
+      "answer": 1,
+      "why": "Lookalikes swap similar characters ('rn' for 'm', 'I' for 'l', extra hyphens). Display names can say anything. Hover to check the real destination, and report suspicious messages rather than clicking."
+    },
+    {
+      "id": "spt-010",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Caller: \"Hi, I'm from the IT help desk. We're seeing errors on your account. I'll just need you to read me the 6-digit code that has just come to your phone.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "Claiming to work for the internal IT help desk",
+        "Using a friendly, casual tone on a work call",
+        "Saying they have seen repeated errors on your account",
+        "Asking you to read out a one-time MFA code"
+      ],
+      "answer": 3,
+      "why": "Legitimate IT staff never need your one-time code; it exists to prove *you* are logging in. Giving it hands over the account. Hang up and call the help desk on its official number."
+    },
+    {
+      "id": "spt-011",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Over two weeks, a stranger in an online forum asks Femi for small favours: first which software his company uses, then the name of his manager, then whether he could 'quickly open a file' to check it works.",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Door-in-the-face: a big request first, then a smaller one",
+        "Scarcity: implying the chance to help will soon be gone",
+        "Foot-in-the-door: small requests building to bigger ones",
+        "Love-bombing: flattering Femi until he trusts the stranger"
+      ],
+      "answer": 2,
+      "why": "Freedman and Fraser (1966) showed that agreeing to a small request increases compliance with a larger one, because people want to stay consistent. Each step also gathers OSINT for the next. Spot the pattern of escalation."
+    },
+    {
+      "id": "spt-012",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Salesperson: \"Would you sign up for our 2-year premium plan at 200,000?\" Customer: \"No.\" Salesperson: \"Okay, how about just the 1-month trial at 15,000?\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Door-in-the-face: a refused big ask, then a smaller one",
+        "Authority: the salesperson claims expert status to persuade",
+        "Gaslighting: denying the first offer was ever made",
+        "Foot-in-the-door: a small ask first, then a bigger one"
+      ],
+      "answer": 0,
+      "why": "Cialdini et al. (1975): after refusing a big ask, people feel the smaller ask is a concession they should reciprocate. Ethical in some contexts, but know the mechanism so you judge the second offer on its own merits."
+    },
+    {
+      "id": "spt-013",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Stranger at a conference buys Grace a coffee, chats warmly, then says: \"Since I got you a coffee, could you scan me in through the staff door? My badge isn't working.\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Commitment (staying consistent)",
+        "Scarcity (limited time or supply)",
+        "Reciprocity (returning a favour)",
+        "Social proof (others are doing it)"
+      ],
+      "answer": 2,
+      "why": "Small gifts create a felt obligation to return the favour. Social engineers use it before a request. Defence: kindness is fine, but access decisions follow policy: direct them to reception or security."
+    },
+    {
+      "id": "spt-014",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Video call: the 'finance director' asks an employee to make several urgent transfers. The face looks right but the lips occasionally lag the voice, the director refuses to turn their head when asked, and says 'the connection is bad, just proceed'.",
+      "q": "What should the employee recognise?",
+      "options": [
+        "Lip-sync lag suggests the director is unwell and needs help fast",
+        "Possible deepfake cues; verify via a separate known channel",
+        "Video calls cannot be faked convincingly, so the call is genuine",
+        "A bad connection is a normal reason to skip extra verification"
+      ],
+      "answer": 1,
+      "why": "In the widely reported Arup Hong Kong case (2024), an employee transferred about US$25 million after a video call with deepfaked colleagues. Cues include lip-sync issues and odd movement, but deepfakes are improving, so **process** (call-back, dual approval) matters more than spotting glitches."
+    },
+    {
+      "id": "spt-015",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Caller claims to be from 'Westbury Telecom' fraud team: \"We've blocked a suspicious payment. To confirm you're the real customer, please read the security code we've just texted.\" The text reads: \"Your code to add a new device to your account is 551920. Never share this code.\"",
+      "q": "Which detail most clearly reveals the scam?",
+      "options": [
+        "The caller says they work in the telecom's fraud team",
+        "The security code sent to the phone has six digits",
+        "The caller mentions a suspicious payment that has already been blocked",
+        "The text says the code adds a new device and must never be shared"
+      ],
+      "answer": 3,
+      "why": "Reading the message carefully exposes the **pretext inconsistency**: the caller's story (verification) doesn't match what the code actually does (authorising a new device). Scammers rely on you not reading closely under stress."
+    },
+    {
+      "id": "spt-016",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Message in a family WhatsApp group from an unknown number: \"Mum, it's me. I dropped my phone in water, this is my new number. Can you send 80,000 for rent urgently? I'll explain later, can't call right now.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "The money is said to be needed to pay this month's rent",
+        "The message starts by addressing the reader as 'Mum'",
+        "It was posted in the family group rather than sent privately",
+        "New number, urgent money request and no voice call"
+      ],
+      "answer": 3,
+      "why": "The 'Hi Mum' scam relies on emotion and urgency. Defence: call the child's old number or ask a question only they would know; families can agree a code word."
+    },
+    {
+      "id": "spt-017",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Recruiter on a job site: \"You're perfect for a remote 'payment processing agent' role. Just receive funds into your account and forward 90% to our partners, keeping 10% as commission.\"",
+      "q": "What is the real risk?",
+      "options": [
+        "Money-mule recruitment: laundering criminal funds, with legal risk",
+        "A pyramid scheme, which carries no legal risk for the people recruited",
+        "A legitimate fintech role paid on commission, with the usual tax risk",
+        "The only real risk is that the 10% commission is a low rate of pay"
+      ],
+      "answer": 0,
+      "why": "Money mules move stolen funds; banks close their accounts and police can prosecute. Red flags: no interview, money passing through your personal account, commission for 'transfers'. Real employers don't use staff bank accounts this way."
+    },
+    {
+      "id": "spt-018",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Post: \"Doctors HATE this! Former nurse reveals one simple trick to cure diabetes. Big Pharma is trying to ban this video - watch before it's deleted!\"",
+      "q": "Which combination of tactics is used?",
+      "options": [
+        "Foot-in-the-door followed by gaslighting the viewer",
+        "Authority alone, with no emotional pressure applied",
+        "Conspiracy framing, scarcity and a miracle cure",
+        "Reciprocity and DARVO aimed at medical professionals"
+      ],
+      "answer": 2,
+      "why": "Health-scam ads mix fake insider authority ('former nurse'), a common enemy, a simple miracle, and scarcity. No 'one trick' cures diabetes; treatment is managed with medical care."
+    },
+    {
+      "id": "spt-019",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Investment chat after weeks of friendly messages:\n\"I'll show you the platform my uncle uses. Start small, just $200. See, you've already made 30%! Now add more before the window closes.\"",
+      "q": "Which scam pattern is this?",
+      "options": [
+        "Door-in-the-face: a big request is made first, then reduced to $200",
+        "Simple phishing: the platform link steals the person's email password",
+        "Pig-butchering: trust first, then fake profits to draw bigger deposits",
+        "A legitimate tip from a friend who has done well on a real platform"
+      ],
+      "answer": 2,
+      "why": "'Pig butchering' scams 'fatten' victims with trust and fake gains shown on a fraudulent platform before they lose everything. Withdrawals are blocked with fake 'taxes' or 'fees'. Rule: an online-only contact who steers you to an investment platform is a major red flag."
+    },
+    {
+      "id": "spt-020",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Someone arrives at reception of Harlow Engineering wearing a high-vis vest and carrying a ladder: \"Here to check the fire alarms, boss called it in this morning. Where's the server room again?\" They have no work order and the facilities manager is unaware.",
+      "q": "Which combination is being exploited?",
+      "options": [
+        "Scarcity and social proof: other staff have already let them through",
+        "Love-bombing: the visitor flatters reception to gain quick trust",
+        "DARVO: the visitor accuses reception of delaying urgent safety work",
+        "Authority from uniform and props, plus a vague 'boss called it in'"
+      ],
+      "answer": 3,
+      "why": "Props and confidence create implied authority. 'Boss called it in' discourages questions. Defence: all contractors are verified against a work order and escorted; staff are empowered to say 'Let me check with facilities first.'"
+    },
+    {
+      "id": "spt-021",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A person carrying two hot coffees and a box approaches a secure door just behind an employee: \"Could you grab that? Thanks so much!\"",
+      "q": "What is this technique called?",
+      "options": [
+        "Quid pro quo (a favour for information)",
+        "Tailgating (following someone through)",
+        "Baiting (leaving a lure to be picked up)",
+        "Vishing (social engineering by phone call)"
+      ],
+      "answer": 1,
+      "why": "Full hands make holding the door feel like basic courtesy. Defence: polite challenge or offering to call the person's host; physical controls like mantraps or turnstiles help. Organisations should praise staff who challenge, not shame them."
+    },
+    {
+      "id": "spt-022",
+      "type": "mcq",
+      "level": 1,
+      "passage": "USB sticks labelled 'Salary Review 2026 - Confidential' are found in the staff car park of Marlow Foods.",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Baiting using curiosity",
+        "Reciprocity from a free gift",
+        "Tailgating into the building",
+        "Authority of a senior sender"
+      ],
+      "answer": 0,
+      "why": "**Baiting** leaves an enticing item for someone to plug in. Tischer et al. (2016) found many dropped USB drives on a campus were picked up and plugged in. Never plug in found media; hand it to IT."
+    },
+    {
+      "id": "spt-023",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Caller: \"Hi, this is Sam from the Carrow Building's IT contractor. I'm doing your quarterly survey; if you answer five quick questions about your laptop, you'll get a 20,000-naira voucher.\"",
+      "q": "Which technique is this?",
+      "options": [
+        "Gaslighting (making staff doubt their own records)",
+        "Quid pro quo (a reward in exchange for information)",
+        "Tailgating (following staff through a secure door)",
+        "Scarcity (implying the voucher offer will soon end)"
+      ],
+      "answer": 1,
+      "why": "A small reward for 'harmless' details (OS version, antivirus, VPN) helps an attacker plan. Verify surveys through internal channels; don't share system details with unverified callers."
+    },
+    {
+      "id": "spt-024",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Text: \"Hi, this is Dele from Pinecrest Bank fraud team. We've spotted a fraudulent transfer of 350,000. To protect your money, move your balance to this 'safe account' we've opened for you.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "The message uses the real name of the bank you actually use",
+        "A bank asking you to move money to a 'safe account'",
+        "The text gives a precise amount for the transfer",
+        "The sender signs off with a first name only"
+      ],
+      "answer": 1,
+      "why": "Banks never ask you to move money to protect it; 'safe account' is a classic authorised push payment (APP) scam phrase. Hang up and call the number on your card."
+    },
+    {
+      "id": "spt-025",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Fake job offer email: \"Congratulations! You have been selected for an oil-rig engineering role at Coastline Energy. To process your visa and medical, please pay a 150,000-naira processing fee.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "It names a specific engineering job title and location",
+        "It says the company will process your visa and medical",
+        "The email opens by congratulating you on your selection",
+        "Being charged a fee for a job you never interviewed for"
+      ],
+      "answer": 3,
+      "why": "Advance-fee job scams use desire and excitement. Legitimate employers do not charge candidates for offers. Check the company's official careers site and contact HR directly."
+    },
+    {
+      "id": "spt-026",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Message from a 'friend' on social media: \"Is this you in this video??\" with a link. The friend's account has posted the same message to dozens of people.",
+      "q": "What is most likely happening?",
+      "options": [
+        "The friend's account is compromised and spreading a phishing lure",
+        "It is an official safety warning sent by the platform via friends",
+        "The friend has found a genuinely funny video and wants to share it",
+        "It is a legitimate news story that the friend thinks concerns you"
+      ],
+      "answer": 0,
+      "why": "Curiosity and fear of embarrassment drive clicks. The mass-sending pattern is the giveaway. Tell the friend through another channel; don't log in through the link."
+    },
+    {
+      "id": "spt-027",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A forum post says: \"Everyone in our department already updated their payroll login through this link. You're the last one!\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Liking",
+        "Social proof",
+        "Authority",
+        "Reciprocity"
+      ],
+      "answer": 1,
+      "why": "Claiming 'everyone' did it pushes conformity. Verify through the official payroll portal you normally use."
+    },
+    {
+      "id": "spt-028",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Partner to Tola: \"If you really loved me, you wouldn't need to see your friends this weekend. They're a bad influence. I'm only saying this because I care about you.\"",
+      "q": "Which coercive-control warning sign is clearest?",
+      "options": [
+        "Isolating her from friends, framed as care",
+        "Reciprocity: reminding her of past favours",
+        "Foot-in-the-door: a small ask before a big one",
+        "Scarcity: hinting their time together is limited"
+      ],
+      "answer": 0,
+      "why": "Coercive control (recognised as an offence in England and Wales since 2015) often begins with isolating someone from support networks, presented as love or protection. A pattern of control is the warning sign, not one argument."
+    },
+    {
+      "id": "spt-029",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A vendor's email signature, tone and invoice format match previous emails exactly. The only change: the reply-to address is slightly different from the sender address.",
+      "q": "Why is this important?",
+      "options": [
+        "Replies would go to an attacker's address while the sender looks real",
+        "It is a routine mail setting with no security risk for the company",
+        "It means the message is end-to-end encrypted, so the contents are protected",
+        "It proves the vendor itself is running a deliberate fraud scheme"
+      ],
+      "answer": 0,
+      "why": "Mismatched reply-to is a common BEC trick; it can follow a compromised mailbox or spoofing. It doesn't prove the vendor is fraudulent (they may be a victim), but it warrants verification by phone before any payment action."
+    },
+    {
+      "id": "spt-030",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Caller to help desk: \"I'm the new VP of Sales, I'm boarding a flight in five minutes and I'm locked out. If you can't reset my password now, I'll miss the biggest deal of the year and I'll make sure your manager hears about it.\"",
+      "q": "Which levers are combined?",
+      "options": [
+        "Love-bombing of the help-desk agent",
+        "Reciprocity and liking toward the help desk",
+        "Authority, urgency and intimidation",
+        "Social proof and scarcity of the deal"
+      ],
+      "answer": 2,
+      "why": "Help-desk vishing has been linked to major breaches (e.g., MGM Resorts 2023). Defence: the help desk follows identity verification without exception and is backed by management when it refuses."
+    },
+    {
+      "id": "spt-031",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Pop-up on a website: \"WARNING! Your computer is infected with 5 viruses! Call 'Certified PC Support' now on this number to avoid data loss.\"",
+      "q": "What kind of scam is this?",
+      "options": [
+        "A genuine antivirus alert from the operating system",
+        "A pig-butchering scam building trust for investment",
+        "A tech-support scam using fear and fake authority",
+        "A lookalike domain hosting a fake login page"
+      ],
+      "answer": 2,
+      "why": "Real operating systems do not show pop-ups asking you to call a number. Scammers then request remote access and payment. Close the browser (use Task Manager if needed) and run your real antivirus."
+    },
+    {
+      "id": "spt-032",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Caller to a receptionist: \"Hi Joy, it's Peter from Head Office. We met at the Christmas party, remember? I need the new CFO's direct line, I've lost it.\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Door-in-the-face with a big ask",
+        "Scarcity of the CFO's time",
+        "DARVO against the receptionist",
+        "Liking and false familiarity"
+      ],
+      "answer": 3,
+      "why": "Using a name and a vague shared memory builds rapport and makes refusal feel awkward. Defence: offer to transfer through the switchboard rather than give out direct numbers."
+    },
+    {
+      "id": "spt-033",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Two emails from 'Harrowgate University' IT within a minute:\n1) \"Your mailbox will be deleted unless you re-validate.\"\n2) \"Ignore the previous message, it was a test. Please use this corrected link instead.\"",
+      "q": "What is the most likely purpose of the second email?",
+      "options": [
+        "It is a genuine correction from IT after a test was sent out by accident",
+        "To lower suspicion by seeming to fix a mistake, so the new link feels safe",
+        "It is a phishing warning reminding staff not to click on the first email",
+        "It is an automated test of the mail server's delivery speed and filters"
+      ],
+      "answer": 1,
+      "why": "A follow-up 'correction' exploits the sense that a sender who admits errors is honest. Both messages should be reported. Real IT notices come via known channels and rarely ask for credentials."
+    },
+    {
+      "id": "spt-034",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Message: \"You've won a 1,000,000-naira prize in the Bluewave Telecom promo! To claim, send a 5,000 'activation fee' first.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "Having to pay a fee to receive a prize",
+        "The prize amount is unusually large",
+        "It arrived as a text, not as an email",
+        "It names a well-known telecom company"
+      ],
+      "answer": 0,
+      "why": "Advance-fee pattern: you never have to pay to receive a genuine prize. Many 419-type scams use this structure."
+    },
+    {
+      "id": "spt-035",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A charity collector in the street says: \"Can I just ask you to sign this petition against child hunger?\" After you sign: \"Thank you! Most signers also give a small monthly donation, can I set that up?\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Gaslighting plus false urgency",
+        "Authority plus artificial scarcity",
+        "Foot-in-the-door plus social proof",
+        "Door-in-the-face plus reciprocity"
+      ],
+      "answer": 2,
+      "why": "A small commitment (signing) increases agreement to a bigger one, and 'most signers also give' adds social proof. Legitimate charities use this; the key is whether you freely want to give."
+    },
+    {
+      "id": "spt-036",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Message from 'Amara', met on a dating app 3 months ago, never on video: \"My work contract in Dubai is stuck. Customs are holding my gold shipment. If you send $2,000 for clearance, I'll fly to Lagos and we can finally be together.\"",
+      "q": "Which combination of red flags is strongest?",
+      "options": [
+        "The story involves a shipment of gold held by customs",
+        "No video contact, a crisis abroad and money tied to meeting",
+        "The person says they work abroad on a contract in Dubai",
+        "They have been chatting regularly for about three months"
+      ],
+      "answer": 1,
+      "why": "Romance scams build emotional investment, avoid live video, then present a crisis only money can fix. The promise of meeting is the hook. Talk to family or friends before sending anything, and do a reverse-image search."
+    },
+    {
+      "id": "spt-037",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Phone: \"Hello, this is the Telcom Plus porting department. We need to verify your identity before we move your number to the new SIM you requested.\" You requested nothing.",
+      "q": "What attack might this indicate?",
+      "options": [
+        "A routine customer-service identity check",
+        "A baiting attack using a free SIM offer",
+        "A SIM-swap attempt to capture your SMS codes",
+        "A tech-support scam to gain remote access to your phone"
+      ],
+      "answer": 2,
+      "why": "SIM swaps hijack your phone number to intercept SMS-based codes. Hang up, call your provider through official channels, add a port-out PIN, and use app-based or hardware MFA where possible."
+    },
+    {
+      "id": "spt-038",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Phone notifications: dozens of login approval prompts arrive at 2 a.m. for Ifeoma's work account. Then a text: \"IT here, please approve the prompt to stop the alerts.\"",
+      "q": "What attack is this?",
+      "options": [
+        "Pig butchering (investment fraud)",
+        "Tailgating (following staff in)",
+        "MFA fatigue (push bombing)",
+        "Baiting (curiosity-driven lure)"
+      ],
+      "answer": 2,
+      "why": "Attackers with a stolen password spam approval requests until the tired user taps 'Approve'. This was reported in the Uber 2022 breach. Never approve a prompt you didn't start; report it. Number-matching MFA helps."
+    },
+    {
+      "id": "spt-039",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Text from 'National Parcel Service': \"Your parcel could not be delivered. A small redelivery fee of 500 naira is due. Pay within 24h or the parcel will be returned.\"",
+      "q": "Why does the small fee matter?",
+      "options": [
+        "Small amounts can't be charged back, so paying is risk-free",
+        "A small fee shows the courier is legitimate and not a scammer",
+        "A tiny fee lowers suspicion; the aim is often your card details",
+        "It is the normal redelivery cost that couriers charge by text"
+      ],
+      "answer": 2,
+      "why": "'Smishing' delivery scams use small amounts so people don't think twice. Check with the courier through its official app or site."
+    },
+    {
+      "id": "spt-040",
+      "type": "mcq",
+      "level": 3,
+      "passage": "During an authorised social-engineering test for Greenhill Clinic, a tester's pretext call gets a receptionist to read out a patient's appointment details. The engagement's rules of engagement said not to collect real patient data.",
+      "q": "What is the most professional response by the tester?",
+      "options": [
+        "Keep collecting more records to demonstrate the full impact to the client",
+        "Stop, don't keep the data, record the finding without it, and notify the client",
+        "Name the receptionist in the report as the weak link so they can be retrained",
+        "Record everything, since full patient details are the best evidence of success"
+      ],
+      "answer": 1,
+      "why": "Authorised SE stays within scope. If sensitive data is exposed, minimise it, report the control failure (not the person), and follow the agreed escalation. Shaming individuals undermines security culture."
+    },
+    {
+      "id": "spt-041",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Message from 'Sapphire Pay': \"Your account has been limited. We noticed you have not verified your identity. Upload a selfie with your ID card to restore access.\"",
+      "q": "What is the clearest red flag?",
+      "options": [
+        "Saying that the account has been limited until you take action",
+        "Asking for photos of your ID through a link in a message",
+        "The message is short and has no company logo",
+        "Using the word 'verified' to describe your account"
+      ],
+      "answer": 1,
+      "why": "ID-plus-selfie images are valuable for opening fraudulent accounts. Only upload through the official app after navigating there yourself."
+    },
+    {
+      "id": "spt-042",
+      "type": "mcq",
+      "level": 3,
+      "passage": "In a meeting about a missed deadline, a manager says to the employee who raised concerns weeks ago: \"You never told me about the risks. I'd remember. You're always so negative, and now you're trying to make me look bad.\"",
+      "q": "Which combination of tactics appears?",
+      "options": [
+        "Gaslighting (denying the warning) plus DARVO-style reversal",
+        "Scarcity plus urgency to rush the team past the missed deadline",
+        "Love-bombing plus reciprocity to win the employee's loyalty",
+        "Foot-in-the-door: small blame first, then a bigger accusation"
+      ],
+      "answer": 0,
+      "why": "Denying a documented event and reframing the reporter as the problem combines **gaslighting** and **DARVO**. Defence: written records (emails, meeting notes), calm restatement of facts, and HR channels if it is a pattern."
+    },
+    {
+      "id": "spt-043",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Caller claiming to be from 'Riverside Hospital': \"Your father has been in an accident and needs surgery now. We need a deposit of 300,000 before the surgeon can begin. Please send it to this account immediately.\"",
+      "q": "What is the best first step?",
+      "options": [
+        "Hang up and contact your father and the hospital on numbers you find yourself",
+        "Send the money quickly, since a real emergency leaves no time to check",
+        "Argue with the caller until they admit the story is false and hang up",
+        "Ask the caller to repeat the account number twice to make sure it's right"
+      ],
+      "answer": 0,
+      "why": "Emergency scams exploit fear. Independent verification takes minutes and protects you. Real hospitals do not demand transfers to personal accounts by phone."
+    },
+    {
+      "id": "spt-044",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Email: \"Dear Valued Customer, Kindly update your account details by clicking here otherwise your account will be closed. Regards, Customer Care Team.\"",
+      "q": "Which feature is a red flag?",
+      "options": [
+        "It was sent by email rather than by text or post",
+        "The email is polite and uses the word 'Kindly'",
+        "It signs off with 'Regards' from an unnamed customer care team",
+        "A generic greeting, a threat and a link to 'update details'"
+      ],
+      "answer": 3,
+      "why": "Generic greetings show the sender doesn't know who you are. Combined with a threat and a link, it is a classic phishing template. Navigate to the service yourself instead."
+    },
+    {
+      "id": "spt-045",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A voice message sounds exactly like a director's voice: \"It's me, I'm on the road. Approve the payment to the new supplier we discussed. I'll explain later.\" The company policy requires two approvers for new suppliers.",
+      "q": "What is the strongest defence?",
+      "options": [
+        "Follow dual approval and verify on a known channel; a voice is no proof",
+        "Approve it, because the voice matches the director's exactly and they're travelling",
+        "Reply to the voice message asking whether it is really them",
+        "Delete the message and take no further action or report it"
+      ],
+      "answer": 0,
+      "why": "AI voice cloning can reproduce a voice from short samples. Process controls (dual approval, call-back to a known number, code words) beat trying to detect fakes by ear. Report the attempt too."
+    },
+    {
+      "id": "spt-046",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Message: \"I've sent you a gift on our charity raffle! Just pay the 2,000 shipping fee to receive it.\" from someone you don't know.",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Gaslighting (making you doubt you entered the raffle)",
+        "Reciprocity (a 'gift') combined with an advance fee",
+        "Social proof (other raffle winners have already paid)",
+        "DARVO (deny, attack and reverse victim and offender)"
+      ],
+      "answer": 1,
+      "why": "An unsolicited gift that requires payment is a common scam. Real gifts don't need fees from the recipient."
+    },
+    {
+      "id": "spt-047",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A new colleague sends Bayo: \"You're the smartest person on this team, honestly the only one who gets it. Could you share the admin password so I can fix this quickly? I'd never ask anyone else.\"",
+      "q": "Which tactic is the main lever here?",
+      "options": [
+        "Flattery (liking) to lower his guard before a bad request",
+        "Scarcity: implying the chance to help will soon be gone",
+        "Authority: posing as a senior manager with admin rights",
+        "Foot-in-the-door: a small favour first, then a big one"
+      ],
+      "answer": 0,
+      "why": "Flattery builds liking, and 'I'd never ask anyone else' makes refusal feel like betrayal. No legitimate process needs shared passwords; direct the colleague to request access properly."
+    },
+    {
+      "id": "spt-048",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Message from someone claiming to be an investigator from 'Global Crypto Recovery': \"We can recover the money you lost in the investment scam last year. Our fee is 10% upfront.\"",
+      "q": "What is this most likely?",
+      "options": [
+        "A lawful class action for scam victims",
+        "A legitimate law-enforcement recovery service",
+        "A bank fraud team refunding stolen funds",
+        "A recovery scam targeting previous victims"
+      ],
+      "answer": 3,
+      "why": "Scam victims' details are often sold or reused. 'Recovery' firms charging upfront fees re-victimise them. Real police and regulators don't charge recovery fees; report to the official cybercrime unit."
+    },
+    {
+      "id": "spt-049",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Pop-up after clicking a shopping link: \"Congratulations! You are today's 1,000th visitor. Complete this survey in 60 seconds to claim a free phone.\" A countdown timer runs.",
+      "q": "Which tactics are combined?",
+      "options": [
+        "Authority plus DARVO toward the visitor",
+        "Reciprocity plus liking from a free gift",
+        "Gaslighting about an earlier purchase",
+        "Urgency plus a 'specially selected' lure"
+      ],
+      "answer": 3,
+      "why": "The countdown pushes fast action; 'special selection' flatters. These pop-ups typically collect personal data or card details. Close the page."
+    },
+    {
+      "id": "spt-050",
+      "type": "mcq",
+      "level": 3,
+      "passage": "An attacker posing as a journalist asks staff at Ridgeway Insurance on LinkedIn for 'background quotes' about their roles, systems they use and who approves payments.",
+      "q": "What is the main aim, from a defender's view?",
+      "options": [
+        "Genuine journalism collecting quotes, which carries no security risk",
+        "A denial-of-service attack intended to flood staff inboxes with messages",
+        "OSINT gathering to build a pretext for a later targeted attack",
+        "A recruitment campaign by a rival firm looking to poach senior staff"
+      ],
+      "answer": 2,
+      "why": "Seemingly harmless details (systems, approval chains, names) are pieces of a pretext. Staff should route media requests through communications and be careful what they share publicly about internal processes."
+    }
+  ]
+}

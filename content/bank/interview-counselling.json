@@ -1,0 +1,657 @@
+{
+ "category": "interview-counselling",
+ "title": "Counselling and psychology interview",
+ "group": "Interview",
+ "about": "Questions for counselling and clinical/counselling psychology training-course and job interviews: motivation, self-awareness, boundaries, risk, confidentiality, cultural humility, case vignettes, reflective practice and supervision.",
+ "tips": [
+  "Show reflective self-awareness: name your own reactions and how you use supervision to work with them.",
+  "For any risk vignette, say you would ask directly, follow procedure, involve your supervisor and document. Never manage risk alone.",
+  "Be honest about your scope: counselling skills are not the same as being a qualified counsellor.",
+  "Use the language of the field accurately (alliance, contracting, safeguarding, formulation) and cite real names only when you are sure.",
+  "For vignettes, think aloud: what you notice, what you would ask, what you would do, who you would consult.",
+  "Link your security and tech background honestly: transferable skills, relevant client groups and digital confidentiality."
+ ],
+ "seconds": 180,
+ "questions": [
+  {
+   "id": "icc-001",
+   "type": "open",
+   "level": 1,
+   "q": "Why do you want to train as a counsellor or psychologist?",
+   "asks": "Genuine, reflective motivation rather than a wish to 'fix' people or a vague love of helping.",
+   "points": [
+    "A specific, personal but appropriately boundaried reason",
+    "Evidence you have tested the interest (volunteering, courses)",
+    "Understanding of what the work actually involves",
+    "Awareness of your own motivations, including less comfortable ones",
+    "What you bring from your background"
+   ],
+   "model": "My interest grew from security work, where I kept meeting people at their worst moments: staff who had been scammed and felt ashamed, or colleagues anxious after a breach. I noticed I was most useful when I listened properly before fixing anything. To test this I completed a counselling-skills certificate and have volunteered on a listening line for a year, with supervision. That taught me the work is slower and harder than 'helping': it means tolerating not knowing, staying with distress and keeping boundaries. I've also had to notice my own pull to rescue people, which I explore in supervision. I bring analytical thinking, comfort with evidence and an understanding of manipulation and trust, and I want proper training so I can do this safely and well.",
+   "avoid": "Saying 'I've always been the one friends come to' as your whole answer, or implying you want to fix people."
+  },
+  {
+   "id": "icc-002",
+   "type": "open",
+   "level": 1,
+   "q": "What do you understand by the therapeutic relationship, and why does it matter?",
+   "asks": "Whether you know the core idea that the relationship itself predicts outcome.",
+   "points": [
+    "Defines it as the working alliance: bond, agreed goals, agreed tasks (Bordin, 1979)",
+    "Mentions evidence that alliance predicts outcome across therapy models",
+    "Names core conditions: empathy, congruence, unconditional positive regard (Rogers)",
+    "Notes ruptures happen and repairing them matters",
+    "Links to your own practice"
+   ],
+   "model": "I understand it as the working alliance between client and practitioner. Bordin described it in 1979 as three parts: an emotional bond, agreement on goals and agreement on the tasks of therapy. It matters because research across many therapy models consistently finds that alliance quality is one of the stronger predictors of outcome, often more than the specific technique. Rogers' core conditions, empathy, congruence and unconditional positive regard, are how that bond is built. I also know alliances rupture, for example when a client feels misunderstood, and that noticing and openly repairing a rupture can actually strengthen the work. On the listening line I've seen how a caller relaxes once they feel genuinely heard, which is a small version of the same thing.",
+   "avoid": "Describing the relationship as simply 'being nice' or 'building rapport' without substance."
+  },
+  {
+   "id": "icc-003",
+   "type": "open",
+   "level": 1,
+   "q": "What does confidentiality mean in counselling, and what are its limits?",
+   "asks": "Knowledge of confidentiality and the situations where it must be broken.",
+   "points": [
+    "Confidentiality is a core ethical duty that builds trust",
+    "Limits explained at the start (contracting)",
+    "Risk of serious harm to self or others",
+    "Safeguarding of children or vulnerable adults",
+    "Legal requirements (court orders, terrorism, some jurisdictions' reporting laws) and consulting supervisor"
+   ],
+   "model": "Confidentiality means what a client shares stays within the professional relationship, which is what makes it safe to talk honestly. But it isn't absolute, and the client should hear the limits at the start, during contracting, not when it's too late. The main limits are a serious risk of harm to the client or someone else, safeguarding concerns about a child or vulnerable adult, and legal requirements such as a court order or specific laws like those on terrorism. Supervision is also part of the arrangement, with identifying details kept to a minimum. Where possible I'd tell the client before sharing anything and involve them in the decision, and I'd always consult my supervisor and record my reasoning. My security background makes me careful with records too: secure storage, minimum detail and clear retention.",
+   "avoid": "Saying confidentiality is absolute, or listing limits without mentioning telling the client upfront."
+  },
+  {
+   "id": "icc-004",
+   "type": "open",
+   "level": 1,
+   "q": "What are your strengths and weaknesses as a potential counsellor?",
+   "asks": "Self-awareness and honesty about growth areas.",
+   "points": [
+    "Genuine strengths with evidence",
+    "A real weakness relevant to the work",
+    "What you are doing about the weakness",
+    "Use of feedback or supervision",
+    "Balanced, not falsely modest"
+   ],
+   "model": "My strengths are calm under pressure, structured thinking and patience; volunteers and supervisors on the listening line have commented that callers settle with me. I also bring an understanding of how people are manipulated and the shame that follows, from my security work. A genuine weakness is my urge to problem-solve. As a programmer I'm trained to fix things quickly, and early on I gave suggestions when callers just needed to be heard. I'm working on it by practising reflections in skills triads, recording practice sessions with consent to review, and bringing it to supervision. My supervisor has noticed I'm more comfortable with silence now, but I still have to watch for it, especially when a client is in pain and I feel helpless.",
+   "avoid": "Giving a weakness that is really a strength, like 'I care too much'."
+  },
+  {
+   "id": "icc-005",
+   "type": "open",
+   "level": 1,
+   "q": "How do you understand the difference between empathy and sympathy?",
+   "asks": "Basic counselling-skills knowledge and the ability to show it in practice.",
+   "points": [
+    "Empathy: understanding the other's experience from their frame of reference",
+    "Sympathy: feeling for them, often from your own frame, can feel like pity",
+    "Empathy communicated through reflection",
+    "Example of each in practice",
+    "Why empathy is more useful clinically"
+   ],
+   "model": "Empathy is trying to understand someone's experience from their frame of reference and communicating that understanding back to them. Sympathy is feeling sorry for them, which comes from my frame and can feel like pity or even distance. For example, if a client says their marriage has ended, a sympathetic response is \"Oh, I'm so sorry, that's awful.\" An empathic response might be \"It sounds like you're still in shock, and part of you can't believe it's over.\" The second invites them to go deeper and lets them correct me if I've got it wrong. Empathy also doesn't mean agreeing or feeling what they feel; I keep my own position. That balance is what Rogers meant by entering the client's world 'as if' it were my own, without losing the 'as if'.",
+   "avoid": "Defining both without a concrete example of what you'd say."
+  },
+  {
+   "id": "icc-006",
+   "type": "open",
+   "level": 1,
+   "q": "What do you know about the training route and regulation for this profession?",
+   "asks": "Realism and professional awareness about accreditation and licensing.",
+   "points": [
+    "Accredited training (e.g. BACP/UKCP in the UK, HCPC for practitioner psychologists, APA/state licensure in the US)",
+    "Supervised placement hours",
+    "Personal therapy requirements on many courses",
+    "Continuing professional development",
+    "Not practising beyond competence before qualifying"
+   ],
+   "model": "In the UK, counsellors usually complete an accredited diploma or degree with supervised placement hours, then join a register such as BACP's, which is accredited by the Professional Standards Authority. Practitioner psychologist titles like clinical or counselling psychologist are protected and require HCPC registration after a doctorate. In the US, licensure is by state, typically after an accredited master's or doctorate and supervised hours. In Nigeria, professional bodies such as the Nigerian Psychological Association set standards, and there is ongoing work on statutory regulation. Most counselling courses also require personal therapy. I understand I'll be supervised throughout placement and must not work beyond my competence; after qualifying, I'd keep supervision and continuing professional development for the rest of my career.",
+   "avoid": "Implying a short online course qualifies you to practise."
+  },
+  {
+   "id": "icc-007",
+   "type": "open",
+   "level": 1,
+   "q": "What would you do in the first session with a new client?",
+   "asks": "Understanding of contracting, assessment and relationship building.",
+   "points": [
+    "Warm welcome and explaining how sessions work",
+    "Contracting: confidentiality and its limits, length, cancellation",
+    "Exploring what brought them and their goals",
+    "Initial risk assessment as standard",
+    "Agreeing next steps and checking how the session felt"
+   ],
+   "model": "I'd start by welcoming the client and explaining how sessions work: length, frequency, cancellation and how to contact me. I'd go through confidentiality and its limits clearly, including supervision and risk, and check they're comfortable. Then I'd invite them to tell me what brought them, using open questions and reflections, and try to understand what they hope will change. As part of a normal first session, I'd ask about risk, including thoughts of self-harm, in a calm and routine way, following my service's procedures. Near the end I'd summarise what I'd heard, agree some initial goals, and ask how the session felt for them. The main aim is that they leave feeling understood and clear about what happens next.",
+   "avoid": "Jumping into techniques or advice before contracting and listening."
+  },
+  {
+   "id": "icc-008",
+   "type": "open",
+   "level": 1,
+   "q": "How do you handle silence in a session?",
+   "asks": "Comfort with silence and understanding its therapeutic value.",
+   "points": [
+    "Silence can be productive thinking or feeling time",
+    "Notice your own discomfort and urge to fill it",
+    "Read the type of silence (reflective, stuck, distressed)",
+    "Gentle ways to check in if needed",
+    "Example from practice"
+   ],
+   "model": "I've learned that silence is often where clients do their most important work, connecting a feeling or deciding whether to say something difficult. My instinct used to be to fill it, which I noticed in supervision. Now I try to notice my own discomfort and leave it a while. I watch the type of silence: a reflective one I respect; one where the client looks lost or panicky I might gently name, like \"I notice it's gone quiet; what's happening for you right now?\" On the listening line, a caller once stayed silent for almost a minute after I reflected her loss, then told me something she said she'd never told anyone. That taught me that holding silence can communicate patience and safety.",
+   "avoid": "Saying you always fill silences to keep the conversation going."
+  },
+  {
+   "id": "icc-009",
+   "type": "open",
+   "level": 1,
+   "q": "What is reflective practice, and how do you do it?",
+   "asks": "Whether you can learn from experience systematically.",
+   "points": [
+    "Definition: deliberate reflection on practice to learn and improve",
+    "Model such as Gibbs' cycle or Schon's reflection-in/on-action",
+    "Concrete routine (journal, supervision, recordings)",
+    "An example of insight gained",
+    "How it changes future practice"
+   ],
+   "model": "Reflective practice means deliberately thinking about what happened in my work, how I felt, and what I'd do differently, instead of just moving on. Schon described reflection-in-action, during the session, and reflection-on-action, afterwards, and I use Gibbs' reflective cycle as a structure: description, feelings, evaluation, analysis, conclusion and action plan. Practically, I write a short journal entry after every shift on the listening line and bring patterns to supervision. One entry showed me that I became more directive with callers who reminded me of my own family, which I hadn't noticed in the moment. Naming that helped me catch it. In my security work we did blameless post-incident reviews, which are a similar habit, so it feels natural to me.",
+   "avoid": "Describing reflection as just 'thinking about how the day went'."
+  },
+  {
+   "id": "icc-010",
+   "type": "open",
+   "level": 1,
+   "q": "Why is supervision important in counselling?",
+   "asks": "Understanding of supervision as ethical, developmental and supportive.",
+   "points": [
+    "Protects clients (quality and safety)",
+    "Supports practitioner development and blind spots",
+    "Emotional support and preventing burnout/vicarious trauma",
+    "Ethical and risk decision-making",
+    "Required by professional bodies"
+   ],
+   "model": "Supervision is important for three reasons. First, it protects clients: a second experienced view helps catch mistakes, blind spots and risk issues. Second, it develops me: I can explore what's happening in the relationship, including my own reactions, which I can't see clearly alone. Third, it supports me: this work exposes you to a lot of pain, and supervision helps prevent burnout and vicarious trauma. Proctor's model describes these as normative, formative and restorative functions. Professional bodies such as BACP require ongoing supervision, and that makes sense to me. On my volunteering I've found it valuable when I bring my hardest calls, not just my successes. It's also where I'd go first with an ethical or risk dilemma.",
+   "avoid": "Describing supervision as checking up on you or only for beginners."
+  },
+  {
+   "id": "icc-011",
+   "type": "open",
+   "level": 1,
+   "q": "How would you respond if a client asked about your personal life?",
+   "asks": "Boundaries and judgement about self-disclosure.",
+   "points": [
+    "Understand why they are asking (curiosity, testing, wanting connection)",
+    "Warm, non-defensive response",
+    "Brief, appropriate disclosure only if it serves the client",
+    "Bring focus back to the client",
+    "Explore it in supervision if it recurs"
+   ],
+   "model": "I'd first be curious about why they're asking. Sometimes it's ordinary politeness; sometimes it's wanting to know if I can understand them, like \"Do you have children?\" when they're talking about parenting. I'd respond warmly rather than shutting them down, perhaps: \"I'm wondering if you're asking because you want to know whether I'll understand what it's like for you.\" If a brief disclosure would genuinely help, I might give a short answer, but I'd keep it minimal and return the focus to them. Self-disclosure should serve the client, not me. If personal questions kept coming, I'd explore it with them and in supervision, as it might relate to trust or to how they relate to others.",
+   "avoid": "Either over-sharing or coldly refusing with 'I can't answer that'."
+  },
+  {
+   "id": "icc-012",
+   "type": "open",
+   "level": 1,
+   "q": "How do you look after your own wellbeing in emotionally demanding work?",
+   "asks": "Self-care awareness and sustainability.",
+   "points": [
+    "Recognises risk of burnout and vicarious trauma",
+    "Specific routines (boundaries, exercise, sleep, social support)",
+    "Use of supervision and personal therapy",
+    "Early warning signs you watch for",
+    "Professional duty to be fit to practise"
+   ],
+   "model": "I see self-care as an ethical duty, because a depleted practitioner can harm clients. My routines are fairly simple: I keep firm working hours, exercise most mornings and protect time with friends who aren't in the helping professions. After an intense listening-line shift I take a walk and write a short reflection to 'put the call down'. I've had personal therapy, which helped me understand my own patterns. I know my early warning signs: sleeping badly, getting irritable or replaying conversations at night. When I notice them I bring it to supervision and cut back where I can. I also find it useful that I have other interests, like coding, that use a completely different part of my mind.",
+   "avoid": "Listing vague self-care ('I take baths') with no link to fitness to practise."
+  },
+  {
+   "id": "icc-013",
+   "type": "open",
+   "level": 2,
+   "q": "A client tells you in your third session that they have been thinking about ending their life. What do you do?",
+   "asks": "Safe, calm risk response that follows procedure and connects to help.",
+   "points": [
+    "Stay calm, thank them for telling you and take it seriously",
+    "Ask directly about thoughts, plans, means, intent and protective factors",
+    "Collaborative safety planning",
+    "Follow service procedure, involve supervisor, consider GP/crisis services",
+    "Document and follow up; do not promise secrecy"
+   ],
+   "model": "I'd stay calm and thank them for telling me, because it takes courage. I'd then ask directly: \"Are you thinking about killing yourself?\" Asking directly doesn't put the idea in someone's head; research suggests it can bring relief. I'd explore how often the thoughts come, whether they have a plan, access to means, any past attempts, and what has stopped them so far, such as family or faith. If the risk felt immediate, I'd follow my service's emergency procedure, which could mean contacting crisis services with them, not leaving them alone. Otherwise, we'd build a safety plan together, including who they can call and how to make means less accessible. I'd speak to my supervisor the same day, document clearly, and remind them of the confidentiality limits we agreed at the start.",
+   "avoid": "Avoiding the direct question, trying to handle it alone, or promising to keep it secret."
+  },
+  {
+   "id": "icc-014",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you became aware of your own bias.",
+   "asks": "Self-awareness and willingness to examine prejudice.",
+   "points": [
+    "A specific, honest example",
+    "How you noticed it (feedback, reflection)",
+    "Its potential impact on others",
+    "Action taken to address it",
+    "Ongoing practice for managing bias"
+   ],
+   "model": "On the listening line, I noticed I was quicker to suggest 'practical solutions' to male callers and more patient with female callers' feelings. I only saw it when my supervisor asked me to review a week of call notes. It suggested I held an assumption that men want fixing rather than feeling, which could leave male callers, who already find it harder to seek help, feeling dismissed. I discussed it in supervision and started noticing my first impulse with each caller and asking, \"What does this person actually want from this call?\" I also read about masculinity and help-seeking. I now accept that bias isn't a one-off discovery; it's something I need to keep checking, especially with clients whose identities differ from mine.",
+   "avoid": "Saying you have no biases or giving a trivial example."
+  },
+  {
+   "id": "icc-015",
+   "type": "open",
+   "level": 2,
+   "q": "What does cultural humility mean to you, and how would you practise it?",
+   "asks": "Approach to diversity that goes beyond 'cultural competence' checklists.",
+   "points": [
+    "Lifelong self-reflection rather than mastering other cultures (Tervalon & Murray-Garcia, 1998)",
+    "Client as expert on their own culture",
+    "Awareness of power imbalances",
+    "Asking rather than assuming",
+    "Example of applying it"
+   ],
+   "model": "Cultural humility, a term from Tervalon and Murray-Garcia in 1998, means accepting that I can never fully master someone else's culture, so I stay curious, reflective about my own background and aware of power differences. In practice, I'd ask a client what their culture, faith or family means to them rather than assuming. For example, a Nigerian client might see mental distress through spiritual or family frameworks; my role isn't to correct that but to understand it and work with it where safe. I'd also be open about not knowing, like \"Help me understand what that means in your family.\" And I'd notice when my own culture is shaping my reactions, then bring that to supervision. It's an ongoing stance, not a training course.",
+   "avoid": "Treating culture as a list of facts about groups or saying you treat everyone the same."
+  },
+  {
+   "id": "icc-016",
+   "type": "open",
+   "level": 2,
+   "q": "A client is ten minutes late for every session and asks to run over. How do you handle it?",
+   "asks": "Boundaries and exploring the meaning of behaviour.",
+   "points": [
+    "Holds the agreed time boundary consistently",
+    "Raises it gently and non-punitively",
+    "Curious about meaning (practical barriers, ambivalence, relationship)",
+    "Refers back to the contract",
+    "Uses supervision"
+   ],
+   "model": "I'd keep the session ending at the agreed time, because consistent boundaries create safety and fairness, and running over would quietly change the contract. I'd raise it gently, perhaps: \"I've noticed we've often started late recently, and I want to make sure you get the time you need. What's been happening?\" There might be practical reasons, like childcare or transport, which we could solve by changing the time. There might also be meaning: ambivalence about coming, fear of what we're talking about, or testing whether I'll stick to the boundary. I'd stay curious rather than critical, and I'd discuss it in supervision. The aim is to understand the pattern together, not to punish them for it.",
+   "avoid": "Extending sessions to be nice, or lecturing the client."
+  },
+  {
+   "id": "icc-017",
+   "type": "open",
+   "level": 2,
+   "q": "How would you work with a client whose values conflict strongly with your own?",
+   "asks": "Professionalism, unconditional positive regard and awareness of limits.",
+   "points": [
+    "Separate your values from client's right to theirs",
+    "Unconditional positive regard as a stance",
+    "Use supervision to examine your reactions",
+    "Refer only if you genuinely cannot work ethically, done carefully",
+    "Never impose your values"
+   ],
+   "model": "My job is to help the client with their goals, not to convert them to my values. I'd hold unconditional positive regard, which means valuing them as a person even if I disagree with their choices. If I noticed a strong reaction, such as irritation at a client's views about women, I'd bring it to supervision to explore where it comes from and whether it's affecting my work. In most cases, that reflection is enough to work well. If the conflict meant I genuinely couldn't work ethically, I'd talk with my supervisor about referring them, and do it in a way that didn't feel like rejection. The exception is harm: if their values led to risk to someone else, safeguarding takes priority over neutrality.",
+   "avoid": "Saying it would never bother you, or that you would challenge the client's views."
+  },
+  {
+   "id": "icc-018",
+   "type": "open",
+   "level": 2,
+   "q": "What would you do if you realised you knew a client socially?",
+   "asks": "Handling dual relationships and confidentiality.",
+   "points": [
+    "Recognise a dual relationship risk",
+    "Discuss openly with the client",
+    "Consult supervisor and ethical framework",
+    "Consider referral if objectivity/confidentiality compromised",
+    "Agree how to handle chance meetings"
+   ],
+   "model": "I'd recognise this as a potential dual relationship, which could affect confidentiality and my objectivity. I'd raise it openly with the client as early as possible, perhaps: \"I realised we have friends in common. How do you feel about that?\" I'd consult my supervisor and my professional body's ethical framework, such as BACP's. If the connection was distant and we both felt comfortable, we might continue with clear agreements, for example that I won't acknowledge them in public unless they greet me first. If the relationship was closer, or it would make them hold back, I'd arrange a sensitive referral to a colleague. In small communities, like some church or ethnic communities, this happens often, so having a clear policy matters.",
+   "avoid": "Ignoring it or deciding alone without discussing with the client and supervisor."
+  },
+  {
+   "id": "icc-019",
+   "type": "open",
+   "level": 2,
+   "q": "Vignette: a client keeps saying 'I'm fine' but describes not sleeping, not eating and withdrawing from friends. How would you approach this?",
+   "asks": "Clinical curiosity, gentle challenge and assessment of risk.",
+   "points": [
+    "Notice the discrepancy between words and description",
+    "Reflect it gently without confrontation",
+    "Explore meaning of 'fine' (stigma, culture, fear)",
+    "Assess mood and risk sensitively",
+    "Consider referral to GP if depression symptoms"
+   ],
+   "model": "I'd notice the gap between \"I'm fine\" and what they're describing, and reflect it gently: \"You say you're fine, and I'm also hearing that you're not sleeping, not eating much and seeing less of friends. I wonder what 'fine' means for you.\" I'd be curious about why it might be hard to say otherwise; it could be cultural expectations, fear of being a burden or stigma, which can be strong in some communities. Those symptoms can be signs of depression, so I'd sensitively ask about mood, hopelessness and thoughts of self-harm. Depending on what emerged, I might suggest they see their GP, while continuing our work. Throughout, I'd move at their pace, because pushing too hard could make them defend the 'fine' more.",
+   "avoid": "Accepting 'I'm fine' at face value or bluntly telling them they are depressed."
+  },
+  {
+   "id": "icc-020",
+   "type": "open",
+   "level": 2,
+   "q": "How do you understand the difference between counselling skills and being a counsellor?",
+   "asks": "Professional humility about scope of practice.",
+   "points": [
+    "Skills: listening, reflecting, empathy used in many roles",
+    "Counsellor: trained, contracted, supervised, accountable to a body",
+    "Ethical frameworks and boundaries",
+    "Where you are now and what you can and cannot do",
+    "Commitment to proper training"
+   ],
+   "model": "Counselling skills, such as active listening, reflecting and summarising, can be used in many roles: managers, nurses, help-desk staff, peer supporters. Being a counsellor is different: it involves a formal contract with a client, accredited training, supervised practice, adherence to an ethical framework and accountability to a professional body. Right now, I'm someone with counselling skills, used in volunteering and in my security work, for example when talking to people who've been scammed. I'm careful not to present myself as a counsellor or to try to treat anyone's mental health. If someone needs more than a supportive conversation, I signpost them to professional services. That clarity is exactly why I want to do the full training.",
+   "avoid": "Blurring the line or overstating your current role."
+  },
+  {
+   "id": "icc-021",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you got something wrong in a helping conversation.",
+   "asks": "Honesty, reflection and repair.",
+   "points": [
+    "Specific error",
+    "Recognised impact on the other person",
+    "Repaired with them if possible",
+    "Brought it to supervision",
+    "Changed practice"
+   ],
+   "model": "On the listening line, a caller was talking about her father's death and I said, \"At least he's not suffering any more.\" I meant it kindly, but she went quiet and said, \"That's what everyone says.\" I realised I'd closed down her grief to make myself more comfortable. I said, \"You're right. I'm sorry, I rushed past what you're feeling. Tell me more about how it's been.\" She talked for another twenty minutes. In supervision I explored why I'd done it; I find other people's grief hard to sit with because of my own losses. I now watch for 'at least' statements in my own speech, because they usually serve the helper, not the person grieving.",
+   "avoid": "Choosing an error with no impact or describing it without any repair."
+  },
+  {
+   "id": "icc-022",
+   "type": "open",
+   "level": 2,
+   "q": "How would you work with a client who seems unmotivated or ambivalent about change?",
+   "asks": "Knowledge of motivational interviewing and respect for autonomy.",
+   "points": [
+    "Ambivalence as normal, not resistance",
+    "Motivational interviewing spirit: partnership, acceptance, compassion, evocation (Miller & Rollnick)",
+    "Draw out change talk, roll with sustain talk",
+    "Respect autonomy",
+    "Explore values and goals"
+   ],
+   "model": "I'd see ambivalence as normal: most people feel two ways about change. Arguing for change usually pushes them to argue against it. So I'd draw on motivational interviewing, developed by Miller and Rollnick, using open questions, affirmations, reflections and summaries. I might ask, \"What would be different if things changed?\" and \"What makes it hard?\" I'd listen for change talk and reflect it back, while respecting sustain talk rather than fighting it. I'd also explore their values, as the gap between values and current behaviour often motivates change. Ultimately it's their choice. My job is to help them hear their own reasons, not to supply mine. I'd also check whether 'unmotivated' might reflect depression or practical barriers.",
+   "avoid": "Labelling the client 'resistant' or using pressure to motivate them."
+  },
+  {
+   "id": "icc-023",
+   "type": "open",
+   "level": 2,
+   "q": "Vignette: a 16-year-old client tells you a family member is hurting them but begs you not to tell anyone. What do you do?",
+   "asks": "Safeguarding knowledge and handling disclosure sensitively.",
+   "points": [
+    "Listen calmly, believe and do not interrogate",
+    "Do not promise secrecy; explain why you must share",
+    "Follow safeguarding procedure and designated lead",
+    "Involve the young person as far as possible",
+    "Document accurately and use supervision"
+   ],
+   "model": "I'd stay calm, listen and tell them I believe them and that it isn't their fault. I wouldn't ask leading questions or investigate myself, because that's for trained safeguarding professionals. I'd gently explain that because they're at risk of harm, I can't keep this secret, and that this was part of what we agreed about confidentiality at the start. I'd tell them what will happen next and who I'll speak to, and ask what they're worried about so I can pass that on. Then I'd follow my organisation's safeguarding procedure that day, contacting the designated safeguarding lead, and record what they said in their own words. I'd discuss it in supervision. Keeping them informed protects trust even when I have to act against their wishes.",
+   "avoid": "Promising to keep it secret or questioning the young person in detail."
+  },
+  {
+   "id": "icc-024",
+   "type": "open",
+   "level": 2,
+   "q": "What theoretical approach are you most drawn to and why?",
+   "asks": "Understanding of models and ability to reflect on fit with your personality.",
+   "points": [
+    "Names a specific approach with accurate description",
+    "Why it fits you and your values",
+    "Evidence base, honestly stated",
+    "Its limitations",
+    "Openness to integrative practice"
+   ],
+   "model": "I'm most drawn to cognitive behavioural therapy, partly because its structured, collaborative style fits my analytical background. Beck's idea that our interpretations, not just events, shape how we feel makes sense to me, and CBT has a strong evidence base for anxiety and depression, which is why NICE guidelines in the UK recommend it. But I'm aware of its limitations: it can feel too technical for clients who first need to be heard, and it focuses less on relationships and the past. That's why I'm also drawn to person-centred principles as the foundation; without the relationship, techniques don't land. I expect my approach will become more integrative with training, and I want to be guided by the client's needs rather than my preference.",
+   "avoid": "Naming an approach without understanding it, or dismissing all others."
+  },
+  {
+   "id": "icc-025",
+   "type": "open",
+   "level": 2,
+   "q": "How would you build rapport with a client from a background very different from yours?",
+   "asks": "Cultural responsiveness and practical relationship skills.",
+   "points": [
+    "Acknowledge differences openly when appropriate",
+    "Curiosity about their worldview and language",
+    "Avoid assumptions and stereotypes",
+    "Adapt style (formality, pace) to the client",
+    "Seek supervision and learning"
+   ],
+   "model": "I'd start by being genuinely curious and making it safe to talk about difference. Sometimes I might name it, for example: \"I'm aware I'm from quite a different background. If there are times you feel I'm not understanding something, I'd really like you to tell me.\" I'd pay attention to language: what words they use for distress, family or faith, and I'd use their words rather than clinical terms. I'd adapt my style; some clients expect more formality or a slower pace. I'd avoid assuming that someone who shares a country or religion with a group I know holds the same views. And I'd use supervision and reading to understand contexts I'm unfamiliar with, rather than expecting the client to educate me.",
+   "avoid": "Assuming the client must adapt to you or claiming difference doesn't matter."
+  },
+  {
+   "id": "icc-026",
+   "type": "open",
+   "level": 2,
+   "q": "How do you manage notes and records?",
+   "asks": "Professional, legal and secure record keeping.",
+   "points": [
+    "Accurate, factual, concise and timely notes",
+    "Client access rights and writing respectfully",
+    "Data protection law (e.g. UK GDPR, Nigeria Data Protection Act 2023)",
+    "Secure storage and access controls",
+    "Retention and destruction policies"
+   ],
+   "model": "I'd keep notes accurate, factual and brief, written soon after the session, recording key themes, any risk assessment and decisions made. I'd write them as though the client might read them, because in many places they have a right to, so they should be respectful and avoid speculation. I'd follow data protection law, such as UK GDPR or Nigeria's Data Protection Act 2023, and my service's policy. My security background is useful here: I'd use encrypted, access-controlled systems, never personal email or unsecured devices, and minimise identifying details in supervision notes. I'd also follow retention and secure destruction rules. Good records protect the client, support continuity of care and show my reasoning if decisions are ever reviewed.",
+   "avoid": "Being vague or suggesting informal note-keeping."
+  },
+  {
+   "id": "icc-027",
+   "type": "open",
+   "level": 2,
+   "q": "What does 'evidence-based practice' mean to you in therapy?",
+   "asks": "Understanding that it combines research, clinical expertise and client preferences.",
+   "points": [
+    "Three-part definition: best research, clinical expertise, client values (APA 2006)",
+    "Awareness of guidelines (e.g. NICE)",
+    "Common factors and alliance evidence",
+    "Measuring outcomes routinely",
+    "Humility about what research does not show"
+   ],
+   "model": "I understand evidence-based practice as the APA defined it in 2006: integrating the best available research with clinical expertise, in the context of the client's characteristics, culture and preferences. It's not just 'use CBT because trials support it'. Guidelines like NICE's tell us what works on average, but a particular client may prefer another approach or have needs the trials didn't include. Research also shows common factors such as the alliance matter a lot. Practically, I'd use routine outcome measures, like brief questionnaires on mood, to check whether therapy is actually helping and discuss them with the client. As someone from a data background, I like that, but I'm aware numbers never tell the whole story.",
+   "avoid": "Equating evidence-based practice with one model only."
+  },
+  {
+   "id": "icc-028",
+   "type": "open",
+   "level": 2,
+   "q": "How would you respond if a client became angry with you during a session?",
+   "asks": "Ability to stay regulated and treat ruptures as part of the work.",
+   "points": [
+    "Stay calm and non-defensive",
+    "Acknowledge and explore their anger",
+    "Own any genuine mistake",
+    "See rupture repair as therapeutic",
+    "Safety: set limits if anger becomes threatening"
+   ],
+   "model": "I'd try to stay calm and curious rather than defensive. I might say, \"You're really angry with me right now. Can you tell me what happened?\" If I'd made a mistake, such as misunderstanding something important, I'd acknowledge it honestly. Research on alliance ruptures, for example by Safran and Muran, suggests that working through these moments openly can strengthen the relationship, and for some clients it might be the first time someone stayed with their anger without retaliating or abandoning them. I'd also keep safety in mind; if anger turned threatening, I'd calmly set limits and follow my service's safety procedures. Afterwards I'd reflect in supervision, especially on my own feelings in the moment.",
+   "avoid": "Becoming defensive or ending the session because of the anger."
+  },
+  {
+   "id": "icc-029",
+   "type": "open",
+   "level": 2,
+   "q": "What experience do you have that has prepared you for clinical placement?",
+   "asks": "Relevant experience and reflective learning from it.",
+   "points": [
+    "Specific relevant experience (volunteering, support roles)",
+    "Skills developed with examples",
+    "Exposure to distress and how you coped",
+    "Use of supervision",
+    "Gaps you recognise"
+   ],
+   "model": "For over a year I've volunteered on a peer listening line, taking calls from people who are lonely, anxious and sometimes in crisis. I received forty hours of initial training and monthly group supervision. It taught me active listening, staying with silence and following the escalation procedure when someone mentions suicide. In my security career, I supported staff after scams and breaches, which often involved shame and fear, and I've delivered awareness training to groups, which built my confidence speaking to people. I've also completed a counselling-skills certificate with recorded triads. What I lack is longer-term, contracted work with clients, and work with specific clinical populations, which is exactly what I need from placement under supervision.",
+   "avoid": "Overstating your experience or listing it without what you learned."
+  },
+  {
+   "id": "icc-030",
+   "type": "open",
+   "level": 2,
+   "q": "How would you approach working with a client who believes their distress has a spiritual cause?",
+   "asks": "Respect for cultural and spiritual explanations while staying safe.",
+   "points": [
+    "Respect client's framework as meaningful",
+    "Explore what it means to them",
+    "Avoid dismissing or endorsing",
+    "Collaborate, possibly with faith leaders if client wishes",
+    "Watch for risk or symptoms needing medical assessment"
+   ],
+   "model": "I'd respect the client's explanation as meaningful to them; in many cultures, including in Nigeria, distress is often understood through spiritual or ancestral frameworks. Dismissing that would damage trust, and endorsing it isn't my role either. I'd be curious: \"What do you think is happening, and what has helped before?\" Their beliefs may hold resources, like prayer or community support, that we can build on. If they wished, I might coordinate with a faith leader they trust. At the same time, I'd watch for symptoms that need medical assessment, such as psychosis or severe depression, and for any risk, for example harmful practices. Holding both respect and safety is the balance, and I'd use supervision for cases like this.",
+   "avoid": "Telling the client their belief is wrong, or ignoring possible clinical symptoms."
+  },
+  {
+   "id": "icc-031",
+   "type": "open",
+   "level": 3,
+   "q": "Vignette: midway through therapy, a client says they have stopped taking prescribed medication because 'therapy is working now'. What do you do?",
+   "asks": "Scope of practice, collaboration with medical care and respect for autonomy.",
+   "points": [
+    "Do not advise on medication: outside your competence",
+    "Explore their reasons non-judgementally",
+    "Encourage them to speak to their prescriber",
+    "Be aware of withdrawal and relapse risks",
+    "Document, discuss in supervision, coordinate care with consent"
+   ],
+   "model": "I'd be pleased they feel therapy is helping, and also concerned, because stopping some medications suddenly can cause withdrawal effects or relapse. Medication decisions are outside my competence, so I wouldn't advise either way. I'd explore their reasons gently, perhaps side effects or a belief that needing medication means weakness, and acknowledge their right to make choices about their body. Then I'd strongly encourage them to talk to their prescriber before going further and offer to help them prepare for that conversation. With their consent, I might contact their GP. I'd document the conversation and discuss it in supervision. I'd also keep an eye on any changes in mood or risk over the following weeks.",
+   "avoid": "Telling them to restart medication or praising the decision."
+  },
+  {
+   "id": "icc-032",
+   "type": "open",
+   "level": 3,
+   "q": "Describe what you understand by transference and countertransference, with an example of how you might notice it.",
+   "asks": "Psychodynamic awareness and reflective capacity.",
+   "points": [
+    "Transference: client redirects feelings from past relationships to therapist",
+    "Countertransference: therapist's emotional reactions to client",
+    "Both are information, not errors",
+    "Example of noticing it",
+    "Using supervision to understand it"
+   ],
+   "model": "Transference is when a client brings feelings from earlier relationships into the relationship with me, for example experiencing me as critical like a parent was. Countertransference is my own emotional response to the client, which may come from my history or be a reaction to how they relate to people. Both are useful information rather than mistakes. For example, if I noticed I felt unusually protective of a client and kept wanting to extend sessions, I'd ask myself whether that came from my own story or whether they evoke rescuing in others. I'd bring that to supervision. If it reflected their pattern, it might help us understand why people around them either rescue or withdraw, which could be very relevant to their difficulties.",
+   "avoid": "Defining terms only with no example of noticing them."
+  },
+  {
+   "id": "icc-033",
+   "type": "open",
+   "level": 3,
+   "q": "A client asks you to become their friend on social media after therapy ends. How do you respond?",
+   "asks": "Boundaries after therapy and handling rejection sensitively.",
+   "points": [
+    "Decline clearly but warmly",
+    "Explain reasons: protecting the work and the client",
+    "Explore what the request means (ending, loss, connection)",
+    "Follow professional guidance on post-therapy relationships",
+    "Use supervision"
+   ],
+   "model": "I'd decline, and I'd do it warmly so it doesn't feel like rejection. I might say, \"I'm really touched you'd like to stay connected, and I think it says something about what this work has meant. I don't connect with clients on social media, even after we finish, because it helps keep what we've done here protected, and it means you could return to therapy if you ever needed to.\" I'd explore what the request means, because endings can stir up loss, especially for clients with past abandonment. Professional frameworks generally advise against post-therapy relationships due to the power imbalance. I'd note it and discuss in supervision, and ideally we'd work through feelings about the ending in our remaining sessions.",
+   "avoid": "Accepting the request, or refusing coldly without exploring its meaning."
+  },
+  {
+   "id": "icc-034",
+   "type": "open",
+   "level": 3,
+   "q": "How would you handle a situation where your supervisor gave advice you disagreed with?",
+   "asks": "Professional assertiveness and respect for supervision.",
+   "points": [
+    "Listen and understand their reasoning first",
+    "Raise your view with reasons and evidence",
+    "Remember supervisor's accountability and experience",
+    "Seek further consultation if a client safety issue",
+    "Document and act ethically"
+   ],
+   "model": "First, I'd make sure I fully understood their reasoning by asking questions, because they usually have more experience and may see something I've missed. If I still disagreed, I'd raise it respectfully in supervision with my reasons, perhaps referencing the ethical framework or research. Most of the time that discussion improves both our thinking. If the disagreement involved client safety, for example if I believed a risk was being underestimated, I'd follow my organisation's procedures, which might involve consulting a clinical lead, and I'd document my concerns. I'd never simply ignore supervisory advice without discussion. In security work I learned that respectful challenge is healthy in a good team; the aim is the best outcome for the client, not being right.",
+   "avoid": "Saying you'd just follow it silently, or ignore it."
+  },
+  {
+   "id": "icc-035",
+   "type": "open",
+   "level": 3,
+   "q": "Vignette: a client discloses they are hurting their partner. How do you respond?",
+   "asks": "Risk to others, safeguarding and balancing therapy with protection.",
+   "points": [
+    "Stay calm, avoid collusion or condemnation",
+    "Assess risk: frequency, severity, children present, weapons",
+    "Consider safeguarding duties and confidentiality limits",
+    "Consult supervisor and follow procedures",
+    "Consider specialist perpetrator programmes"
+   ],
+   "model": "I'd stay calm and avoid either colluding with the behaviour or reacting with visible disgust, because I need them to keep talking for me to understand the risk. I'd ask directly about what happens, how often, how serious, whether children are present or affected and whether weapons are involved. If children are at risk, safeguarding procedures apply and I'd follow them, explaining this to the client. If there's a serious risk of harm to the partner, the confidentiality limits we agreed would apply. I'd consult my supervisor straight away. Clinically, I'd recognise that standard couples therapy is often not recommended where there's abuse, and I'd consider referral to a specialist perpetrator programme. My first concern would be safety, then the therapeutic work.",
+   "avoid": "Ignoring the risk to the partner or immediately ending therapy without assessment."
+  },
+  {
+   "id": "icc-036",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time your own personal experience was stirred up by someone else's story. How did you manage it?",
+   "asks": "Self-awareness and use of personal therapy and supervision.",
+   "points": [
+    "Honest, appropriately boundaried example",
+    "Noticed the reaction in the moment",
+    "Kept focus on the other person",
+    "Processed it afterwards (supervision, therapy)",
+    "Learned how it affects practice"
+   ],
+   "model": "On the listening line, a caller described caring for a parent with dementia, which is close to my own family experience. I noticed my chest tightening and an urge to share what had helped us. I kept my attention on her, reflecting her exhaustion rather than offering my own story. Afterwards I wrote in my reflective journal and brought it to supervision, where I realised I'd been slightly less curious about her experience because I assumed it was like mine. I also explored it in personal therapy. It taught me that shared experiences can give empathy but also create blind spots. Now when I notice a strong personal echo, I treat it as a reminder to ask more questions, not fewer.",
+   "avoid": "Over-sharing personal details in the interview or claiming you're never affected."
+  },
+  {
+   "id": "icc-037",
+   "type": "open",
+   "level": 3,
+   "q": "A client starts every session asking for advice. How would you work with that?",
+   "asks": "Balancing directive and non-directive work and exploring dependence.",
+   "points": [
+    "Acknowledge the request with empathy",
+    "Explore what giving advice would mean to them",
+    "Encourage their own problem-solving and agency",
+    "Offer psychoeducation where appropriate, not instructions",
+    "Consider whether the model or contract needs revisiting"
+   ],
+   "model": "I'd start by acknowledging how much they want answers; it may reflect how stuck they feel. Rather than simply refusing, I'd explore it: \"What would it mean if I told you what to do?\" Sometimes clients want relief from responsibility, or they've learned to depend on others. I'd encourage their own thinking with questions like, \"What options have you considered?\" and help them weigh them. There's a difference between advice and information; I might offer psychoeducation, such as how anxiety works, which supports their decisions without making them for them. If a more structured or skills-based approach would suit them better, I'd discuss that openly, and I'd explore my own pull to give advice in supervision.",
+   "avoid": "Either giving advice freely or rigidly refusing without exploring."
+  },
+  {
+   "id": "icc-038",
+   "type": "open",
+   "level": 3,
+   "q": "How do you see your technology and security background fitting into a counselling or psychology career?",
+   "asks": "Whether you can integrate your past honestly and add value without overselling.",
+   "points": [
+    "Specific transferable skills (analysis, calm in crises, data)",
+    "Relevant client groups (scam, sextortion, online abuse, tech-facilitated coercion)",
+    "Digital safety in practice (secure records, online therapy)",
+    "Humility: tech skills don't replace clinical training",
+    "A coherent future direction"
+   ],
+   "model": "I see three connections. First, transferable skills: analytical thinking, staying calm in incidents and comfort with outcome data. Second, specific client groups: I understand online harms like romance scams, sextortion and technology-facilitated coercive control, where victims often feel deep shame. I could help clients and colleagues understand those harms, including practical digital safety, while the therapeutic work follows proper clinical approaches. Third, practice itself: online therapy and electronic records need strong security, and I could help services protect confidentiality. But I'm clear that my tech background doesn't make me a good therapist; that needs training, supervision and experience. In the long term I'd like to work with people affected by online abuse and fraud, combining both worlds responsibly.",
+   "avoid": "Overselling tech as a shortcut to clinical skill, or ignoring your background."
+  },
+  {
+   "id": "icc-039",
+   "type": "open",
+   "level": 3,
+   "q": "Vignette: you're on placement and see a qualified colleague share a client's identifiable story at a social event. What do you do?",
+   "asks": "Ethical courage, confidentiality and appropriate escalation as a trainee.",
+   "points": [
+    "Recognise it as a confidentiality breach",
+    "Consider speaking to colleague privately if safe",
+    "Discuss with your supervisor or placement lead",
+    "Follow organisational and professional procedures",
+    "Protect the client's interests over discomfort"
+   ],
+   "model": "It would be uncomfortable, especially as a trainee, but I'd treat it as a confidentiality breach that could harm the client. Depending on the relationship, I might first speak to the colleague privately, for example: \"I was worried at the party when you mentioned that client's details; I think people could have identified them.\" Regardless of how that went, I'd bring it to my supervisor or placement lead, because it might need to be handled formally and the client might have a right to know. I'd describe facts, not judgements. I'd also reflect on my own fear of being seen as a troublemaker. Professional codes are clear that protecting clients comes before loyalty to colleagues.",
+   "avoid": "Ignoring it because you're 'just a trainee'."
+  },
+  {
+   "id": "icc-040",
+   "type": "open",
+   "level": 3,
+   "q": "What would you do if you felt you were not helping a client after several sessions?",
+   "asks": "Openness to feedback, measurement and appropriate referral.",
+   "points": [
+    "Check outcome measures and session feedback",
+    "Raise it openly with the client",
+    "Review formulation and approach in supervision",
+    "Consider adjustments or referral",
+    "Avoid continuing out of guilt or habit"
+   ],
+   "model": "I'd first check the evidence: outcome measures and the client's own feedback, because therapists aren't always accurate judges of progress. Then I'd raise it openly with the client, for example: \"I've noticed we haven't seen much change. How do you feel our sessions are going?\" Their answer might reveal something I've missed, like the goals no longer fitting or a rupture. I'd take it to supervision to review my formulation and approach. We might adjust the focus or method. If another service or practitioner would genuinely suit them better, I'd discuss a referral, presented carefully so it doesn't feel like rejection. Continuing without change, out of habit or guilt, wouldn't serve the client.",
+   "avoid": "Assuming the client is not trying hard enough."
+  }
+ ]
+}

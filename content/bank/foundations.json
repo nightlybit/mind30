@@ -1,0 +1,1516 @@
+{
+  "category": "foundations",
+  "title": "Foundations: brain, learning, memory, cognition",
+  "group": "Knowledge",
+  "about": "Core psychology every exam and interview assumes: the brain and stress, perception and attention, learning and conditioning, memory, thinking and biases, emotion and motivation. Tested in degree exams, GRE/EPPP-style papers and any role that applies psychology to people or security.",
+  "tips": [
+    "Name the mechanism, not the vibe: decide first whether a vignette is about learning, memory, attention or a bias, then pick the specific term.",
+    "Reinforcement always increases behaviour and punishment always decreases it; 'positive' means something is added and 'negative' means something is removed.",
+    "Distrust absolute options ('always', 'proves', 'only'): mainstream evidence is usually qualified.",
+    "Know the famous myths (10% brain, left/right-brained, learning styles, microexpression lie detection, ego depletion) because they make tempting wrong answers.",
+    "For probability questions, convert percentages to counts out of 1,000 people before you answer."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "fnd-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "A friend says: 'Psychology is just common sense dressed up.' Which response best reflects how psychology actually works?",
+      "options": [
+        "It tests intuitions with systematic studies, and many fail",
+        "It agrees: psychology mostly confirms what people already know",
+        "It relies mainly on the personal insight of experienced therapists",
+        "It is a branch of philosophy and does not run experiments"
+      ],
+      "answer": 0,
+      "why": "Psychology is the **science** of mind and behaviour: claims are tested with data. Plenty of 'obvious' ideas (venting anger reduces it, opposites attract, we use 10% of our brain) fail when tested.",
+      "day": 1
+    },
+    {
+      "id": "fnd-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which professional is a medical doctor who can prescribe medication in most countries?",
+      "options": [
+        "Clinical psychologist",
+        "Psychiatrist",
+        "Counsellor",
+        "Life coach"
+      ],
+      "answer": 1,
+      "why": "A psychiatrist trains in medicine, then specialises in mental health, so can prescribe. Clinical psychologists (doctoral-level in many countries) assess and deliver therapy but generally do not prescribe (a few US states are exceptions). Coaches are unregulated.",
+      "day": 1
+    },
+    {
+      "id": "fnd-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "Someone claims 'we only use 10% of our brains.' What does the evidence say?",
+      "options": [
+        "True, which is why brain-training apps can unlock the unused 90%",
+        "True for most people, though geniuses use closer to 20%",
+        "False: imaging shows activity across nearly all regions",
+        "Unknown, because brain imaging cannot measure how much is in use"
+      ],
+      "answer": 2,
+      "why": "The 10% myth is busted by imaging (fMRI/PET show activity everywhere across tasks) and by lesion evidence: there is no 'spare' 90% that can be damaged without effect. The brain is also metabolically expensive (about 20% of the body's energy), so evolution would not keep a mostly idle organ.",
+      "day": 1
+    },
+    {
+      "id": "fnd-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "A researcher studies how workplace design affects employee wellbeing and productivity. Which field does this best belong to?",
+      "options": [
+        "Forensic psychology (law, courts and offenders)",
+        "Developmental psychology (change across the lifespan)",
+        "Neuropsychology (brain injury and cognition)",
+        "Industrial/organisational (I/O) psychology"
+      ],
+      "answer": 3,
+      "why": "I/O (occupational) psychology applies psychology to work: selection, motivation, teams, wellbeing, design. Forensic is law/crime, developmental is change across the lifespan, neuropsychology is brain-behaviour relationships.",
+      "day": 1
+    },
+    {
+      "id": "fnd-005",
+      "type": "mcq",
+      "level": 2,
+      "q": "A clinic advertises that it follows the 'scientist-practitioner' model. What should you expect?",
+      "options": [
+        "Clinicians who do lab research instead of seeing clients",
+        "Treatment guided by research, with outcomes measured",
+        "Therapy based on the practitioner's intuition rather than data",
+        "A requirement that clients take part in experiments"
+      ],
+      "answer": 1,
+      "why": "The scientist-practitioner (Boulder) model, set out in 1949, trains psychologists to be both: practice is informed by evidence, and practice generates questions and data (e.g. routine outcome measures).",
+      "day": 1
+    },
+    {
+      "id": "fnd-006",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague says: 'I'm very left-brained, so I'm logical, not creative.' What is the most accurate reply?",
+      "options": [
+        "Some functions are lateralised, but people are not 'left-' or 'right-brained' types",
+        "Correct: logical people have a measurably larger left hemisphere",
+        "Correct: creativity sits entirely in the right hemisphere, logic in the left",
+        "This is only true for right-handed people, whose brains are fully split"
+      ],
+      "answer": 0,
+      "why": "Lateralisation is real for some functions, but a large 2013 University of Utah analysis of about 1,000 brain scans found no evidence of people being overall left- or right-brain dominant. Creativity and logic both draw on networks across both hemispheres.",
+      "day": 1
+    },
+    {
+      "id": "fnd-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement best describes the difference between a counsellor and a clinical psychologist in the UK?",
+      "options": [
+        "They are the same regulated job; 'counsellor' is simply the friendlier title used in schools and charities",
+        "Counsellors complete medical training and can prescribe; clinical psychologists only do talking therapy",
+        "'Clinical psychologist' is a protected, doctorate-level title; 'counsellor' generally is not protected",
+        "Counsellors must hold a doctorate, while clinical psychologists need only a short certificate course"
+      ],
+      "answer": 2,
+      "why": "In the UK 'clinical psychologist' is an HCPC-protected title requiring a doctorate. 'Counsellor' is not a protected title; bodies like BACP and UKCP run voluntary accredited registers. Neither prescribes.",
+      "day": 1
+    },
+    {
+      "id": "fnd-008",
+      "type": "mcq",
+      "level": 3,
+      "q": "A wellness influencer says their method is 'scientifically proven' because thousands of clients report feeling better. What is the strongest critique?",
+      "options": [
+        "Thousands of clients is too large a sample to be trustworthy",
+        "Self-report can never be used as data in psychology",
+        "Feeling better is not a psychological outcome, so it cannot be studied",
+        "With no comparison group, placebo or natural recovery could explain it"
+      ],
+      "answer": 3,
+      "why": "Testimonials lack a **control group**. People often seek help at their worst, then improve anyway (regression to the mean and natural recovery), and expectation alone helps (placebo). Self-report is legitimate data, but it must be compared against something.",
+      "day": 1
+    },
+    {
+      "id": "fnd-009",
+      "type": "mcq",
+      "level": 3,
+      "q": "The biopsychosocial approach would explain a person's depression mainly by:",
+      "options": [
+        "Interacting biological, psychological and social factors",
+        "A single chemical imbalance in serotonin, which medication corrects in most people",
+        "Repressed childhood conflicts that surface in adulthood, which therapy must uncover",
+        "A lack of willpower and resilience, which the person needs to train"
+      ],
+      "answer": 0,
+      "why": "Engel (1977) proposed the biopsychosocial model. The simple 'serotonin imbalance' story is not supported as a sole cause (e.g. Moncrieff et al. 2022 umbrella review); modern models combine vulnerabilities and stressors.",
+      "day": 1
+    },
+    {
+      "id": "fnd-010",
+      "type": "mcq",
+      "level": 1,
+      "q": "Why is a course on psychology useful for social engineering defence?",
+      "options": [
+        "Psychology teaches how to read minds, so defenders can spot attackers instantly",
+        "Defenders need it to manipulate criminals and hack back against them",
+        "Understanding people means technical controls are no longer needed",
+        "Attacks exploit normal tendencies like trust and urgency, which defences must account for"
+      ],
+      "answer": 3,
+      "why": "Social engineering exploits ordinary psychology (authority, urgency, reciprocity, attention limits). Knowing these helps build verification procedures and training. It never replaces technical controls, and there is no mind reading.",
+      "day": 1
+    },
+    {
+      "id": "fnd-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "A neuron 'fires' an action potential. What best describes this?",
+      "options": [
+        "A chemical that floats between brain hemispheres",
+        "A signal that gets stronger the further it travels",
+        "A brief all-or-none electrical signal along the axon",
+        "A slow hormonal change in the bloodstream"
+      ],
+      "answer": 2,
+      "why": "An action potential is all-or-none: it either fires at full strength or not at all. Intensity is coded by firing **rate**, not size. At the synapse the signal becomes chemical (neurotransmitters).",
+      "day": 2
+    },
+    {
+      "id": "fnd-012",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which brain structure is most associated with rapid threat detection and fear learning?",
+      "options": [
+        "Hippocampus",
+        "Amygdala",
+        "Cerebellum",
+        "Occipital lobe"
+      ],
+      "answer": 1,
+      "why": "The amygdala flags threats and supports fear conditioning. The hippocampus forms new episodic memories, the cerebellum coordinates movement, the occipital lobe handles vision. (The amygdala is not a 'fear centre' alone; it handles salience more broadly.)",
+      "day": 2
+    },
+    {
+      "id": "fnd-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "After surgery in 1953 removed much of both medial temporal lobes, patient HM (Henry Molaison) could not form new long-term memories of events but could still learn a mirror-drawing skill. What does this show?",
+      "options": [
+        "Memory is stored in a single brain area",
+        "The hippocampus stores all old memories permanently",
+        "Declarative and procedural memory use partly different systems",
+        "Skills cannot be learned without remembering the practice"
+      ],
+      "answer": 2,
+      "why": "HM improved at mirror drawing across days while not remembering having practised. This dissociation showed that the hippocampal system is needed for new declarative memory, while procedural learning uses other circuits (e.g. basal ganglia, cerebellum). Brenda Milner studied him.",
+      "day": 2
+    },
+    {
+      "id": "fnd-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "Phineas Gage (1848) survived an iron rod passing through his frontal lobe and was reported to become impulsive and unreliable. What is the best modern take on the case?",
+      "options": [
+        "It proved the frontal lobes have no real function, since he walked and talked straight after the accident",
+        "It showed that each personality trait sits in a single precise spot that the rod happened to hit",
+        "It is largely a myth: no reliable records of the accident or his injury exist",
+        "The frontal lobes matter for self-control, though his change was later exaggerated"
+      ],
+      "answer": 3,
+      "why": "Gage is real and important, but historian Malcolm Macmillan showed many later accounts embellished his change; evidence suggests he later held a job as a stagecoach driver in Chile, implying some social recovery. Good lesson: famous cases get mythologised.",
+      "day": 2
+    },
+    {
+      "id": "fnd-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which branch of the nervous system produces the 'fight or flight' response?",
+      "options": [
+        "Sympathetic nervous system",
+        "Parasympathetic nervous system",
+        "Somatic nervous system",
+        "Central nervous system only"
+      ],
+      "answer": 0,
+      "why": "The sympathetic branch of the autonomic nervous system raises heart rate, dilates pupils and mobilises energy. The parasympathetic branch is 'rest and digest'. The somatic system controls voluntary muscles.",
+      "day": 2
+    },
+    {
+      "id": "fnd-016",
+      "type": "mcq",
+      "level": 2,
+      "q": "A manager under heavy deadline pressure approves an urgent wire transfer requested by 'the CEO' without checking. Which explanation is best supported?",
+      "options": [
+        "Stress makes people more sceptical, so this must be a training failure only",
+        "Acute stress favours fast, habitual responses over careful checking",
+        "Cortisol improves the prefrontal cortex's analytical thinking",
+        "Stress has no effect on decision-making in experienced managers"
+      ],
+      "answer": 1,
+      "why": "Under acute stress, catecholamines and cortisol impair prefrontal 'executive' processing and favour habitual responses (Arnsten 2009; Schwabe & Wolf). Attackers deliberately add urgency to exploit this, which is why verification steps must be routine, not optional.",
+      "day": 2
+    },
+    {
+      "id": "fnd-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "The HPA axis is best described as:",
+      "options": [
+        "A fast neural pathway carrying signals from the eyes to the visual cortex",
+        "A hormonal chain from hypothalamus to pituitary to adrenals (cortisol)",
+        "The memory circuit linking the hippocampus and the amygdala",
+        "A set of muscles that tense automatically when frightened"
+      ],
+      "answer": 1,
+      "why": "Hypothalamus releases CRH, the pituitary releases ACTH, the adrenal cortex releases cortisol. It is slower than the sympathetic 'adrenaline' surge and helps mobilise energy; chronic activation is linked to health problems.",
+      "day": 2
+    },
+    {
+      "id": "fnd-018",
+      "type": "mcq",
+      "level": 1,
+      "q": "A news headline calls dopamine 'the pleasure chemical'. Which is more accurate?",
+      "options": [
+        "Correct: dopamine release is the feeling of pleasure itself",
+        "Dopamine only controls movement, which is why Parkinson's affects walking",
+        "Dopamine is a stress hormone released by the adrenal glands into the blood",
+        "Dopamine is more about wanting and learning from reward surprises"
+      ],
+      "answer": 3,
+      "why": "Schultz's work showed dopamine neurons signal **reward prediction error** (better or worse than expected). Berridge distinguishes 'wanting' (dopamine-heavy) from 'liking'. Dopamine also matters for movement (Parkinson's).",
+      "day": 2
+    },
+    {
+      "id": "fnd-019",
+      "type": "mcq",
+      "level": 2,
+      "q": "Someone describes freezing completely and then going along with an aggressor to avoid conflict. Which responses are these?",
+      "options": [
+        "Freeze and fawn stress responses",
+        "Signs of consent, since the person did not resist",
+        "Evidence that the person was not really afraid",
+        "A sign of an underlying personality disorder"
+      ],
+      "answer": 0,
+      "why": "Threat responses include fight, flight, freeze (tonic immobility) and fawn (appeasing). Freezing or appeasing is not consent and is common in assaults; understanding this matters in counselling and in law.",
+      "day": 2
+    },
+    {
+      "id": "fnd-020",
+      "type": "mcq",
+      "level": 3,
+      "q": "A popular article says oxytocin is 'the trust hormone' and spraying it makes people trust anyone. What is the best evaluation?",
+      "options": [
+        "Correct, which is why con artists use oxytocin sprays",
+        "Oxytocin has no role in social behaviour",
+        "Early findings replicated poorly, and effects depend on context",
+        "Oxytocin only matters during childbirth and so the claim is unrelated"
+      ],
+      "answer": 2,
+      "why": "Intranasal oxytocin studies had small samples and weak replication (Walum, Waldman & Young 2016; Nave et al. 2015). Effects seem context-dependent and can favour in-group over out-group (De Dreu). There is no 'trust spray' that makes people gullible.",
+      "day": 2
+    },
+    {
+      "id": "fnd-021",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which neurotransmitter is the brain's main inhibitory messenger, targeted by benzodiazepines and alcohol?",
+      "options": [
+        "Glutamate",
+        "Dopamine",
+        "Acetylcholine",
+        "GABA"
+      ],
+      "answer": 3,
+      "why": "GABA reduces neural firing; benzodiazepines and alcohol enhance GABA-A receptor effects, which is why combining them is dangerous. Glutamate is the main excitatory transmitter.",
+      "day": 2
+    },
+    {
+      "id": "fnd-022",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a stressed team, a security trainer wants to reduce the chance staff fall for urgent pretext calls. Based on stress research, which intervention is best?",
+      "options": [
+        "Tell staff to trust their gut feeling in the moment, since stress sharpens instinct",
+        "Make verification a simple, rehearsed habit, such as a call-back on a known number",
+        "Add more detailed rules that require careful thought on every call",
+        "Show frightening videos so staff stay anxious and alert about attacks"
+      ],
+      "answer": 1,
+      "why": "Stress pushes people toward habits and away from effortful reasoning. So the protective behaviour must be simple and over-learned. Complex rules collapse under stress, and fear appeals without a clear action tend to backfire.",
+      "day": 2
+    },
+    {
+      "id": "fnd-023",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which part of the brain is most important for planning, impulse control and weighing consequences?",
+      "options": [
+        "Brainstem (breathing and heart rate)",
+        "Amygdala (threat detection and fear)",
+        "Prefrontal cortex (frontal lobe)",
+        "Thalamus (relaying sensory signals)"
+      ],
+      "answer": 2,
+      "why": "The prefrontal cortex supports executive functions: planning, working memory, inhibition. It matures last, into the mid-20s, which partly explains adolescent risk-taking.",
+      "day": 2
+    },
+    {
+      "id": "fnd-024",
+      "type": "mcq",
+      "level": 3,
+      "q": "A student reads that depression is 'caused by low serotonin' and that this is settled. What is the most accurate summary of current evidence?",
+      "options": [
+        "The simple low-serotonin theory is weakly supported; causes are multiple",
+        "It is settled fact: all depressed people have measurably low serotonin",
+        "Antidepressants have been shown not to work at all, so serotonin is irrelevant",
+        "Depression is purely social, so biology plays no role in it"
+      ],
+      "answer": 0,
+      "why": "A 2022 umbrella review (Moncrieff et al.) found no consistent evidence of low serotonin as a cause. That does not mean antidepressants never help: meta-analyses (Cipriani et al. 2018) show modest average benefits over placebo. Both extremes are wrong.",
+      "day": 2
+    },
+    {
+      "id": "fnd-025",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why is chronic stress (months of high cortisol) a concern while short bursts are not?",
+      "options": [
+        "Short bursts are actually more harmful, because sudden spikes damage the heart more than steady levels",
+        "Short bursts are adaptive; sustained activation causes wear and tear on body and brain",
+        "Cortisol is only released during sleep, so chronic stress mainly causes oversleeping",
+        "Chronic stress trains the body to stop responding, which makes people immune to manipulation"
+      ],
+      "answer": 1,
+      "why": "Stress responses are adaptive in the short term. McEwen's idea of **allostatic load** describes the wear and tear of chronic activation on the body and brain.",
+      "day": 2
+    },
+    {
+      "id": "fnd-026",
+      "type": "mcq",
+      "level": 3,
+      "q": "A fMRI study shows a brain area 'lights up' when people see their phone. A journalist writes 'people love their phones like they love their children.' What is the main flaw?",
+      "options": [
+        "Reverse inference: one active region does not identify one feeling",
+        "fMRI cannot measure brain activity, so the result is meaningless",
+        "The study needed a larger and more varied set of phones",
+        "Brain areas only light up for negative emotions, so it must be anxiety"
+      ],
+      "answer": 0,
+      "why": "Poldrack (2006) warned against **reverse inference**: inferring a mental state from activation in a region that is active in many states. The insula or striatum respond to many things, not just 'love'.",
+      "day": 2
+    },
+    {
+      "id": "fnd-027",
+      "type": "mcq",
+      "level": 1,
+      "q": "Sensation vs perception: which pair is correct?",
+      "options": [
+        "They are the same process described at two levels of detail",
+        "Perception happens in the eye; sensation happens in the brain",
+        "Sensation detects energy; perception interprets it",
+        "Sensation is always conscious, while perception is always unconscious"
+      ],
+      "answer": 2,
+      "why": "Receptors transduce energy into neural signals (sensation). The brain then interprets those signals using expectations and context (perception).",
+      "day": 3
+    },
+    {
+      "id": "fnd-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Simons & Chabris (1999), about half of viewers counting basketball passes failed to notice a person in a gorilla suit. This shows:",
+      "options": [
+        "Change blindness, caused by a cut in the video between scenes",
+        "That the viewers had poor eyesight or were sitting too far away",
+        "That the gorilla appeared too briefly, for less than half a second",
+        "Inattentional blindness for unexpected things in plain view"
+      ],
+      "answer": 3,
+      "why": "The gorilla was on screen for several seconds. Missing a visible but unexpected object because attention is elsewhere is **inattentional blindness**. Change blindness is failing to notice a change between views.",
+      "day": 3
+    },
+    {
+      "id": "fnd-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "A person giving directions to a stranger doesn't notice when the stranger is swapped for a different person during an interruption (Simons & Levin 1998). This is:",
+      "options": [
+        "Inattentional blindness",
+        "Change blindness",
+        "Selective hearing",
+        "Prosopagnosia"
+      ],
+      "answer": 1,
+      "why": "Around half of participants missed the swap. We do not store a detailed picture of the world; we keep a rough gist and assume continuity. Social engineers rely on this low-detail monitoring.",
+      "day": 3
+    },
+    {
+      "id": "fnd-030",
+      "type": "mcq",
+      "level": 2,
+      "q": "You read 'Paris in the the spring' and miss the doubled word. Which process explains this?",
+      "options": [
+        "Bottom-up processing, in which each letter is analysed before the meaning is built",
+        "Sensory adaptation, because the repeated word stops stimulating the retina",
+        "A visual field defect that hides one word in each line of text",
+        "Top-down processing: expectations about familiar phrases shape what you perceive"
+      ],
+      "answer": 3,
+      "why": "Top-down processing uses prior knowledge to interpret input quickly. It is efficient but makes us miss what we do not expect, like typo-squatted domains (rn vs m).",
+      "day": 3
+    },
+    {
+      "id": "fnd-031",
+      "type": "mcq",
+      "level": 3,
+      "q": "An attacker sends an email from 'micros0ft-support.com' with a familiar logo. Many staff click. Which perceptual explanation fits best?",
+      "options": [
+        "Staff have weak visual acuity",
+        "Bottom-up processing makes people read every character carefully",
+        "Top-down perception fills in the expected name, hiding the swap",
+        "Inattentional blindness only occurs for moving objects, so it cannot apply"
+      ],
+      "answer": 2,
+      "why": "We read by recognising patterns and expectations, not letter-by-letter. Logos and context prime the expected name. Defence: tools that flag lookalike domains plus a habit of checking the sender domain for requests involving action.",
+      "day": 3
+    },
+    {
+      "id": "fnd-032",
+      "type": "mcq",
+      "level": 1,
+      "q": "A ticking clock you stopped noticing after a few minutes is an example of:",
+      "options": [
+        "Sensory adaptation (or habituation)",
+        "Inattentional blindness (missing unexpected objects)",
+        "Synaesthesia (senses blending together)",
+        "Hallucination (perceiving things not present)"
+      ],
+      "answer": 0,
+      "why": "Constant, unchanging stimuli produce reduced responses. This frees attention for changes, which carry more information.",
+      "day": 3
+    },
+    {
+      "id": "fnd-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "A person is talking in a noisy party but suddenly notices someone across the room saying their name. This is called:",
+      "options": [
+        "Inattentional blindness, showing unattended input is completely blocked from processing",
+        "The cocktail party effect, showing some unattended input is still processed for meaning",
+        "Change blindness, because the voice changed between two moments",
+        "A failure of divided attention, since the person was not really listening to either conversation"
+      ],
+      "answer": 1,
+      "why": "Cherry (1953) studied selective listening; Moray (1959) found people often noticed their own name in the unattended ear. Attention filters are not total; personally relevant information can break through.",
+      "day": 3
+    },
+    {
+      "id": "fnd-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about multitasking is best supported?",
+      "options": [
+        "Young people can truly do two attention-heavy tasks at once without cost",
+        "Multitasking improves memory for both tasks",
+        "People mostly switch between attention-heavy tasks, at a cost",
+        "Heavy media multitaskers are better at filtering distractions"
+      ],
+      "answer": 2,
+      "why": "Task-switching has costs (Rubinstein, Meyer & Evans 2001). Ophir, Nass & Wagner (2009) found heavy media multitaskers were, if anything, worse at filtering distraction. Driving while phoning raises crash risk.",
+      "day": 3
+    },
+    {
+      "id": "fnd-035",
+      "type": "mcq",
+      "level": 1,
+      "q": "Roughly how much sleep do most adults need per night according to major health bodies?",
+      "options": [
+        "About 4-5 hours",
+        "About 10-12 hours",
+        "There is no general guideline",
+        "About 7-9 hours"
+      ],
+      "answer": 3,
+      "why": "Bodies such as the US National Sleep Foundation and AASM recommend 7-9 hours (7+ for adults). Short sleep impairs attention, mood and judgement.",
+      "day": 3
+    },
+    {
+      "id": "fnd-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which stage of sleep is most associated with vivid dreaming and near-paralysis of the large muscles?",
+      "options": [
+        "REM sleep",
+        "Stage N1 light sleep",
+        "Stage N3 deep slow-wave sleep",
+        "The hypnagogic state only"
+      ],
+      "answer": 0,
+      "why": "REM (rapid eye movement) sleep features vivid dreams and muscle atonia. N3 (slow-wave) sleep is deepest and linked to physical restoration and some memory consolidation.",
+      "day": 3
+    },
+    {
+      "id": "fnd-037",
+      "type": "mcq",
+      "level": 3,
+      "q": "A night-shift help-desk agent at 4 a.m. receives a call from 'an executive' demanding an urgent password reset. Why is this a higher-risk moment?",
+      "options": [
+        "People are naturally more suspicious at night, so risk is actually lower",
+        "Callers at night are almost always legitimate emergencies",
+        "Fatigue affects physical tasks such as typing, not decisions",
+        "Fatigue impairs attention and judgement, so steps get skipped"
+      ],
+      "answer": 3,
+      "why": "Sleep loss impairs vigilance and prefrontal judgement, similar in some studies to mild alcohol intoxication (Williamson & Feyer 2000). Attackers time calls for busy or tired periods. Defence: verification steps that do not depend on how alert the agent feels.",
+      "day": 3
+    },
+    {
+      "id": "fnd-038",
+      "type": "mcq",
+      "level": 2,
+      "q": "What does the evidence say about hypnosis?",
+      "options": [
+        "It has real effects (e.g. on pain) but does not reliably recover memories or override values",
+        "It is completely fake: no measurable effects have ever been shown in controlled studies",
+        "It reliably recovers accurate repressed memories, so courts treat it as strong evidence",
+        "It can make anyone do anything the hypnotist commands, including acts they find abhorrent"
+      ],
+      "answer": 0,
+      "why": "Hypnotic suggestion has measurable effects (e.g. for pain management). But hypnosis increases confidence in memories without improving accuracy, which is why many courts restrict hypnotically refreshed testimony.",
+      "day": 3
+    },
+    {
+      "id": "fnd-039",
+      "type": "mcq",
+      "level": 3,
+      "q": "Stage magicians and pickpockets often direct the target's gaze with a big gesture while acting elsewhere. In attention terms, this works because:",
+      "options": [
+        "People see everything clearly but forget it immediately, so the trick relies on memory decay",
+        "Peripheral vision is completely blind, so anything off-centre is invisible",
+        "Attention is limited, and strong cues like movement and gaze capture it",
+        "It only works on people with attention problems such as ADHD"
+      ],
+      "answer": 2,
+      "why": "Research on magic (Kuhn & Martinez; Macknik & Martinez-Conde) shows misdirection exploits attentional capture and social cues like gaze. The same principle explains why distraction helps tailgaters and why defenders train specific 'pause' checks.",
+      "day": 3
+    },
+    {
+      "id": "fnd-040",
+      "type": "mcq",
+      "level": 1,
+      "q": "'Selective attention' means:",
+      "options": [
+        "Remembering only the pleasant parts of an experience",
+        "Focusing on some information while filtering out other information",
+        "Noticing everything in the environment equally",
+        "Choosing which senses to switch off for a while"
+      ],
+      "answer": 1,
+      "why": "We cannot process everything, so attention selects. Broadbent's filter model (1958) was an early theory; later work showed filtering is partial.",
+      "day": 3
+    },
+    {
+      "id": "fnd-041",
+      "type": "mcq",
+      "level": 1,
+      "q": "In Pavlov's experiments, the bell (after pairing with food) becomes the:",
+      "options": [
+        "Conditioned stimulus",
+        "Unconditioned stimulus",
+        "Unconditioned response",
+        "Neutral response"
+      ],
+      "answer": 0,
+      "why": "Food is the unconditioned stimulus (UCS) causing salivation (UCR). The bell starts neutral; after pairing it becomes the conditioned stimulus (CS) producing salivation (CR).",
+      "day": 4
+    },
+    {
+      "id": "fnd-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "A person felt nauseous after eating prawns once and now feels queasy at the smell of prawns. In classical conditioning terms, the smell is the:",
+      "options": [
+        "The smell is the unconditioned stimulus, because nausea is a natural reflex",
+        "The smell is a negative reinforcer, because avoiding prawns removes discomfort",
+        "Conditioned stimulus, and the queasiness is the conditioned response",
+        "The queasiness is an unconditioned response, since nobody had to learn it"
+      ],
+      "answer": 2,
+      "why": "The illness (UCS) produced nausea (UCR). The prawns became a CS. Taste aversions often form in one trial, even with long delays (Garcia & Koelling 1966), showing biological preparedness.",
+      "day": 4
+    },
+    {
+      "id": "fnd-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "A teenager's parents stop nagging once the teen cleans their room, and the teen cleans more often. The nagging removal is:",
+      "options": [
+        "Positive punishment",
+        "Negative reinforcement",
+        "Negative punishment",
+        "Extinction"
+      ],
+      "answer": 1,
+      "why": "Reinforcement increases behaviour; 'negative' means something is **removed**. Removing an unpleasant thing (nagging) increases cleaning. Negative reinforcement is not punishment, a very common confusion.",
+      "day": 4
+    },
+    {
+      "id": "fnd-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "A child loses phone time for hitting a sibling. This is:",
+      "options": [
+        "Negative reinforcement",
+        "Positive punishment",
+        "Positive reinforcement",
+        "Negative punishment"
+      ],
+      "answer": 3,
+      "why": "Something pleasant is removed (negative) to decrease a behaviour (punishment). Positive punishment would add something unpleasant, like an extra chore.",
+      "day": 4
+    },
+    {
+      "id": "fnd-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why are slot machines and social-media feeds so habit-forming?",
+      "options": [
+        "They reward on a fixed-interval schedule, so people check at regular times",
+        "Every action is rewarded, and continuous reward builds the strongest habits",
+        "The rewards are so large that resisting them is impossible",
+        "They use a variable-ratio schedule, which resists extinction"
+      ],
+      "answer": 3,
+      "why": "Variable-ratio schedules (reward after an unpredictable number of responses) produce the highest response rates and strongest persistence. You never know which pull or refresh pays off.",
+      "day": 4
+    },
+    {
+      "id": "fnd-046",
+      "type": "mcq",
+      "level": 1,
+      "q": "A salesperson is paid every Friday regardless of output. In operant terms this is closest to:",
+      "options": [
+        "Fixed-interval schedule",
+        "Variable-ratio schedule",
+        "Fixed-ratio schedule",
+        "Continuous reinforcement for each sale"
+      ],
+      "answer": 0,
+      "why": "Fixed interval: reward after a fixed time. These schedules tend to produce a 'scallop' with effort rising near the payout. Piece-rate pay (per unit) would be fixed-ratio.",
+      "day": 4
+    },
+    {
+      "id": "fnd-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Bandura's Bobo doll study (1961), what was the key finding?",
+      "options": [
+        "Children only became aggressive when directly rewarded",
+        "Watching aggression made children less aggressive through catharsis",
+        "Children imitated an aggressive model even without being rewarded",
+        "Boys and girls imitated identically in every condition"
+      ],
+      "answer": 2,
+      "why": "This demonstrated **observational learning**. It undercut the idea that learning requires direct reinforcement. (Boys showed more physical aggression than girls, so the last option is wrong.)",
+      "day": 4
+    },
+    {
+      "id": "fnd-048",
+      "type": "mcq",
+      "level": 3,
+      "q": "A manager wants to stop staff ignoring security warnings. They currently shout at anyone caught. What is the biggest problem with relying on punishment here?",
+      "options": [
+        "Punishment never changes behaviour at all, so it has no effect",
+        "It teaches people to hide mistakes and does not teach what to do",
+        "Punishment only works when delayed, and shouting is too immediate",
+        "Staff will start enjoying the attention, which reinforces ignoring warnings"
+      ],
+      "answer": 1,
+      "why": "Punishment can reduce a behaviour, but it brings side-effects: fear, avoidance, hiding errors and resentment, and it does not show what to do instead. Security culture research favours reinforcing reporting ('just culture').",
+      "day": 4
+    },
+    {
+      "id": "fnd-049",
+      "type": "mcq",
+      "level": 2,
+      "q": "A dog trained to salivate to a bell stops salivating after many bell-only trials. A day later, the bell again produces some salivation. This is:",
+      "options": [
+        "Generalisation",
+        "Discrimination",
+        "Second-order conditioning",
+        "Spontaneous recovery"
+      ],
+      "answer": 3,
+      "why": "Extinction weakens but does not erase learning. After a rest, the response reappears in weaker form. This is one reason relapse happens after exposure therapy or quitting habits.",
+      "day": 4
+    },
+    {
+      "id": "fnd-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "Little Albert (Watson & Rayner 1920) was conditioned to fear a white rat and then also feared a rabbit and a fur coat. This is:",
+      "options": [
+        "Stimulus generalisation",
+        "Stimulus discrimination",
+        "Extinction",
+        "Operant shaping"
+      ],
+      "answer": 0,
+      "why": "Responses spread to similar stimuli. The study is also a classic ethics example: no debriefing or deconditioning, and later critiques questioned its methods and Albert's identity.",
+      "day": 4
+    },
+    {
+      "id": "fnd-051",
+      "type": "mcq",
+      "level": 3,
+      "q": "A therapist helps a client with a dog phobia by gradually approaching dogs, starting with photos, while the client stays until anxiety falls. The main learning mechanism is best described as:",
+      "options": [
+        "Positive punishment: the anxiety itself punishes the fear until it stops",
+        "Extinction / inhibitory learning: new safety learning competes with the old fear association",
+        "Reward-based flooding: the client is praised heavily until fear is replaced",
+        "Observational learning: the client copies the therapist's calm behaviour, and nothing else"
+      ],
+      "answer": 1,
+      "why": "Exposure works through extinction-based learning: the CS (dog) occurs without the feared outcome. Modern accounts (Craske et al. 2014) stress inhibitory learning and violating expectations rather than just waiting for anxiety to drop.",
+      "day": 4
+    },
+    {
+      "id": "fnd-052",
+      "type": "mcq",
+      "level": 1,
+      "q": "Shaping in operant conditioning means:",
+      "options": [
+        "Punishing all wrong behaviour until the target appears",
+        "Pairing a neutral stimulus with a reflex-triggering stimulus",
+        "Rewarding steps that get closer to the target behaviour",
+        "Copying the behaviour of a model who is rewarded"
+      ],
+      "answer": 2,
+      "why": "Skinner trained complex behaviours step by step. Clicker training animals and gradually building workplace skills both use shaping.",
+      "day": 4
+    },
+    {
+      "id": "fnd-053",
+      "type": "mcq",
+      "level": 2,
+      "q": "Someone wants to build a habit of flossing. According to habit research, which plan is most likely to work?",
+      "options": [
+        "Rely on strong motivation and willpower each evening",
+        "Floss whenever you happen to remember, so it feels natural",
+        "Aim for a perfect streak and restart from zero if you miss a day",
+        "Tie a tiny version to a stable cue and repeat consistently"
+      ],
+      "answer": 3,
+      "why": "Habits form by repeating a behaviour in a stable context (Wood & Neal). Lally et al. (2010) found automaticity took a median of about 66 days, with wide variation, and missing a single day did not derail it.",
+      "day": 4
+    },
+    {
+      "id": "fnd-054",
+      "type": "mcq",
+      "level": 3,
+      "q": "A phishing awareness programme gives a small reward and public praise each time an employee reports a suspicious email, even false alarms. What principle is being applied, and what is its risk?",
+      "options": [
+        "Negative punishment; risk is staff stop reporting",
+        "Classical conditioning; risk is staff fear email",
+        "Positive reinforcement; risk of many low-quality reports",
+        "Fixed-interval reinforcement; risk is reporting only on Fridays"
+      ],
+      "answer": 2,
+      "why": "Rewarding the target behaviour increases it. Over-reporting is a manageable cost compared with silence; good programmes thank all reports and give quick feedback, which shapes better judgement over time.",
+      "day": 4
+    },
+    {
+      "id": "fnd-055",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which researcher is most associated with operant conditioning?",
+      "options": [
+        "Ivan Pavlov",
+        "B. F. Skinner",
+        "Sigmund Freud",
+        "Carl Rogers"
+      ],
+      "answer": 1,
+      "why": "Skinner studied how consequences shape behaviour (reinforcement, punishment, schedules). Pavlov studied classical conditioning, Freud psychoanalysis, Rogers person-centred therapy.",
+      "day": 4
+    },
+    {
+      "id": "fnd-056",
+      "type": "mcq",
+      "level": 3,
+      "q": "Garcia & Koelling (1966) found rats easily linked taste with illness but not light/sound with illness. What did this challenge?",
+      "options": [
+        "The idea that any stimulus can be linked equally easily to any response",
+        "The existence of classical conditioning, which this study showed does not happen in rats",
+        "The role of punishment, which the study showed cannot change eating behaviour",
+        "Observational learning theory, since the rats did not watch other rats"
+      ],
+      "answer": 0,
+      "why": "Biological preparedness means some links (taste-nausea, snakes-fear) are learned more readily than others. Seligman (1971) applied this to phobias.",
+      "day": 4
+    },
+    {
+      "id": "fnd-057",
+      "type": "mcq",
+      "level": 1,
+      "q": "You hold a 6-digit verification code in mind just long enough to type it. Which memory system are you using?",
+      "options": [
+        "Long-term semantic memory",
+        "Working (short-term) memory",
+        "Procedural memory",
+        "Sensory memory only"
+      ],
+      "answer": 1,
+      "why": "Working memory holds and manipulates a small amount of information for seconds. Baddeley & Hitch (1974) modelled it with components such as the phonological loop.",
+      "day": 5
+    },
+    {
+      "id": "fnd-058",
+      "type": "mcq",
+      "level": 2,
+      "q": "Modern estimates (Cowan 2001) put the capacity of working memory at about:",
+      "options": [
+        "About 4 chunks",
+        "About 7 plus or minus 2 chunks, exactly as Miller stated",
+        "Unlimited if you concentrate",
+        "About 20 items"
+      ],
+      "answer": 0,
+      "why": "Miller's 1956 '7 plus or minus 2' is famous, but later work suggests about 4 meaningful chunks when rehearsal is prevented. Chunking (grouping) increases how much fits.",
+      "day": 5
+    },
+    {
+      "id": "fnd-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "A student re-reads notes five times the night before an exam. Based on memory research, which strategy would likely work better?",
+      "options": [
+        "Highlighting the notes in more colours and underlining key terms",
+        "Re-reading the notes ten times instead of only five times",
+        "Spaced retrieval practice: self-testing across several days",
+        "Studying in their preferred 'learning style', such as visual notes"
+      ],
+      "answer": 2,
+      "why": "The testing effect (Roediger & Karpicke 2006) and spacing effect are among the most robust findings (Dunlosky et al. 2013 rated both 'high utility'). Re-reading and highlighting feel fluent but rate low. Learning styles matching lacks evidence (Pashler et al. 2008).",
+      "day": 5
+    },
+    {
+      "id": "fnd-060",
+      "type": "mcq",
+      "level": 1,
+      "q": "Ebbinghaus's forgetting curve shows that:",
+      "options": [
+        "Forgetting happens at a constant rate from learning onward",
+        "We forget almost nothing in the first week after learning",
+        "Memories get stronger over time even without any review",
+        "Forgetting is fastest soon after learning, then levels off"
+      ],
+      "answer": 3,
+      "why": "Ebbinghaus (1885) tested himself on nonsense syllables. Much loss happens in the first hours to days. Spaced review flattens the curve.",
+      "day": 5
+    },
+    {
+      "id": "fnd-061",
+      "type": "mcq",
+      "level": 2,
+      "q": "In Loftus & Palmer (1974), participants who heard 'smashed' rather than 'hit' estimated higher speeds and were more likely to later report broken glass (there was none). This shows:",
+      "options": [
+        "Memory works like a video recording",
+        "People lie to please researchers",
+        "Car crash memories are always accurate",
+        "Leading questions can change the memory itself"
+      ],
+      "answer": 3,
+      "why": "Memory is **reconstructive**. Post-event information can be incorporated into the memory (the misinformation effect). This matters for police interviewing and for counsellors avoiding leading questions.",
+      "day": 5
+    },
+    {
+      "id": "fnd-062",
+      "type": "mcq",
+      "level": 3,
+      "q": "A witness becomes more confident in their identification after the officer says 'Good, you picked the suspect.' What is the main concern?",
+      "options": [
+        "Feedback inflates confidence without improving accuracy",
+        "Confidence always tracks accuracy, so there is no concern",
+        "The witness will now forget the face",
+        "This is required good practice"
+      ],
+      "answer": 0,
+      "why": "Wells & Bradfield (1998) showed post-identification feedback inflates confidence. Best practice: double-blind lineups and recording confidence immediately. Initial confidence in a fair procedure is informative; later inflated confidence is not.",
+      "day": 5
+    },
+    {
+      "id": "fnd-063",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is an example of episodic memory?",
+      "options": [
+        "Knowing that Abuja is Nigeria's capital",
+        "Remembering your graduation day",
+        "Knowing how to ride a bicycle",
+        "Feeling anxious near dogs without recalling why"
+      ],
+      "answer": 1,
+      "why": "Episodic = personal events in time and place. Semantic = facts. Procedural = skills. The last option is an implicit, conditioned response.",
+      "day": 5
+    },
+    {
+      "id": "fnd-064",
+      "type": "mcq",
+      "level": 3,
+      "q": "In Loftus's 'lost in the mall' study (Loftus & Pickrell 1995), what happened?",
+      "options": [
+        "Nobody accepted the false event, showing whole-event memories cannot be implanted",
+        "Every participant developed vivid, detailed false memories of being lost",
+        "About a quarter partly accepted a suggested false childhood event",
+        "It showed that hypnosis reliably recovers true early memories"
+      ],
+      "answer": 2,
+      "why": "Around 25% (6 of 24) partly accepted the implanted event. It showed false memories of whole events can be created through suggestion, which is relevant to 'recovered memory' therapy controversies.",
+      "day": 5
+    },
+    {
+      "id": "fnd-065",
+      "type": "mcq",
+      "level": 3,
+      "q": "A therapist suspects a client was abused but the client has no memories. The therapist uses guided imagery and says 'many people repress these things.' What is the main risk?",
+      "options": [
+        "Guided imagery always recovers accurate memories",
+        "Suggestion can create false memories that feel real",
+        "There is no risk because the client agreed",
+        "It will make the client forget other memories"
+      ],
+      "answer": 1,
+      "why": "The 'memory wars' of the 1990s showed suggestive therapy could produce false abuse memories. Professional guidance (e.g. BPS, APA) warns against suggestive memory recovery. Trauma is usually remembered, though memories can be fragmented.",
+      "day": 5
+    },
+    {
+      "id": "fnd-066",
+      "type": "mcq",
+      "level": 1,
+      "q": "You can't recall a colleague's name, but it feels like it's right there. This is:",
+      "options": [
+        "An encoding failure: the name was never stored at all",
+        "Proactive interference from newly learned names",
+        "Anterograde amnesia after a brain injury",
+        "The tip-of-the-tongue state, a retrieval failure"
+      ],
+      "answer": 3,
+      "why": "The information is stored but temporarily inaccessible; you often know the first letter or syllable count (Brown & McNeill 1966).",
+      "day": 5
+    },
+    {
+      "id": "fnd-067",
+      "type": "mcq",
+      "level": 2,
+      "q": "After changing your bank PIN, you keep typing the old one. This is:",
+      "options": [
+        "Proactive interference: old learning disrupts recall of new learning",
+        "Retroactive interference: new learning disrupts recall of the old",
+        "Decay: the new PIN fades from memory simply with the passage of time",
+        "A source monitoring error: you forget where you learned the PIN"
+      ],
+      "answer": 0,
+      "why": "Proactive = old interferes forward with new. Retroactive = new interferes backward with old (e.g. after learning the new PIN you can no longer recall the old).",
+      "day": 5
+    },
+    {
+      "id": "fnd-068",
+      "type": "mcq",
+      "level": 2,
+      "q": "Divers who learned words underwater recalled them better underwater than on land (Godden & Baddeley 1975). This illustrates:",
+      "options": [
+        "The serial position effect on recalled lists",
+        "Flashbulb memory (vivid memory of a shock event)",
+        "Context-dependent memory (encoding specificity)",
+        "The spacing effect (distributed practice over days)"
+      ],
+      "answer": 2,
+      "why": "Retrieval is easier when context at recall matches context at encoding. The Cognitive Interview used by police asks witnesses to mentally reinstate the context.",
+      "day": 5
+    },
+    {
+      "id": "fnd-069",
+      "type": "mcq",
+      "level": 3,
+      "q": "People are often extremely confident about where they were during a shocking event (e.g. 9/11). Talarico & Rubin (2003) found:",
+      "options": [
+        "Such memories stay almost perfectly accurate, like a recording, for decades",
+        "Such memories become more accurate over time as people rehearse them",
+        "They were no more consistent than everyday memories, though confidence stayed high",
+        "People usually forget the event entirely within a year"
+      ],
+      "answer": 2,
+      "why": "Vividness and confidence are not proof of accuracy. Emotional events are better remembered in gist, but details drift.",
+      "day": 5
+    },
+    {
+      "id": "fnd-070",
+      "type": "mcq",
+      "level": 1,
+      "q": "When recalling a list, people remember the first and last items best. This is:",
+      "options": [
+        "The testing effect (retrieval improves retention)",
+        "The misinformation effect (post-event suggestion)",
+        "Chunking (grouping items into larger units)",
+        "The serial position effect (primacy and recency)"
+      ],
+      "answer": 3,
+      "why": "Early items get more rehearsal (primacy, into long-term memory); recent items are still in working memory (recency).",
+      "day": 5
+    },
+    {
+      "id": "fnd-071",
+      "type": "mcq",
+      "level": 2,
+      "q": "A security trainer wants staff to remember the 'stop, verify, report' rule months later. Which design is best supported?",
+      "options": [
+        "One long, detailed annual lecture covering every rule",
+        "Short, spaced sessions with realistic practice",
+        "An email with the rule written in bold capitals",
+        "A single frightening video at induction"
+      ],
+      "answer": 1,
+      "why": "Spacing plus retrieval practice beats massed exposure. Annual compliance-style training decays fast; brief, spaced, practical refreshers keep it accessible.",
+      "day": 5
+    },
+    {
+      "id": "fnd-072",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement about trauma and memory is best supported?",
+      "options": [
+        "Trauma is usually remembered, though some details may be fragmented",
+        "Trauma is almost always completely repressed and only recovered in therapy",
+        "Traumatic memories are recorded perfectly and never change",
+        "People cannot remember anything that happened before age 10"
+      ],
+      "answer": 0,
+      "why": "PTSD is marked by intrusive memories, the opposite of repression. Memory for peripheral details can be poor. Infantile amnesia covers roughly the first 3-4 years, not 10.",
+      "day": 5
+    },
+    {
+      "id": "fnd-073",
+      "type": "mcq",
+      "level": 1,
+      "q": "Kahneman's 'System 1' thinking is best described as:",
+      "options": [
+        "Slow, deliberate and effortful",
+        "Only used by experts",
+        "Always irrational",
+        "Fast, automatic and intuitive"
+      ],
+      "answer": 3,
+      "why": "System 1 is quick and effortless; System 2 is slow and effortful. System 1 is usually useful, but systematically biased in predictable ways. (These are metaphors, not brain regions.)",
+      "day": 6
+    },
+    {
+      "id": "fnd-074",
+      "type": "mcq",
+      "level": 2,
+      "q": "After seeing news of a plane crash, someone decides to drive a long distance instead of flying, believing it's safer. Which heuristic is at work?",
+      "options": [
+        "Availability heuristic",
+        "Anchoring",
+        "Representativeness",
+        "Sunk cost fallacy"
+      ],
+      "answer": 0,
+      "why": "Vivid, recent events come to mind easily and seem more common. Per mile, commercial flying is far safer than driving. Gigerenzer (2004) estimated extra US road deaths after 9/11 as people avoided flying.",
+      "day": 6
+    },
+    {
+      "id": "fnd-075",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a negotiation, the seller opens with a very high price, and the final agreed price ends up higher than the buyer planned. Which bias best explains this?",
+      "options": [
+        "Availability",
+        "Anchoring",
+        "Loss aversion",
+        "Hindsight bias"
+      ],
+      "answer": 1,
+      "why": "The first number acts as an anchor, and adjustments from it are usually insufficient (Tversky & Kahneman 1974). Even arbitrary anchors affect estimates.",
+      "day": 6
+    },
+    {
+      "id": "fnd-076",
+      "type": "mcq",
+      "level": 3,
+      "q": "Linda is 31, outspoken, and was a philosophy student concerned with social justice. Most people judge 'Linda is a bank teller and a feminist' as more likely than 'Linda is a bank teller'. What is the error?",
+      "options": [
+        "Anchoring on her age",
+        "The availability heuristic, because feminists are often in the news",
+        "Conjunction fallacy, driven by the representativeness heuristic",
+        "A framing effect created by how the job title was worded"
+      ],
+      "answer": 2,
+      "why": "Two things together can never be more probable than one of them alone. People judge by resemblance to a stereotype (representativeness) rather than probability (Tversky & Kahneman 1983).",
+      "day": 6
+    },
+    {
+      "id": "fnd-077",
+      "type": "mcq",
+      "level": 3,
+      "q": "A disease test is 90% sensitive and has a 9% false-positive rate. The disease affects 1% of the population. Someone tests positive. Roughly what is the chance they have the disease?",
+      "options": [
+        "About 90%",
+        "About 9%",
+        "About 91%",
+        "About 50%"
+      ],
+      "answer": 1,
+      "why": "Out of 1,000 people: 10 have it, 9 test positive. Of 990 without it, about 89 test positive. So 9 / (9 + 89) is about 9%. Ignoring the low **base rate** is base-rate neglect (Gigerenzer used similar problems with doctors).",
+      "day": 6
+    },
+    {
+      "id": "fnd-078",
+      "type": "mcq",
+      "level": 2,
+      "q": "Patients told a surgery has a '90% survival rate' choose it more than those told it has a '10% mortality rate'. This is:",
+      "options": [
+        "The conjunction fallacy",
+        "Confirmation bias",
+        "The availability heuristic",
+        "The framing effect"
+      ],
+      "answer": 3,
+      "why": "Logically identical information framed as gains vs losses changes choices (McNeil et al. 1982; Tversky & Kahneman 1981).",
+      "day": 6
+    },
+    {
+      "id": "fnd-079",
+      "type": "mcq",
+      "level": 2,
+      "q": "Kahneman & Tversky's prospect theory says that, for most people, losing 100 feels:",
+      "options": [
+        "Exactly as bad as gaining 100 feels good",
+        "Less bad than gaining 100 feels good",
+        "Roughly twice as bad as gaining 100 feels good",
+        "Irrelevant if the loss is small"
+      ],
+      "answer": 2,
+      "why": "**Loss aversion**: losses loom larger than gains, often estimated around 2:1, though the exact ratio varies by context. Scammers use it: 'your account will be closed', 'you will lose your refund'.",
+      "day": 6
+    },
+    {
+      "id": "fnd-080",
+      "type": "mcq",
+      "level": 1,
+      "q": "A company keeps funding a failing software project because 'we've already spent 5 million.' This is:",
+      "options": [
+        "The sunk cost fallacy",
+        "Loss aversion only",
+        "The planning fallacy",
+        "The bandwagon effect"
+      ],
+      "answer": 0,
+      "why": "Money already spent cannot be recovered; decisions should be based on future costs and benefits. Escalation of commitment (Staw 1976) is the organisational version.",
+      "day": 6
+    },
+    {
+      "id": "fnd-081",
+      "type": "mcq",
+      "level": 1,
+      "q": "Someone only reads news that supports their political views and dismisses opposing evidence. This is:",
+      "options": [
+        "Hindsight bias",
+        "The halo effect",
+        "Self-serving bias",
+        "Confirmation bias"
+      ],
+      "answer": 3,
+      "why": "We seek, interpret and remember information that supports our existing beliefs (Wason's work in the 1960s; Nickerson 1998 review).",
+      "day": 6
+    },
+    {
+      "id": "fnd-082",
+      "type": "mcq",
+      "level": 3,
+      "q": "An analyst investigating a breach decides early that an insider is responsible, then interprets every log entry as supporting that. Which debiasing step is most effective?",
+      "options": [
+        "Work faster, because overthinking is the main source of bias",
+        "Simply learn that confirmation bias exists; awareness alone removes it",
+        "Deliberately generate and test alternative hypotheses",
+        "Defer to the most senior analyst's intuition to settle the question"
+      ],
+      "answer": 2,
+      "why": "Merely knowing about biases rarely fixes them. Structured techniques that force consideration of alternatives (Lord, Lepper & Preston 1984; Heuer's ACH in intelligence analysis) reduce confirmation bias.",
+      "day": 6
+    },
+    {
+      "id": "fnd-083",
+      "type": "mcq",
+      "level": 1,
+      "q": "Most drivers rate themselves as above average. This is an example of:",
+      "options": [
+        "Overconfidence (the better-than-average effect)",
+        "The availability heuristic (judging by easy examples)",
+        "Learned helplessness (belief nothing can be changed)",
+        "Base-rate neglect (ignoring how common something is)"
+      ],
+      "answer": 0,
+      "why": "Svenson (1981) found large majorities of drivers rated themselves above the median. Overconfidence also shows in calibration studies: '99% sure' answers are wrong far more than 1% of the time.",
+      "day": 6
+    },
+    {
+      "id": "fnd-084",
+      "type": "mcq",
+      "level": 1,
+      "q": "After a football match, a fan says 'I knew they would lose all along.' This is:",
+      "options": [
+        "Anchoring",
+        "Hindsight bias",
+        "Framing",
+        "The planning fallacy"
+      ],
+      "answer": 1,
+      "why": "The 'I-knew-it-all-along' effect (Fischhoff 1975): once we know an outcome, it seems more predictable than it was. It distorts incident reviews, so blameless post-mortems try to reconstruct what was knowable at the time.",
+      "day": 6
+    },
+    {
+      "id": "fnd-085",
+      "type": "mcq",
+      "level": 3,
+      "q": "A scam text says: 'Only 3 slots left at this investment rate, offer ends at midnight.' Which combination of biases is it targeting?",
+      "options": [
+        "Scarcity, loss aversion and time pressure",
+        "Hindsight bias and anchoring only",
+        "The serial position effect",
+        "Sunk cost and confirmation bias only"
+      ],
+      "answer": 0,
+      "why": "Scarcity (Cialdini) and fear of missing out play on loss aversion; deadlines block slow System 2 checking. Defence rule: genuine opportunities survive a 24-hour pause and independent verification.",
+      "day": 6
+    },
+    {
+      "id": "fnd-086",
+      "type": "mcq",
+      "level": 2,
+      "q": "Projects routinely take longer and cost more than planned, even when people know past projects overran. This is:",
+      "options": [
+        "Sunk cost fallacy",
+        "Gambler's fallacy",
+        "The planning fallacy",
+        "Hindsight bias"
+      ],
+      "answer": 2,
+      "why": "Kahneman & Tversky (1979) named it. A fix is **reference-class forecasting**: base estimates on how long similar projects actually took.",
+      "day": 6
+    },
+    {
+      "id": "fnd-087",
+      "type": "mcq",
+      "level": 2,
+      "q": "After five reds in a row at roulette, a gambler bets heavily on black, believing it is 'due'. This is:",
+      "options": [
+        "The hot-hand belief",
+        "The gambler's fallacy",
+        "Loss aversion",
+        "The availability heuristic"
+      ],
+      "answer": 1,
+      "why": "Independent events have no memory; each spin has the same odds. The gambler's fallacy expects short runs to 'balance out'.",
+      "day": 6
+    },
+    {
+      "id": "fnd-088",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which statement about expert intuition is best supported by Kahneman & Klein (2009)?",
+      "options": [
+        "Expert intuition is always more accurate than formulas in any field",
+        "Intuition is never reliable, so experts should always ignore it",
+        "Intuition is reliable whenever the expert feels very confident",
+        "It can be trusted in regular environments with lots of fast, clear feedback"
+      ],
+      "answer": 3,
+      "why": "Firefighters and chess players can develop valid intuition; stock pickers and long-range political forecasters often cannot, because feedback is noisy or delayed. Confidence alone is not a guide.",
+      "day": 6
+    },
+    {
+      "id": "fnd-089",
+      "type": "mcq",
+      "level": 1,
+      "q": "Self-determination theory (Deci & Ryan) says intrinsic motivation is supported by three basic needs. Which set is correct?",
+      "options": [
+        "Money, status and security",
+        "Autonomy, competence and relatedness",
+        "Food, safety and esteem",
+        "Power, achievement and affiliation"
+      ],
+      "answer": 1,
+      "why": "SDT proposes autonomy (choice), competence (mastery) and relatedness (connection). Environments that meet them support lasting motivation and wellbeing.",
+      "day": 7
+    },
+    {
+      "id": "fnd-090",
+      "type": "mcq",
+      "level": 2,
+      "q": "Children who loved drawing were promised a certificate for drawing; later they drew less in free time than children who were not promised one (Lepper, Greene & Nisbett 1973). This is called:",
+      "options": [
+        "Learned helplessness, because the children felt their drawings were judged",
+        "Positive reinforcement, which in fact increased later drawing",
+        "The overjustification effect",
+        "Cognitive dissonance, which made the children value the certificate more"
+      ],
+      "answer": 2,
+      "why": "Expected, tangible rewards for an already enjoyable activity can reduce intrinsic interest (Deci, Koestner & Ryan 1999 meta-analysis). Unexpected or informational praise has much less of this effect.",
+      "day": 7
+    },
+    {
+      "id": "fnd-091",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which is the best summary of the debate between Paul Ekman and Lisa Feldman Barrett?",
+      "options": [
+        "Ekman: universal basic emotions with typical faces; Barrett: emotions are constructed and faces vary",
+        "Both agree that facial expressions reliably reveal hidden emotions in any culture",
+        "Barrett argues emotions are fixed genetic programmes; Ekman argues they are learned",
+        "Ekman argued emotions are not shared across cultures; Barrett argued they are universal"
+      ],
+      "answer": 0,
+      "why": "Ekman's cross-cultural work (e.g. Papua New Guinea, 1960s-70s) supported universal recognition. Barrett et al. (2019) reviewed evidence that people often do not make the 'standard' face when feeling an emotion. The practical upshot: faces alone are weak evidence of what someone feels.",
+      "day": 7
+    },
+    {
+      "id": "fnd-092",
+      "type": "mcq",
+      "level": 3,
+      "q": "A trainer claims microexpressions let investigators detect lies with high accuracy. What does the evidence suggest?",
+      "options": [
+        "Trained investigators reach over 90% accuracy using microexpressions",
+        "Microexpressions are the single most reliable cue to lying found so far",
+        "Liars reliably avoid eye contact, which is easy to spot with training",
+        "Demeanour-based lie detection is near chance (about 54%)"
+      ],
+      "answer": 3,
+      "why": "Bond & DePaulo's meta-analysis of over 200 studies found about 54% accuracy. The US TSA's SPOT programme, partly inspired by such ideas, was criticised by the GAO (2013) for lacking scientific validation. Better approaches focus on verbal content and cognitive load.",
+      "day": 7
+    },
+    {
+      "id": "fnd-093",
+      "type": "mcq",
+      "level": 2,
+      "q": "Someone feels anxious before a talk and says 'I'm excited' instead of trying to calm down. Brooks (2014) found this:",
+      "options": [
+        "Made performance worse because it is lying to oneself",
+        "Had no effect",
+        "Only works for people with anxiety disorders",
+        "It improved performance compared with trying to calm down"
+      ],
+      "answer": 3,
+      "why": "Anxiety and excitement are both high-arousal states, so relabelling arousal is easier than suppressing it. This is a form of cognitive reappraisal.",
+      "day": 7
+    },
+    {
+      "id": "fnd-094",
+      "type": "mcq",
+      "level": 2,
+      "q": "Gross's process model compares emotion regulation strategies. Which is generally linked to better outcomes?",
+      "options": [
+        "Cognitive reappraisal (reinterpreting the situation)",
+        "Expressive suppression (hiding the feeling from others)",
+        "Rumination (repeatedly dwelling on the problem)",
+        "Venting anger by hitting a pillow or punching a bag"
+      ],
+      "answer": 0,
+      "why": "Reappraisal tends to reduce experienced emotion with fewer costs; suppression reduces visible expression but not the feeling and can impair memory and relationships (Gross & John 2003). Venting tends to increase anger (Bushman 2002).",
+      "day": 7
+    },
+    {
+      "id": "fnd-095",
+      "type": "mcq",
+      "level": 1,
+      "q": "Maslow's hierarchy is usually drawn as a pyramid where lower needs must be fully met first. What is the best evaluation?",
+      "options": [
+        "It is a well-proven law: higher needs only motivate once lower needs are fully satisfied",
+        "Needs matter, but the evidence does not support a strict order",
+        "It was replaced by self-determination theory because it ignores physical needs",
+        "It applies to children but stops working once people reach adulthood"
+      ],
+      "answer": 1,
+      "why": "Cross-cultural data (Tay & Diener 2011) found needs are fairly universal but satisfied somewhat independently. The pyramid graphic came from later management writers, not Maslow.",
+      "day": 7
+    },
+    {
+      "id": "fnd-096",
+      "type": "mcq",
+      "level": 3,
+      "q": "The James-Lange theory says emotion follows bodily changes; Cannon-Bard says they happen at the same time; Schachter-Singer adds cognitive labelling. Which finding fits Schachter & Singer (1962)?",
+      "options": [
+        "People with spinal injuries feel no emotion at all",
+        "Bodily changes are identical for every emotion and irrelevant",
+        "Unexplained arousal was labelled to match a confederate's mood",
+        "Emotions are purely produced by the amygdala with no cognition"
+      ],
+      "answer": 2,
+      "why": "Two-factor theory: arousal plus a cognitive label. The study had replication problems, but the idea of misattributing arousal (e.g. Dutton & Aron's bridge study 1974) influenced later research.",
+      "day": 7
+    },
+    {
+      "id": "fnd-097",
+      "type": "mcq",
+      "level": 2,
+      "q": "Emotional intelligence (EI) tests: which statement is most accurate?",
+      "options": [
+        "EI is a fully proven predictor of job success, about twice as important as IQ",
+        "EI cannot be measured at all, so all EI tests are meaningless",
+        "EI is just another name for extraversion, with no separate content",
+        "Ability EI has modest validity; 'twice as important as IQ' is overstated"
+      ],
+      "answer": 3,
+      "why": "Meta-analyses (Joseph & Newman 2010) find EI adds a little prediction beyond IQ and personality in emotion-heavy jobs. Goleman's popular claims went beyond the data. Self-report EI overlaps heavily with Big Five traits.",
+      "day": 7
+    },
+    {
+      "id": "fnd-098",
+      "type": "mcq",
+      "level": 2,
+      "q": "Yerkes-Dodson (as commonly described) suggests that performance:",
+      "options": [
+        "Rises with arousal up to a point, then falls",
+        "Always improves as arousal increases, so more pressure means better work",
+        "Is unaffected by arousal once a skill is well learned",
+        "Is best at near-zero arousal, so complete relaxation is the goal"
+      ],
+      "answer": 0,
+      "why": "An inverted-U relationship. The original 1908 study used mice and shocks; the general idea is widely used but should be treated as a rough guide, not a precise law.",
+      "day": 7
+    },
+    {
+      "id": "fnd-099",
+      "type": "mcq",
+      "level": 1,
+      "q": "A salesperson works hard purely for a bonus, not because they enjoy the work. Their motivation is mainly:",
+      "options": [
+        "Intrinsic",
+        "Extrinsic",
+        "Amotivation",
+        "Autonomous"
+      ],
+      "answer": 1,
+      "why": "Extrinsic motivation comes from outside rewards or pressures. SDT notes extrinsic motivation can become more 'internalised' when people see the value in the task.",
+      "day": 7
+    },
+    {
+      "id": "fnd-100",
+      "type": "mcq",
+      "level": 3,
+      "q": "Ego depletion (Baumeister et al. 1998) claimed self-control is a limited resource used up like fuel. What happened when it was tested at scale?",
+      "options": [
+        "It replicated strongly in every lab",
+        "It was proven that glucose drinks restore willpower",
+        "A 23-lab replication (Hagger et al. 2016) found an effect near zero",
+        "It was confirmed only for people high in self-esteem"
+      ],
+      "answer": 2,
+      "why": "The 23-lab registered replication found an effect close to zero; a later multi-site study (Vohs et al. 2021) also found a very small effect. The glucose claim also weakened. A key case in the replication crisis.",
+      "day": 7
+    }
+  ]
+}

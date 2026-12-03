@@ -1,0 +1,200 @@
+{
+  "day": 3,
+  "week": 1,
+  "title": "Perception, attention & consciousness",
+  "theme": "Cognitive",
+  "minutes": 45,
+  "mindset": "You do not see the world as it is - you see your brain's best guess, and you only notice the small part your attention is pointed at.",
+  "cards": [
+    {
+      "title": "Sensation vs perception",
+      "body": "**Sensation** is raw data: light hitting your eye, air pressure on your eardrum. **Perception** is the brain's interpretation: 'that is my mother's face', 'that is a car horn'. Think of a camera sensor versus the software that labels faces in your photos. The sensor only records; the software guesses. Most of the time the guesses are excellent, which is why we forget they are guesses at all. Visual illusions are useful because they show the software's rules by breaking them."
+    },
+    {
+      "title": "Top-down: seeing what you expect",
+      "body": "**Bottom-up processing** builds perception from the data upward. **Top-down processing** uses what you already know and expect to shape what you see. Analogy: autocomplete. You can read 'Yuor bairn fxies tpyos' because your brain predicts the words. Expectations make us fast, but also fool us. In 2015, 'The Dress' photo split the internet into 'blue-black' and 'white-gold' because brains made different assumptions about the lighting. A fake login page works partly the same way: you see the logo you expect and stop reading the URL."
+    },
+    {
+      "title": "Attention is a narrow spotlight",
+      "body": "Your senses take in far more than you can process, so **attention** selects a small slice. In 1953, Colin Cherry described the **cocktail party effect**: in a noisy room you can follow one conversation, yet you still catch your own name from across the room. So unattended input is partly processed. But capacity is limited: 'multitasking' is mostly rapid **task switching**, and every switch costs time and errors. Studies of driving show phone conversations, even hands-free, slow reactions. Attention is the brain's scarcest resource."
+    },
+    {
+      "title": "Missing the gorilla",
+      "body": "In 1999, Daniel Simons and Christopher Chabris asked people to count basketball passes in a video. Midway, a person in a gorilla suit walked through, thumped their chest and left. About half the viewers did not see it. This is **inattentional blindness**: when attention is busy, even obvious, unexpected things can be invisible. In a 2013 study (Drew, Vo & Wolfe), 83% of expert radiologists searching lung scans for nodules missed a gorilla image 48 times larger than a typical nodule. Expertise narrows attention too."
+    },
+    {
+      "title": "Change blindness",
+      "body": "**Change blindness** is failing to notice a change when it happens during a flicker, a cut or a distraction. In a 1998 field study by Simons and Levin, an experimenter asked a stranger for directions; two men carrying a door passed between them, and the experimenter was swapped for a different person. About half of people did not notice they were now talking to someone else. Takeaway: we store far less detail than we think. A confident visitor in a hi-vis vest is rarely examined closely."
+    },
+    {
+      "title": "Sleep: the night shift",
+      "body": "Sleep runs in cycles of roughly 90 minutes: light stages, deep slow-wave sleep (physical recovery, memory consolidation) and **REM** sleep (vivid dreams, emotional processing). Adults need about 7 or more hours (American Academy of Sleep Medicine, 2015 consensus). Sleep loss damages attention first. Being awake about 17-19 hours can impair performance roughly as much as a blood alcohol level of 0.05% (Williamson & Feyer, 2000). Tired night-shift staff, exhausted new parents and jet-lagged travellers are easier to distract - and to trick."
+    },
+    {
+      "title": "Consciousness and altered states",
+      "body": "**Consciousness** is your awareness of yourself and the world. How the brain produces subjective experience is still unsolved - philosopher David Chalmers (1995) called it the 'hard problem'. Altered states include sleep, meditation, drugs and **hypnosis**. Hypnosis is real in the sense that it increases responsiveness to suggestion and has evidence for some uses, such as pain relief; it is not mind control or a truth serum. Myth alert: 'subliminal advertising' began with James Vicary's 1957 'Eat popcorn' claim, which he later admitted was fabricated."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Inattentional blindness",
+      "analogy": "Like a database query: you only get back the rows that match your search. Everything else is in the table, but not in your results.",
+      "how": [
+        "Attention selects information based on your current goal (counting passes, finding nodules, finishing a task).",
+        "Unexpected objects that do not match the goal often never reach conscious awareness, even if your eyes land on them.",
+        "The harder the main task, the more people miss - load drives blindness.",
+        "People are strongly overconfident: most viewers insist they would have seen the gorilla."
+      ],
+      "thinking": "An expert never asks 'how could anyone miss that?'. They ask 'what was this person's attention busy with, and how much load were they under?'.",
+      "risks": "Blaming individuals for 'not noticing' (a guard who missed a tailgater, a clerk who missed a fake domain), and designing security that relies on people noticing anomalies while they are busy with their real job.",
+      "best": "Design for limited attention: make warnings rare and meaningful (alert fatigue kills attention), put checks at natural pause points, use second checkers for high-stakes tasks, and treat misses as system signals, not character flaws."
+    },
+    {
+      "name": "Misdirection: how magicians and social engineers steer attention",
+      "analogy": "A magician's left hand waves while the right hand does the work. Your spotlight follows movement, faces, novelty and questions.",
+      "how": [
+        "Researchers such as Gustav Kuhn have studied magicians' methods scientifically: people follow where the performer looks, a big movement draws the eye, and a joke or a question relaxes attention at the key moment.",
+        "Social engineers use the same principles in authorised tests and real attacks: arriving with full hands so someone holds the door, asking a question just as the badge reader beeps, or giving a long, distracting story while the real request is small.",
+        "Emails do it too: a scary subject line ('Account suspended') pulls attention away from the sender address and URL."
+      ],
+      "thinking": "The pro asks: 'Where is this situation pulling my attention, and what is happening where I am NOT looking?'. A defender maps the moments when staff are naturally distracted - shift change, deliveries, lunch rush.",
+      "risks": "Learned for manipulation it becomes pickpocketing or fraud. Inside authorised tests, misdirection must stay within the agreed scope and never involve real danger, real emergencies or deceiving people in distressing ways.",
+      "best": "Defenders turn it around: badge checks that happen after the door, not instead of it; 'challenge culture' where asking 'can I help you find someone?' is normal and praised; and awareness training that shows real examples of attention being hijacked."
+    }
+  ],
+  "story": {
+    "title": "The invisible gorilla (Simons & Chabris, 1999)",
+    "body": "At Harvard, viewers counted passes by the white-shirted players in a short video. A woman in a gorilla suit walked into the scene, faced the camera, thumped her chest and walked off, on screen for only a few seconds. Roughly half of viewers did not see her; under harder counting conditions, more missed it. When shown the replay, many were sure it was a different video. **Lessons**: attention is a narrow spotlight; we are overconfident about what we notice; and 'looked but did not see' is normal, not stupid. The finding has replicated widely, including in experts and in real-world tasks."
+  },
+  "hunt": "Security incident review: 'At 8:55 am, a man in a courier jacket carrying two stacked boxes walked behind a staff member through the badge door of the server floor. The receptionist was handling three visitors and a ringing phone. She later said she never saw him. The report recommends a written warning for the receptionist for negligence.' What is the problem?\n\nAnswer: The review blames a person for a predictable attention failure. Under heavy load (three visitors, a phone), inattentional blindness is expected. The 'courier' used classic misdirection and props: full hands invite door-holding, and a uniform deflects scrutiny. A better fix is systemic: anti-tailgating doors or turnstiles for sensitive areas, a delivery process that keeps couriers at reception, staffing for peak times, and a culture where staff are praised for challenging - not a warning that will mostly teach people to hide future misses.",
+  "lab": {
+    "title": "Case lab: audit attention in a real workflow",
+    "goal": "Find where a workflow depends on people noticing things while their attention is busy, and redesign it.",
+    "steps": [
+      "Pick a workflow you know: approving payments, a help-desk password reset, a reception desk, or reviewing code changes.",
+      "List the moments where someone must NOTICE something unusual (wrong domain, unknown visitor, odd bank details).",
+      "For each moment, estimate the attentional load at that time (low, medium, high) and how often a real anomaly appears.",
+      "Mark the high-load, rare-anomaly moments: these are where inattentional blindness will hit.",
+      "Redesign at least one: add a forced pause, a second checker, an automated flag, or move the check to a quieter moment."
+    ],
+    "numbers": [
+      {
+        "label": "Gorilla in the scans",
+        "calc": "Drew, Vo & Wolfe (2013): 24 radiologists searched lung CT scans for nodules. A gorilla image 48x the size of an average nodule was inserted. 20 of 24 (83%) missed it - even though eye-tracking showed many looked straight at it.",
+        "explain": "Expertise does not cure inattentional blindness; it focuses attention even more tightly on what experts are searching for."
+      },
+      {
+        "label": "Alert fatigue",
+        "calc": "A team gets 400 'external email - be careful' banners a day per person. Real phishing: about 1 in 2,000 emails.",
+        "explain": "When a warning appears on almost everything, the brain learns to ignore it. Rare, specific, well-timed warnings keep their power."
+      }
+    ],
+    "answer": "Typical findings: payment approvals happen in batches at month-end (high load, rare fraud) - so bank-detail changes should trigger an automatic hold and call-back, not rely on the approver noticing. Help-desk resets happen during queues - so verification must be a scripted, mandatory step. Reception is busiest at 8:30-9:15 - so sensitive doors need technical anti-tailgating controls then. The principle: never make 'someone will notice' your main control in a busy moment."
+  },
+  "tech": {
+    "title": "Skill drill: the three-second scan",
+    "why": "Therapists notice small shifts in a client's face and voice; security professionals notice the visitor who does not fit; everyone needs to notice the wrong URL. You cannot keep attention on everything, but you can train short, deliberate scans at key moments. This drill builds the habit of a brief, structured look before you act - the opposite of autopilot.",
+    "lang": "drill",
+    "code": "BEFORE YOU CLICK, PAY, OR OPEN A DOOR - 3-second scan:\n\n1. WHO: Who is this really from? (sender address, caller ID, face)\n2. WHAT: What exactly am I being asked to do?\n3. WHY NOW: Why the rush? Is urgency doing the talking?\n\nDaily observation practice (5 minutes):\n a) Walk into a room. Close your eyes. List 5 details\n    (exits, people, objects). Open and check.\n b) In a meeting, notice one person's tone change and\n    what came just before it.\n c) Hover over 3 links today before clicking. Read the\n    real domain right-to-left from the first single slash.\n\nPolite challenge phrases (for your own workplace):\n 'Hi, can I help you find someone?'\n 'Sorry, I need everyone to badge in individually.'\n 'Let me call reception to walk you up.'",
+    "explain": "Do the room exercise once a day for a week and note how your detail count improves. Use the 3-second scan on every unusual request. Good looks like: brief, calm and routine - not paranoid staring. The challenge phrases are for your own workplace and your normal role; never test or follow strangers outside an authorised engagement."
+  },
+  "terms": [
+    {
+      "term": "Perception",
+      "def": "The brain's interpretation of raw sensory data into meaningful objects and events - a best guess, not a recording.",
+      "use": "The user's perception was 'this is our bank's page' because the logo matched, even though the URL did not."
+    },
+    {
+      "term": "Top-down processing",
+      "def": "Perception shaped by expectations, knowledge and context rather than only the incoming data.",
+      "use": "Top-down processing is why a lookalike domain like rnicrosoft.com reads as microsoft.com at a glance."
+    },
+    {
+      "term": "Inattentional blindness",
+      "def": "Failing to notice an unexpected, visible object or event because attention is focused on something else.",
+      "use": "The guard was not negligent - with three tasks at once, inattentional blindness was predictable."
+    },
+    {
+      "term": "Change blindness",
+      "def": "Failing to notice a change in a scene, especially when it happens during a distraction, cut or interruption.",
+      "use": "Change blindness explains why nobody noticed the invoice's bank details had changed since last month."
+    },
+    {
+      "term": "Cocktail party effect",
+      "def": "The ability to focus on one voice in a noisy room while still picking up important signals, like your own name (Cherry, 1953).",
+      "use": "The cocktail party effect shows unattended sounds are still partly processed, just not consciously."
+    },
+    {
+      "term": "Circadian rhythm",
+      "def": "The body's roughly 24-hour internal clock that controls sleepiness, alertness, hormones and body temperature.",
+      "use": "Night-shift staff working against their circadian rhythm need stronger process controls, not just reminders to be alert."
+    },
+    {
+      "term": "Misdirection",
+      "def": "Deliberately steering someone's attention toward one thing so they miss another - used by magicians and manipulators.",
+      "use": "The 'urgent invoice' subject line was misdirection; the real tell was the sender's domain."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the key difference between sensation and perception?",
+      "options": [
+        "Sensation is conscious, perception is unconscious",
+        "Sensation is raw input from the senses; perception is the brain's interpretation of it",
+        "Perception happens in the eyes, sensation in the brain",
+        "They are the same process with different names"
+      ],
+      "answer": 1,
+      "why": "Receptors detect energy (sensation); the brain organises and interprets it using expectations (perception)."
+    },
+    {
+      "q": "In Drew, Vo and Wolfe (2013), most expert radiologists missed a gorilla image in lung scans. What does this show?",
+      "options": [
+        "Radiologists are poorly trained",
+        "Eye-tracking does not work on experts",
+        "Expertise and a focused search goal can increase inattentional blindness for unexpected items",
+        "Gorillas are hard to see on CT scans because of their colour"
+      ],
+      "answer": 2,
+      "why": "Many radiologists looked right at the gorilla. Their attention was tuned to nodules, so an unexpected object did not register."
+    },
+    {
+      "q": "A company adds a bright warning banner to every external email. After a month, staff ignore it. What principle explains this?",
+      "options": [
+        "Habituation and alert fatigue - a signal present everywhere stops carrying information",
+        "Change blindness - staff cannot see the colour change",
+        "The cocktail party effect",
+        "Staff are deliberately disobeying policy"
+      ],
+      "answer": 0,
+      "why": "When a warning appears on almost everything, the brain filters it out. Rare, specific warnings keep their power."
+    },
+    {
+      "q": "Which statement about hypnosis is best supported?",
+      "options": [
+        "It can make anyone reveal secrets against their will",
+        "It is entirely fake and has no measurable effects",
+        "It reliably recovers accurate buried memories",
+        "It increases responsiveness to suggestion and has evidence for some uses like pain relief, but is not mind control"
+      ],
+      "answer": 3,
+      "why": "Hypnotic suggestion has measurable effects, but hypnosis can increase false memories and confidence, so it is not used to 'recover' memories in good practice."
+    },
+    {
+      "q": "In the Simons and Levin (1998) door study, what did about half of people fail to notice?",
+      "options": [
+        "That the door was painted",
+        "That the person they were giving directions to had been swapped for someone else",
+        "That they were being filmed",
+        "That they were walking the wrong way"
+      ],
+      "answer": 1,
+      "why": "This change-blindness study shows we store far less detail about people and scenes than we believe."
+    }
+  ],
+  "talk": {
+    "scenario": "A facilities manager asks: 'Our receptionist let an unknown courier through a secure door during a red-team test. Should we discipline her?'",
+    "model": "I would avoid discipline here. The test result shows a system weakness, not a character one: she was handling several visitors at peak time, so inattentional blindness was predictable, and the tester used classic misdirection - full hands and a uniform. If we punish her, staff learn to hide misses, which makes us less safe. Instead, let's keep couriers at reception, add anti-tailgating control on that door, staff the desk for the morning rush, and publicly praise people who challenge politely. Then we retest."
+  },
+  "reflect": "Think of a time you were completely sure you would have noticed something - and did not (keys in plain sight, a friend waving, a typo in your own email). What was your attention busy with at that moment, and what does that tell you about trusting your own 'I'd have seen it'?"
+}

@@ -1,0 +1,147 @@
+{
+  "id": "culture-and-referral",
+  "title": "Culture and referral",
+  "area": "Culture & mental health",
+  "after": 17,
+  "days": [
+    14,
+    17
+  ],
+  "minutes": 8,
+  "role": "You are a psychology graduate working as a mental health support worker at a general hospital outpatient clinic in Lagos, supervised by a consultant psychiatrist.",
+  "setting": "Wednesday morning. A family arrives without an appointment: Mr and Mrs Adeyemi and their son Kunle, 22, a final-year university student. For three weeks Kunle has barely slept, talks to people who aren't there and says neighbours are poisoning his food. He has been at a prayer camp for ten days, where the pastor said it was a spiritual attack. His aunt, a nurse, insisted they come. Kunle paces by the window, muttering. The consultant psychiatrist, Dr Okonkwo, is in clinic down the corridor.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "This is not madness",
+      "text": "Mr Adeyemi speaks first, firmly: 'Doctor, I'll be honest. This is not madness. Somebody in the village is behind this. We have prayed and we are still praying. We only came because his aunt insisted.' Mrs Adeyemi says nothing but watches you closely. Kunle glances at the door. How do you begin?",
+      "choices": [
+        {
+          "label": "Greet the family respectfully, addressing Mr and Mrs Adeyemi properly, thank them for coming, and ask about their understanding: 'What do you think is happening to Kunle? What have you tried, and what are you hoping for today?'",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Excellent. These are explanatory model questions: they explore the family's own understanding before you offer yours. Respect and listening first make the family partners, not opponents. You haven't agreed with the spiritual explanation; you've made it safe to talk."
+        },
+        {
+          "label": "Explain firmly: 'With respect, there are no spirits here. This is a brain illness called psychosis, and it needs medicine.'",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "Medically you may be close, but dismissing a family's beliefs in the first minute feels like an insult to their faith and intelligence. In many Nigerian families spiritual and medical explanations sit side by side. Contradiction makes them leave."
+        },
+        {
+          "label": "Agree with them to build rapport: 'Yes, it may well be spiritual. Let's see what we can do.'",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "Colluding is not respect. If you endorse a purely spiritual cause, the family has little reason to accept medical treatment. Respecting beliefs means taking them seriously, not pretending to share them."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "We will go back",
+      "text": "Mr Adeyemi stands up. 'Then we will go back to the camp. The pastor said hospitals cannot help this kind of problem.' Mrs Adeyemi hesitates, looking at her son, who hasn't eaten properly in days. The aunt, in the doorway, looks at you pleadingly.",
+      "choices": [
+        {
+          "label": "Apologise and re-engage: 'Sir, I'm sorry, I spoke too quickly. You know your son and your faith far better than I do. Please, sit for ten more minutes. Can you tell me what you've seen?'",
+          "next": "n2",
+          "points": 7,
+          "feedback": "Good recovery. A sincere apology and handing back expertise about their son lowers the temperature. In a respect-oriented culture, acknowledging a parent's authority can be the difference between them staying and leaving."
+        },
+        {
+          "label": "Let them go. You can't force a family to accept treatment.",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "Not yet true, and the stakes are high. Kunle is acutely unwell, not eating, and was at a camp where people with psychosis are sometimes restrained. One more attempt, and involving the psychiatrist, is essential before anyone leaves."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The details",
+      "text": "Mrs Adeyemi finally speaks. Kunle has hardly eaten for three days, fearing poison. Two nights ago he tried to climb out of a second-floor window to 'escape them'. At the camp he was chained to a post at night 'so he would not wander'. He has no previous history. His university exams start in a month.",
+      "choices": [
+        {
+          "label": "Recognise the urgency: calmly tell the family you're worried about his safety and health and he needs to be seen by the psychiatrist today. Fetch Dr Okonkwo now, following the clinic's urgent-referral procedure.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Correct. First-episode psychosis with little food, no sleep and a dangerous escape attempt is a psychiatric emergency. Same-day assessment by a qualified psychiatrist is needed. Your role is to recognise the urgency and connect, not to treat."
+        },
+        {
+          "label": "Book him into next week's routine psychiatry clinic and give the family a leaflet.",
+          "next": "end-bad",
+          "points": 1,
+          "feedback": "A week is far too long. He is barely eating, not sleeping, and recently tried to climb from a window. Risk needs assessing today. Untreated psychosis also tends to worsen the longer it goes on."
+        },
+        {
+          "label": "Spend some time with Kunle yourself, talking through the voices and gently challenging his poison beliefs.",
+          "next": "end-bad",
+          "points": 1,
+          "feedback": "Out of your scope. Arguing with delusions in acute psychosis rarely works and can increase distress or mistrust. This needs a psychiatrist's assessment now. Staying in your role is a safety skill, not a limitation."
+        }
+      ]
+    },
+    "n3": {
+      "title": "What will people say?",
+      "text": "Dr Okonkwo assesses Kunle and recommends admission for a short period and antipsychotic medication. Mrs Adeyemi starts to cry: 'If he goes to that ward, people will say our family is mad. His sisters will not find husbands. And the pastor says medicine will block the prayers.' Mr Adeyemi looks torn.",
+      "choices": [
+        {
+          "label": "Acknowledge the stigma and their fear, explain that his care is confidential, and offer a both/and view: many families pray and use treatment together. Invite them to involve their pastor if they wish, and explain the plan simply: sleep, food, safety, medicine.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "This is culturally responsive care. You validated a real fear (stigma is powerful), protected confidentiality, and refused to make them choose between faith and medicine. Involving trusted faith leaders often helps families accept treatment."
+        },
+        {
+          "label": "Tell them that if they refuse, you'll have to call the police.",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "Threats destroy trust and are not your decision to make. Where someone lacks capacity and is at serious risk, the psychiatrist follows the legal process under Nigeria's mental health law. Persuasion and partnership come first."
+        },
+        {
+          "label": "Explain that prayer won't help this and only hospital treatment works.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Forcing a choice between faith and medicine usually makes families choose faith. Prayer can offer real comfort and community support. The aim is for treatment to happen, not for you to win an argument about belief."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Partners in care",
+      "text": "The family agrees to admission on one condition: that they can visit and pray with Kunle on the ward. Mr Adeyemi adds that he wants to know exactly what the medicine will do to his son. Dr Okonkwo nods and asks you to help with the family plan.",
+      "choices": [
+        {
+          "label": "Check ward visiting rules, then help make the family partners: explain psychosis and the medicine (including side effects) in plain language, share a discharge and follow-up plan, gently explain why chaining harms, and point them to family support.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Ideal. Family psychoeducation lowers relapse rates. Respecting their prayer keeps them engaged. Explaining side effects early prevents them stopping medication when he feels drowsy. Addressing chaining protects Kunle if it happens again."
+        },
+        {
+          "label": "Tell them prayers aren't allowed on the ward. It's a medical setting.",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "Unnecessary and counter-productive. Most wards can accommodate quiet visits and prayer. Banning it signals that the hospital is against their faith, which makes it more likely they'll take Kunle home early."
+        },
+        {
+          "label": "Once he's admitted, consider your part done and move on to the next patient.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "Admission is the start, not the end. Most relapses happen when medication stops after discharge, often because families weren't involved. Your link with the family is one of the most valuable things you hold."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Faith and treatment, together",
+      "text": "Kunle is admitted. With sleep, food and medication, his fear of poison fades over three weeks. His parents visit daily and pray with him; their pastor visits once and tells them, 'God also works through doctors.' At discharge the family knows the warning signs of relapse and the follow-up dates. Kunle takes the next semester off, then returns to university. His mother tells you: 'You didn't take our faith away. You gave us our son back.'"
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Treated, but fragile",
+      "text": "Kunle receives treatment, but trust with the family is thin. Either they felt pressured, their faith felt dismissed, or nobody explained what would happen after the ward. Two months after discharge they stop his medication because he 'seems fine' and the pastor is uneasy. He relapses. He is re-admitted, and this time staff take time to involve the family properly. The medicine worked; the partnership was missing."
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Back to the camp",
+      "text": "The family leaves. Kunle returns to the prayer camp, where he is chained at night and fasted. Weeks later he is brought to the emergency department severely dehydrated and terrified. He recovers, but the long delay makes his illness harder to treat. His aunt says sadly, 'They would have stayed if someone had listened to them first, and made them understand it was urgent.'"
+    }
+  },
+  "debrief": "Culture shapes how people explain and respond to mental illness. In Nigeria, as in many places, spiritual and medical explanations often coexist, and stigma can affect a whole family. Good practice is neither dismissing beliefs nor colluding with them: ask about the family's explanatory model, show respect, and look for a both/and path where faith and treatment work together. At the same time, don't lose sight of urgency. First-episode psychosis with poor food intake, no sleep and dangerous behaviour needs same-day psychiatric assessment. Stay within your role, involve the psychiatrist immediately, and make the family partners through clear explanation and follow-up. Respect keeps them engaged; urgency keeps him safe.",
+  "real": "Arthur Kleinman's explanatory model questions (1978) are widely used in cross-cultural care. Human Rights Watch's 2019 report on Nigeria documented people with mental health conditions chained in faith-based and traditional facilities. Longer duration of untreated psychosis is linked to worse outcomes, and family psychoeducation reduces relapse. Nigeria's National Mental Health Act, signed in 2023, replaced the 1958 Lunacy Act and strengthens patients' rights."
+}

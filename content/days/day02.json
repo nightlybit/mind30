@@ -1,0 +1,201 @@
+{
+  "day": 2,
+  "week": 1,
+  "title": "Brain, body & stress",
+  "theme": "Biological",
+  "minutes": 45,
+  "mindset": "Your thinking brain runs on a body - and when that body is in alarm mode, careful thinking is the first thing it switches off.",
+  "cards": [
+    {
+      "title": "Neurons: the brain's wiring",
+      "body": "Your brain has about 86 billion **neurons** (Azevedo et al., 2009) - cells that pass signals. Think of each neuron as a tiny cable with a switch. Signals travel along the cable electrically, then jump a microscopic gap called a **synapse** using chemical messengers. Every thought, memory and habit is a pattern of neurons firing together. Connections that are used get stronger, unused ones weaken - this is **neuroplasticity**, and it is why practice, therapy and new habits physically change the brain, at any age."
+    },
+    {
+      "title": "Neurotransmitters, minus the hype",
+      "body": "**Neurotransmitters** are the chemical messengers between neurons. **Glutamate** says 'go' (excites), **GABA** says 'calm down' (inhibits); anti-anxiety drugs like benzodiazepines boost GABA. **Dopamine** is less 'pleasure chemical' and more 'wanting and learning': it spikes when something is better than expected (Schultz, 1997). **Serotonin** is involved in mood, sleep and appetite. Myth alert: 'depression is a simple serotonin shortage' is not supported - a 2022 umbrella review (Moncrieff et al.) found no consistent evidence - yet antidepressants still help many people, for reasons still debated."
+    },
+    {
+      "title": "Hormones: the slow broadcast",
+      "body": "Neurotransmitters are like direct messages; **hormones** are like a radio broadcast through the blood, slower but body-wide. **Adrenaline** (epinephrine) hits within seconds: racing heart, fast breathing. **Cortisol**, the main stress hormone, rises over minutes and peaks roughly 20-40 minutes after a stressor, mobilising energy. **Oxytocin** is involved in bonding and birth, but the 'trust hormone' headlines are overblown: famous studies where sniffing oxytocin made people trust more have not replicated reliably (Nave, Camerer & McCullough, 2015)."
+    },
+    {
+      "title": "Three regions to know",
+      "body": "**Amygdala**: two almond-shaped clusters deep in the brain that flag threats and emotional importance - a smoke detector, fast and sometimes wrong. **Hippocampus**: helps form new memories and map places - the 'save button' and GPS. **Prefrontal cortex (PFC)**: behind your forehead; plans, controls impulses, weighs consequences - the 'CEO'. Under stress, the smoke detector gets louder and the CEO gets quieter (Arnsten, 2009). Myth alert: there is no 'lizard brain' stacked under a 'human brain' - that triune-brain idea is outdated."
+    },
+    {
+      "title": "Two famous brains: Gage and HM",
+      "body": "In 1848, railway foreman **Phineas Gage** survived an iron rod through his frontal lobe and reportedly became impulsive and rude - early evidence that the frontal cortex shapes personality. In 1953, surgeon William Scoville removed parts of **Henry Molaison's** (HM) medial temporal lobes, including most of both hippocampi, to stop severe epilepsy. HM could no longer form new long-term memories of facts and events, yet he improved at a mirror-drawing task without remembering practising. Psychologist **Brenda Milner** showed memory is not one system but several."
+    },
+    {
+      "title": "The nervous system: accelerator and brake",
+      "body": "The **central nervous system** is brain plus spinal cord. The rest is the **peripheral nervous system**. Part of it, the **autonomic** system, runs automatically. Its **sympathetic** branch is the accelerator: heart up, digestion paused, energy to muscles. Its **parasympathetic** branch is the brake: 'rest and digest'. A long, slow exhale is one of the few ways to press the brake on purpose. Stress is not bad in itself - a short burst sharpens you. Chronic stress, with the accelerator stuck down, wears the body and mind out."
+    },
+    {
+      "title": "Why stressed people get manipulated",
+      "body": "Fraudsters and social engineers rarely beat clever systems; they beat **stressed brains**. Urgency ('pay in 30 minutes or the deal collapses'), fear ('your account is compromised'), and authority ('this is the CEO') push the body into threat mode. Attention narrows to the threat, the PFC's slow checking weakens, and people grab the quickest way out - which is the attacker's link or bank account. Defence starts with the body: notice the alarm, slow down, and verify through a separate channel. Legitimate requests survive a 10-minute check."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Fight, flight, freeze, fawn",
+      "analogy": "A building's alarm system with four pre-set programmes: lock and resist, evacuate, go dark and silent, or open the doors and appease the intruder.",
+      "how": [
+        "Walter Cannon described 'fight or flight' (1915): the sympathetic system and adrenaline prepare the body to act.",
+        "**Freeze** is well documented in animals and humans: stillness, heart rate briefly slowing, hypervigilance while assessing the threat. Some people go completely still in danger and later blame themselves - it is a reflex, not a choice.",
+        "**Fawn** - appeasing or pleasing a threatening person to stay safe - was named by therapist Pete Walker (around 2003). It is a useful clinical concept but has far less lab research than the others.",
+        "Shelley Taylor and colleagues (2000) also proposed **tend and befriend**: under stress, people (especially, they argued, women) seek and protect social bonds."
+      ],
+      "thinking": "Experts see stress responses as protective programmes, not character flaws. They ask: what did this response protect the person from then, and is it still useful now?",
+      "risks": "Pop culture overuses these labels ('my fawn response made me answer emails'). Victims who froze are wrongly judged as consenting or weak. Social engineers deliberately trigger fawning in polite, junior or customer-facing staff.",
+      "best": "Normalise the response ('your body did what bodies do'), teach simple body-based calming, and build systems so that a frightened or people-pleasing employee is protected by process - for example, help desks that never reset credentials without a verification step, however senior or angry the caller sounds."
+    },
+    {
+      "name": "The HPA axis",
+      "analogy": "A three-step chain of command: the alarm desk (hypothalamus) calls the manager (pituitary), who orders the factory (adrenal glands) to ship cortisol - and a thermostat tells the chain when to stop.",
+      "how": [
+        "The **hypothalamus** releases CRH (corticotropin-releasing hormone).",
+        "The **pituitary** gland responds with ACTH (adrenocorticotropic hormone) into the blood.",
+        "The **adrenal glands** (on top of the kidneys) release **cortisol**, raising blood sugar and focusing resources.",
+        "Cortisol feeds back to the brain to switch the system off - negative feedback. In chronic stress this off-switch can become less effective."
+      ],
+      "thinking": "A professional separates acute stress (useful, short) from chronic stress (harmful, long) and looks for what keeps the system switched on: poverty, insecure work, conflict, poor sleep, rumination.",
+      "risks": "Single cortisol readings sold by wellness companies say little - cortisol naturally varies hugely across the day (highest soon after waking). 'Adrenal fatigue' is not a recognised medical diagnosis.",
+      "best": "Reduce chronic stressors where possible, protect sleep, exercise, and use social support; refer to a doctor when stress comes with physical symptoms, low mood lasting weeks, or thoughts of self-harm."
+    }
+  ],
+  "story": {
+    "title": "Phineas Gage and the iron rod (Vermont, 1848)",
+    "body": "A blasting charge drove a 1.1-metre tamping iron through Gage's left cheek and out the top of his skull. He survived, and his doctor John Harlow reported (1868) that he was 'no longer Gage': impulsive, profane, unable to stick to plans. Gage became the textbook proof that the frontal lobes shape personality. **Critique**: historian Malcolm Macmillan showed later textbooks exaggerated the change, and that Gage worked for years as a stagecoach driver in Chile - a demanding, planned job. **Lesson**: brain damage matters, and brains also recover and adapt. Famous cases get distorted with each retelling."
+  },
+  "hunt": "4:52 pm, Friday. A finance officer in Lagos gets a WhatsApp voice note that sounds like the CFO: 'I'm boarding now, no signal soon. The acquisition closes tonight - wire N48 million to the escrow account I'm sending. Do not discuss this, it is confidential. If this fails it is on you.' Her heart is pounding. She opens the banking app. What is the problem?\n\nAnswer: The message is engineered to switch her body into threat mode: time pressure (boarding, closes tonight), fear (it is on you), authority (CFO), and isolation (do not discuss, no signal to call back). With adrenaline and cortisol rising, the prefrontal checks weaken and she wants the fastest exit. This matches Business Email Compromise and voice-cloning fraud patterns. Correct move: pause, breathe, and verify via a known number or a second approver - real executives accept a delay; fraudsters push harder.",
+  "lab": {
+    "title": "Case lab: map a stress response, then interrupt it",
+    "goal": "Name what happens in the body and brain during acute stress, and choose an evidence-based interruption.",
+    "steps": [
+      "Recall a recent moment of acute stress (a call from your boss, a near-miss in traffic, a scary email).",
+      "Map the timeline: what you felt in the first seconds (adrenaline), the next 20-40 minutes (cortisol), and the hours after.",
+      "Label which branch was active (sympathetic accelerator) and which response appeared (fight, flight, freeze or fawn).",
+      "Note what your thinking did: did options narrow? Did you act faster than you checked?",
+      "Pick one interruption and plan when you would use it: a slow-exhale breath, a verification rule, or a 'sleep on it' rule for big decisions."
+    ],
+    "numbers": [
+      {
+        "label": "Cortisol timing",
+        "calc": "Dickerson & Kemeny (2004), meta-analysis of 208 lab stress studies: cortisol peaks about 20-40 min after a stressor; tasks with social-evaluative threat (being judged) plus uncontrollability caused the largest rises.",
+        "explain": "Being judged and not in control are powerful stressors. Attackers who say 'it is on you' and 'no time' combine exactly these."
+      },
+      {
+        "label": "Breath as a brake",
+        "calc": "Balban et al. (2023, Cell Reports Medicine): about 110 people did 5 minutes a day for a month. 'Cyclic sighing' (two inhales, long exhale) improved mood more than mindfulness meditation; the effect was modest.",
+        "explain": "Long exhales engage the parasympathetic brake. Promising but one study - use it as a tool, not a cure."
+      }
+    ],
+    "answer": "A typical map: seconds - heart racing, hot face, tunnel vision (adrenaline, sympathetic system); 20-40 minutes - still keyed up, replaying it (cortisol); hours later - tired or irritable. Many people notice they acted before checking. The best interruption is one you can do inside the moment (two slow exhales) plus one that does not depend on your state at all (a verification or 'second approver' rule). Systems beat willpower when the brain is in alarm mode."
+  },
+  "tech": {
+    "title": "Skill drill: the 90-second pressure pause",
+    "why": "Whether you are a therapist hearing distressing news, a help-desk agent with an angry 'executive' on the phone, or a parent getting a 'kidnapped child' scam call, the skill is the same: notice your alarm, bring the thinking brain back online, and verify before acting. It is a core defence against social engineering and a useful self-regulation habit for everyday life.",
+    "lang": "drill",
+    "code": "TRIGGER: urgency + authority + secrecy, or my heart is pounding\n\n1. NAME IT (silently): 'Alarm is on. Thinking is reduced.'\n2. BREATHE: inhale through nose, small second top-up inhale,\n   long slow exhale through mouth. Repeat twice.\n3. SLOW THE OTHER PERSON (out loud, calm):\n   'I want to help you get this right. Give me two minutes.'\n4. CHECK THREE THINGS:\n   - Is this channel normal for this request?\n   - Am I being told not to check or not to tell anyone?\n   - What happens if I wait 10 minutes?\n5. VERIFY OUT-OF-BAND:\n   'I'll call you back on the number in our directory.'\n6. IF PUSHED HARDER:\n   'Our policy needs a second approver. I'm not able to skip it.'\n7. REPORT: forward or log it, even if it turned out real.\n\nRoleplay: a friend plays an angry 'director' demanding a password\nreset in 2 minutes. You use steps 3, 5 and 6 without apologising.",
+    "explain": "Practise the breath three times today when nothing is wrong, so it is automatic under stress. Then run the roleplay with a friend or out loud alone. Good looks like: a calm voice, no arguing, no over-explaining, and never skipping verification because the caller is senior or upset. Feeling uncomfortable is normal - discomfort is the attacker's tool, so tolerating it is the skill."
+  },
+  "terms": [
+    {
+      "term": "Neurotransmitter",
+      "def": "A chemical messenger that carries a signal across the gap (synapse) between neurons, such as dopamine, serotonin, GABA or glutamate.",
+      "use": "Calling dopamine a 'pleasure neurotransmitter' oversimplifies it - it is more about wanting and learning from surprise."
+    },
+    {
+      "term": "Amygdala",
+      "def": "A pair of almond-shaped brain structures that rapidly flag threats and emotional significance.",
+      "use": "The amygdala reacts before you have consciously read the whole email - that is why fear-based lures work."
+    },
+    {
+      "term": "Hippocampus",
+      "def": "A seahorse-shaped structure in each temporal lobe that is vital for forming new memories of facts, events and places.",
+      "use": "HM lost most of both hippocampi and could no longer store new events, though old skills remained."
+    },
+    {
+      "term": "Prefrontal cortex",
+      "def": "The front part of the brain that handles planning, impulse control and weighing consequences - the brain's 'CEO'.",
+      "use": "Acute stress takes the prefrontal cortex partly offline, so we build verification into process rather than relying on judgement in the moment."
+    },
+    {
+      "term": "HPA axis",
+      "def": "The hypothalamus-pituitary-adrenal chain that releases cortisol in response to stress and normally switches itself off by feedback.",
+      "use": "Chronic stress can keep the HPA axis running hot, which is linked to sleep, mood and health problems."
+    },
+    {
+      "term": "Fawn response",
+      "def": "A stress reaction of appeasing or pleasing a threatening person to stay safe; a clinical concept with limited lab research.",
+      "use": "Polite, junior help-desk staff may fawn under an angry caller, so policy must protect them from having to decide."
+    },
+    {
+      "term": "Neuroplasticity",
+      "def": "The brain's ability to change its connections with experience, learning and recovery throughout life.",
+      "use": "Neuroplasticity is why practice and therapy produce real, lasting change - not just willpower."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which statement about dopamine is most accurate?",
+      "options": [
+        "It is the brain's pleasure chemical, released whenever we feel good",
+        "It only matters in Parkinson's disease",
+        "It is strongly involved in wanting, motivation and learning from better-than-expected outcomes",
+        "It calms the brain down, like GABA"
+      ],
+      "answer": 2,
+      "why": "Dopamine signals reward prediction errors and motivation (Schultz, 1997). 'Pleasure chemical' is a pop simplification. GABA is the main calming (inhibitory) transmitter."
+    },
+    {
+      "q": "What did HM's case most clearly teach psychologists?",
+      "options": [
+        "Memory is several systems: he could learn a new motor skill without remembering the practice",
+        "The frontal lobe controls personality",
+        "Epilepsy surgery always destroys intelligence",
+        "Memories are stored only in the amygdala"
+      ],
+      "answer": 0,
+      "why": "After losing most of both hippocampi, HM could not form new memories of facts and events but improved at mirror drawing - procedural memory was separate."
+    },
+    {
+      "q": "A caller claiming to be a senior director shouts at a help-desk agent to reset his MFA immediately. What is the best organisational defence?",
+      "options": [
+        "Train agents to detect liars from their voice",
+        "Hire more confident agents",
+        "Let agents use their judgement about who sounds genuine",
+        "A fixed verification procedure agents must follow regardless of seniority or tone"
+      ],
+      "answer": 3,
+      "why": "Stress weakens judgement and voice lie-detection is unreliable. Process that does not depend on the agent's emotional state protects both the agent and the company - the MGM Resorts 2023 help-desk attack shows the cost of weak verification."
+    },
+    {
+      "q": "What is the main critique of the classic Phineas Gage story?",
+      "options": [
+        "He never had a brain injury",
+        "Later retellings exaggerated his personality change; evidence suggests substantial recovery, including years as a stagecoach driver",
+        "The rod went through his hippocampus, not his frontal lobe",
+        "He was a fictional character from a medical novel"
+      ],
+      "answer": 1,
+      "why": "Malcolm Macmillan's historical work shows textbooks embellished the story; Gage appears to have adapted socially. The frontal-lobe lesson stands, but recovery is part of it."
+    },
+    {
+      "q": "Which claim about stress hormones is best supported?",
+      "options": [
+        "Sniffing oxytocin reliably makes people trust strangers",
+        "One saliva cortisol test tells you if you have 'adrenal fatigue'",
+        "Cortisol stays constant all day unless you are stressed",
+        "Adrenaline acts within seconds, while cortisol rises more slowly and peaks roughly 20-40 minutes after a stressor"
+      ],
+      "answer": 3,
+      "why": "This matches lab meta-analysis (Dickerson & Kemeny, 2004). The oxytocin-trust effect has not replicated reliably, 'adrenal fatigue' is not a recognised diagnosis, and cortisol varies naturally across the day."
+    }
+  ],
+  "talk": {
+    "scenario": "A CISO asks you: 'Why do smart, well-trained finance staff still pay fake invoices? Isn't this just carelessness?'",
+    "model": "It is mostly biology plus design, not carelessness. Attackers combine urgency, authority and secrecy, which push people into a threat response: the amygdala fires, adrenaline and later cortisol rise, and the prefrontal cortex - the part that checks and plans - works less well. So training alone, which relies on calm judgement, is not enough. We should build controls that work when people are stressed: mandatory call-back on a known number, two-person approval above a threshold, and a culture where pausing to verify a senior request is praised, not punished."
+  },
+  "reflect": "Think about the last time you were pressured to decide fast (a sales call, a boss, a family emergency). Which response showed up - fight, flight, freeze or fawn? What would your 90-second pause have changed?"
+}
